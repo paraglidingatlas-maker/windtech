@@ -1,0 +1,24 @@
+{
+  "id": "2014-05",
+  "year": 2014,
+  "n": 5,
+  "date": "2014-05-09",
+  "icon": "/images/news/2014/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Follow us now in Windtech's Facebook page",
+      "excerpt": "You can follow us in our Facebook page to be updated with all the news and information about the Windtech community…",
+      "body": "You can follow us in [our Facebook page](https://es-es.facebook.com/pages/Windtech/141174735892995) where you can be updated with all the news and information about the Windtech community and also share your pictures, videos and ideas with us and the rest of the pilot’s family.\n\n***Click on the like button…***\n\n[![](/images/news/2014/06.jpg)](https://es-es.facebook.com/pages/Windtech/141174735892995)"
+    },
+    "es": {
+      "title": "Ahora ya nos puedes seguir en Facebook",
+      "excerpt": "Ya nos puedes seguir Facebook para ver todas las novedades y noticias interesantes de la comunidad de Windtech…",
+      "body": "Ya nos puedes [seguir Facebook](https://es-es.facebook.com/pages/Windtech/141174735892995) para ver todas las novedades y noticias interesantes de la comunidad de Windtech. También puedes compartir tus fotos, vídeos e ideas con el resto de la familia de pilotos.\n\n***Haz clic en el botón de Me Gusta…***\n\n[![](/images/news/2014/05.jpg)](https://es-es.facebook.com/pages/Windtech/141174735892995)"
+    },
+    "fr": {
+      "title": "Vous pouvez nous suivre sur Facebook",
+      "excerpt": "Lous pouvez maintenant nous suivre sur Facebook où nous mettons toutes les dernières nouvelles intéressantes…",
+      "body": "Vous pouvez maintenant [nous suivre sur Facebook](https://es-es.facebook.com/pages/Windtech/141174735892995) où nous mettons toutes les dernières nouvelles intéressantes pour la communauté Windtech. Vous pouvez également partager des photos, des vidéos et des idées avec le reste de la famille des pilotes.\n\n***Cliquez sur le bouton LIKE…***\n\n[![](/images/news/2014/05.jpg)](https://es-es.facebook.com/pages/Windtech/141174735892995)"
+    }
+  }
+}

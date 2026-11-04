@@ -1,0 +1,71 @@
+{
+  "homeHero": "/images/products/altair/gallery/altair_9008_hr.jpg",
+  "storyImage": "/images/products/bios/gallery/windtech_bios_orange_02_hr.jpg",
+  "categories": {
+    "paragliders": "/images/products/honey-3/gallery/honey-3-blue-04_hr.jpg",
+    "paramotor": "/images/products/rally/gallery/rally-red-02_hr.jpg",
+    "reserves": "/images/products/windsos_cube/gallery/windsos_cube_01_hr.jpg"
+  },
+  "products": {
+    "altair": {
+      "hero": "/images/products/altair/gallery/altair_9008_hr.jpg",
+      "card": "/images/products/altair/gallery/altair_8872_hr.jpg"
+    },
+    "honey-3": {
+      "hero": "/images/products/honey-3/gallery/honey-3-blue-04_hr.jpg",
+      "card": "/images/products/honey-3/gallery/honey-3-orange-01_hr.jpg"
+    },
+    "bios": {
+      "hero": "/images/products/bios/gallery/windtech_bios_lime_04_hr.jpg",
+      "card": "/images/products/bios/gallery/windtech_bios_orange_02_hr.jpg"
+    },
+    "eos": {
+      "hero": "/images/products/eos/gallery/windtech_eos_green_1_hr.jpg",
+      "card": "/images/products/eos/gallery/windtech_eos_orange_2_hr.jpg"
+    },
+    "loop-2": {
+      "hero": "/images/products/loop-2/gallery/loop2_dsc_0016_hr.jpg",
+      "card": "/images/products/loop-2/gallery/loop2_dsc_0016_hr.jpg"
+    },
+    "hydro": {
+      "hero": "/images/products/hydro/gallery/hydro_1902_hr.jpg",
+      "card": "/images/products/hydro/gallery/hydro_xago_hr.jpg"
+    },
+    "dune": {
+      "hero": "/images/products/dune/gallery/dune-sangria-03_hr.jpg",
+      "card": "/images/products/dune/gallery/dune-sangria-01_hr.jpg"
+    },
+    "ru-bi-3": {
+      "hero": "/images/products/ru-bi-3/gallery/ru-bi-3-red-03_hr.jpg",
+      "card": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-02_hr.jpg"
+    },
+    "rally": {
+      "hero": "/images/products/rally/gallery/rally-red-02_hr.jpg",
+      "card": "/images/products/rally/gallery/rally-red-02_hr.jpg"
+    },
+    "kinetik-3": {
+      "hero": "/images/products/kinetik-3/gallery/kinetik-3-lime-02_hr.jpg",
+      "card": "/images/products/kinetik-3/gallery/kinetik-3-orange-01_hr.jpg"
+    },
+    "mad-max-2": {
+      "hero": "/images/products/mad_max-2/gallery/mad_max-2-orange-01_hr.jpg",
+      "card": "/images/products/mad_max-2/gallery/mad_max-2-lime-01_hr.jpg"
+    },
+    "windsos": {
+      "hero": "/images/products/windsos/gallery/windsos-05_hr.jpg",
+      "card": "/images/products/windsos/gallery/windsos-07_hr.jpg"
+    },
+    "windsos-cube": {
+      "hero": "/images/products/windsos_cube/gallery/windsos_cube_01_hr.jpg",
+      "card": "/images/products/windsos_cube/gallery/windsos_cube_01_hr.jpg"
+    },
+    "windsos-ultralite": {
+      "hero": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr.jpg",
+      "card": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr.jpg"
+    },
+    "windsos-drive": {
+      "hero": "/images/products/windsos_drive/gallery/windsos_drive_descend_hr.jpg",
+      "card": "/images/products/windsos_drive/gallery/windsos_drive_03_hr.jpg"
+    }
+  }
+}

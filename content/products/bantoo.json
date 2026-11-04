@@ -1,0 +1,595 @@
+{
+  "slug": "bantoo",
+  "oldSlug": "bantoo",
+  "name": "Bantoo",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bantoo > features",
+      "tagline": "top performance tandem",
+      "description": [
+        "Bantoo is a modern tandem glider, equipped with trimmers and split-A risers, that enjoys perfect (DHV 1-2) testing results, from a single flight.",
+        "Thanks to new aerodynamic concepts, a perfect balance has been achieved, allowing for easy take-offs, excellent manoeuvrability, smooth and yet light handling, with remarkable energy retention for consistently soft, and secure landings.",
+        "The trimmer system makes for light handling that is not physically demanding, similar to single place flying, thus empowering pilots to fly easily, even on long flights. Truly, the Bantoo takes you to the very edge of utopia, when flying tandem."
+      ],
+      "characteristics": [
+        "The 5 risers on the Bantoo are full featured, yet simple and clean. The second split-A makes big ears simple and fast, while a special pull eyed handle on the third (B-riser) is for B-Line Stalls. The fourth and fifth (Cs and Ds) are connected to the trimmer system, for thermal flying.",
+        "Diagonal ribs allow for 55% fewer attachment points and yet maintain a balance of solid aerodynamic and structural integrity.",
+        "All internal seams make for a clean finish, and high performance profile."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "one size"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "43.15"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "37.76"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "14.70"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "12.12"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.01"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.89"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.58"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.90"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "51"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "8.83"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "9.7"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "135-220"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "20-42"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "v-ribs",
+          "value": "34 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar / A,B 2.2 mm · C,D 1.7 mm · Uppers 1.1 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Mailon Rapide"
+        },
+        {
+          "label": "risers",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "This glider is certified DHV 1-2 with the standard production trimmers.",
+      "techHeadings": [
+        "size",
+        "one size",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "red-blue",
+        "orange-red",
+        "purple-gold",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bantoo > introducción",
+      "tagline": "biplaza · altas prestaciones",
+      "description": [
+        "Bantoo es un biplaza moderno, equipado con trimers y tirador de “bes”, con una homologación inmejorable (DHV 1-2), para una vela de su rendimiento.",
+        "Gracias a su nuevo concepto aerodinámico conseguimos el equilibrio que todo diseñador busca: fácil despegue, maniobrabilidad, mando suave y buena restitución en el fase final del aterrizaje, con una seguridad a toda prueba.",
+        "Su trimer, permite un nivel de esfuerzo a los mandos similar al del de los monoplazas, por lo que la preparación física no será un requisito, para los vuelos de larga duración. Verdaderamente, con el Bantoo hemos rozado la utopía del vuelo en biplaza."
+      ],
+      "characteristics": [
+        "Posee unos prácticos elevadores de 5 bandas, con la segunda para hacer “orejas”, la tercera especialmente diseñada para hacer las “bes”. La cuarta y quinta van equipados con un trimer para el vuelo en térmica.",
+        "Sus diagonales reducen el 55% los puntos de anclaje en las costillas y dan una equilibrada resistencia aerodinámica y estructural.",
+        "Todas las costuras son interiores, para un óptimo acabado y alto rendimiento."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "talla única"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "43.15"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "37.76"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "14.70"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "12.12"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.01"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3.89"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3.58"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.90"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "51"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "8.83"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "135-220"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "20-42"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "34 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar / A,B 2.2 mm · C,D 1.7 mm · Uppers 1.1 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Mailon Rapide"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada DHV 1-2 con los trimmers de serie.",
+      "techHeadings": [
+        "talla",
+        "talla única",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "red-blue",
+        "orange-red",
+        "purple-gold",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bantoo > introduction",
+      "tagline": "biplace plaisir",
+      "description": [
+        "Le Bantoo est un biplace moderne, équipé de trims et d’élévateurs spéciaux pour faire les oreilles. Il bénéficie d’excellents résultats aux tests d’homologation : DHV 1-2.",
+        "Le développement d’un nouveau concept aérodynamique a permis d’atteindre un équilibre parfait. Les décollages sont aisés grâce à un gonflage évident et a une prise en charge rapide. La maniabilité est excellente et les commandes sont douces et légères. La ressource, remarquable, permet d’atterrir en sécurité et en douceur.",
+        "Le système de trim permet de diminuer l’effort aux commandes et d’alléger le pilotage. Les sensations sont celles du vol en solo ce qui permet à l’équipage de voler sans fatigue, même sur de longues durées. Le Bantoo et un biplace qui vous emporte réellement à la frontière du rêve."
+      ],
+      "characteristics": [
+        "Les élévateurs du Bantoo sont totalement équipés. Un demi-élévateur A’ permet d’effectuer les grandes oreilles simplement et rapidement. Une poignée moufflée fixée sur les B permet d’affaler l’aile. Les C et les D sont connectés au système de trim pour faciliter le vol en thermique.",
+        "Le cloisonnage diagonal permet de réduire de 55% le nombre de points d’attache des suspentes tout en maintenant une solide intégrité aérodynamique et structurelle. Les performances en sont accrues.",
+        "La totalité des coutures sont internes. L’état de surface du profil est parfait et le rendement optimal."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "one taile"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "43,15"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "37,76"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "14,70"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "12,12"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,01"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,89"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,58"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,90"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "51"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "8,83"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "9,7"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "135-220"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "20-42"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "v-ribs",
+          "value": "34 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar / A,B 2,2 mm · C,D 1,7 mm · Uppers 1,1 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Mailon Rapide"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée DHV 1-2 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "one taile",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "red-blue",
+        "orange-red",
+        "purple-gold",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/bantoo/01.jpg",
+      "/images/products/bantoo/02.jpg",
+      "/images/products/bantoo/03.jpg"
+    ],
+    "planform": "/images/products/bantoo/planform.gif",
+    "colours": [
+      "/images/products/bantoo/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/bantoo/gallery/bantoo_2_lr.jpg",
+        "mr": "/images/products/bantoo/gallery/bantoo_2_mr.jpg",
+        "hr": "/images/products/bantoo/gallery/bantoo_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bantoo/gallery/bantoo_1_lr.jpg",
+        "mr": "/images/products/bantoo/gallery/bantoo_1_mr.jpg",
+        "hr": "/images/products/bantoo/gallery/bantoo_1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bantoo/gallery/bantoo_266-6684_lr.jpg",
+        "mr": "/images/products/bantoo/gallery/bantoo_266-6684_mr.jpg",
+        "hr": "/images/products/bantoo/gallery/bantoo_266-6684_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/bantoo/manual.jpg",
+      "pdf": "/images/products/bantoo/windtech_bantoo_mn-en.pdf",
+      "file": "windtech_bantoo_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/bantoo/brochure.jpg",
+      "pdf": "/images/products/bantoo/windtech_bantoo_en.pdf",
+      "file": "windtech_bantoo_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "tandem",
+  "order": 999
+}

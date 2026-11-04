@@ -1,0 +1,24 @@
+{
+  "id": "2012-06",
+  "year": 2012,
+  "n": 6,
+  "date": "2012-03-16",
+  "icon": "/images/news/2012/06-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Zenith Evolution certified in B class",
+      "excerpt": "We just received a confirmation mail from Para-test team with the certification in B class in sizes S, M (SM), and ML…",
+      "body": "![](/images/news/2012/06.jpg)\n\n[Zenith Evolution](/en/products/zenith-evolution/) certified [EN](http://www.para-test.com/index.php?option=com_content&task=view&id=956&Itemid=1) B in sizes S, S/M and M/L with the standard production speed system."
+    },
+    "es": {
+      "title": "Zenith Evolution homologadas clase B",
+      "excerpt": "Acabamos de recibir un mail de Para-test confirmando la homologación en las 3 tallas S, M (SM), y ML…",
+      "body": "![](/images/news/2012/06.jpg)\n\n[Zenith Evolution](/es/products/zenith-evolution/) homologado [EN](http://www.para-test.com/index.php?option=com_content&task=view&id=956&Itemid=1) B (en las tallas S, S/M y M/L) con el acelerador de serie."
+    },
+    "fr": {
+      "title": "Zenith Evolution : homologation EN B",
+      "excerpt": "Confirmation de l’homologation EN B pour les trois tailles (S - M/S - M/L) de la Zenith Evolution par Para test…",
+      "body": "![](/images/news/2012/06.jpg)\n\n[Zenith Evolution](/fr/products/zenith-evolution/) homologuée [EN](http://www.para-test.com/index.php?option=com_content&task=view&id=956&Itemid=1) B (S, S/M et M/L) avec le système d’accélération d’origine."
+    }
+  }
+}

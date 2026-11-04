@@ -1,0 +1,54 @@
+---
+import "@fontsource-variable/archivo/wdth.css";
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { LANGS, swapLang, responsive, type Lang } from "../lib/content";
+import { t } from "../i18n/ui";
+
+interface Props {
+  lang: Lang; title: string; description?: string; image?: string | null;
+  overlayHeader?: boolean; jsonLd?: object;
+}
+const { lang, title, description = "", image, overlayHeader = false, jsonLd } = Astro.props;
+const path = Astro.url.pathname;
+const site = Astro.site!;
+const og = responsive(image);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(path, site)} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(swapLang(path, l), site)} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(swapLang(path, "en"), site)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Windtech Paragliders" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content={{ en: "en_GB", es: "es_ES", fr: "fr_FR" }[lang]} />
+    {og?.largest && <meta property="og:image" content={new URL(og.largest, site)} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0c1a24" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="robots" content="noindex" /><!-- prototype: remove at launch -->
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">{t(lang).skip}</a>
+    <Header lang={lang} overlay={overlayHeader} />
+    <main id="main" class:list={{ "has-overlay": overlayHeader }}>
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>
+
+<style is:global>
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 8px; }
+  .skip:focus { top: 12px; }
+  main:not(.has-overlay) { padding-top: var(--header-h); }
+</style>

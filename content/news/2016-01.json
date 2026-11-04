@@ -1,0 +1,24 @@
+{
+  "id": "2016-01",
+  "year": 2016,
+  "n": 1,
+  "date": "2016-01-08",
+  "icon": "/images/news/2016/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Balilai technical data video on-line",
+      "excerpt": "Check out this video showing our new ultralight intermediate paragliding crossing across Spain last summer…",
+      "body": "Check out [this video](https://youtube.com/watch?v=XxhdzS-6sJ0) showing our new ultralight intermediate paragliding crossing across Spain this summer in the Transiberica Crossing. A Fly and Hike challenge in the Iberian Peninsula.\n\nAlso check out the technical data of the Balilai in the following chart.\n\n[![](/images/news/2016/01.jpg)](https://youtube.com/watch?v=XxhdzS-6sJ0)\n\n**Balilai > technical data**\n\n### size\n\n### 24\n\n### 26\n\n### 28\n\narea (m2)\n\n24.5\n\n26.6\n\n28.2\n\nprojected area (m2)\n\n21.14\n\n22.83\n\n24.20\n\nspan (m)\n\n11.80\n\n12.28\n\n12.65\n\nprojected span (m)\n\n9.42\n\n9.8\n\n10.1\n\naspect ratio\n\n5.67\n\n5.67\n\n5.67\n\nprojected aspect ratio\n\n4.2\n\n4.2\n\n4.2\n\nmax chord (m)\n\n2.57\n\n2.68\n\n2.76\n\nnº cells\n\n53\n\n53\n\n53\n\nline length (m)\n\n6.97\n\n7.27\n\n7.48\n\nline consumption (m)\n\n211\n\n220\n\n227\n\ncanopy weight (kg)\n\n3.8\n\n4.1\n\n4.3\n\nweight in flight\\* (kg)\n\n65-85\n\n80-100\n\n90-110\n\n*\\* with dynamo risers*"
+    },
+    "es": {
+      "title": "Balilai características y vídeo on-line",
+      "excerpt": "Mira nuestra nueva vela intermedia ultraligera Balilai en el siguiente vídeo cruzando el norte de España en la Transibérica…",
+      "body": "Mira nuestra nueva vela intermedia ultraligera Balilai en el [siguiente vídeo](https://youtube.com/watch?v=XxhdzS-6sJ0) cruzando el norte de España en la Transibérica, un reto de caminar y volar por la península ibérica.\n\nTambién puedes ver las características técnicas en la siguiente tabla.\n\n[![](/images/news/2016/01.jpg)](https://youtube.com/watch?v=XxhdzS-6sJ0)\n\n**Balilai > datos técnicos**\n\n### talla\n\n### 24\n\n### 26\n\n### 28\n\nsuperficie (m2)\n\n24,5\n\n26,6\n\n28,2\n\nsup. proyectada (m2)\n\n21,14\n\n22,83\n\n24,20\n\nenvergadura (m)\n\n11,80\n\n12,28\n\n12,65\n\nenvergadura proy. (m)\n\n9,42\n\n9,8\n\n10,1\n\nalargamiento\n\n5,67\n\n5,67\n\n5,67\n\nalargamiento proy.\n\n4,2\n\n4,2\n\n4,2\n\ncuerda máxima (m)\n\n2,57\n\n2,68\n\n2,76\n\nnº de celdas\n\n53\n\n53\n\n53\n\naltura suspentaje (m)\n\n6,97\n\n7,27\n\n7,48\n\nconsumo líneas (m)\n\n211\n\n220\n\n227\n\npeso de la vela (kg)\n\n3,8\n\n4,1\n\n4,3\n\npeso en vuelo (kg)\n\n65-85\n\n80-100\n\n90-110\n\n*\\* con bandas de dinema*"
+    },
+    "fr": {
+      "title": "Balilai : données techniques et video online",
+      "excerpt": "Découvrez notre nouvelle aile intermédiaire ultra léger Balilai dans la vidéo suivante dans le nord de l'Espagne…",
+      "body": "Découvrez notre nouvelle aile intermédiaire ultra léger Balilai dans la [vidéo suivante](https://youtube.com/watch?v=XxhdzS-6sJ0) dans le nord de l'Espagne dans le Transibérica Crossing, un défi de marcher et voler à travers la péninsule ibérique.\n\nVous pouvez également vérifier les characteristiques dans le tableau suivant.\n\n[![](/images/news/2016/01.jpg)](https://youtube.com/watch?v=XxhdzS-6sJ0)\n\n**Balilai > données techniques**\n\n### taile\n\n### 24\n\n### 26\n\n### 28\n\nsurface (m2)\n\n24,5\n\n26,6\n\n28,2\n\nsurface projetée (m2)\n\n21,14\n\n22,83\n\n24,20\n\nenvergure (m)\n\n11,80\n\n12,28\n\n12,65\n\nenvergure projetée (m)\n\n9,42\n\n9,8\n\n10,1\n\nallongement\n\n5,67\n\n5,67\n\n5,67\n\nallongement projeté\n\n4,2\n\n4,2\n\n4,2\n\ncorde max. (m)\n\n2,57\n\n2,68\n\n2,76\n\nnombre de cellules\n\n53\n\n53\n\n53\n\nlongueur suspentage (m)\n\n6,97\n\n7,27\n\n7,48\n\nconsommation en ligne (m)\n\n211\n\n220\n\n227\n\npoids de l'aile (kg)\n\n3,8\n\n4,1\n\n4,3\n\nPTV (kg)\n\n65-85\n\n80-100\n\n90-110\n\n*\\* avec élévateurs dinema*"
+    }
+  }
+}

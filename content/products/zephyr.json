@@ -1,0 +1,998 @@
+{
+  "slug": "zephyr",
+  "oldSlug": "zephyr",
+  "name": "Zephyr",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "The Zephyr is our new intermediate glider for pilots looking for the best XC performance with high level of safety and a low rating. This wing is aimed for a great number of pilots seeking the Windtech superior handling and the best behavior at full speed. The high vault and high aspect ratio for an intermediate is the base of this concept. An innovative design with high performance while improving the accesibility and bring the safety requirements to the top level.",
+        "The trim speed is the highest among all the wings and the glide ratio is clearly above 9 as it is proved and tested by the best magazines wordlwide. The new line set up makes possible to keep the overall consumption below 300 m. a record in its class! improving this figures by 10 to 20% with respect to the other concurrency wings. This and the implement of a new arifoil with a thin trailing edge improves the ariflow and we can achieve performances till now only possible in competition wings.",
+        "Certified EN B in all sizes (size L is A at max load) proves the great behavior of this wing. The shorter line length makes the take off behavior a child's game since the wing rises faster and the new inner structure of the profiles and V-ribs with reduced use of fabric saves weight while maintaining durable and long wear materials."
+      ],
+      "characteristics": [
+        "a high vault to improve safety at full speed and better thermal capacities and high A/R (5.4) to achieve superior glide.",
+        "new line set up with 2 cascades and noticeable low line consumption to reduce drag and achieve a flatter polar at maximum speed.",
+        "reworks of the trailing and leading edge sail tension for a cleaner sail surface at all speeds.",
+        "new brake geometry to improve handling and reduce brake physical effort.",
+        "new airfoil leads to higher resistance to collpases and better balance overall while improving comfort and usability.",
+        "only 3 thin risers with kevlar inner reinforcement and light weight.",
+        "ultra smooth and friendly to use speed system with a light preassure speed bar."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.67",
+              "26.45",
+              "28.40",
+              "30.60"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.63",
+              "23.19",
+              "24.90",
+              "26.83"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.55",
+              "11.96",
+              "12.39",
+              "12.86"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.40",
+              "9.73",
+              "10.08",
+              "10.47"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.4",
+              "5.4",
+              "5.4",
+              "5.4"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.08",
+              "4.08",
+              "4.08",
+              "4.08"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "265",
+              "279",
+              "291",
+              "302"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.66",
+              "2.75",
+              "2.85",
+              "2.96"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.50",
+              "0.51",
+              "0.53",
+              "0.55"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.67",
+              "6.93",
+              "7.19",
+              "7.46"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.5",
+              "5.9",
+              "6.2",
+              "6.4"
+            ]
+          },
+          {
+            "label": "canopy w.",
+            "unit": "Zephyr Lite",
+            "values": [
+              "4.0",
+              "4.4",
+              "4.6",
+              "4.8"
+            ]
+          },
+          {
+            "label": "all-up weight official",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "90-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "all-up weight recommended",
+            "unit": "",
+            "values": [
+              "60-85",
+              "75-95",
+              "90-105",
+              "100-120"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-54",
+              "22-54",
+              "22-54",
+              "22-54"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Dynema/Kevlar 0.8/1.1/1.7/2.1 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Certified EN B (in all sizes) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Five Standard Colours:",
+      "colourNames": [
+        "yellow",
+        "white",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "reviews": [
+        {
+          "id": "02",
+          "title": "Parapente Mag, June 2008",
+          "image": "/images/products/zephyr/reviews/pm_118_cover_icon.jpg",
+          "excerpt": "«Windtech announces a revolution: A recreational glider EN B and LTF 1/2 that does replace the Kali with a glide angle above 9! Has this spanish manufacturer found a magic formula?» «First surprise the speed hands up. You doff one's hat because the speed, and this is the opinion of all pilots I gave the glider for testing: In the speed meter you read a value between 40 and 41km/h. This is a big change since normally I read 35 and 37 km/h in this kind of intermediate gliders…»",
+          "body": "![](/images/products/zephyr/reviews/pm_118_cover.jpg)\n\n![](/images/products/topics/reviews/logo_parapente.gif)\n\n**WINDTECH ZEPHYR - Test**\n***by Philippe Lami***\nWindtech announces a revolution: A recreational glider EN B and LTF 1/2 that does replace the Kali with a glide angle above 9! Has this spanish manufacturer found a magic formula?\n\nWell, I've been flying the Zephyr over and over for the last month. It is designed in 4 homothetics sizes (aspect ratio 5,4) and the look and the color design is quite shocking. Now, in the center of the bottom surface there is the flyman logo which is the brand icon. It has a complex assembling: 54 cells, side cross webbing and interconnected diagonal triangular ribs. The leading edge is formed by 3 cell groups (except in the wing-tips where there are 6 cells closed). The sail loft work is sophisticated and complex in each piece. All panels are numbered and marked with small holes for classification purposes, a bit too apparent. All the wing perimeter is closed with ribbon.\n\n![](/images/products/zephyr/reviews/118_01.jpg)\n\nThe lines are organized in 3 rises (thin, 1cm). A and B are in 2 cascades meanwhile the C is divided in 4 cascades. The bottom lines are sheathed Kevlar and the rest are unsheathed Dynema with anti-UV coating and quite thin. So this announces a drag improvement… Regarding the fabric the leading edge is made out of NCV 45g/m2 and the rest and bottom surface in 40g/m2, saving weight.\n\nThe design adds a simple baby ear riser, and a velcro socket for cleaning in the trailing edge. Big handles without swivels connected to the C riser by magnets, a speed system with 2 Austrialpin pulleys and braided Dynema cord. The lines are blocked in the maillons by a simple termo-plastic cover. The glider span is 11.96m flat in the ground in the size S (all up weight 75-95 k) and has a max. root of 2.75m.\n\nDuring the Zephyr inflation it is impossible to make a mistake. Even in no wind condition the Zephyr inflates easily and quickly. You just need to slow it with the brakes (easy) to stop the wing to overpass you. In strong conditions this wing is very simple to handle. It shows no power which normally means a high trim speed. Once inflated the wing shows its special character: a high vault and a small tendency for the trailing edge to go upwards. You are airborne with few steps with a progressive wing loading.\n\n![](/images/products/zephyr/reviews/118_02.jpg)\n\nFirst surprise: the speed hands up. You doff one's hat because the speed, and this is the opinion of all pilots I gave the glider for testing: In the speed meter you read a value between 40 and 41km/h. This is a big change since normally I read 35 and 37 km/h in this kind of intermediate gliders. This is almost the speed of my tandem glider! And this is a great point in many situations: strong valley breezes, getting into a thermal… but also a disadvantage (for a short time) for the pupils. You must learn to control the excess of energy. Hands up this wing is a train, bottom surface is clean. Brake travel is longer than 70cm but you can really slow it down the first 20 cm. The wing volunteers to slow down to 22km (note that I am highly loaded for this size). The brake pressure value before the stall is 3k.\n\nThe dutch roll control is well balanced and according to the certification. The thick profile makes a good job here by itself but you still have to pilot the wing. The certification results shows no surprise and the wind surges forward very little. On my side after many hours of flying in all kind of conditions I have never been surprised by a true collapse. This wind piloting is direct and precise and not very physical even in the strongest condition. In thermals you can handle it with lot of efficiency by a combination of weight shift and brake input. The minimum sink rate is 1.1m/s around 30 or 32km/h with a brake pressure of 2.1 for my wing load.\n\n**IN THERMALS**\n\nAbout thermals with the Zephyr I can talk for hours... without saying much. It is simple; it has not a single problem! Good sink rate, good performance, good pressure and good and precise communication with the pilot, without excesses. The extra speed gives the glider a great potential to attack into the thermal.\n\n![](/images/products/zephyr/reviews/118_03.jpg)\n\nIn a transition glide without using the speed bar the wing glides really great. The glide angle varies from 8.8 (in a normal seating position) up to 9.1 (faired harness) This is amazing for this category of wing. Is there a reason to look for something else? Anyhow the safety-performance ratio is exceptional and it may change the natural establishment of the other superior categories… Only the handling precision and the side roll absorption may get the experienced pilot confused but this only for a short time.\n\nI personally did find that the Zephyr is a fun wing to discover the great angles of acro maneuvers and other inversions without problems. It is an homogenous piece. You will be surprised by you wing overs quality.\n\nThe speed bar is soft in your feet and you can reach a speed above 51km/h. The glide angle only starts degrading when 50% of the accelerator is used.\n\nBig ears? Easy, thanks to the baby A. They tuck inside the bottom and you need a brake pump to get a quick reopening or a left/right inversion. Piloting with the harness (when doing big ears) is easy.\n\nYou can do 360º tuns really quick. The exit for the normal 360 banking angles is spontaneous with a nice energy recovery. Finally the landing is accomplished by a progressive flare and a well marked stop. Make attention the first times not to transform this extra of energy on a fire.\n\n**CONCLUSION**\n\nWell I confirm it.The Windtech Zephyr flies really great. Almost as good as the hot gliders. It gives you a lot. Its speed hands up is a real alternative for the pilot that don't use the speed system, simple and basic. But it wasn't this the definition of paragliding during its beginning? As a plus there is a ligth version in 27g fabric. Oil, pure oil, the best of oils… Meanwhile I took my decision I take this Zephyr for myself!\n\n[**+**]\n\n[**-**]\n\n![](/images/products/zephyr/reviews/118_04.jpg)\n\n· high trim speed\n· general performances\n· ratio perfo/safety\n\n· a small lack of\nhandling precission\n\n### MEASURES\n\nWeight range tested glider: 75/95 kg\nAll up weight: 93 kg\n\nLoad test in flight review: 3,51 kg/m2 (93 kg/25,45 m2)\nTrim speed: 40 km/h\nMaximum speed: 51 km/h\nMinimum sink rate: -1,11 at 31 km/h, brake effort 2,5 kg\nMaximum glide: 9 at 40 km/h\nStall speed: 22 km/h, brake effort 3 kg\n\n### APPRECIATION\n\n*• Bad • • Average • • • Good • • • • Excellent • • • • • Perfect*\n\nFinish\nFlight manual\nPreparation\nNo wind inflation\nWindy Inflation\nBrake precision\nBrake physical effort\nHandling\n\n• • • •\nnot seen\n• • • •\n• • • • •\n• • • •\n• • • •\n• • • •\n• • • •\n\nPitching control\nRolling control\nTurbulence resistance\nReopening behavior\nMaximum speed pressure\nSlow flying behavior\nPerformances\nRatio quality-price\n\n• • • •\n• • • •\n• • • • •\n• • • • •\n• • • • •\n• • • •\n• • • • •\n• • • • •\n\n**Manufacturer** Windtech (Gijón, Spain)\n**Designers** Álvaro Valdés and Gabriel Cañada\n**Production** Gijón (Spain) and Sri Lanka"
+        },
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, (n70) 2008",
+          "image": "/images/products/zephyr/reviews/pvl_70_cover_icon.jpg",
+          "excerpt": "«Zephyr best characteristics is the speed: 40Km/h trim speed and 50 with the accelerator system. It has a high glide angle for a 1/2, placing it among the best ones and confirming a new born generation of basic intermediate wings with highly developed performance…» «Any experienced pilot should look again these new 1/2 or B gliders. They are great for thermic flying and cross country. They have a great second hand resell value and the simplicity of use make launchs very easy…»",
+          "body": "![](/images/products/zephyr/reviews/pvl_70_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «ZEPHYR»**\n***Astur Jewel***\nIt does replaces the Kali and offer performances and characteristics to be placed among the high 1-2 class performance wise and among the low 1-2 class safety wise.\n\nThe vault is short and the canopy is closer to the pilot with the wing tips coming in closing the ellipsis. It has a good handling and great stability making turns easy and being solid in turbulent air. There are very few lines (only three main lines) the C is divided in a C and D distribution. The A risers has a big ears risers. The wing has thin risers and a strong speed system. The top lines are unsheathed lines and as the Tecno, in the intermediate class, this one has a great handling and a good safety both characteristics easy to administrate with the brake travel. There will be a light version in 27gr Skytex with unsheathed lines and dyneema risers with a total weight of 3.5kg.\n\n![](/images/products/zephyr/reviews/70_01.jpg)\n\n  3 risers in a 1-2 class gliders with unsheathed line in the top floor (lines made out of the new aramide with UV protection and dynema pre-stretch of the latest generation) The lines are rigged in two floors and the attachment point are placed everfy 2 or 3 cells, therefore the number of total lines are few and the line consumption does not arrive to 300m in total.\n\nTo make possible 3 risers (A,B and C) all the central attachment group are divided in 3 floors around the C row. This is one placed backwards as it is usual. Using this design option there are not creases in the rear of the wing and it reduces in a great manner the parasite aerodynamic drag, therefore glide angle is increased.\n\nThe A risers is divided wiht a big ear small A'. The risers are thin and they are reinforced with aramide and the the maillon is covered with a plastic (simple and strong). The speed system has 2 metal pulleys and dynema rope. The brake handles are rigid without swivel an magnet connector. The internal wing structure has trapezoidal V-ribs sewn at 2/3 of the profiles and there are transversal webbing stripes to make the line cascades stiffer. This one is made of the thick (45gr) Skytexs in the top pannels but can choose a lighter version made out of 27gr Skytex, it has unsheathed lines an risers made out of dynema cord. this one only weight 3.5kg. There will be a light harness with a reversible backpack and a light rescue system. Windtech also offers light equipment with an all round use (mountain, vivac flying, cross country and so on for the pilots looking for light equipment for walking and flying).\n\n**Simplicity**\n\n![](/images/products/zephyr/reviews/70_02.jpg)\n\nFirst thing, the leading edge openings are classic, no special sockets or intermediate reinforcements. There are very few lines and they do not tangled each other. The short vault make possible to prepare the wing in short spaces and it is a great advantage when launching. The wing comes up in one piece. It is easy to control the canopy when is up. The brake travel is long and it is heavier as we pull making it lineal and easy to anticipate its reactions.\n\nAirborne has quick responses when using the brake. The more we use the outside brake in turns the more stable the glider is. When we do not apply any brake to the external side and we only use the brake of the inside wing we will the glider will get a turn with lot of speed and if we continue we will get a spin. Therefore instructions are simple: if you want a direct and quick turn use only the inside brake, the wing will react without doubts. If you wan a turn with the best performances in sink rate you have to pull down both brakes and keep a small asymmetry to do the full turn\n\nThe trim speed is very fast (39-40km/h for the large size) Therefore to get the best out of it in sink rate and in the lift you have to brake 30cm and the brake pressure is noticeable when you use more of 50% of the brake travel.\n\n![](/images/products/zephyr/reviews/70_03.jpg)\n\nThe stall is at the end of the normal brake travel (no brake line around the hands). First the wingtips fly backwards and the the full wing stall. This happens at 20km/h. The best sink rate is at 32km/h so there is enough brake travel distance between the stall point and the normal flying speed, but you can find the limits with the brakes.\n\nIn turbulent air, the wingtips and the rest of the canopy maintain a high pressure, even when flying at full speed. The opening do not come in and they keep their shape.\n\nSince is is so stable sometimes the wing is hitting us trying to get us out of a the turn but we can correct the turn by using weight shift or some more brake input. It does obey very well.\n\nBig ears are not big and they slow down the glider. They come out by themselves but if you wan to reopen them quicker you have to pump with the brakes or swing yourself in the harness.\n\nB stall are soft and effective but in the way out the wing to surges forward fast. Maybe this is due to the fact of having the C row toward the rear.\n\nThe pilot is closer to the canopy. The vault is bigger compared to the Kali and only 3 risers. The result is a simpler take off, more performances (specially more speed) and a direct handling.\n\n**Performance**\nZephyr best characteristics is the speed: 40Km/h trim speed and 50 with the accelerator system. It has a high glide angle for a 1/2, placing it among the best ones and confirming a new born generation of basic intermediate wings with highly developed performance.\n\n**¿Which pilots can fly it?**\n\n![](/images/products/zephyr/reviews/70_04.jpg)\n\nAny experienced pilot should look again these new 1/2 or B gliders. They are great for thermic flying and cross country. They have a great second hand resell value and the simplicity of use make launchs very easy. It has a accelerator system that you can use without fear and has a top pasive security level when flying in turbulence.\n\nIt is also aimed for the learning pilot coming from a training course. He will be amazed with the handling and the performances.\n\n### Technical Specification\n\nMarks out of 3\n\nTake off, compact, *easy and light*\n\n• • •\n\nTurn initiation, *good handling, inmediate*\n\n• • •\n\nTurn *reversal, fast, direct*\n\n• • •\n\nSlow turn, *it gets heavier and more stable*\n\n• • •\n\n### Stability\n\nMarks out of 3\n\nSlow flight, *firm at the end*\n\n• •\n\nNormal flight, *fast amd solid*\n\n• • •\n\nFast flight, *safe. Efficient speed system*\n\n• • •\n\nPitch, *balanced*\n\n• •\n\nRoll, *progresive, neutral with external brake*\n\n• • •\n\nTurn, *neutral by using both brakes*\n\n• •\n\nStall, *first wingtips*\n\n• • •\n\nPressure, *very solid in all situations*\n\n• • •\n\n### Equipment\n\nProfile: 16%. Brake every 2 cells, Trapezoidal-shaped diagonal ribs\n\nFirm magnetic brake handle attachments\n\nCells: 42 open and 12 closed, Cleaning velcro\n\nSpeed system (2 pulleys) travel: 11 cm\n\nSpeed-bar travel: 29 cm\n\nLine set up: 3 risers, 2 and 3 floors, lines every 2-3 cells\n\nMylar webbing-tape reinforcement along the leading and trailing edge\n\nDacrom reinforcements at leading edge\n\nInox maillo with plastic cover\n\nCell-opening: from 27x12 to 18x4 cm\n\n### Materials\n\nTop:\n\nSkytex 9017-E77A and E38 - 45 grs/m2\n\nBottom:\n\nSkytex 9017-E38A soft - 40 grs/m2\n\nRibs:\n\nSkytex 9017-E29A hard - 40 grs/m2\n\nLines:\n\nAramida Edelrid - 1.1/1.7 mm ø\nand Dyneema Liros - 0,8 mm ø\n\n**Performance (Zephyr L)**\n\n### Speed\n\nMin speed\n\n20 km/h\n\nSpeed 50% brake\n\n32 km/h\n\nTrim speed\n\n40 km/h\n\nMax speed (100% accelerator)\n\n50 km/h\n\nMin sink rate\n\n1.1 m/s to 32 Km/h\n\nBest glide\n\n8.9 / 9.2 at 40 Km/h\n\nWing loading\n\n115 kg (3.76 kg/m2)\n\n*\\*Measures at 750m QNH and 12°C (Skywatch Pro y Compeo)*\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés\n**Production** Gijón (Spain) and Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr > introducción",
+      "tagline": "deportivo · intermedio",
+      "description": [
+        "La Zephyr es nuestra nueva ala intermedia para los pilotos que buscan las mejores prestaciones para los vuelos de cross y la mejor seguridad con una buena homologación. Este ala está dirigida a un gran número de pilotos que deseen la excelente maniobrabilidad de las velas Windtech y el mejor comportamiento a máxima velocidad. La bóveda cerrada y el elevado alargamiento son la base de un nuevo nivel de prestaciones mejorando la accesibilidad y llevando los requisitos de seguridad a lo más alto.",
+        "La velocidad manos arriba es la más alta entre sus competidores y el planeo es claramente superior a 9 como lo demuestran las revistas de todo el mundo. La óptima organización de las líneas hace posible reducir las mismas por debajo de 300 m. lo que es un récord en esta clase ya que mejora entre un 10 y un 20% a la competencia. Esto y la utilización de un nuevo perfil con un borde de salida fino permite a la Zephyr conseguir prestaciones hasta ahora sólo posibles en velas de competición.",
+        "Homologada EN B en todas las tallas (talla L es todo A en carga máxima) demuestra su buen comportamiento. Las líneas cortas hacen del inflado un juego de niños ya que la vela levanta sola y la nueva estructura de las costillas y diagonales donde se usa poca tela ahorra peso manteniendo tejidos duraderos y robustos."
+      ],
+      "characteristics": [
+        "bóveda pronunciada para mejorar la seguridad a alta velocidad y el vuelo en térmica y un elevado alargamiento (5,4) para conseguir un planeo superior.",
+        "nueva disposición del suspentaje en 2 pisos con muy poco consumo de metros con lo que se minimiza la resistencia y se aplana la polar a velocidades altas.",
+        "tensiones del borde de ataque y de salida redimensionadas para obtener una superficie más limpia en todas las velocidades.",
+        "nueva geometría del freno para mejorar el giro y reducir el esfuerzo físico del mismo.",
+        "perfil nuevo que mejora la resistencia a plegadas a la vez que mejora el confort de uso.",
+        "solo 3 bandas con refuerzo de kevlar interno y mínimo peso.",
+        "acelerador muy progresivo y sencillo de usar con muy poco esfuerzo."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24,67",
+              "26,45",
+              "28,40",
+              "30,60"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,63",
+              "23,19",
+              "24,90",
+              "26,83"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,55",
+              "11,96",
+              "12,39",
+              "12,86"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,40",
+              "9,73",
+              "10,08",
+              "10,47"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,4",
+              "5,4",
+              "5,4",
+              "5,4"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,08",
+              "4,08",
+              "4,08",
+              "4,08"
+            ]
+          },
+          {
+            "label": "consumo de líneas",
+            "unit": "m",
+            "values": [
+              "265",
+              "279",
+              "291",
+              "302"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,66",
+              "2,75",
+              "2,85",
+              "2,96"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,50",
+              "0,51",
+              "0,53",
+              "0,55"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,67",
+              "6,93",
+              "7,19",
+              "7,46"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,9",
+              "6,2",
+              "6,4"
+            ]
+          },
+          {
+            "label": "peso",
+            "unit": "Zephyr Lite",
+            "values": [
+              "4,0",
+              "4,4",
+              "4,6",
+              "4,8"
+            ]
+          },
+          {
+            "label": "peso en vuelo oficial",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "90-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "peso en vuelo recomendado",
+            "unit": "",
+            "values": [
+              "60-85",
+              "75-95",
+              "90-105",
+              "100-120"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-54",
+              "22-54",
+              "22-54",
+              "22-54"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Dynema/Kevlar 0,8/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologado EN B (en todas las tallas) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cinco Colores de Serie:",
+      "colourNames": [
+        "yellow",
+        "white",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "reviews": [
+        {
+          "id": "02",
+          "title": "Parapente Mag, Junio 2008",
+          "image": "/images/products/zephyr/reviews/pm_118_cover_icon.jpg",
+          "excerpt": "«Windtech nos anuncia una revolución! Un parapente para el gran público, EN B y LTF 1-2, que sustituye al Kali y que pasa la barrera de los 9 de fineza. Los constructores españoles han tenido que encontrar una fórmula mágica…» «Primera sorpresa: la velocidad manos arriba. Está claro que uno acaba despeinado y es la reflexión de todos los pilotos a los que les he prestado la vela: en el anemómetro la velocidad oscila entre 40 y 41 km/h. Un cambio enorme respecto a los 35-37 km/h habitual en las velas de esta categoría…»",
+          "body": "![](/images/products/zephyr/reviews/pm_118_cover.jpg)\n\n![](/images/products/topics/reviews/logo_parapente.gif)\n\n**WINDTECH ZEPHYR - Prueba**\n***por Philippe Lami***\nWindtech nos anuncia una revolución! Un parapente para el gran público, EN B y LTF 1-2, que sustituye al Kali y que pasa la barrera de los 9 de fineza. Los constructores españoles han tenido que encontrar una fórmula mágica… La respuesta en este ensayo.\n\nLlevo el último mes y medio volando y revolando la Zephyr. Diseñada en 3 tallas homotéticas con un alargamiento de 5,4 este parapente llama poderosamente la atención por su atractivo diseño de colores y un intradós con un hombre pájaro en el centro, que es la marca de la casa. 54 cajones montados con esmero que muestran un ensamblado complicado lleno de cintas diagonales y bandas interconectadas. El extremo del ala tiene 6 alveolos cerrados con un velcro de vaciado mientra que el borde de ataque, que está muy bien definido, se organiza en cajones compuestos de 3 celdas intermedias. Respecto al tejido destacar que el borde de ataque va en NCV de 45 g/m2, mientras que la parte de atrás y el intradós van en 40 g/m2 para aligerar el peso.\n\n![](/images/products/zephyr/reviews/118_01.jpg)\n\nLas bandas son finas, 1 cm de ancho, equipadas con un kit tiraorejas simple (A') El puño del freno es ancho, sin quitavueltas y se sujeta a las C con un imán. El acelerador lo constituye 2 poleas Austria Alpin y un cordino trenzado de dinema para un recorrido de 11 cm entre los dos ejes. El suspentaje se inmoviliza en el maillon con una plástico termoretráctil. El ala en el suelo, en esta talla S (ptv de 75 a 95 kg), presenta una envergadura de 11,96 m y una cuerda máxima de 2,75 m.\n\nEl inflado está asegurado ya que el borde de ataque queda en posición con lo que no se puede fallar. Incluso sin viento la Zephyr infla fácilmente. Si sube rápido será preciso pararla con los frenos para evitar que se adelante. En condiciones fuertes la vela se maneja sin dificultad, sin forzar los frenos, signo inequívoco de una buena velocidad con las manos arriba. Una vez inflada la vela presenta dos particularidades marcadas: una bóveda pronunciada y una ligera liberación del borde de salida hacia arriba. En pocos pasos nos pone a volar mediante un progresivo aumento de la carga.\n\n![](/images/products/zephyr/reviews/118_02.jpg)\n\nPrimera sorpresa: la velocidad manos arriba. Está claro que uno acaba despeinado y es la reflexión de todos los pilotos a los que les he prestado la vela: en el anemómetro la velocidad oscila entre 40 y 41 km/h. Un cambio enorme respecto a los 35-37 km/h habitual en las velas de esta categoría. ¡Me encuentro con una velocidad cercana a la de mi biplaza! Y esto es una gran ventaja en muchas circustancias: (brisas fuertes, entrada en térmicas) Pero también un inconveniente -en un primer lugar- para los jóvenes aprendices (hay que dosificar la energía). Con las manos arribas, la vela va sobre raíles y el intradós está tenso y sin arrugas. Los mandos actuan durante más de 70 cm pero la ralentización es clara los primeros 20 cm. El parapente acepta bien el vuelo lento hasta los 22 km/h. Hay que señalar que voy en la parte alta de la horquilla de pesos. El esfuerzo en el freno antes de la pérdida está alrededor de 3 kg.\n\nLa compensación en alabeo corresponde bien a su homologación, muy buena. El perfil hace el trabajo con su espesor, pero de todas maneras necesita actuar sobre él. El peso en vuelo de la homologación DHV no es una sorpresa y las amplitudes de la respuesta son moderadas. Por lo que a mi respecta y después de numerosas horas de vuelo en las más variadas condiciones jamás he tenido una plegada. No hay más que decir. El pilotaje de este ala es directo, bastante preciso y un poco físico, incluso en condiciones fuertes. En térmica, la vela se maneja eficazmente encadenando el giro con la silla y los frenos. La tasa de caída mínima esta cerca de 1,1 m/s y se situa entre 30 y 32 km/h con un esfuerzo en el freno de 2,1 kg a mitad de la carga alar.\n\n**EN TÉRMICAS**\n\nDel vuelo en térmica con la Zephyr os puedo hablar durante horas, sin tener que contar mucho. En efecto, no tiene ningún problema. Buena tasa de caída, rendimiento satisfactorio, buena comunicación con el piloto, precisa y sin excesos. La velocidad manos arriba le da un extra para poder atacar bien las búrbujas térmicas.\n\n![](/images/products/zephyr/reviews/118_03.jpg)\n\nEn transición, sin tocar el acelerador, la vela planea remarcablemente bien. Según el arnés, el planeo oscila entre 8.8 (sentado) y 9.1 (tumbado en mi Vamp-integral). Es realmente increible para este tipo de ala. Por ello, ¿para qué qué buscar más? En cualquier caso, la relación seguridad prestaciones es realmente excepcional y pone en entredicho el orden establecido en las categorías superiores. Sólo la precisión del pilotaje y lo amortiguado del alabeo pueden confundir a un piloto experto, pero no por mucho tiempo.\n\nPersonalmete creo que la Zephyr es lo bastante divertida para atacar todo tipo de vuelo y olvidarsde de invertir en otras categorías con poco resultado. La Zephyr es un bloque muy homogeneo. Os sorprenderán la calidad de vuestros wings-overs. El acelerador blando en el pie permite pasar los 51 km/h. El planeo se degrada sensiblemente a partir del 50% del recorrido.\n\n¿Orejas? Muy fáciles gracias a la baby- A. Se pliegan hacia atrás y necesitan un buen bombeo para una reapertura franca o para un piloto novel con un par de balanceos derecha izquierda se abren solas. El pilotaje con orejas y silla es muy eficaz.\n\nLos 360 se inclinan y cierran rápidamente. Con la inclinación normal en estos giros la salida es espontanea con una bella recuperación de energía. Finalmente el aterrizaje se hace un una parada marcada y una buena trepada. Cuidado a las primeras veces con no pasarse.\n\n**CONCLUSIÓN**\n\nYa veis. Lo confirmo… la Windtech Zephyr vuela requetebien. Casi tan bien y tanto como velas llamadas punteras. Ofrece mucho. Su velocidad brazos arriba es una alternativa muy interesante para los adeptos al vuelo sin acelerador, simple y básico. ¿Pero no era éso un poco la definición del parapente cuando empezó? Además existe una version ligth en tejido de 27 gr/m2. Manteca, manteca de la buena. La crema… En cualquier caso, yo ya he me he decidido. ¡Me quedo con esta Zephyr!\n\n[**+**]\n\n[**-**]\n\n![](/images/products/zephyr/reviews/118_04.jpg)\n\n· Alta velocidad manos arriba\n· Prestaciones en general\n· Relación rendimiento-seguridad\n\n· Ligera falta de\nprecisión en giro\n\n### MEDIDAS\n\nRango de peso del ala de prueba: 75/95 kg\nPTV del probador: 93 kg\n\nCarga alar durante la prueba: 3,51 kg/m2 (93 kg/25,45 m2)\nVelocidad máxima manos arriba: 40 km/h\nVelocidad máxima acelerado: 51 km/h\nTasa de caída mínima: -1,11 m/s a 31 km/h, esfuerzo 2,5 kg\nFineza máxima: 9 a 40 km/h\nPérdida: 22 km/h, esfuerzo 3 kg\n\n### VALORACIONES\n\n*• Malo • • Regular • • • Bueno • • • • Excelente • • • • • Perfecto*\n\nTerminación\nManual de vuelo\nPreparación\nInflado sin viento\nInflado con viento\nPrecisión de mandos\nLigereza de freno\nManiobrabilidad\n\n• • • •\nno visto\n• • • •\n• • • • •\n• • • •\n• • • •\n• • • •\n• • • •\n\nAmortiguaciónen cabeceo\nAmortiguación en alabeo\nResistencia a la turbulencia\nFacilidad a la reapertura\nCapacidad de vuelo lento\nPrestaciones\nRelación calidad-precio\n\n• • • •\n• • • •\n• • • • •\n• • • • •\n• • • • •\n• • • •\n• • • • •\n• • • • •\n\n**Fabricante** Windtech (Gijón, España)\n**Diseñadores** Álvaro Valdés y Gabriel Cañada\n**Producción** Gijón (España) y Sri Lanka"
+        },
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, (n70) 2008",
+          "image": "/images/products/zephyr/reviews/pvl_70_cover_icon.jpg",
+          "excerpt": "«Su punto fuerte, la velocidad: 40 a manos libres y 50 con acelerador. Planeo máximo también elevado para una 1-2, situándola entre las mejores del momento y confirmando la existencia de una nueva generación de alas intermedias básicas, de prestaciones muy mejoradas…» «Cualquier piloto veterano prudente haría bien en volver a mirarse estas nuevas alas 1-2 ó B. Sirven para el vuelo de térmica y cross, y su simplicidad de uso, garantiza despegues fáciles, un acelerador que puede usarse sin miedo y un nivel de seguridad pasiva muy presente cuando llegue la turbulencia…»",
+          "body": "![](/images/products/zephyr/reviews/pvl_70_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «ZEPHYR»**\n***Joya astur***\nRemplaza a la Kali y ofrece prestaciones y carácter para situarla entre las 1-2 de gama alta (por rendimiento), pero auténtica 1-2 en seguridad.\n\nCon la campana más cerca del piloto y una nueva bóveda más pronunciada en los extremos, compagina mando y estabilidad en una medida adecuada para girar cómodamente siendo solvente en turbulencia. Con muy pocas cuerdas (y sólo tres bandas abajo), ramifica arriba la C en pirámide para distribuir C y D. La A va desdoblada, con bandas finas y acelerador potente. Cuerdas sin funda en el piso superior y al igual que la Tecno en la categoria intermedia, esta Zephyr consigue manejabilidad y estabilidad, permitiendo dosificar ambas con el recorrido del freno. Existirá una versión ligera en tela de 27 grs, con líneas sin funda y bandas en cordón de Dyneema que pesará 3,5 kg.\n\n![](/images/products/zephyr/reviews/70_01.jpg)\n\n  3 bandas en una vela de nivel 1-2, con cuerdas finas sin funda en el piso superior (en la nueva aramida con protección anti-UV y dyneema pre-estirado de última generación). Las cuerdas bajan en dos pisos y los anclajes van separados cada 2 y 3 cajones, por lo que se precisan pocas líneas para todo el suspentaje. De ahí que el total de cuerdas apenas llegue a 300 m.\n\nPara lograr sólo 3 bandas (A, B y C), todo el grupo de anclajes centrales traseros convergen en tres pisos hacia la línea C, retrasada respecto a su posición habitual. Con este compromiso se evita la aparición de deformaciones en la parte trasera y se contribuye en gran medida a la reducción de la resistencia aerodinámica parásita, subiendo el planeo. La A va desdoblada (por la sub-banda tira-orejas) y las bandas son finas, reforzadas con aramida y terminadas en un maillón cubierto por un termo-retráctil (simples y robustas). El acelerador tiene doble polea (metálicas) y su cordón es de dyneema. Puño rígido sin emerillon y cierre de imán.\n\nLa estructura interna del ala lleva trapecios diagonales que llegan a 2/3 de altura en las costillas y cintas transversales para cohesionar las cascadas. Como usan tejido Skytex grueso (45 grs) en el extradós, si se quiere una vela más liviana, se puede optar por la versión ligera especial, construida toda en tela de 27 grs, con cuerdas sin funda en todo el suspentaje y bandas en cordón de dyneema. Así baja a 3,5 kg el peso del ala. Para acompañarla, estará disponible un arnés ligero con mochila reversible y un paracaídas nuevo muy ligero. Windtech también se apunta a la idea de ofrecer equipos ligeros para uso polivalente (montaña, vuelo vivac, travesía, para quien no quiera una mochila tan pesada o guste de andar para ir a volar).\n\n**Simplicidad**\n\n![](/images/products/zephyr/reviews/70_02.jpg)\n\nAnte todo, las bocas son clásicas, sin forros ni intercostillas. Sus pocas cuerdas apenas se enredan y la longitud comedida del cono de suspentaje permiten prepararla en espacios limitados y tener ventajas a la hora de inflar. La vela sube compacta. Su control inflada es ligero y el freno largo y de dureza progresiva resulta lineal y fácil de anticipar.\n\nEn el aire responde enseguida al mando, siendo más estable cuanto más acompañemos el viraje con el mando exterior.\n\nSi no frenamos nada el lado de fuera, la acción sobre el mando interior induce un banqueo proporcional al recorrido de freno y la lleva fácilmente hacia el giro acelerado y luego a la barrena. Las instrucciones son claras: para un giro rápido y directo, usar sólo el mando interior y el ala responde sin dudar. Si se busca un viraje de mayor rendimiento en tasa de ascenso, bajar ambos mandos y mantener una leve asimetría para garantizar el giro. El calado del ala a frenos libres es rápido (39 km/h y 40 para la talla grande), por lo tanto, para exprimir sus prestaciones en tasa de caída mínima y ascendencia, hay que frenarla al menos 30 cm y la dureza del mando empieza a notarse a partir de medio recorrido.\n\n![](/images/products/zephyr/reviews/70_03.jpg)\n\nLa pérdida queda justo al final de la longitud natural del freno (sin vueltas al mando), entrando primero las puntas y retrocediendo entera luego. Eso sucede a 20 km/h, mientras que la mayor sustentación la da a 32 km/h, así que hay suficiente distancia de mando y sensación entre el vuelo normal y los límites de la pérdida, pero son accesibles con el pilotaje.\n\nEn turbulencia, todo, tanto el centro como las puntas, conservan bien la presión, incluso en vuelo acelerado. Las bocas no se deforman y mantiene la forma.\n\nSu estabilidad a veces da pequeños golpes y trata de sacarnos del giro, pero la más mínima acción de freno o cuerpo lo corrigen. Obedece bien.\n\nLas orejas no son grandes y ralentizan la velocidad. Salen casi solas pero para sacarlas antes, ayudar un poco alabeando con el cuerpo o bombeando.\n\nLas B son blandas y efectivas, pero a la salida pueden provocar una abatida seca y rápida. Quizás el que la C esté más retrasada pueda influir en esa reacción más viva de las B, pero la homologación dice lo contrario (salida retardada ¿?).\n\nEl piloto va más cerca de la vela, su bóveda es algo pronunciada en los extremos (respecto al modelo predecesor Kali) y sólo tiene 3 bandas. El resultado es una mayor simplicidad desde el inflado, más prestaciones (sobretodo velocidad) y pilotaje directo.\n\n**Prestaciones**\nSu punto fuerte, la velocidad: 40 a manos libres y 50 con acelerador. Planeo máximo también elevado para una 1-2, situándola entre las mejores del momento y confirmando la existencia de una nueva generación de alas intermedias básicas, de prestaciones muy mejoradas.\n\n**¿Para quién es?**\n\n![](/images/products/zephyr/reviews/70_04.jpg)\n\nCualquier piloto veterano prudente haría bien en volver a mirarse estas nuevas alas 1-2 ó B. Sirven para el vuelo de térmica y cross, tienen buen mercado de 2ª mano (siempre habrá más gente en fase de progresión que compradores para velas avanzadas) y su simplicidad de uso, garantiza despegues fáciles, un acelerador que puede usarse sin miedo y un nivel de seguridad pasiva muy presente cuando llegue la turbulencia.\n\nPor supuesto, también es para quien esté avanzando y venga de una vela de escuela, porque notará su mando y prestaciones.\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado, *compacto, fácil y ligero*\n\n• • •\n\nInicio de viraje, *buen mando, inmediato*\n\n• • •\n\nInversión de giro, *rápida, directa*\n\n• • •\n\nGiro muy lento, *endurece y se estabiliza*\n\n• • •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento, *el freno endurece bastante*\n\n• •\n\nVuelo normal, *rápida, va sobre railes*\n\n• • •\n\nVuelo rápido, *acelerador eficaz y seguro*\n\n• • •\n\nCabeceo, *templado, abate + al salir de B`s*\n\n• •\n\nAlabeo, *progresivo, neutro con freno ext.*\n\n• • •\n\nGiro, *comunica y pide usar ambos frenos*\n\n• •\n\nPérdida, *primero las puntas, final recorrido*\n\n• • •\n\nTensión, *muy sólida en cualquier situación*\n\n• • •\n\n### Equipamiento\n\nEspesor perfil: 16% Freno cada 2 costillas\n\nTrapecios diagonales hasta media costilla\n\nPuños rígidos con cierre de imán sin emerillon\n\nCajones: 42 abiertos y 12 cerrados Velcro de limpieza\n\nAcelerador (2 poleas) recorrido: 11 cm, pedal: 22 cm\n\nSuspentaje: 3 bandas, 2 y 3 pisos, líneas a 2 y 3 celdas\n\nRibete mylar en galón borde de ataque y fuga\n\nRefuerzos dacron en borde de ataque\n\nMaillones inoxidables con junta tórica y termorretractil\n\nBocas de cajón: de 27x12 a 18x4 cm\n\n### Materiales\n\nExtradós:\n\nSkytex 9017-E77A y E38 de 45 grs/m2\n\nIntradós:\n\nSkytex 9017-E38A suave de 40 grs/m2\n\nCostillas:\n\nSkytex 9017-E29A hard de 40 grs/m2\n\nCuerdas:\n\nAramida Edelrid de 1,1 y 1,7 mm ø\ny Dyneema Liros, de 0,8 mm ø\n\n**Prestaciones (Zephyr L)**\n\n### Velocidades\n\nMínima\n\n20 km/h\n\nTasa de caída mínima 50% freno\n\n32 km/h\n\nMáximo planeo (frenos libres)\n\n40 km/h\n\nMáxima: 100% acelerador\n\n50 km/h\n\nTasa de caída mínima\n\n1,1 m/s a 32 Km/h\n\nPlaneo Máximo\n\n8,9 / 9,2 a 40 Km/h\n\nCarga\n\n115 kg (3,76 kg/m2)\n\n*\\*Mediciones a 750 m QNH y 12°C (Skywatch Pro y Compeo)*\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés\n**Producción** Gijón (España) y Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "La Zephyr est notre nouvelle aile intermédiaire pour les pilotes qui cherchent les meilleures performances pour les vols de cross et la meilleure sécurité. Cette aile est adressée à un grand nombre de pilotes qui cherchent de la maniabilité, des performances et de la sécurité. Windtech a obtenu, lors des tests, le meilleur comportement à vitesse maximale dans cette catégorie. La voûte très prononcée et l'allongement important sont la base d'un nouveau niveau de prestations dans la class DHV1/2 tout en restant accessible avec une grande sécurité passive.",
+        "La vitesse bras hauts est la plus importante de cette catégorie. Elle rejoint les vitesses des voiles de performance (40Km/h)! La finesse est clairement supérieur à 9 comme le démontrent les revues Parapente mag (France) et vol libre (Espagne). L'organisation optimale des lignes rend possible une réduction de moins de 300m linéaire de suspentes. C’est un record dans cette classe puisqu'on améliore de 10 à 20% le rendement aérodynamique par rapport à une autre voile. L'utilisation d'un nouveau profil avec un bord de fuite fin permet à la Zephyr d'obtenir des prestations jusqu'à présent seulement possibles dans des voiles de performance.",
+        "Homologuée EN B dans toutes les tailles (La taille L est tout A en charge maximale) elle démontre son bon comportement. Les suspentes sont plus courtes, ce qui permet un gonflage plus facile, la voile monte toute seule. La nouvelle structure diagonale interne utilise moins de tissus ce qui rend la voile plus légère."
+      ],
+      "characteristics": [
+        "Voûte très prononcée ce qui permet d’avoir un allongement plus important (5,4). On obtient ainsi de meilleures performances en transition et en thermiques et une sécurité passive accrue a haute vitesse.",
+        "Nouvelle disposition du suspentage dans les 2 étages avec très peu de mètres linéaires. Ce qui réduit la traînée parasite et par conséquent augmente la vitesse et la finesse. La polaire des vitesses est plus plate quand on accélère.",
+        "Nouveau profil. La tension du bord d’attaque a été optimisée pour obtenir une surface plus lisse à toutes les vitesses.",
+        "Nouvelle géométrie du frein pour améliorer le virage et réduire l'effort physique à la commande.",
+        "Seulement 3 élévateurs fins en sangle avec renforcement de kevlar. Gains de poids et amélioration de la traînée",
+        "Accélérateur très progressif. Il demande très peu effort."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,67",
+              "26,45",
+              "28,40",
+              "30,60"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,63",
+              "23,19",
+              "24,90",
+              "26,83"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,55",
+              "11,96",
+              "12,39",
+              "12,86"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,40",
+              "9,73",
+              "10,08",
+              "10,47"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,4",
+              "5,4",
+              "5,4",
+              "5,4"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,08",
+              "4,08",
+              "4,08",
+              "4,08"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "265",
+              "279",
+              "291",
+              "302"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,66",
+              "2,75",
+              "2,85",
+              "2,96"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,50",
+              "0,51",
+              "0,53",
+              "0,55"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,67",
+              "6,93",
+              "7,19",
+              "7,46"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,9",
+              "6,2",
+              "6,4"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "Zephyr Lite",
+            "values": [
+              "4,0",
+              "4,4",
+              "4,6",
+              "4,8"
+            ]
+          },
+          {
+            "label": "PTV oficial",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "90-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "PTV conseillé",
+            "unit": "",
+            "values": [
+              "60-85",
+              "75-95",
+              "90-105",
+              "100-120"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-54",
+              "22-54",
+              "22-54",
+              "22-54"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Dynema/Kevlar 0,8/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologuée EN B (XS-S-M-L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Cinq Standard Couleurs :",
+      "colourNames": [
+        "yellow",
+        "white",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/zephyr/01.jpg",
+      "/images/products/zephyr/02.jpg",
+      "/images/products/zephyr/03.jpg"
+    ],
+    "planform": "/images/products/zephyr/planform.gif",
+    "colours": [
+      "/images/products/zephyr/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_3323_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_3323_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_3323_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8217_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8217_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8217_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8659_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8659_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8659_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_3401_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_3401_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_3401_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8394_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8394_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8394_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8379_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8379_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8379_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8004_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8004_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8004_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_7978_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_7978_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_7978_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8250_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8250_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8250_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_7919_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_7919_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_7919_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_7914_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_7914_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_7914_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8661_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8661_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8661_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8653_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8653_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8653_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8656_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8656_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8656_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8652_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8652_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8652_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8196_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8196_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8196_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8606_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8606_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8606_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_3225_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_3225_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_3225_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8592_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8592_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8592_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8578_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8578_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8578_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8599_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8599_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8599_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8641_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8641_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8641_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_8612_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_8612_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_8612_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr/gallery/zephyr_7934_lr.jpg",
+        "mr": "/images/products/zephyr/gallery/zephyr_7934_mr.jpg",
+        "hr": "/images/products/zephyr/gallery/zephyr_7934_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/zephyr/manual.jpg",
+      "pdf": "/images/products/zephyr/windtech_zephyr_mn-en.pdf",
+      "file": "windtech_zephyr_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

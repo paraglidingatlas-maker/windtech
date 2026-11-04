@@ -1,0 +1,889 @@
+{
+  "slug": "kali",
+  "oldSlug": "kali",
+  "name": "Kali",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kali > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "The Kali is the latest design paraglider to come from the Windtech laboratory and the new reference in highly accessible intermediate paragliding wings. Aimed at a wide range of paraglider pilot, the Kali is suitable for everyone from low airtime fliers looking for more performance and wanting to progress, through to more experienced pilots who want to enjoy epic cross country flying under an extremely safe wing.",
+        "Certified DHV 1-2, the Kali is available in 4 sizes and improves on it's predecessor in all areas - safety, glide performance and sink rate. It also has incredibly simple inflation characteristics! The Kali's profile, an of it's big brother, the Tempest, facilitates the use of the accelerator system all the way through the speed range, without compromising stability.",
+        "Only the latest, best materials have been used in the Kali's construction to prolong its usable life as much as possible. Also a unique, extremely tight quality control system in the Windtech factory ensures a perfect product every time with the best manufacturing finish and detail throughout."
+      ],
+      "characteristics": [
+        "The Kali is the first intermediate paraglider certified DHV 1-2 designed with powerful new design software, enabling us to achieve a perfect crease and wrinkle free shape which improves general efficiency and performance.",
+        "The vault (wing radius) and lines of the Kali are longer, resulting in a larger projected surface for the same flat surface area. Line consumption has also been improved, reducing profile drag, and the Kali's sink rate is very low. Meanwhile, the glide angle of the Kali is a half point better than any other intermediate wing!",
+        "The profile of the Kali evolves along the span. This gives the best handling of any glider in this category. The Kali is very manoeuvrable with light, accurate handling climbing effortlessly in any kind of lift."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "23.55",
+              "25.45",
+              "27.21",
+              "29.3"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.43",
+              "23.12",
+              "24.78",
+              "26.65"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.06",
+              "11.49",
+              "11.89",
+              "12.33"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.33",
+              "9.69",
+              "10.03",
+              "10.4"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.2",
+              "5.2",
+              "5.2",
+              "5.2"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.06",
+              "4.06",
+              "4.06",
+              "4.06"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.66",
+              "2.76",
+              "2.86",
+              "2.96"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.7",
+              "0.73",
+              "0.75",
+              "0.78"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.7",
+              "8",
+              "8,28",
+              "8.58"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "6.6",
+              "6.9",
+              "7.2",
+              "7.7"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "23-50",
+              "23-50",
+              "23-50",
+              "23-50"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "in process",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified DHV 1-2 GH (25-27-29) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "29",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "orange-grey",
+        "grey-orange",
+        "orange-blue",
+        "blue-gold"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Skywings magazine, July 2006",
+          "image": "/images/products/kali/reviews/sv_07_2006_cover_icon.jpg",
+          "excerpt": "«The Kali would rise clean and easy using every technique I tried, including no technique at all…» «On the first take-off my immediate impression was of good glide performance…» «Flying against a variety of other wings quickly confirmed my feeling of the Kali's excellent glide performance…» «The minimum sink rate is very good, once again easily matching the best of the competition…» «The Kali is easy to handle in a variety of conditions. It is effortless to launch and copes particularly well with tight landing areas…»",
+          "body": "![](/images/products/kali/reviews/sv_07_2006_cover.jpg)\n\n![](/images/products/topics/reviews/logo_sw.gif)\n\n**Flight Test - Windtech Kali\nby Ian Grayland** This review really began last summer whilst checking out a Windtech Tempest for a local pilot. The wind was fairly light so I popped the wing halfway up to fill it and slew it around, then dropped it back a couple of feet above the ground to check it, intending to pull it up again on the As. To my astonishment the Tempest slowly and smoothly rose all the way overhead against just the load on my carabiners. I made a mental note to look out for a new Windtech DHV1-2 wing, which I felt certain would be using the same aerofoil section. So, on to spring and the Kali…\n\nThe review wing is a Medium, certified DHV1-2. My winter weight (ahem) put me just under halfway up the the 90 - 110kg weight range with all the usual stuff in the harness for day one of testing. It was an unsoarable start with our longest hike to take-off, so my first job was to get all my kit in the rucksack. This is a single-zip type with an elasticated top periphery, fold-over lid and top compartment. Two compression straps are fitted each side and there are plenty of handles to pick it up from any angle. I had no difficulty fitting my rather awkward 'plank' harness, inverted, and all my gear into the main compartment, with my helmet neatly held on top by the peripheral elastic. A few seconds tweaking the adjustments had the load sitting high and comfortable with no shoulder strap load. I even enjoyed the hike.\n\n**Construction and materials**\n\n![](/images/news/2006/14.jpg)\n\nThe wing is built from 50 cells with full-chord ribs throughout. The top surface is Skytex 9092 45g/m2 and the lower surface is lighter 40g/m2 9017, both in the new E85A finish. Ribs are 40g/m2 9017, E29A hard finish. Cells are arranged in blocks of five, with two internal 'V' tab braced cells each side of a centre cell. This carries its load via a neat, short, extra cascade in the middle of each group of three upper lines on each main.\n\nLines are Edelrid Kevlar-core throughout. The only addition to the three main lines - on four risers each side - is a single stabilo line with a tiny top cascade to two attachments at the tip. The result is a nicely minimised line-set in relation to the number of cells.\n\nThe mean line length is a good half-metre longer than most other wings of this class. As well as increasing roll stability, this gives a greater projected span for the wing size leading to an improved glide and minimum sink rate.\n\nThe four 19mm polyester risers are neat, tidy and pleasant to handle, with no nasty edges to snag and damage lines. Even the magnetic brake retainers are fitted with rubberised snagproof covers - nice. However, I would like to see the risers themselves better colour coded for quick identification. Control line pulleys are compact, smooth and free-running. The split A big ear riser is easy to get hold of and long enough to be useful, as is the floating 2:1 geared C riser. However, with full span Ds so easy to grab you will probably not choose to use the Cs to kill the wing on landing. The short B riser is a little more fiddly to get hold of for B stalls.\n\nWith 180mm of travel the speed system is unusual for DHV1-2 wing, incorporating spanwise differential by attaching the split A riser to the B gearing. This reduces the risk tip blow-outs when flying on the bar.\n\n**On the ground**\n\n![](/images/products/kali/reviews/sv_07_2006_02.jpg)\n\nI laid out the wing in a carefully chosen spot. Turbulent air, a very flat slope and a barbed-wire fence to clear on the edge of the hill - perfect.\n\nWaiting for the wind to pick up would give me plenty of time for ground handling. I pulled up on the inner As to start, then all the As, then just the ears, then just leaning back and pulling nothing. Oh, and forgetting to hold the brake handles and pulling one B by mistake. End result? Same every time; wing smack overhead, steady as a rock and ready to launch. Forward launches were exactly the same. The Kali would rise clean and easy using every technique I tried, including no technique at all. Overpulling the inner As with malice would induce a mild centre tuck which popped out immediately with no horseshoe or failure to launch.\n\n**Handling**\nOn the first take-off my immediate impression was of good glide performance.\n\nDespite the very light wind the Kali slid off the hill and over the fence easily without any brake applied. The long lines gave a slightly remote feeling at first, especially when scratching low and fast in the light, gusty air. However this soon passed. I made a few landings to tweak the brake lengths, finally settling on shortening them by 60mm from the delivered length to suit my very low hang-points and shortish arms. With this setting I still can't quite stall, even with my thumbs pushing down the brake handle rings, but this feels just about right for verticaldescent top landings in tight areas with no danger of a stall or spin. In windier top landings I found I could kill the wing with C or D risers, either of which would keep the Kali firmly on the ground with no reinflation surges.\n\nBrake forces are pleasantly light for a 1-2 and, despite the long travel mandated by the DHV, the Kali is not tiring to fly for long periods. Turn entry is most easily accomplished by a smooth application of one brake. The harder and faster you pull, the faster it goes into the turn. The Kali is very unfussy about weight-shift inputs; any of the current standard harnesses (Gin, Sup'Air, etc) should work well. Turns are best tightened by simply pulling more inside brake rather than leaning into it. Stop pulling and the wing quickly straightens up into level flight. In nice air I found I could go into gentle thermalling turns with a little outside weight shift and a squeeze of inside brake, resulting in a steady, flat circle with very good climb rate. Re-centring in this mode was best accomplished by simply easing up, or increasing the brake input.\n\nWeight-shift control is sufficiently effective to allow S-turns on descents with the ears in, with or without speed bar applied. The ears are easy to hold in and the wing stays solid and reassuringly calm overhead throughout.\n\n**Performance**\n\n![](/images/products/kali/reviews/sv_07_2006_01.jpg)\n\nFlying against a variety of other wings quickly confirmed my feeling of the Kali's excellent glide performance. (It’s one of the best things about flying on the South Downs - a lot of good pilots, some on good gliders, all packed in to a very small space.) Considering my light wing loading, I was somewhat surprised to be catching up with most other wings when flying at the same height, and also surprised by my relative performance in stronger winds.\n\nTrim speed is a comfortable 37km/h. Half bar takes this to around 46km/h with a very flat glide for a glider of this class. I was unable to get full speed with my normal setup, so I temporarily modified the Kali's 3:1 speed system to 2:1. The end result was an impressive 52km/h (at 99kg all-up).\n\nIt is always hard to put a precise number on best glide angle, even with big mountains and still air. Our small hills and ever-present wind make it impossible. In terms of penetration however, I am fairly sure that the Kali is more than a match for both the Mamboo and Sport 3 at the same size and loading at trim speed. On the bar it is noticeably faster than either.\n\nThe minimum sink rate is very good, once again easily matching the best of the competition, though flying very slowly to eke the most out of it can leave you awkwardly slow at times in thermic air.\n\nOn the descent, big ears give an increased sink rate of around 400fpm with a 2km/h drop in trim speed. Quarter to half bar increases the descent to 6 - 800fpm and increases trim to a healthy 'get me out of here' speed. A patch of darker cloud buried in the overcast gave me an opportunity to try big ears plus speedbar in anger. Big ears reduced the 400fpm-and-rising climb to a steady 200fpm, and the addition of a little bar silenced the vario, so I locked my leg straight for half' bar and got a steady 200fpm down.\n\n**Stability**\n\n![](/images/products/kali/reviews/sv_07_2006_03.jpg)\n\nThere is little tendency for the wing to hang back or pitch forward even in very rough air. Roll stability is so good as to be almost excessive. The Kali has to be held in a turn with inside brake. Ease off for a moment and you're back to level flight. This is particularly reassuring in spirals, and a textbook recovery may be made by slowly easing off the inside brake.\n\nBig ears are easy to pull and very little force is required to keep them in. A short pump pops them out again as fast as required. I tried a twoline asymmetric collapse but the Kali was having none of it. The barest hint of a nod. I grabbed an inner A riser and gave it an enthusiastic yank. Still only a little nod. Snatching both the inner and outer A down resulted in an asymmetric nod, turning the glider 20 degrees to the right. The wing really is very tuck resistant and very quick to recover once you do succeed in collapsing it.\n\nFlying badly in air rough enough to cause collapses on several other gliders produced no untoward behaviour. On full speed bar in rough air he tips stayed nicely inflated, even when off-loading from time to time. Pitch control was a little busier than at trim, as you might expect with such a broad speed range and my on-off 2:1 speedbar.\n\n**Summary**\nThe Kali is easy to handle in a variety of conditions. It is effortless to launch and copes particularly well with tight landing areas. The majority of customers for a wing of this class will be buying their second, or even third, DHV1- 2 rated glider, though there are no hidden vices here to catch the keen first-timer. Performance is a big step up from the Pulsar and is right up with the best in this class.\n\nIf you are looking for a new DHV1-2 wing, put the Kali on your list.\n\n**Importer's comment**\nWe are glad that Ian was so impressed by the Kali. We don't think there is paraglider out there to match its combination of glide, climb, sink rate, speed, launch and all-round flying characteristics, light handling and stability. The Kali is an incredible all-round paraglider and a great deal of thought, research, and testing has gone into the its design.\n\nIt's clear from Ian's review that he has gone over the Kali with a fine-toothed comb. As he guessed, it has been derived from Windtech's Tempest. Ian also found that the Kali is more than a match for even the best of the rest in its class. The Kali will give many higher-classed wings a run for their money - but with incomparably better safety! Kali demonstrators are available now for test flights around the UK. Contact us to find your nearest Windtech dealer.\n\n*Carlo Borsattino, Windtech and Wave's UK*"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kali > introducción",
+      "tagline": "deportivo · intermedio",
+      "description": [
+        "Kali es el último diseño del laboratorio de Windtech y es la referencia de las intermedias muy accesibles a todos los pilotos. Dirigida a una amplia variedad de pislotos, desde los de salida de escuela que quieran progresar bajo un ala muy segura a esos pilotos que quieren experimentar el vuelo de cross y acumular muchos kilómetros bajo un ala muy, muy segura.",
+        "Homologada DHV 1-2 está disponible en 4 tallas y mejora la anterior intermedia en todos los aspectos: en seguridad, planeo, tasa de caída y en un inflado más sencillo. El perfil derivado de la Tempest te permite explotar al máximo el acelerador sin comprometer la estabilidad.",
+        "Los últimos materiales se utilizan en la Kali para alargar su vida útil y un control de calidad único en nuestros talleres te permiten tener un producto perfecto con los mejores detalles de fabricación y una terminación única."
+      ],
+      "characteristics": [
+        "La Kali es la primera de las intermedias 1-2 realizada con un poderoso nuevo software de diseño con lo que se consiguen unas formas perfectas y libres de arrugas y pliegues para mejorar prestaciones.",
+        "El cono de suspentaje es más alargado con lo que la superficie proyectada es mayor. El consumo de líneas se mejora. Todo ello mejora la tasa de caída y el planeo se incrementa en medio punto respecto a otras intermedias.",
+        "El perfil evoluciona a lo largo del a envergadura con lo que se consigue el mejor giro de la categoría, blando rápido y preciso para poder aprovechar cualquier ascendencia."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "23,55",
+              "25,45",
+              "27,21",
+              "29,3"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,43",
+              "23,12",
+              "24,78",
+              "26,65"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,06",
+              "11,49",
+              "11,89",
+              "12,33"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,33",
+              "9,69",
+              "10,03",
+              "10,4"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,2",
+              "5,2"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,06",
+              "4,06",
+              "4,06",
+              "4,06"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,66",
+              "2,76",
+              "2,86",
+              "2,96"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,7",
+              "0,73",
+              "0,75",
+              "0,78"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,7",
+              "8",
+              "8,28",
+              "8,58"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "6,6",
+              "6,9",
+              "7,2",
+              "7,7"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "23-50",
+              "23-50",
+              "23-50",
+              "23-50"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "en proceso",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado DHV 1-2 GH (25-27-29) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "27",
+        "29",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "orange-grey",
+        "grey-orange",
+        "orange-blue",
+        "blue-gold"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Skywings magazine, Julio 2006",
+          "image": "/images/products/kali/reviews/sv_07_2006_cover_icon.jpg",
+          "excerpt": "«La Kali sube siempre uniformemente y de manera fácil, independientemente de la técnica que use, incluso sin ninguna técnica…» «En el primer despegue mi impresión inmediata fue de muy buen planeo…» «Volando contra un montón de otros parapentes, se confirma rápidamente mis impresiones del excelente planeo de la Kali…» «Muy fácil de controlar la Kali en diferentes condiciones. No precisa esfuerzo para hacerla despegar y se desenvuelve muy bien en aterrizajes pequeños…»",
+          "body": "![](/images/products/kali/reviews/sv_07_2006_cover.jpg)\n\n![](/images/products/topics/reviews/logo_sw.gif)\n\n**Prueba de Vuelo - Windtech Kali\npor Ian Grayland** Esta prueba empezó realmente el verano pasado mientras probábamos la Tempest de Windtech para un piloto local. El viento era bastante suave así que empecé probar inflados tirando de las A y subiendo la vela hasta la mitad y volver a bajarla a un metro del suelo. Para sorpresa mía la Tempest subia hasta arriba de forma suave y continua hasta sentir presión en mis mosquetones. Pensé que tenía que acordarme para cuando Windtech sacara una nueva DHV 1-2 que a buen seguro usaría el mismo perfil que la Tempest. Llegó la primavera y la Kali…\n\nLa vela probada es una mediana, homologada DHV 1-2. Mi sobrepeso invernal (jeje) me puso justo en la mitad del rango de peso (90-110) con todo el equipamiento habitual dentro de la silla para el primer día de pruebas. Ese día no se podía hacer ladera y la subida al despegue tenía un buen pedazo caminando así que la primera labor del día era meter todo mi equipo en la mochila. La mochila tiene una cremallera central y un gran capuchón elástico por encima. Dos cinchas de compresión están montadas en los laterales y hay varias asas para coger la mochila desde cualquier ángulo. No tuve dificultad para encajar mi arnés un tanto ancho en posición invertida y todo mis cosas en el compartimento principal, mientras coloqué el casco dentro del capuchón elástico. Tras unos segundos de ajustar todas las cintas tenía toda la carga comodamente colocada y bastante arriba en mi espalda. Incluso disfrutaba de la marcha.\n\n**Construcción y materiales**\n\n![](/images/news/2006/14.jpg)\n\nLa vela está construida con 50 celdas con costillas completas. El tejido de la parte superior es de Skytex 9092 45 g/m2 y la parte inferior es el ligero 40 g/m2 9017. Ambos con la nueva terminación E85A. Las costillas son 40g/m2 9017 E29A hard finish o terminación dura. Los cajones están formados por grupos de 5 costillas con 2 V interiores de diagonales alrededor del cajón central. Esto hace que se distribuya la carga a través de una cascada de líneas limpia y pequeña en medio de cada grupo de 3 líneas superiores principales.\n\nLas líneas son Edelrid con el alma en kevlar. De las cuatros bandas salen 3 líneas además de la del estabilo que se divide en una pequeña cascada superior de dos anclajes en el estabilo. El resultado es un suspentaje mínimo para el número de cajones.\n\nLas líneas inferiores son medio metro más larga que en otras alas de su categoría. Además de mejorar la estabilidad lateral ésto aumenta la envergadura proyectada mejorando el planeo y la tasa de caída mínima.\n\nLas cuatro bandas de 19 mm. de ancho tiene una buena manufactura; limpia, compacta y son cómodas de manejar, sin bordes angulosos que puedan enganchar y dañar las líneas. Incluso los magnetos de los frenos van equipados con una cobertura de goma para evitar enganchones. Buen trabajo. De todas manera me hubiera gustado ver las bandas con un código de colores más claro para identificar las mismas. Las poleas de los mandos son compactas, pequeñas y corren bien. La banda A dividida con un tiraorejas es fácil de coger y tiene bastante recorrido para que sea efectiva, al igual que la banda C flotante con una desmultiplicación de 2 a 1. De todas maneras como va equipada con una banda D que va a toda la envergadura, es probable que no useis las C's para bajar la vela cuando estéis en el suelo. Las pequeñas bandas B's son un poco más físicas para hacer una pérdida con las mismas.\n\nEl acelerador tiene 180 mm de recorrido. Algo inusual para un parapente DHV 1-2. Incorpora un diferencial de calado hacia los estabilos al combinar las A's separadas con la banda B. Esto reduce el riesgo de que se metan las puntas cuando usamos a tope el acelerador.\n\n**En el suelo**\n\n![](/images/products/kali/reviews/sv_07_2006_02.jpg)\n\nExtiendo la vela en un sitio escogido a propósito: aire turbulento, una pendiente plana y una valla de alambre con pinchos al final de la pendiente de despegue. Perfecto.\n\nMientras espero a que el viento suba tengo tiempo de sobra para hacer control de campana. Tiro primero de las A's interiores, luego todas las A's a la vez, más tarde los extremos. Finalmente me echo para atrás sin tirar de nada. Oh, también me olvidé de coger los frenos y tiro de una B por error. El resultado es siempre el mismo. La vela sube perfectamente encima de la cabeza como un tablón lista para despegar. Los inflados de frente tuvieron los mismos resultados. La Kali sube siempre uniformemente y de manera fácil, independientemente de la técnica que use, incluso sin ninguna técnica. Tirando con mala leche de las A's conseguí que se aplastaran un poco las bocas centrales, pero abren inmediatamente sin hacer una herradura ni nada que provoque una fallo en el despegue.\n\n**Control**\nEn el primer despegue mi impresión inmediata fue de muy buen planeo.\n\nA pesar de un viento suave la Kali despegó en seguida y supere la valla fácilmente sin tocar los frenos. Las líneas largas al principio transmiten una sensación extraña, sobre todo al rascar la ladera cerca del suelo y a alta velocidad en ese aire turbulento. Una sensación que rápidamente queda atrás.\n\nRealizo varios aterrizajes para ajustar la longitud de los frenos, reduciéndolos en 60 mm de la medida original para ajustarlos a mi silla de anclaje bajo y a mis pequeños brazos. Una vez ajustados los mandos sigo sin poder meter la vela en pérdida, incluso empujando con los pulgares en la anilla metálica de los mismos. Pero la medida me parece perfecta para bajar verticalmente en los top-landings en áreas pequeñas, sin riesgo de entrar en pérdida o en barrena. Cuando aterrizaba arriba con viento fuerta podía bajar la vela pefectametne tirando de la banda C o de la D. Cualquiera de las dos mantenía la Kali en el suelo sin temor a que se reinflara.\n\nPara una vela 1-2 la presión en los frenos es agradablemente ligera, a pesar del inmenso recorrido de frenos que tiene tener en la nueva DHV. Uno no se cansa al volar la Kali durante largos periodos de tiempo. La entrada en giro se consigue fácilmente con un poco de freno de un lado. Mientras más tires y más fuerza hagas más girará y más rápido. Acepta muy bien pilotar con la silla y cualquier arnés moderno le irá bien. Los giros se cierran mejor tirando más del freno interior que inclinando con el arnés. Deja de frenar y la vela vuelve al vuelo recto rápidamente. Con la masa de aire estable incluso podía girar las térmicas echándome primero en el lado exterior de la silla y finalmente frenando con el mando interior, con lo que conseguía un giro plano con una muy buena tasa de caída. Con esta técnica ajustar el nucleo de la térmica era cuestión de soltar o aplicar más o menos freno.\n\nEl control con la silla es lo bastante bueno para hacer eses en descensos con la orejas metidas, con y sin acelerador. Las orejas son fáciles de aguantar con o sin acelerador y la vela se comporta de manera tranquila y segura encima del piloto.\n\n**Prestaciones**\n\n![](/images/products/kali/reviews/sv_07_2006_01.jpg)\n\nVolando contra un montón de otros parapentes, se confirma rápidamente mis impresiones del excelente planeo de la Kali. Es lo bueno que tiene volar en South Downs -muchos buenos pilotos, algunos en parapentes muy buenos, y todos en un espacio pequeño-. Si consideramos mi baja carga alar me sorprendía alcanzar a otras velas manteniendo la misma altura. Y también me sorprendió mis prestaciones en viento fuerte.\n\nLa velocidad de trim son unos cómodos 37 km/h. y la mitad del acelerador te lleva a 46 km/h. con un polar de planeo muy plana para un parapente de este tipo. Con la configuración de serie del acelerador del Kali no conseguía acelerar a tope así que cambia la relación de 3:1 por un 2:1 alcanzando una velocidad máxima de 52 km/h. con 99 kg. de peso total en vuelo.\n\nSiempre es difícil precisar con números el planeo máximo, incluso volando en montañas de mucho desnivel y con el aire en calma. En nuestras colinas y con viento siempre presente esta labor es imposible. Sin embargo en lo que es capacidad de penetración estoy seguro que la Kali está a la altura de la Mamboo y la Sport 3 de la misma talla y con la misma carga a velocidad de trim. Sin embargo en vuelo acelerado es claramente superior al resto.\n\nLa tasa de caída mínima es muy buena, y de nuevo iguala a lo mejor de la competición. Es probable que acabes volando muy despacio en térmicas para explotarlas al máximo.\n\nCon orejas se baja a -2.5 m/s. reduciendo la velocidad de trim en 2 km/h. Con un cuarto o la mitad del acelerador se baja a -4 o -5 m/s (subiendo la velocidad para salir del problema pitando). Un nubarrón negro me dio la oportunidad de probar las orejas y el acelerador con ganas. Con orejas metidas bajó el +3 a un +1.5, y un poco pedal de acelerador silenció el vario. Cuando vi que mis piernas metían la mitad del pedal comencé a bajar a -1,5 m/s. constante.\n\n**Estabilidad**\n\n![](/images/products/kali/reviews/sv_07_2006_03.jpg)\n\nLa vela apenas tiene tendencia de adelantarse o retrasarse. Ni siquiera en una masa de aire muy turbulenta. La estabilidad de alabeo es muy buena, casi excesiva. La Kali debe mantenerse en el giro con el freno interior. Cuando sueltas la vuelta al vuelo nivelado es inmediata. Esto ofrece, sobre todo, mucha confianza en las barrenas, donde para una recuperación de libro habrá que hacerla soltando lentamente el freno interior.\n\nLas orejas entran bien y no necesitan mucho esfuerzo para mantenerlas. Con un pequeño bombeo salen tan rápido como queramos. Intenté una plegada asimétrica con dos líneas pero no conseguí que entrara en la Kali. Ni por asomo plegaba. Agarré la A interior y tiré con fuerza. Nada, sólo un pequeño cabeceo. Al tirar de la A exterior e interior con fuerza conseguí que plegará pero apenás giro 20 grados a la derecha. Esta vela es realmente muy resistente a las plegadas y con recuperaciones muy rápidas una vez que consigues plegarla.\n\nVolando con ella de mala manera en aire muy turbulento que hacía que el resto de parapentes sufriera plegadas no conseguí plegarla. Las puntas se mantenían infladas con el pedal metido a tope en aire muy turbulento, incluso aunque a veces perdieran presión. El control de cabeceo es un poco más exigente que a velocidad de trim, algo esperable con ese margen enorme de velocidad y el acelerador desmultiplicado 2:1\n\n**Conclusión**\nMuy fácil de controlar la Kali en diferentes condiciones. No precisa esfuerzo para hacerla despegar y se desenvuelve muy bien en aterrizajes pequeños. La mayoría de los clientes para esta vela estarán comprando su segunda, incluso tercera DHV1/2 aunque no hay nada en contra para los que busquen su primer parapente. En prestaciones es un salto grande respecto al Pulsar y son de las mejores de su categoría.\n\nSi buscas un nuevo DHV 1/2 pon a la Kali en tu lista."
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kali > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "La Kali, dernière nouveauté Windtech, est la référence des parapentes intermédiaires tout public. La Kali est une aile destinée à une très large catégorie de pilotes, de la sortie d'école, pour tous ceux qui veulent progresser sous une aile très sûre, jusqu'aux pilotes adeptes du cross qui souhaitent accumuler les kilomètres.",
+        "Homologuée DHV 1/2, la Kali est disponible en 4 tailles et apporte des améliorations à tous les niveaux : sécurité, plané, taux de chute et gonflage. Le profil de la Kali, dérivé de celui de la Tempest, permet d'exploiter la totalité de la plage d'utilisation de l'accélérateur sans compromettre la stabilité de l'aile.",
+        "Les meilleurs matériaux sont utilisés pour la réalisation de la Kali afin d'allonger sa durée d'utilisation. Un contrôle qualité particulièrement rigoureux, réalisé dans nos ateliers en Espagne tout au long de son processus de fabrication, nous permet de vous proposer un produit parfait dans ses moindres détails avec un degré de finition exceptionnel."
+      ],
+      "characteristics": [
+        "La Kali est la première intermédiaire DHV 1/2 réalisée avec l'aide d'un tout nouveau et très puissant logiciel de conception assisté par ordinateur. Un outil qui nous à permis d'obtenir des formes parfaites sans plis, ce qui améliore les prestations.",
+        "Le cône de suspentage de la Kali à été allongé, ce qui procure à cette aile une surface projeté supérieure. La quantité de suspentes à par ailleurs été réduite. Tout ceci améliore le taux de chute et procure à la Kali un plané supérieur d'1/2 point par rapport aux autres ailes de cette catégorie.",
+        "Le profil évolue tout au long de l'envergure ce qui procure à la Kali le meilleur virage de la catégorie, doux rapide et précis pour profiter au mieux de toutes les ascendances."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "23,55",
+              "25,45",
+              "27,21",
+              "29,3"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,43",
+              "23,12",
+              "24,78",
+              "26,65"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,06",
+              "11,49",
+              "11,89",
+              "12,33"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,33",
+              "9,69",
+              "10,03",
+              "10,4"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,2",
+              "5,2"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,06",
+              "4,06",
+              "4,06",
+              "4,06"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,66",
+              "2,76",
+              "2,86",
+              "2,96"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,7",
+              "0,73",
+              "0,75",
+              "0,78"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,7",
+              "8",
+              "8,28",
+              "8,58"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "6,6",
+              "6,9",
+              "7,2",
+              "7,7"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "23-50",
+              "23-50",
+              "23-50",
+              "23-50"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "in process",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée DHV 1-2 GH (25-27-29) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23",
+        "25",
+        "27",
+        "29",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "orange-grey",
+        "grey-orange",
+        "orange-blue",
+        "blue-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/kali/01.jpg",
+      "/images/products/kali/02.jpg",
+      "/images/products/kali/03.jpg"
+    ],
+    "planform": "/images/products/kali/planform.gif",
+    "colours": [
+      "/images/products/kali/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/kali/gallery/kali_0260_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0260_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0260_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0261_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0261_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0261_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0253_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0253_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0253_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_9920_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_9920_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_9920_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_9850_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_9850_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_9850_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_9914_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_9914_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_9914_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_9887_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_9887_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_9887_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0810_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0810_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0810_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0803_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0803_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0803_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0771_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0771_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0771_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0774_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0774_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0774_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0776_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0776_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0776_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0777_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0777_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0777_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0779_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0779_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0779_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0824_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0824_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0824_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0826_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0826_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0826_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0816_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0816_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0816_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0823_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0823_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0823_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0018_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0018_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0018_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0020_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0020_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0020_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0476_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0476_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0476_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0054_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0054_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0054_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0037_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0037_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0037_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kali/gallery/kali_0532_lr.jpg",
+        "mr": "/images/products/kali/gallery/kali_0532_mr.jpg",
+        "hr": "/images/products/kali/gallery/kali_0532_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/kali/manual.jpg",
+      "pdf": "/images/products/kali/windtech_kali_mn-en.pdf",
+      "file": "windtech_kali_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/kali/brochure.jpg",
+      "pdf": "/images/products/kali/windtech_kali_en.pdf",
+      "file": "windtech_kali_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

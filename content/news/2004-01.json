@@ -1,0 +1,24 @@
+{
+  "id": "2004-01",
+  "year": 2004,
+  "n": 1,
+  "date": "2004-04-10",
+  "icon": "/images/news/2004/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windtech wins Mexican Paragliding Open.",
+      "excerpt": "Josh Cohn (USA) flying a Windtech Nitro 24 won the Mexican Paragliding Open against a field of top international pilots.",
+      "body": "![](/images/news/2004/01-1.jpg)![](/images/news/2004/01-2.jpg)"
+    },
+    "es": {
+      "title": "Windtech gana el Open Mexicano de Parapente.",
+      "excerpt": "Josh Cohn (USA) en una Windtech Nitro 24, ganó el Open Mexicano de Parapente batiendo a otros pilotos de prestigio…",
+      "body": "![](/images/news/2004/01-1.jpg)![](/images/news/2004/01-2.jpg)"
+    },
+    "fr": {
+      "title": "Windtech wins Mexican Paragliding Open.",
+      "excerpt": "",
+      "body": "![](/images/news/2004/01-1.jpg)![](/images/news/2004/01-2.jpg)"
+    }
+  }
+}

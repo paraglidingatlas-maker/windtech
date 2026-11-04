@@ -1,0 +1,693 @@
+{
+  "slug": "nitro",
+  "oldSlug": "nitro",
+  "name": "Nitro",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "nitro > features",
+      "tagline": "hi tec · competition",
+      "description": [
+        "After 3 years of intense development, Windtech's new competition wing, for high level competition and cross country pilots, is now here.",
+        "Gabriel Canada at Windtech says that the Nitro is a serious improvement in performance and security over Windtech's previous hot ship, the Silex.",
+        "One thing is for sure, the glider looks truly incredible!"
+      ],
+      "characteristics": [
+        "The Nitro's profile, planform and leading edge have all been carefully designed in such a way to achieve exceptional glide and stability at max speed enabling the pilot use of the full range of the speed system whilst maintaining a high internal pressure across in the wing, and especially at the wing tips.",
+        "We have optimized the overall line length of the glider and parasitic drag is greatly reduced because of this."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "24",
+          "26",
+          "28"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.70",
+              "26.42",
+              "27.48"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "22.44",
+              "23.26",
+              "24.11"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "12.32",
+              "12.77",
+              "13.15"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "10.12",
+              "10.49",
+              "10.80"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "6.35",
+              "6.35",
+              "6.35"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.86",
+              "4.86",
+              "4.86"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.51",
+              "2.61",
+              "2.66"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.57",
+              "0.59",
+              "0.60"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "79",
+              "79",
+              "79"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.42",
+              "7.69",
+              "7.84"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "80-100",
+              "95-115",
+              "100-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "23-65",
+              "23-65",
+              "23-65"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm / or 0.6/0.9 mm with micro unsheathed lines"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "24",
+        "26",
+        "28",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "gold",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "nitro > introducción",
+      "tagline": "alta tecnología · competición",
+      "description": [
+        "Fruto de 3 años de un intenso desarrollo presentamos esta vela de alta tecnología, desarrollada especialmente para pilotos de alta competición y cross country.",
+        "Gabriel Canada de Windtech afirma que la Nitro supone un serio avance en prestaciones y seguridad respecto al modelo previo, la prestigiosa Silex.",
+        "Una cosa es segura, la vela tiene un aspecto impresionante!"
+      ],
+      "characteristics": [
+        "The Nitro's profile, perfil and leading edge have all been carefully designed in such a way to achieve exceptional glide and stability at max speed enabling the pilot use of the full range of the speed system whilst maintaining a high internal pressure across in the wing, and especially at the wing tips.",
+        "We have optimized the overall line length of the glider and parasitic drag is greatly reduced because of this."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "24",
+          "26",
+          "28"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24.70",
+              "26.42",
+              "27.48"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "22.44",
+              "23.26",
+              "24.11"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "12.32",
+              "12.77",
+              "13.15"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "10.12",
+              "10.49",
+              "10.80"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "6.35",
+              "6.35",
+              "6.35"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4.86",
+              "4.86",
+              "4.86"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.51",
+              "2.61",
+              "2.66"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.57",
+              "0.59",
+              "0.60"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "79",
+              "79",
+              "79"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7.42",
+              "7.69",
+              "7.84"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "80-100",
+              "95-115",
+              "100-130"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "23-65",
+              "23-65",
+              "23-65"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm / or 0.6/0.9 mm with micro unsheathed lines"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "24",
+        "26",
+        "28",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "gold",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "nitro > introduction",
+      "tagline": "haute technologie · compétition",
+      "description": [
+        "Après 3 années d'intenses recherches, le nouveau parapente de compétition Windtech destiné aux pilotes de haut niveau et aux crossmen est enfin disponible.",
+        "Gabriel Canada assure que la Nitro représente une avancée de taille en matière de performance et de sécurité par rapport à sa prédécetrice, la Silex.",
+        "Une chose est sûre, la voile à une allure réellement incroyable!"
+      ],
+      "characteristics": [
+        "Les profils de l'aile et du bord d'attaque ont tous deux étés soigneusement dessiné dans le but d'obtenir un parapente exceptionnellement stable à haute vitesse. Le pilote peut enfin exploiter la totalité du débattement du système d'accélération. La pression interne se maintient dans toute l'aile, tout spécialement au niveau des stabilos.",
+        "Nous avons optimisé la longueur totale du suspentage ce qui à pour effet de réduire fortement la traînée parasite."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "24",
+          "26",
+          "28"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,70",
+              "26,42",
+              "27,48"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "22,44",
+              "23,26",
+              "24,11"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "12,32",
+              "12,77",
+              "13,15"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "10,12",
+              "10,49",
+              "10,80"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "6,35",
+              "6,35",
+              "6,35"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,86",
+              "4,86",
+              "4,86"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,51",
+              "2,61",
+              "2,66"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,57",
+              "0,59",
+              "0,60"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "79",
+              "79",
+              "79"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,42",
+              "7,69",
+              "7,84"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "80-100",
+              "95-115",
+              "100-130"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "23-65",
+              "23-65",
+              "23-65"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "pending",
+              "pending",
+              "pending"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm / or 0.6/0.9 mm with micro unsheathed lines"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "24",
+        "26",
+        "28",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "gold",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/nitro/01.jpg",
+      "/images/products/nitro/02.jpg",
+      "/images/products/nitro/03.jpg"
+    ],
+    "planform": "/images/products/nitro/planform.gif",
+    "colours": [
+      "/images/products/nitro/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0047_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0047_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0047_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0029_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0029_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0029_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0030_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0030_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0030_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0040_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0040_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0040_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0039_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0039_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0039_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0044_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0044_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0044_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0031_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0031_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0031_hr.jpg"
+      },
+      {
+        "lr": "/images/products/nitro/gallery/nitro_pict0027_lr.jpg",
+        "mr": "/images/products/nitro/gallery/nitro_pict0027_mr.jpg",
+        "hr": "/images/products/nitro/gallery/nitro_pict0027_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/nitro/manual.jpg",
+      "pdf": "/images/products/nitro/windtech_nitro_lines.pdf",
+      "file": "windtech_nitro_lines.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2023-10",
+  "year": 2023,
+  "n": 10,
+  "date": "2023-12-25",
+  "icon": "/images/news/2023/10-icon.gif",
+  "i18n": {
+    "en": {
+      "title": "Bye 2023, welcome 2024",
+      "excerpt": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year…",
+      "body": "From all the Windtech Team, we wish your blue skies and a happy New Year.\n\n![](/images/news/2023/10.gif)"
+    },
+    "es": {
+      "title": "Adiós 2023, bienvenido 2024",
+      "excerpt": "Todo el equipo de Windtech os deseamos felices fiestas y un feliz año con fantásticos días de vuelo…",
+      "body": "Todo el equipo de Windtech os deseamos un feliz año con fantásticos días de vuelo.\n\n![](/images/news/2023/10.gif)"
+    },
+    "fr": {
+      "title": "Au revoir 2023, bienvenue 2024",
+      "excerpt": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol…",
+      "body": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol.\n\n![](/images/news/2023/10.gif)"
+    }
+  }
+}

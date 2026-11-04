@@ -1,0 +1,869 @@
+{
+  "slug": "bios",
+  "oldSlug": "bios",
+  "name": "Bios",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bios > features",
+      "tagline": "intermediate",
+      "description": [
+        "Bios is our new intermediate wing certified EN-B. It has a low aspect ratio therefore it is intended for people who want to start and progress in this sport without having to go through a simpler model or a wing with less performances.",
+        "For this we have designed a very easy to use and all-around wing: it’s easy to inflate thanks to its reduced weight and a special leading edge with cross rods that form a small shark nose and make the wing front pre-inflated at launch. It has a glide angle similar to the B+ paragliders but its level of safety is much higher than these wings.",
+        "In turbulent air the Bios behaves very well even at maximum speed due to a distribution of the internal pressure that allows the canopy to always be inflated avoiding unexpected collapses. The accelerator system is short and soft and when the wind is strong you can still fly against the breeze maintaining a good glide that will allow you to reach the landing.",
+        "It is a very versatile and all terrain paraglider. Equipped with Dynema cord risers (optional) and softlinks the small sizes do not reach four kg of weight and the bigger ones remain in four and a half kilos making possible to enjoy the Fly and Hike and mountain flights experience.",
+        "With its fast and direct handling and its great performances we can guarantee that the Bios will make you enjoy each flight as if it were the first time."
+      ],
+      "characteristics": [
+        "EN-B certified wing, but it is very accessible and easy to use, allowing you to start and progress in thermal flying and XC flights with a high level of safety.",
+        "Three risers and a direct and effective accelerator to be used in the entire speed range.",
+        "Cross rods in the leading edge to perform the sail in the inflation and improve the internal pressure.",
+        "A brake with unique geometry to achieve a good twist and little physics that allows narrow and broken thermal cores to be centred.",
+        "Made in Skytex 40/38 grams in the extrados and 32 grams in the intrados it gets a great durability and will last you hundreds of hours which increases its price in the second hand market if you resell it."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "23.32",
+              "25.33",
+              "27.2",
+              "29.59"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "20.27",
+              "22.02",
+              "23.65",
+              "25.73"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.08",
+              "11.55",
+              "11.97",
+              "12.48"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "8.95",
+              "9.32",
+              "9.66",
+              "10.07"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.26",
+              "5.26",
+              "5.26",
+              "5.26"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.9",
+              "3.9",
+              "3.9",
+              "3.9"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.61",
+              "2.72",
+              "2.82",
+              "2.94"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "49",
+              "49",
+              "49",
+              "49"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.64",
+              "6.92",
+              "7.17",
+              "7.48"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "229",
+              "239",
+              "248",
+              "263"
+            ]
+          },
+          {
+            "label": "canopy weight 1*",
+            "unit": "kg",
+            "values": [
+              "4.2",
+              "4.5",
+              "4.8",
+              "5.1"
+            ]
+          },
+          {
+            "label": "canopy weight 2**",
+            "unit": "kg",
+            "values": [
+              "3.9",
+              "4.2",
+              "4.5",
+              "4.8"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "58-78",
+              "68-88",
+              "78-103"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "85-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "(1*) Weight with standard risers, (2**) with light risers.",
+            "unit": "",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "upper surface",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "lower surface",
+          "value": "Skytex 9017 32 gr/m2"
+        },
+        {
+          "label": "supported ribs",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "unsupported and diagonal ribs",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "main lines",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "mid and upper lines",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "risers (standard)",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Certified EN B in sizes XS, S, M and L with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "intermediate",
+      "blurb": "To progress in this sport without having to go through a simpler model or a wing with less performances."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bios > introducción",
+      "tagline": "intermedia",
+      "description": [
+        "Bios es nuestra nueva intermedia homologada EN-B y que con un bajo alargamiento está destinada a la gente que quiera iniciarse y progresar en este deporte sin tener que pasar por un modelo más sencillo o de menos prestaciones.",
+        "Para ello hemos diseñado una vela muy polivalente: fácil de inflar gracias a su peso reducido y a las varillas cruzadas que forman un pequeño morro de tiburón y dejan el borde de ataque pre-inflado en el despegue. Tiene un elevado planeo a manos libres comparable a velas B+ pero su nivel de seguridad es muy superior a estas.",
+        "En aire turbulento la Bios se comporta muy bien incluso a máxima velocidad debido a una distribución de la presión interna que permite que la vela esté siempre inflada evitando las plegadas. El acelerador es corto y blando y cuando el viento arrecia puedes avanzar contra la brisa manteniendo un buen planeo que te permitirá llegar al aterrizaje.",
+        "Es una vela ligera muy polivalente y todo terreno ya que con bandas de cordón Dynema (opcionales) y softlinks las tallas pequeñas no llegan a los 4 kg de peso y las siguientes se quedan en cuatro kilos y medio con lo que podrás disfrutar del Fly and Hike y de los vuelos de montaña.",
+        "Con su giro rápido y directo y sus buenas prestaciones te podemos garantizar que la Bios te hará disfrutar de cada vuelo como si fuera la primera vez."
+      ],
+      "characteristics": [
+        "Vela homologada EN-B pero muy accesible y de fácil uso que permite iniciarse y progresar en los vuelos de térmica y distancia con una seguridad elevada.",
+        "Tres bandas y un acelerador directo y eficaz para explotar todo el rango de velocidades.",
+        "Varillas cruzadas en el borde de ataque para preformar la vela en el inflado y mejorar la presión interna.",
+        "Freno con geometría única para conseguir un buen giro y poco físico que permite centrar térmicas estrechas y rotas.",
+        "Fabricada en Skytex de 40/38 gr en el extradós y 32 gr en el intradós consigue una gran durabilidad y te durará cientos de horas lo que aumenta su precio en el mercado de segunda mano a la hora de revenderla."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "23,32",
+              "25,33",
+              "27,2",
+              "29,59"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "20,27",
+              "22,02",
+              "23,65",
+              "25,73"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,08",
+              "11,55",
+              "11,97",
+              "12,48"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "8,95",
+              "9,32",
+              "9,66",
+              "10,07"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,26",
+              "5,26",
+              "5,26",
+              "5,26"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,9",
+              "3,9",
+              "3,9",
+              "3,9"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,61",
+              "2,72",
+              "2,82",
+              "2,94"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "49",
+              "49",
+              "49",
+              "49"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,64",
+              "6,92",
+              "7,17",
+              "7,48"
+            ]
+          },
+          {
+            "label": "consumo líneas",
+            "unit": "m",
+            "values": [
+              "229",
+              "239",
+              "248",
+              "263"
+            ]
+          },
+          {
+            "label": "peso de la vela 1*",
+            "unit": "kg",
+            "values": [
+              "4,2",
+              "4,5",
+              "4,8",
+              "5,1"
+            ]
+          },
+          {
+            "label": "peso de la vela 2**",
+            "unit": "kg",
+            "values": [
+              "3,9",
+              "4,2",
+              "4,5",
+              "4,8"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "58-78",
+              "68-88",
+              "78-103"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "85-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "(1*) Peso con bandas estándar, (2**) con bandas ligeras.",
+            "unit": "",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extradós",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "intradós",
+          "value": "Skytex 9017 32 gr/m2"
+        },
+        {
+          "label": "costillas con anclaje",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "costillas sin anclaje y diagonales",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "lineas principales",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "lineas medias y superiores",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "bandas (estándar)",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas XS, S, M y L) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "intermedio",
+      "blurb": "Para progresar en este deporte sin tener que pasar por un modelo más sencillo o de menos prestaciones."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bios > introduction",
+      "tagline": "intermédiaire",
+      "description": [
+        "Bios est notre nouvelle voile intermédiaire, homologué EN-B. Avec un allongement modéré, elle est destinée aux personnes qui veulent commencer et progresser dans ce sport en choisissant une voile facile d’accès avec des prestations au plus haut niveau de la catégorie.",
+        "Pour cela, nous avons conçu une voile très polyvalente : facile à gonfler grâce à son poids réduit et à ses joncs croisés qui forment un petit shark nose et laissent le bord d'attaque pré-gonflé au décollage. A vitesse trimé, le plané est similaire à celle des voiles B +, mais son niveau de sécurité est bien supérieur.",
+        "En cas de turbulence, la Bios se comporte très bien, même à la vitesse maximale, grâce à une répartition de la pression interne qui permet à la voile de toujours être gonflée en évitant des fermetures. L'accélérateur est court et doux, et lorsque le vent souffle fort, vous pouvez avancer contre la brise en maintenant une bonne finesse qui vous permettra d'atteindre l'atterrissage.",
+        "C’est une voile légère très polyvalente et tout terrain, car avec les élévateurs en Dynema (en option) et les soft links, les petites tailles n’atteignent pas 4 kg et les suivantes restent à quatre kilos et demi, parfaitement compatible pour un usage Fly and Hike et vols de montagne.",
+        "Grâce à son virage rapide et directe et à ses bonnes performances, nous pouvons garantir que le Bios vous permettra de profiter de chaque vol comme si c’était la première fois."
+      ],
+      "characteristics": [
+        "Homologuée EN-B, mais elle est très accessible et facile à utiliser, vous permettant de commencer et progresser en vols thermiques et vols de distance avec une grande sécurité.",
+        "Élévateurs à trois bandes avec un accélérateur direct et efficace pour exploiter toute la plage de vitesse.",
+        "Joncs croisés en bord d'attaque pour préformer la voile au gonflage et améliorer la pression interne.",
+        "Un frein avec une géométrie unique pour obtenir un virage facile et peu physique qui permet de centrer des thermiques étroits et hachés.",
+        "Made in Skytex : 40/38 grammes en extrados et 32 grammes en intrados pour une grande durabilité et l'assurance d'une tenue dans le temps favorisant la revente sur le marché de l’occasion."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "23,32",
+              "25,33",
+              "27,2",
+              "29,59"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "20,27",
+              "22,02",
+              "23,65",
+              "25,73"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,08",
+              "11,55",
+              "11,97",
+              "12,48"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "8,95",
+              "9,32",
+              "9,66",
+              "10,07"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,26",
+              "5,26",
+              "5,26",
+              "5,26"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,9",
+              "3,9",
+              "3,9",
+              "3,9"
+            ]
+          },
+          {
+            "label": "corde max.",
+            "unit": "m",
+            "values": [
+              "2,61",
+              "2,72",
+              "2,82",
+              "2,94"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "49",
+              "49",
+              "49",
+              "49"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,64",
+              "6,92",
+              "7,17",
+              "7,48"
+            ]
+          },
+          {
+            "label": "consommation en ligne",
+            "unit": "m",
+            "values": [
+              "229",
+              "239",
+              "248",
+              "263"
+            ]
+          },
+          {
+            "label": "poids de l'aile 1*",
+            "unit": "kg",
+            "values": [
+              "4,2",
+              "4,5",
+              "4,8",
+              "5,1"
+            ]
+          },
+          {
+            "label": "poids de l'aile 2**",
+            "unit": "kg",
+            "values": [
+              "3,9",
+              "4,2",
+              "4,5",
+              "4,8"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "58-78",
+              "68-88",
+              "78-103"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "85-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "(1*) Poids avec des élévateurs standards, (2**) avec des élévateurs légers.",
+            "unit": "",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extrados",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "intrados",
+          "value": "Skytex 9017 32 gr/m2"
+        },
+        {
+          "label": "profils principaux",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "profils secondaires",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "suspentes supérieures et moyennes",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "élévateurs (standards)",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Homologuée EN B (XS, S, M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "intermédiaire",
+      "blurb": "Pour progresser dans ce sport en choisissant une voile facile d’accès avec des prestations au plus haut niveau de la catégorie."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/bios/01.jpg",
+      "/images/products/bios/02.jpg",
+      "/images/products/bios/03.jpg"
+    ],
+    "planform": "/images/products/bios/planform.gif",
+    "colours": [
+      "/images/products/bios/colours.jpg"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_lime_01_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_lime_01_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_lime_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_lime_02_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_lime_02_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_lime_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_lime_03_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_lime_03_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_lime_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_lime_04_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_lime_04_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_lime_04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_lime_05_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_lime_05_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_lime_05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_lime_06_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_lime_06_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_lime_06_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_orange_01_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_orange_01_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_orange_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_orange_02_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_orange_02_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_orange_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_orange_03_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_orange_03_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_orange_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_orange_04_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_orange_04_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_orange_04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_orange_05_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_orange_05_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_orange_05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_orange_06_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_orange_06_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_orange_06_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_blue_01_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_blue_01_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_blue_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_blue_02_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_blue_02_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_blue_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_blue_03_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_blue_03_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_blue_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_blue_04_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_blue_04_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_blue_04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_blue_05_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_blue_05_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_blue_05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bios/gallery/windtech_bios_blue_06_lr.jpg",
+        "mr": "/images/products/bios/gallery/windtech_bios_blue_06_mr.jpg",
+        "hr": "/images/products/bios/gallery/windtech_bios_blue_06_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "f7egiD4YAF8",
+      "EIvNcsxSoNk"
+    ],
+    "vimeo": [
+      "305458668"
+    ],
+    "manual": {
+      "cover": "/images/products/bios/manual.jpg",
+      "pdf": null,
+      "file": "windtech_bios_mn.pdf",
+      "available": false
+    },
+    "card": "/images/products/index/bios.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 2
+}

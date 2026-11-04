@@ -1,0 +1,24 @@
+{
+  "id": "2025-01",
+  "year": 2025,
+  "n": 1,
+  "date": "2025-04-12",
+  "icon": "/images/news/2025/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windtech Altair, Acuracy Champion",
+      "excerpt": "Daniel Pérez is the current accuracy Spanish Champion flying with our low ENA wing, the Altair…",
+      "body": "**Daniel Pérez** is the current accuracy Spanish Champion flying with our low ENA wing, the [Altair](/en/products/altair/). A solid paraglider certified A class. It guarantees the highest safety standards with great handling.\n\nCongratulations to this talented pilot living in Malaga.\n\n{{youtube:yanQe8cTKH8}}\n\nMore details about this wing can be found on the product page:\n\n[Altair product info](/en/products/altair/)"
+    },
+    "es": {
+      "title": "Windtech Altair, Campeón de Precisión",
+      "excerpt": "Daniel Pérez es el actual campeón de España de Precisión volando con nuestra ENA baja, la Altair…",
+      "body": "**Daniel Pérez** es el actual campeón de España de Precisión volando con nuestra ENA baja, la [Altair](/es/products/altair/). Homologado en clase A, garantiza el mayor nivel de seguridad con un giro eficaz.\n\nEnhorabuena a este talentoso piloto malagueño.\n\n{{youtube:yanQe8cTKH8}}\n\nMás detalles sobre este parapente:\n\n[información del Altair](/es/products/altair/)"
+    },
+    "fr": {
+      "title": "Windtech Altair, Champion de Précision",
+      "excerpt": "Daniel Pérez est l'actuel champion d'Espagne de précision, volant avec notre planeur EN-A, l'Altair…",
+      "body": "**Daniel Pérez** est l'actuel champion d'Espagne de précision, volant avec notre planeur EN-A, l'[Altair](/en/products/altair/). Homologuée en catégorie A, elle garantit le plus haut niveau de sécurité avec un virage efficace.\n\nFélicitations à ce talentueux pilote malaguène.\n\n{{youtube:yanQe8cTKH8}}\n\nPlus d’informations sur ce parapente :\n\n[Altair produit information](/fr/products/altair/)"
+    }
+  }
+}

@@ -1,0 +1,833 @@
+{
+  "slug": "syncro",
+  "oldSlug": "syncro",
+  "name": "Syncro",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "syncro > features",
+      "tagline": "high performance",
+      "description": [
+        "Syncro is an advanced glider for all expert pilots, the fruit of all of our experience with competition prototypes over the years, and incorporating a new complex system for better leading edge definition that we call the \"Security Speed System\".",
+        "The \"SSS\" gives the pilot markedly increased safety across the entire speed range. With this incredible glider you can take on even the most ambitious cross country flights, or any level of competition. Thanks to the \"SSS\" you can use the accelerator with confidence in conditions that you would not have been able to before.",
+        "The level of security offers is surely the best for such and advanced wing."
+      ],
+      "characteristics": [
+        "The planform and aerofoil sections have been computer designed with a perfect aerodynamic tension to achieve the best glide possible throughout the speed range. Cell and profile thickness have been optimised throughout the glider, and change right across the span.",
+        "There are 3 different types of diagonal ribs depending on the thickness and width of the profile and cell. There are no \"secondary\" ribs. All seams are on the inside (top and bottom surface) for better longevity.",
+        "The line layout has been optimised to drastically reduce the total length of lines, greatly reducing total drag.",
+        "The cells have a mixture of closed and half-closed cells, therefore the leading edge has an ultra high definition, and with the SSS is extremely rigid. This makes the Syncro's incredible balance of high safety and the high performance undoubtedly the best on the market."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.91",
+              "27.03",
+              "28.96"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.99",
+              "23.86",
+              "25.56"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "12.01",
+              "12.52",
+              "12.96"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.93",
+              "10.34",
+              "10,70"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.8",
+              "5.8",
+              "5.8"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.48",
+              "4.48",
+              "4.48"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.59",
+              "2.70",
+              "2.79"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.45",
+              "0.47",
+              "0.48"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "69",
+              "69",
+              "69"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.40",
+              "7.68",
+              "7.94"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "80-98",
+              "90-108",
+              "100-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "23-54",
+              "23-54",
+              "23-54"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "perfomance",
+              "perfomance",
+              "perfomance"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified Performance in AFNOR with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "25",
+        "27",
+        "29",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "red-blue",
+        "blue-red",
+        "gold-black",
+        "purple-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "syncro > introducción",
+      "tagline": "altas prestaciones",
+      "description": [
+        "Syncro es una vela avanzada para la mayoría de los pilotos expertos.",
+        "Fruto de todas nuestras experiéncias en prototipos de competición, incorpora un nuevo complejo sistema para la mejor deficnión de borde de ataque (Security Speed System) transmitiéndo al piloto una seguridad total a cualquier velocidad.",
+        "Con ella podrás afrontar desde el Cross más ambicioso, hasta cualquier competición.Gracias al nuevo Security Speed System, te sentiás agusto usando el acelerador, en situaciones que primero no hubieras imaginado"
+      ],
+      "characteristics": [
+        "La planta y bóveda calculadas para dar una torsión areodinámica capaz de conseguir máximo planeo a todas velocidades.",
+        "Anchura de celdas y espesor variables a lo largo de la envergadura. Diagonales de 3 tipos diferentes dependiendo del ancho de cajon y perfil. Sin intercajones, todo costuras internas.",
+        "El suspentaje es muy reducido y las bocas son cerradas y semicerradas dando al borde de ataque una definición muy alta y gracias al SSS muchísima rigidez.",
+        "Todo esto se traduce en las mejores prestaciones y un nivel de seguridad desconocido en entre los parapentes avanzados."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24.91",
+              "27.03",
+              "28.96"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21.99",
+              "23.86",
+              "25.56"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "12.01",
+              "12.52",
+              "12.96"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.93",
+              "10.34",
+              "10,70"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.8",
+              "5.8",
+              "5.8"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4.48",
+              "4.48",
+              "4.48"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.59",
+              "2.70",
+              "2.79"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.45",
+              "0.47",
+              "0.48"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "69",
+              "69",
+              "69"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7.40",
+              "7.68",
+              "7.94"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "80-98",
+              "90-108",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "23-54",
+              "23-54",
+              "23-54"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "perfomance",
+              "perfomance",
+              "perfomance"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado Performance en AFNOR con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "25",
+        "27",
+        "29",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "red-blue",
+        "blue-red",
+        "gold-black",
+        "purple-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "syncro > introduction",
+      "tagline": "haute rendement",
+      "description": [
+        "La Syncro est une aile de performance destinée à la majorité des pilotes de cross réguliers.",
+        "Fruit de toute notre expérience en matière de compétition, elle inaugure un tout nouveau système destiné à solidifier le bord d'attaque sans l'alourdir : le SSS. Le SSS, pour \"Security Speed System\", est un système renforçant la sécurité passive lors de l'usage de l'accélérateur. La sécurité est ainsi optimale à tous les régimes de vol, y compris à pleine vitesse.",
+        "Avec cette aile, vous pourrez réaliser les cross les plus ambitieux et participer aux compétitions les plus prestigieuses. Grâce au révolutionnaire \"Security Speed System\", vous pourrez reculer les limites de l'utilisation de l'accélérateur."
+      ],
+      "characteristics": [
+        "Le profil de la Syncro a été étudié pour obtenir un plané maximal à toutes les vitesses.",
+        "La taille des caissons diminue tout au long de l'envergure. Le cloisonnage diagonal est de 3 types différents, dépendant de l'épaisseur et de la largeur de la cellule. Intrados ET extrados sont réalisés sans couture extérieure.",
+        "Le suspentage est très réduit. Les entrées d'air spécifiques, fermées et semi-fermées, associées au système SSS, confèrent au bord d'attaque une rigidité exceptionnelle.",
+        "Tout ceci se traduit par des prestations en hausse et un niveau de sécurité jusqu'alors inconnu sur les ailes de cette catégorie."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,91",
+              "27,03",
+              "28,96"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,99",
+              "23,86",
+              "25,56"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "12,01",
+              "12,52",
+              "12,96"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,93",
+              "10,34",
+              "10,70"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,8",
+              "5,8",
+              "5,8"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,48",
+              "4,48",
+              "4,48"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,59",
+              "2,70",
+              "2,79"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,45",
+              "0,47",
+              "0,48"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "69",
+              "69",
+              "69"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,40",
+              "7,68",
+              "7,94"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "80-98",
+              "90-108",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "23-54",
+              "23-54",
+              "23-54"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "perfomance",
+              "perfomance",
+              "perfomance"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée AFNOR Performance avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "25",
+        "27",
+        "29",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "red-blue",
+        "blue-red",
+        "gold-black",
+        "purple-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/syncro/01.jpg",
+      "/images/products/syncro/02.jpg",
+      "/images/products/syncro/03.jpg"
+    ],
+    "planform": "/images/products/syncro/planform.gif",
+    "colours": [
+      "/images/products/syncro/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/syncro/gallery/syncro_2-tail_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_2-tail_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_2-tail_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_2-isla_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_2-isla_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_2-isla_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_2-vert_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_2-vert_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_2-vert_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_2-cliff_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_2-cliff_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_2-cliff_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_2_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_2_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_y9_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_y9_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_y9_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_y2_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_y2_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_y2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_52_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_52_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_52_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_56_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_56_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_56_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_60_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_60_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_60_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_59_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_59_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_59_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_62_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_62_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_62_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_47_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_47_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_47_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_63_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_63_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_63_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_48_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_48_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_48_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_64_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_64_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_64_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_blue2_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_blue2_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_blue2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_blue3_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_blue3_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_blue3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_blue1_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_blue1_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_blue1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_extra1_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_extra1_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_extra1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_extra2_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_extra2_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_extra2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_extra3_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_extra3_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_extra3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_red1_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_red1_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_red1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_p_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_p_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_p_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_blue_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_blue_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_blue_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_purple4_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_purple4_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_purple4_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_purple2_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_purple2_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_purple2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_purple3_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_purple3_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_purple3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_motor_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_motor_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_motor_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_snow1_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_snow1_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_snow1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/syncro/gallery/syncro_snow2_lr.jpg",
+        "mr": "/images/products/syncro/gallery/syncro_snow2_mr.jpg",
+        "hr": "/images/products/syncro/gallery/syncro_snow2_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/syncro/manual.jpg",
+      "pdf": "/images/products/syncro/windtech_syncro_mn-en.pdf",
+      "file": "windtech_syncro_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/syncro/brochure.jpg",
+      "pdf": "/images/products/syncro/windtech_syncro_en.pdf",
+      "file": "windtech_syncro_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

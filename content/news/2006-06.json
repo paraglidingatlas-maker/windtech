@@ -1,0 +1,24 @@
+{
+  "id": "2006-06",
+  "year": 2006,
+  "n": 6,
+  "date": "2006-03-11",
+  "icon": "/images/news/2006/06-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Kali DHV 1-2 certified.",
+      "excerpt": "The Kali has now been certified DHV 1-2 in sizes 25 and 27. You can see the test results for yourself on the DHV website…",
+      "body": "![](/images/news/2006/06.jpg)\n\nThe [Kali](/en/products/kali/) has now been certified DHV 1-2 in sizes 25 and 27.\n\nYou can see the test results for yourself on the DHV website by clicking in the following links.\n\n[Windtech Kali 25, DHV GS-01-1478-06](http://www.dhv.de/odb25/sourcemain/report.php?lang=en&qi=pub250013&item=16009)\n\n[Windtech Kali 27, DHV GS-01-1479-06](http://www.dhv.de/odb25/sourcemain/report.php?lang=en&qi=pub250013&item=15305)"
+    },
+    "es": {
+      "title": "Kali homologado DHV 1/2.",
+      "excerpt": "El Kali 25 y 27 ya están homologados DHV. Pueden verse los resultados de la homologación en…",
+      "body": "![](/images/news/2006/06.jpg)\n\nEl [Kali](/es/products/kali/) 25 y 27 ya están homologados DHV.\n\nPueden verse los resultados de la homologación en la página web oficial de la DHV siguiendo estos enlaces:\n\n[Windtech Kali 25, DHV GS-01-1478-06](http://www.dhv.de/odb25/sourcemain/report.php?lang=en&qi=pub250013&item=16009)\n\n[Windtech Kali 27, DHV GS-01-1479-06](http://www.dhv.de/odb25/sourcemain/report.php?lang=en&qi=pub250013&item=15305)"
+    },
+    "fr": {
+      "title": "La Kali homologuée DHV 1-2.",
+      "excerpt": "",
+      "body": "![](/images/news/2006/06.jpg)\n\nLa Kali est désormais homologuée DHV 1-2 en taille 25 et 27.\n\nVous pouvez consulter directement les excellents résultats de ces tests sur le site du DHV :\n\n[Windtech Kali 25, DHV GS-01-1478-06](http://www.dhv.de/odb25/sourcemain/report.php?lang=en&qi=pub250013&item=16009)\n\n[Windtech Kali 27, DHV GS-01-1479-06](http://www.dhv.de/odb25/sourcemain/report.php?lang=en&qi=pub250013&item=15305)"
+    }
+  }
+}

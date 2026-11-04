@@ -1,0 +1,554 @@
+{
+  "slug": "loop",
+  "oldSlug": "loop",
+  "name": "Loop",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "loop > features",
+      "tagline": "acro - freestyle wing",
+      "description": [
+        "The Loop is the hottest, most extreme acro wing. Designed to satisfy the demands of even the most radical pilot it has an exclusive avant-garde design able to achieve any manoeuvre you may dream of.",
+        "The Loop's projected surface is a little over 15m2 so wing-loading is high. This together with its highly energetic, extremely dynamic wing profile and special trimming enable the Loop to skilfully defy the laws of gravity ensuring success for the wildest of manoeuvres, including infinity tumbles, in the hands of expert pilots."
+      ],
+      "characteristics": [
+        "Profile, trim and vault specially designed for acrobatics.",
+        "50% of the leading edge closed to ensure energetic forward surges and awe-inspiring inverted manoeuvres.",
+        "Reinforced ribs and line set up."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "17"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "17.05"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "15.88"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "8.7"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "7.1"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "6.3"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.8"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "1.77"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.4"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "79"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "5.4"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-120"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "26-65+"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 20 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "17",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "black-red",
+        "blue-black"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "loop > introducción",
+      "tagline": "parapente de acrobacia · freestyle",
+      "description": [
+        "La loop es la última y más extrema vela acrobática del mercado. Diseñada para los pilotos más radicales y con el diseño más radical te permitirá hacer todas las maniobras que puedas imaginar.",
+        "La Loop tiene una superficie proyectada de poco más de 15 m2 con lo que la carga alar es mucho mayor que habitualmente. Esto únido a un perfil muy dinámico y energético y al especial trimado de la vela le permite desafiar la ley de la gravedad y conseguir figuras como los grandes tumbles y los infinite tumbles en manos de pilotos expertos."
+      ],
+      "characteristics": [
+        "Perfil, trimado y cono de suspentage diseñado especialmente para la acrobacia.",
+        "50% del borde de ataque cerrado para favorecer las abatidas y las figuras invertidas.",
+        "Suspentage y costillas reforzadas."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "17"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "17,05"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "15,88"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "8,7"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "7,1"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "6,3"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,8"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "1,77"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,4"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "79"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "5,4"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-120"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "26-65+"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 20 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "17",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "black-red",
+        "blue-black"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "loop > introduction",
+      "tagline": "parapente de voltige · freestyle",
+      "description": [
+        "La Loop est la plus récente et la plus extrême des voiles de voltige. Dessinée par des pilotes radicaux pour des pilotes radicaux. Avec son look agressif elle te permettra de passer toutes les manoeuvres que tu peux imaginer.",
+        "La surface projetée de la Loop est de 15 M2 (environ) ce qui lui donne une charge alaire meilleure que ses concurrentes. Son profil unique et très dynamique est relié à un suspentage et un système de trims spécialement conçus pour la voltige, ce qui lui permet de défier les lois de la gravité. C’est une voile réservées aux experts pilotes."
+      ],
+      "characteristics": [
+        "Profil, trims et suspentage spécial acrobatique.",
+        "50% du bord d’attaque est fermé pour favoriser les abatées et les figures inversées.",
+        "Suspentage et attaches internes renforcés."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "17"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "17,05"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "15,88"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "8,7"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "7,1"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "6,3"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,8"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "1,77"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,4"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "79"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "5,4"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-120"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "26-65+"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 20 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "17",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "black-red",
+        "blue-black"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/loop/01.jpg",
+      "/images/products/loop/02.jpg",
+      "/images/products/loop/03.jpg"
+    ],
+    "planform": "/images/products/loop/planform.gif",
+    "colours": [
+      "/images/products/loop/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/loop/gallery/loop_1346_lr.jpg",
+        "mr": "/images/products/loop/gallery/loop_1346_mr.jpg",
+        "hr": "/images/products/loop/gallery/loop_1346_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop/gallery/loop_1353_lr.jpg",
+        "mr": "/images/products/loop/gallery/loop_1353_mr.jpg",
+        "hr": "/images/products/loop/gallery/loop_1353_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop/gallery/loop_2652_lr.jpg",
+        "mr": "/images/products/loop/gallery/loop_2652_mr.jpg",
+        "hr": "/images/products/loop/gallery/loop_2652_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop/gallery/loop_2692_lr.jpg",
+        "mr": "/images/products/loop/gallery/loop_2692_mr.jpg",
+        "hr": "/images/products/loop/gallery/loop_2692_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop/gallery/loop_2689_lr.jpg",
+        "mr": "/images/products/loop/gallery/loop_2689_mr.jpg",
+        "hr": "/images/products/loop/gallery/loop_2689_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop/gallery/loop_2676_lr.jpg",
+        "mr": "/images/products/loop/gallery/loop_2676_mr.jpg",
+        "hr": "/images/products/loop/gallery/loop_2676_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/loop/manual.jpg",
+      "pdf": null,
+      "file": "windtech_loop_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "acro",
+  "order": 999
+}

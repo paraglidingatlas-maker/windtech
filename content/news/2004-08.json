@@ -1,0 +1,24 @@
+{
+  "id": "2004-08",
+  "year": 2004,
+  "n": 8,
+  "date": "2004-06-23",
+  "icon": "/images/news/2004/08-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Steve Ham 3rd in Spanish Championships 04.",
+      "excerpt": "Flying a Tactic in six tasks & very strong conditions, including one flight of 170km, Steve finished 3rd despite a GPS error…",
+      "body": "![](/images/news/2004/08.jpg)"
+    },
+    "es": {
+      "title": "Steve Ham 3º en Campeonato de España.",
+      "excerpt": "Volando con su nueva Tactic 24 por primera vez en competición, con unas fuertes condiciones y un vuelo de 170 Km…",
+      "body": "![](/images/news/2004/08.jpg)"
+    },
+    "fr": {
+      "title": "Steve Ham termine 3e des championnats d'Espagne 04.",
+      "excerpt": "",
+      "body": "![](/images/news/2004/08.jpg)"
+    }
+  }
+}

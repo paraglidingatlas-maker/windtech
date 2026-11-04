@@ -1,0 +1,24 @@
+{
+  "id": "2004-13",
+  "year": 2004,
+  "n": 13,
+  "date": "2004-10-04",
+  "icon": "/images/news/2004/13-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windtech web-site now in 4 languages.",
+      "excerpt": "Windtech just released the web page in 4 languages. Now you can choose between English, French, German and Spanish…",
+      "body": "![](/images/news/2004/13.jpg)\n\nWindtech just released the web page in 4 languages. Now you can choose between [English](/index.html), [French](/fr/), German and [Spanish](/es/) to know all the updates about our paragliders.\n\nAlso, you can download the [Tempus](/en/products/tempus/) and [Kinetik](/en/products/kinetik/) manual in several languages."
+    },
+    "es": {
+      "title": "Windtech estrena web en 4 idiomas.",
+      "excerpt": "Windtech acaba de estrenar la nueva web 4 idiomas. Ahora podéis escoger entre inglés, francés, alemán y español…",
+      "body": "![](/images/news/2004/13.jpg)\n\nWindtech acaba de estrenar la nueva web 4 idiomas. Ahora podéis escoger entre [inglés](/index.html), [francés](/fr/), alemán y [español](/es/) para conocer toda la actualidad de nuestros parapentes.\n\nTambién podéis bajar los manuales del [Tempus](/es/products/tempus/) y del [Kinetik](/es/products/kinetik/) en diferentes idiomas."
+    },
+    "fr": {
+      "title": "Notre Web est maintenant dans 4 langages.",
+      "excerpt": "",
+      "body": "![](/images/news/2004/13.jpg)\n\nWindtech vient juste de terminer sa nouvelle page internet en 4 langues. Pour découvrir notre actualité, vous pouvez désormais choisir entre [Anglais](/index.html), [Français](/fr/), Allemand et [Espagnol](/es/).\n\nAussi vous pouvez décharger les manuels du [Tempus](/fr/products/tempus/) et du [Kinetik](/fr/products/kinetik/) dans différentes langues."
+    }
+  }
+}

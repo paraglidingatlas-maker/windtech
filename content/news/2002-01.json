@@ -1,0 +1,24 @@
+{
+  "id": "2002-01",
+  "year": 2002,
+  "n": 1,
+  "date": "2002-04-04",
+  "icon": "/images/news/2002/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Syncro certified AFNOR Performance.",
+      "excerpt": "Syncro falls between Quarx and the Silex, and replaces it's predecessor, the Kronos, with many great improvements…",
+      "body": "![](/images/news/2002/01-1.jpg)\n\nThe Syncro falls between the Quarx and the Silex, and replaces it's predecessor, the Kronos.\n\nThe glider takes the best of the Quarx, Silex and Kronos, adding some of the superb handling of the new Serak, and puts them all together with some new developments…\n\n[Syncro product info](/en/products/syncro/)"
+    },
+    "es": {
+      "title": "Syncro certified AFNOR Performance.",
+      "excerpt": "The Syncro falls between the Quarx and the Silex, and replaces it's predecessor, the Kronos, with many great improvements…",
+      "body": "![](/images/news/2002/01-1.jpg)\n\nThe Syncro falls between the Quarx and the Silex, and replaces it's predecessor, the Kronos.\n\nThe glider takes the best of the Quarx, Silex and Kronos, adding some of the superb handling of the new Serak, and puts them all together with some new developments…\n\n[Syncro product info](/es/products/syncro/)"
+    },
+    "fr": {
+      "title": "Syncro certified AFNOR Performance.",
+      "excerpt": "",
+      "body": "![](/images/news/2002/01-1.jpg)\n\nThe Syncro falls between the Quarx and the Silex, and replaces it's predecessor, the Kronos.\n\nThe glider takes the best of the Quarx, Silex and Kronos, adding some of the superb handling of the new Serak, and puts them all together with some new developments…\n\n[Syncro product info](/fr/products/syncro/)"
+    }
+  }
+}

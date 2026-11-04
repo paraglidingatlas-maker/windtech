@@ -1,0 +1,773 @@
+{
+  "slug": "mad-max-2",
+  "oldSlug": "mad_max-2",
+  "name": "Mad Max-2",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "mad max-2 > features",
+      "tagline": "semi-reflex wing for trikes",
+      "description": [
+        "The Mad Max-2 is a semi-reflex paraglider specially designed to fly with big trikes, although it can also be flown taking off on foot since it is very easy to inflate and its high performance achieves short distance take offs all the time. This is due because its profile works as a normal profile most of the time and only works as a reflex profile when the trimmers are fully released.",
+        "We have worked on getting a glider with an easy inflation on the ground and in no wind conditions therefore the pilot does not repeat the launch with the engine. It is very stable throughout the speed range without noticeable dutch-roll at full throttle.",
+        "This glider stands out from others for its precise and fast turn that makes it a very fun glider to fly and not very physical in the brakes. The Mad Max is equipped with a double handle on the wingtips to use at maximum speed and 'has an extra anchor on the front risers to facilitate inflation. The trimmer is long and easy to use allowing a very high cruising speed.",
+        "It is DGAC approved and allows to carry heavy loads, although it can also be flown in the lower part of the weight range without affecting performance or safety. It is made with a robust fabric and its durability guarantees continued use for many years.",
+        "The Mad-Max is the best option for both the professional and the recreational pilot who wants to take with him clients or friends in a simple and practical way."
+      ],
+      "characteristics": [
+        "DGAC approved in three sizes.",
+        "Reinforced planform and oversized lines to withstand high loads in flight.",
+        "Resistant fabric in intrados and extrados. V-ribs and profiles in “Hard Finish” material to guarantee good definition at all times and prevent premature aging.",
+        "Crossed nylon rods forming a \"shark nose\" that helps inflation and maintain internal pressure at high speeds.",
+        "Special risers for motorized flight with a long trimmer marked with several positions and double control to facilitate manoeuvring when it is released.",
+        "Geometry and canopy trim angles optimized to restore energy on short and difficult landings."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "33",
+          "36",
+          "39",
+          "42"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "33.1",
+              "35.9",
+              "39.1",
+              "41.86"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "30.5",
+              "32.2",
+              "33.7",
+              "39.0"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.6",
+              "12.5",
+              "13.85",
+              "14.21"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "9.50",
+              "10.3",
+              "12.6",
+              "12.99"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.5",
+              "5.5",
+              "5.5",
+              "5.5"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.2",
+              "4.2",
+              "4.2",
+              "4.2"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.7",
+              "2.8",
+              "3.11",
+              "3.32"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.95",
+              "7.31",
+              "8.08",
+              "9.01"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "7.1",
+              "7.5",
+              "7.8",
+              "8.1"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "120-360",
+              "130-390",
+              "140-440",
+              "150-460"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "32-70",
+              "32-70",
+              "32-70",
+              "32-70"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 40 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "33",
+        "36",
+        "39",
+        "42",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "semi-reflex wing for trikes",
+      "blurb": "Our paraglider to enjoy trike flying with heavy loads without compromising safety."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "mad max-2 > introducción",
+      "tagline": "vela semi-reflex para trikes",
+      "description": [
+        "El Mad Max-2 es un parapente semi-réflex especialmente diseñado para volar con trikes pesados, aunque también se puede volar despegando a pie ya que es muy sencillo de inflar y sus altas prestaciones hacen que despegue en pocos metros. Esto se debe a que su perfil funciona como un perfil normal la mayor parte del tiempo y solo funciona como perfil reflex cuando soltamos los trimers a tope.",
+        "Hemos trabajado en conseguir un parapente con un gran inflado en llano y en condiciones sin viento para no tener que repetir los despegues con el motor. Es muy estable en todo el rango de velocidad sin que se note ningún alabeo cuando damos gas a tope.",
+        "Este parapente destaca sobre otros por un giro rápido y preciso que hace que sea una vela muy divertida de volar y poco física. El Mad Max está equipado con un doble mando en los estabilos para usar a velocidad máxima; posee un anclaje en las bandas para facilitar los inflados. El trimer es largo y fácil de usar permitiendo una velocidad de crucero muy alta.",
+        "Homologado DGAC, permite llevar cargas pesadas, aunque también se puede volar en la parte baja del rango de pesos sin que ello afecte el rendimiento o la seguridad. Está hecho con un tejido robusto, y la durabilidad del mismo garantiza un uso continuado durante muchos años",
+        "El Mad-Max es la mejor opción tanto para el profesional como el piloto particular que quiere volar, hacer bautismos de vuelo con clientes o amigos en motor, de una manera sencilla y práctica."
+      ],
+      "characteristics": [
+        "Homologado DGAC en tres tallas.",
+        "Planta reforzada y cordinos sobredimensionados para soportar altas cargas en vuelo.",
+        "Tejido resistente en intrados y extrados. Costillas en material “Hard Finish” para garantizar una buena definición todo el tiempo y evitar un envejecimiento prematuro.",
+        "Varillas de nilón cruzadas formando un “morro de tiburón” que ayuda al inflado y a mantener la presión interna a velocidades altas.",
+        "Bandas especiales para el vuelo en motor con un trimmer largo con varias posiciones y doble mando para facilitar la maniobrabilidad cuando éste se suelta.",
+        "Geometría y calajes optimizados para restituir la energía en aterrizajes cortos y comprometidos."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "33",
+          "36",
+          "39",
+          "42"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "33,1",
+              "35,9",
+              "39,1",
+              "41,86"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "30,5",
+              "32,2",
+              "33,7",
+              "39,0"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,6",
+              "12,5",
+              "13,85",
+              "14,21"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,50",
+              "10,3",
+              "12,6",
+              "12,99"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,5",
+              "5,5",
+              "5,5",
+              "5,5"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,7",
+              "2,8",
+              "3,11",
+              "3,32"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,95",
+              "7,31",
+              "8,08",
+              "9,01"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "7,1",
+              "7,5",
+              "7,8",
+              "8,1"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "120-360",
+              "130-390",
+              "140-440",
+              "150-460"
+            ]
+          },
+          {
+            "label": "vel. mín-max*",
+            "unit": "",
+            "values": [
+              "32-70",
+              "32-70",
+              "32-70",
+              "32-70"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 40 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "33",
+        "36",
+        "39",
+        "42",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "vela semi-reflex para trikes",
+      "blurb": "Nuestro parapente para disfrutar del vuelo en trike con cargas pesadas sin comprometer la seguridad."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "mad max-2 > introduction",
+      "tagline": "aile semi-reflex pour trikes",
+      "description": [
+        "Le Mad Max-2 est un parapente semi-reflex spécialement conçu pour voler avec des tricycles lourds, bien qu'il puisse également être piloté au décollage à pied car il est très facile à gonfler et ses hautes performances le font décoller en quelques mètres. En effet, son profil fonctionne comme un profil normal la plupart du temps et ne fonctionne comme un profil reflex que lorsque les trims sont complètement relâchés.",
+        "Nous avons travaillé pour obtenir une voile avec un gonflage a l'aise sur le plat et dans des conditions sans vent pour ne pas répéter les décollages avec le moteur. Il est très stable sur toute la plage de vitesse sans roulis perceptible à plein régime.",
+        "Ce parapente se démarque des autres par son virage rapide et précis qui en fait un parapente très amusant à piloter et peu physique. Le Mad Max est équipé d'une double commande sur les bouts d'ailes pour une utilisation à vitesse maximale et d'un ancrage sur les élévateurs A pour faciliter le gonflage. Le trimmer est long et simple d'utilisation permettant une vitesse de croisière très élevée.",
+        "L'homologation DGAC lui permet d'emporter de lourdes charges, bien qu'il puisse également voler dans la partie inférieure de la plage de poids sans affecter les performances ou la sécurité. Il est fabriqué avec un tissu robuste et sa durabilité garantit une utilisation continue pendant de nombreuses années.",
+        "Le Mad-Max est la meilleure option tant pour le pilote professionnel que pour le pilote privé qui souhaite voler pour faire des baptêmes de vol avec des clients ou des amis moteurs de manière simple et pratique."
+      ],
+      "characteristics": [
+        "Homologué DGAC en trois tailles.",
+        "Voile renforcée et lignes surdimensionnés pour résister à de fortes charges en vol.",
+        "Tissu résistant en intrados et extrados. Profile et diagonaux en matériau \"Hard Finish\" pour garantir une bonne définition à tout moment et éviter le vieillissement prématuré.",
+        "Tiges en nylon croisées formant un \"nez de requin\" qui aide au gonflage et au maintien de la pression interne à haute vitesse.",
+        "Des élévateurs spéciaux pour le vol motorisé avec un trim long à plusieurs positions et une double commande pour faciliter les manœuvres lorsqu'il est relâché.",
+        "Géométrie et calages optimisés pour restituer de l'énergie lors d'atterrissages courts et difficiles."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "33",
+          "36",
+          "39",
+          "42"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "33,1",
+              "35,9",
+              "39,1",
+              "41,86"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "30,5",
+              "32,2",
+              "33,7",
+              "39,0"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,6",
+              "12,5",
+              "13,85",
+              "14,21"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,50",
+              "10,3",
+              "12,6",
+              "12,99"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,5",
+              "5,5",
+              "5,5",
+              "5,5"
+            ]
+          },
+          {
+            "label": "allongement projetée",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,7",
+              "2,8",
+              "3,11",
+              "3,32"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,95",
+              "7,31",
+              "8,08",
+              "9,01"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "7,1",
+              "7,5",
+              "7,8",
+              "8,1"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "120-360",
+              "130-390",
+              "140-440",
+              "150-460"
+            ]
+          },
+          {
+            "label": "v. max-min*",
+            "unit": "km/h",
+            "values": [
+              "32-70",
+              "32-70",
+              "32-70",
+              "32-70"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 40 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "33",
+        "36",
+        "39",
+        "42",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "aile semi-reflex pour trikes",
+      "blurb": "Notre parapente pour profiter du vol en tricycle avec de lourdes charges sans compromettre la sécurité."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/mad_max-2/01.jpg",
+      "/images/products/mad_max-2/02.jpg",
+      "/images/products/mad_max-2/03.jpg"
+    ],
+    "planform": "/images/products/mad_max-2/planform.gif",
+    "colours": [
+      "/images/products/mad_max-2/colours.jpg"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/mad_max-2/gallery/mad_max-2-orange-01_lr.jpg",
+        "mr": "/images/products/mad_max-2/gallery/mad_max-2-orange-01_mr.jpg",
+        "hr": "/images/products/mad_max-2/gallery/mad_max-2-orange-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/mad_max-2/gallery/mad_max-2-orange-02_lr.jpg",
+        "mr": "/images/products/mad_max-2/gallery/mad_max-2-orange-02_mr.jpg",
+        "hr": "/images/products/mad_max-2/gallery/mad_max-2-orange-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/mad_max-2/gallery/mad_max-2-orange-03_lr.jpg",
+        "mr": "/images/products/mad_max-2/gallery/mad_max-2-orange-03_mr.jpg",
+        "hr": "/images/products/mad_max-2/gallery/mad_max-2-orange-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/mad_max-2/gallery/mad_max-2-lime-01_lr.jpg",
+        "mr": "/images/products/mad_max-2/gallery/mad_max-2-lime-01_mr.jpg",
+        "hr": "/images/products/mad_max-2/gallery/mad_max-2-lime-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/mad_max-2/gallery/mad_max-2-lime-02_lr.jpg",
+        "mr": "/images/products/mad_max-2/gallery/mad_max-2-lime-02_mr.jpg",
+        "hr": "/images/products/mad_max-2/gallery/mad_max-2-lime-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/mad_max-2/gallery/mad_max-2-lime-03_lr.jpg",
+        "mr": "/images/products/mad_max-2/gallery/mad_max-2-lime-03_mr.jpg",
+        "hr": "/images/products/mad_max-2/gallery/mad_max-2-lime-03_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "XKpc-LT5MA0"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/mad_max-2/manual.jpg",
+      "pdf": "/images/products/mad_max-2/windtech_mad-max-2_mn.pdf",
+      "file": "windtech_mad-max-2_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/mad_max-2.jpg"
+  },
+  "status": "current",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 10
+}

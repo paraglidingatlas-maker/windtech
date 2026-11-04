@@ -1,0 +1,24 @@
+{
+  "id": "2019-03",
+  "year": 2019,
+  "n": 3,
+  "date": "2019-03-18",
+  "icon": "/images/news/2019/03-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bios video review",
+      "excerpt": "Flying test of our Bios made by Ojo Volador. Daniel Crespo shows the advantages of flying with this low EN-B…",
+      "body": "Check to the flying test of our [Bios](/en/products/bios/) made by [Ojo Volador](https://ojovolador.com/). In this video Daniel Crespo shows the advantages of flying with this low EN-B wing that glides like its big brother but with amazing comfort and a top level of safety.\n\n{{youtube:EIvNcsxSoNk}}\n\n**> [Bios product info](/en/products/bios/)**"
+    },
+    "es": {
+      "title": "Video prueba de la Bios",
+      "excerpt": "Prueba en vuelo que ha realizado Ojo volador. Daniel Crespo muestra las ventajas de volar con una B baja…",
+      "body": "Mira el video de la prueba en vuelo de nuestra [Bios](/es/products/bios/) que ha realizado [Ojo volador](https://ojovolador.com). Daniel Crespo muestra las ventajas de volar con una B baja que planea como sus hermanas mayores, pero con un confort y una seguridad altísimas.\n\n{{youtube:EIvNcsxSoNk}}\n\n**> [información de la Bios](/es/products/bios/)**"
+    },
+    "fr": {
+      "title": "Test vidéo du la Bios",
+      "excerpt": "Regardez la vidéo du test en vol de notre Bios réalisé par Ojo Volador. Daniel Crespo montre les avantages…",
+      "body": "Regardez la vidéo du test en vol de notre [Bios](/fr/products/bios/) réalisé par [Ojo Volador](https://ojovolador.com/). Daniel Crespo montre les avantages de voler avec un B accessible que glisse comme les B+ mais avec un très haut niveau de confort et de sécurité.\n\n{{youtube:EIvNcsxSoNk}}\n\n**> [Bios produit information](/fr/products/bios/)**"
+    }
+  }
+}

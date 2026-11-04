@@ -1,0 +1,24 @@
+{
+  "id": "2013-10",
+  "year": 2013,
+  "n": 10,
+  "date": "2013-05-20",
+  "icon": "/images/news/2013/10-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windfly is the new harness for pleasure flying",
+      "excerpt": "The Windfly harness is the best solution for pilots searching for comfort, great passive safety and…",
+      "body": "![](/images/news/2013/10.jpg)"
+    },
+    "es": {
+      "title": "WindFly la nueva silla de vuelo polivalente",
+      "excerpt": "La Windfly es el exponente máximo de una silla que conjuga comodidad, buena aerodinámica y seguridad pasiva…",
+      "body": "![](/images/news/2013/10.jpg)"
+    },
+    "fr": {
+      "title": "WindFly la nueva silla de vuelo polivalente",
+      "excerpt": "La Windfly est l’aboutissement d’un long travail de recherche et développement afin d’offrir…",
+      "body": "![](/images/news/2013/10.jpg)"
+    }
+  }
+}

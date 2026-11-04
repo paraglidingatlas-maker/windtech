@@ -1,0 +1,24 @@
+{
+  "id": "2013-07",
+  "year": 2013,
+  "n": 7,
+  "date": "2013-05-03",
+  "icon": "/images/news/2013/07-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Fenix 29 certified",
+      "excerpt": "Now, the Fenix is certified EN C in 3 sizes. You can check the certification of the large size…",
+      "body": "*The results and documentation of the certification are available at [para-test.com](http://www.para-test.com/index.php?option=com_content&task=view&id=1251&Itemid=37)*\n\n[![](/images/news/2013/07.jpg)](/en/products/fenix/)"
+    },
+    "es": {
+      "title": "Fenix 29 homologada",
+      "excerpt": "La Fenix está homologada en 3 tallas. Ahora ya puedes comprobar la homologación de la talla más grande…",
+      "body": "*Los resultados y documentación de la homologación están disponibles en [para-test.com](http://www.para-test.com/index.php?option=com_content&task=view&id=1251&Itemid=37)*\n\n[![](/images/news/2013/07.jpg)](/es/products/fenix/)"
+    },
+    "fr": {
+      "title": "Fenix 29 homologuée",
+      "excerpt": "Maintenant la Fenix est homologuée en 3 tailles. Vous pouvez vérifier l'homologacion de la plus grande taille…",
+      "body": "Les résultats et la documentation de l'approbation sont disponibles sur *[para-test.com](http://www.para-test.com/index.php?option=com_content&task=view&id=1251&Itemid=37)*\n\n[![](/images/news/2013/07.jpg)](/fr/products/fenix/)"
+    }
+  }
+}

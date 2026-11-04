@@ -1,0 +1,24 @@
+{
+  "id": "2014-10",
+  "year": 2014,
+  "n": 10,
+  "date": "2014-09-18",
+  "icon": "/images/news/2014/10-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Altair: info on-line",
+      "excerpt": "A new star is born… you can now check out all the Altair information on the Windtech website…",
+      "body": "**> [Altair product info](/en/products/altair/)**\n[![](/images/news/2014/10.jpg)](/en/products/altair/)"
+    },
+    "es": {
+      "title": "Altair: Información online",
+      "excerpt": "Una nueva estrella ha nacido… ahora puedes leer toda la información sobre nuestra nueva vela de iniciación en la web…",
+      "body": "**> [información de la Altair](/es/products/altair/)**\n[![](/images/news/2014/10.jpg)](/es/products/altair/)"
+    },
+    "fr": {
+      "title": "Altair : Info en ligne",
+      "excerpt": "Une étoile est née… maintenant, vous pouvez obtenir des informations à Altair sur notre site…",
+      "body": "**> [Altair produit information](/fr/products/altair/)**\n[![](/images/news/2014/10.jpg)](/fr/products/altair/)"
+    }
+  }
+}

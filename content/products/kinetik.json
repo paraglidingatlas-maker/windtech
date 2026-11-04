@@ -1,0 +1,757 @@
+{
+  "slug": "kinetik",
+  "oldSlug": "kinetik",
+  "name": "Kinetik",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik > features",
+      "tagline": "supreme paramotor wing",
+      "description": [
+        "Kinetik is ACPUL-CEN certified in the paramotor category and has very desirable traits for a motor glider. Take-offs are quick and easy, even in nil wind conditions. Additionally, the glider easily handles the torque of take-offs and also provides a stable platform for motoring flight.",
+        "The risers of the Kinetik have trimmers, allowing the pilot to vary the speed, primarily in two positions. The first is for take off and landing, as well as flying in turbulence, while the second is for cruising.",
+        "The speed system further enhances the useful speed range and can be used to help control the pitch of the wing in flight."
+      ],
+      "characteristics": [
+        "Kinetik is equipped with very practical and useful risers, specially designed for paramotor flight.",
+        "The overall construction is reinforced and very durable, passing easily the certification tests for structural integrity under load.",
+        "Newly modified higher rib profiles in the center of the glider guarantee stable and secure flight at cruise speed.",
+        "The useful range of speed is from 23 to 55 km/h."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.85",
+              "27.6",
+              "30.15"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "22.8",
+              "24.3",
+              "26.6"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.52",
+              "11.9",
+              "12.44"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.55",
+              "9.86",
+              "10.31"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.13",
+              "5.13",
+              "5.13"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.82",
+              "2.91",
+              "3.04"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.63",
+              "0.65",
+              "0.68"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.94",
+              "7.17",
+              "7.49"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "6.47",
+              "6.68",
+              "7.3"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "70-130",
+              "85-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "paramotor",
+              "paramotor",
+              "paramotor"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 25 mm"
+        }
+      ],
+      "certification": "Certified Paramotor in AFNOR and DHV 1-2 with the standard production speed system at normal trim.",
+      "techHeadings": [
+        "size",
+        "25",
+        "27",
+        "30",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue-red",
+        "blue",
+        "red"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik > introducción",
+      "tagline": "especial paramotor",
+      "description": [
+        "Kinetik ha sido homologado en ACPUL-CEN en categoría paramotor. Posee las tres cualidades desables para el vuelo en paramotor, un despegue fácil y rápido, (incluso sin viento), giro eficaz, (que contrarresta sin dificultad el par motor) y un nivel de estabilidad muy elevado.",
+        "Posee un trim que le permite volar en un amplio margen de velocidad, con dos principales marcadas: una de despegue, aterrizaje y vuelo en turbulencia, y la otra de crucero.",
+        "Va equipado con un acelerador y un tira orejas con sistema de fijación por un trinca-drizas de aleación de aluminio."
+      ],
+      "characteristics": [
+        "Dispone de unas prácticas bandas, especialmente concebidas para el vuelo en paramotor.",
+        "Su sistema de construcción ha sido reforzado para evitar envejecimiento prematuro, y pasar holgadamente los tests de homologación de resistencia estructural.",
+        "Perfil de elevado espesor central, para garantizar la estabilidad durante la velocidad de crucero.",
+        "Amplio margen de velocidades que van de 23 a 55 Km/h."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25,85",
+              "27,6",
+              "30,15"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "22,8",
+              "24,3",
+              "26,6"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,52",
+              "11,9",
+              "12,44"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,55",
+              "9,86",
+              "10,31"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,13",
+              "5,13",
+              "5,13"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,82",
+              "2,91",
+              "3,04"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,63",
+              "0,65",
+              "0,68"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,94",
+              "7,17",
+              "7,49"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "6,47",
+              "6,68",
+              "7,3"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "70-130",
+              "85-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "paramotor",
+              "paramotor",
+              "paramotor"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "refuerzo costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 25 mm"
+        }
+      ],
+      "certification": "Homologado Paramotor en AFNOR y DHV 1-2 con el acelerador de serie y normal trim.",
+      "techHeadings": [
+        "talla",
+        "25",
+        "27",
+        "30",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue-red",
+        "blue",
+        "red"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik > introduction",
+      "tagline": "l'laile parameteur",
+      "description": [
+        "La Kinetik est homologuée ACPUL-CEN catégorie paramoteur et possède les qualités essentielles pour le vol motorisé. Les décollages sont simples et rapides, même sans vent.",
+        "Les élévateurs de la Kinetik possèdent des trims, permettant au pilote d’adapter sa vitesse. Ils comportent 2 positions principales : la première est conçue pour le décollage, l’atterrissage et le vol en turbulence, tandis que la seconde est adaptée au régime de croisière.",
+        "Le système d’accélération optimise la plage de vitesse. Des taquets coinceurs en aluminium positionnés sur les élévateurs “A” permettent de faire ou de relâcher les grandes oreilles d’une seule main et de maintenir la configuration choisie sans manipulation supplémentaire."
+      ],
+      "characteristics": [
+        "La Kinetik est équipée en série d’élévateurs pratiques spécialement élaborés pour le vol motorisé.",
+        "L’ensemble de la structure, renforcée, est particulièrement résistante. La Kinetik a réussi très facilement les tests de charge AFNOR.",
+        "De tous nouveaux profils situés au centre de l’aile garantissent la stabilité et la sécurité du vol.",
+        "La plage de vitesse utilisable est comprise entre 23 et 55 km/h."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,85",
+              "27,6",
+              "30,15"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "22,8",
+              "24,3",
+              "26,6"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,52",
+              "11,9",
+              "12,44"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,55",
+              "9,86",
+              "10,31"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,13",
+              "5,13",
+              "5,13"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,82",
+              "2,91",
+              "3,04"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,63",
+              "0,65",
+              "0,68"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,94",
+              "7,17",
+              "7,49"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "6,47",
+              "6,68",
+              "7,3"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "70-130",
+              "85-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "paramotor",
+              "paramotor",
+              "paramotor"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 25 mm"
+        }
+      ],
+      "certification": "Homologuée AFNOR Paramotor et DHV 1-2 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "25",
+        "27",
+        "30",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue-red",
+        "blue",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/kinetik/01.jpg",
+      "/images/products/kinetik/02.jpg",
+      "/images/products/kinetik/03.jpg"
+    ],
+    "planform": "/images/products/kinetik/planform.gif",
+    "colours": [
+      "/images/products/kinetik/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/kinetik/gallery/257-5765_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5765_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5765_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5767_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5767_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5767_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5770_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5770_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5770_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5771_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5771_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5771_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5775_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5775_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5775_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5783_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5783_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5783_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5789_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5789_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5789_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik/gallery/257-5790_lr.jpg",
+        "mr": "/images/products/kinetik/gallery/257-5790_mr.jpg",
+        "hr": "/images/products/kinetik/gallery/257-5790_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/kinetik/manual.jpg",
+      "pdf": "/images/products/kinetik/windtech_kinetik_mn-en.pdf",
+      "file": "windtech_kinetik_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/kinetik/brochure.jpg",
+      "pdf": "/images/products/kinetik/windtech_kinetik_en.pdf",
+      "file": "windtech_kinetik_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 999
+}

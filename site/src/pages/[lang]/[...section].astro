@@ -1,0 +1,27 @@
+---
+// Placeholder for sections built in phase 3 (content is already extracted).
+import Base from "../../layouts/Base.astro";
+import Icon from "../../components/Icon.astro";
+import { LANGS, url, type Lang } from "../../lib/content";
+import { t } from "../../i18n/ui";
+
+export function getStaticPaths() {
+  const SECTIONS = ["news", "about", "about/team", "about/successes", "about/press", "dealers", "contact"];
+  return LANGS.flatMap((lang) => SECTIONS.map((section) => ({ params: { lang, section } })));
+}
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+---
+<Base lang={lang} title={`${s.soon.title} | Windtech`}>
+  <section class="section wrap soon">
+    <p class="eyebrow">{s.soon.eyebrow}</p>
+    <h1 class="h-1">{s.soon.title}</h1>
+    <p class="lead">{s.soon.text}</p>
+    <a class="btn" href={url.home(lang)}>{s.soon.back}<Icon name="arrow" /></a>
+  </section>
+</Base>
+<style>
+  .soon { min-height: 60vh; display: grid; align-content: center; justify-items: start; gap: 18px; }
+  .soon h1 { max-width: 18ch; }
+  .soon .lead { max-width: 60ch; }
+</style>

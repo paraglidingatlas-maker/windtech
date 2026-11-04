@@ -1,0 +1,729 @@
+{
+  "slug": "silex",
+  "oldSlug": "silex",
+  "name": "Silex",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "silex > features",
+      "tagline": "hi tech · competition wing",
+      "description": [
+        "The Silex is a high performance glider aimed for competition and experienced pilots. It is the result of many years of research and development in competition proving grounds.",
+        "Having a 0.5 glide advantage over it's predecessor the Kronos at trim speed. It's real advantage is at full speed, where it has a 1 to 1.5 glide advantage over its predecessor."
+      ],
+      "characteristics": [
+        "Due to its elongated profile and continued use of high technology and without taking shortcuts during construction we have achieved this amazing result.",
+        "The profile, platform and frontal section have been designed to achieve an exceptional glide at max speed enabling the pilot the full range of the speed system while maintaining a high pressure in the wing, especially at the wing tips.",
+        "As a result of all this, only 22 attachment points are required resulting in 2 cascades which dramatically reduces the overall line length & parasitic drag."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.76",
+              "26.58",
+              "28.59"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.81",
+              "23.41",
+              "25.18"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "12.35",
+              "12.80",
+              "13.27"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "10.15",
+              "10.52",
+              "10.91"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "6.16",
+              "6.16",
+              "6.16"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.72",
+              "4.72",
+              "4.72"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.51",
+              "2.60",
+              "2.70"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.43",
+              "0.45",
+              "0.47"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "75",
+              "75",
+              "75"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.89",
+              "8.18",
+              "8.48"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "90-110",
+              "105-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-63",
+              "22-63",
+              "22-63"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "",
+              "competition",
+              ""
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm / or 0.6/0.9 mm with micro/unsheathed lines"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "The Silex 27 is certified Competition in AFNOR with micro/unsheathed lines.",
+      "techHeadings": [
+        "size",
+        "25",
+        "27",
+        "29",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "gold",
+        "white"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "silex > introducción",
+      "tagline": "alta tecnología · competición",
+      "description": [
+        "La Silex es una vela de altas prestaciones destinada a pilotos expertos y a competidores.",
+        "Su diseño se a hecho partiendo de la base de todas nuestras experiencias en prototipos de competición durante muchos años. Hemos hecho una vela con una fineza a frenos sueltos medio punto superior a su predecesor, el Kronos, y lo más importante para competición es que acelerada gana entre 1 y 1,5 puntos. Su giro es preciso con el mínimo esfuerzo.",
+        "Gracias a su alargamiento, su alta tecnología en el diseño sin escatimar trabajo a la hora de construirla, se consiguen unos excelentes resultados."
+      ],
+      "characteristics": [
+        "Planta y bóveda calculadas para dar una torsión aerodinámica capaz que consigue el máximo planeo a altas velocidades (permite el uso del acelerador en todo su recorrido sin volverse crítica).",
+        "La anchura de sus celdas y el espesor de las costillas disminuye a lo largo de la envergadura.",
+        "Diagonales de 3 tipos diferentes dependiendo del perfil y del ancho de la celda.",
+        "Piezas de tela del extradós sin intercajones, todas diferentes (mejor aproximación a la superficie perfecta de la curva de un extradós).",
+        "El suspentaje sólo necesita 22 puntos de anclaje por banda, con un consumo total de cuerda muy reducido, lo que le permite tener unas prestaciones excepcionales sobre todo a altas velocidades.",
+        "Acelerador con el recorrido limitado a una velocidad segura para el uso en competición."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24.76",
+              "26.58",
+              "28.59"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21.81",
+              "23.41",
+              "25.18"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "12.35",
+              "12.80",
+              "13.27"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "10.15",
+              "10.52",
+              "10.91"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "6.16",
+              "6.16",
+              "6.16"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4.72",
+              "4.72",
+              "4.72"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.51",
+              "2.60",
+              "2.70"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.43",
+              "0.45",
+              "0.47"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "75",
+              "75",
+              "75"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7.89",
+              "8.18",
+              "8.48"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "90-110",
+              "105-125"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-63",
+              "22-63",
+              "22-63"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "",
+              "competition",
+              ""
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm / ó 0.6/0.9 mm con micro/unsheathed lines"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "La Silex 27 está homologada Competition en AFNOR con micro/unsheathed lines.",
+      "techHeadings": [
+        "talla",
+        "25",
+        "27",
+        "29",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "gold",
+        "white"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "silex > introduction",
+      "tagline": "haute technologie · compétition",
+      "description": [
+        "La Silex est une aile de très haute performance destinée aux pilotes expérimentés et aux compétiteurs. Elle est le fruit de l'expérience de toutes nos années de compétition.",
+        "Nous avons réussi à réaliser une voile qui possède une finesse \"bras haut\" d'un demi-point supérieure a sa prédecetrice, la Kronos.",
+        "Plus important encore pour la compétition, la finesse accélérée est supérieure de 1 a 1.5 points. Grâce à son allongement, son profil parfaitement étudié et sans faire de concessions sur le travail de fabrication, nous avons obtenu des résultats exceptionnels."
+      ],
+      "characteristics": [
+        "Le profil utilisé, la voûte et le bord d'attaque sont calculés pour donner une incidence aux bouts d'aile capable d'obtenir la meilleure finesse a haute vitesse et utilise la totalité de la plage de l'accélérateur y compris en conditions turbulentes.",
+        "Le suspentage ne nécessite que 22 points d'ancrage par ligne et se ramifie en seulement deux étages avec une longueur totale de suspente réduite, ce qui permet d'obtenir des prestations exceptionnelles surtout aux hautes vitesses."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,76",
+              "26,58",
+              "28,59"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,81",
+              "23,41",
+              "25,18"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "12,35",
+              "12,80",
+              "13,27"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "10,15",
+              "10,52",
+              "10,91"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "6,16",
+              "6,16",
+              "6,16"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,72",
+              "4,72",
+              "4,72"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,51",
+              "2,60",
+              "2,70"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,43",
+              "0,45",
+              "0,47"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "75",
+              "75",
+              "75"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,89",
+              "8,18",
+              "8,48"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "90-110",
+              "105-125"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-63",
+              "22-63",
+              "22-63"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "",
+              "competition",
+              ""
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm / or 0,6/0,9 mm with micro/unsheathed lines"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Silex 27 est homologuée AFNOR Competition avec micro/unsheathed suspentes.",
+      "techHeadings": [
+        "taile",
+        "25",
+        "27",
+        "29",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "gold",
+        "white"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/silex/01.jpg",
+      "/images/products/silex/02.jpg",
+      "/images/products/silex/03.jpg"
+    ],
+    "planform": "/images/products/silex/planform.gif",
+    "colours": [
+      "/images/products/silex/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/silex/gallery/silex_logo_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_logo_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_logo_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_white2_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_white2_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_white2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_white3_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_white3_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_white3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_white1_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_white1_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_white1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_blue_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_blue_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_blue_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_y7_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_y7_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_y7_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_y2_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_y2_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_y2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_red-y_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_red-y_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_red-y_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_y5_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_y5_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_y5_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_y4_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_y4_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_y4_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_y6_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_y6_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_y6_hr.jpg"
+      },
+      {
+        "lr": "/images/products/silex/gallery/silex_z3_lr.jpg",
+        "mr": "/images/products/silex/gallery/silex_z3_mr.jpg",
+        "hr": "/images/products/silex/gallery/silex_z3_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/silex/manual.jpg",
+      "pdf": "/images/products/silex/windtech_silex_lines.pdf",
+      "file": "windtech_silex_lines.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/silex/brochure.jpg",
+      "pdf": "/images/products/silex/windtech_silex_en.pdf",
+      "file": "windtech_silex_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2013-09",
+  "year": 2013,
+  "n": 9,
+  "date": "2013-05-17",
+  "icon": "/images/news/2013/09-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Zephyr-2: info on-line",
+      "excerpt": "You can now check out all the Zephyr-2 information on the Windtech website. Windtech Zephyr-2 is a amazing EN B…",
+      "body": "**> [Zephyr-2 product info](/en/products/zephyr-2/)**\n[![](/images/news/2013/09.jpg)](/en/products/zephyr-2/)"
+    },
+    "es": {
+      "title": "Zephyr-2: Información online",
+      "excerpt": "Ahora puedes encontrar en nuestra web información completa sobre nuestros nuevo parapente intermedio…",
+      "body": "**> [información de la Zephyr-2](/es/products/zephyr-2/)**\n[![](/images/news/2013/09.jpg)](/es/products/zephyr-2/)"
+    },
+    "fr": {
+      "title": "Zephyr-2 : Info en ligne",
+      "excerpt": "Maintenant vous pouvez découvrir et avoir des informations sur nos nouveaux parapentes…",
+      "body": "**> [Zephyr-2 produit information](/fr/products/zephyr-2/)**\n[![](/images/news/2013/09.jpg)](/fr/products/zephyr-2/)"
+    }
+  }
+}

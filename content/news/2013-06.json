@@ -1,0 +1,19 @@
+{
+  "id": "2013-06",
+  "year": 2013,
+  "n": 6,
+  "date": "2013-04-09",
+  "icon": "/images/news/2013/06-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New sizes for Fenix and Kinetik Full Reflex",
+      "excerpt": "We are aiming have a larger weight range in all our paraglider models therefore new sizes are availables…",
+      "body": "[![](/images/news/2013/06-1.jpg)](/en/products/fenix/)[![](/images/news/2013/06-2.jpg)](/en/products/kinetik-fr/)"
+    },
+    "fr": {
+      "title": "Nouvelles tailles pour la Fenix et la KFR",
+      "excerpt": "De nouvelles tailles sont maintenant disponibles pour la Fenix et la KFR afin de satisfaire une plus grande population…",
+      "body": "[![](/images/news/2013/06-1.jpg)](/fr/products/fenix/)[![](/images/news/2013/06-2.jpg)](/fr/products/kinetik-fr/)"
+    }
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "slug": "tempest",
+  "oldSlug": "tempest",
+  "name": "Tempest",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tempest > features",
+      "tagline": "high performance",
+      "description": [
+        "Tempest is the new advanced intermediate glider for a wide range of pilots, from the weekend recreational flyer to the competition pilot.",
+        "It is certified DHV 2 and incorporates the latest of the SSS (Security speed System). It has mini floating profiles that re-inforce the leading edge and improve performance across the whole polar speed range.",
+        "Thanks to this unique system and the auto-stable profile, we came out with the highest A/R in it´s category. The Tempest´s handling is even faster, more accurate and more precise than our previous intermediate paragliders.",
+        "Finally the result is here: The performance of a competition glider is now accessible for the recreational pilot."
+      ],
+      "characteristics": [
+        "The planform and aerofoil sections have been computer designed with a perfect aerodynamic tension to achieve the best glide possible throughout the speed range.",
+        "The width of it's cells reduce across the span, towards the tips. There are two kinds of diagonal ribs, depending on the thickness and width of the cell. No external seams on either top or bottom surface. No intermediate cells.",
+        "The line layout has been optimised to drastically reduce the total length of lines, greatly reducing total drag. Fully-open, ultra high definition leading edge, and with the SSS is extremely rigid. This makes the Tempest's incredible balance of high safety and the high performance the best in intermediate wings."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "23.11",
+              "25.2",
+              "27.06",
+              "29.1"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "20.75",
+              "22.59",
+              "24.26",
+              "26.1"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.45",
+              "11.95",
+              "12.38",
+              "12.84"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.58",
+              "10",
+              "10.36",
+              "10.74"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.66",
+              "5.66",
+              "5.66",
+              "5.66"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.42",
+              "4.42",
+              "4.42",
+              "4.42"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.50",
+              "2.61",
+              "2.70",
+              "2.80"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.64",
+              "0.65",
+              "0.67",
+              "0.69"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.36",
+              "7.68",
+              "7.96",
+              "8.25"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "6.7",
+              "7",
+              "7.3",
+              "7.7"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "24-58",
+              "24-58",
+              "24-58",
+              "24-58"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "pend.",
+              "2",
+              "2",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified DHV 2 in sizes 25, 27 and 29 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "29",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "black-orange",
+        "blue-grey",
+        "red-blue",
+        "red-gold"
+      ],
+      "reviews": [
+        {
+          "id": "03",
+          "title": "Gleitschirm, June 2005",
+          "image": "/images/products/tempest/reviews/gs_cover_icon.jpg",
+          "excerpt": "«The Tempest runs on rails through the air, cutting cleanly through turbulence and staying exactly on course at all times. This appears to be the overall flight characteristic of this new Windtech glider.» «This wing has to be one of the very best in its class as regards asymmetric tucks.» «Thermalling with this XC wing is child’s play. It turns ‘round and sound’ and centres on the core skilfully all the way up, giving superb feedback via the brakes.»",
+          "body": "![](/images/products/tempest/reviews/gs_cover.jpg)\n\n![](/images/products/topics/reviews/logo_gs.gif)**Review of Windtech Tempest** **by Peter Feichtinger**\n**Review courtesy of [Gleitschirm Magazine](http://www.gleitschirm-magazin.com/)**\n*Translated from German by Verena Burns.* Five years ago Windtech entered into the German market with the Quarx, where this beautiful wing was received very warmly and successfully.\n\nThen Windtech chief designer Alvaro Valdes’ team introduced the Serak, another extremely successful wing, and so established their name in the market.\n\nBut this success was followed by a few setbacks with the DHV: the Quarx 2 only managed DHV rating in the L size and the high performance wing Syncro didn’t get DHV rating. But after a few “discussions” with the licensing agents Windtech is now again on course, the new series started last year successfully with the DHV 1 Tempus. It’s only the name that is similar, as Windtech pushes to new lengths with the Tempest. Just look at the impressive aspect ratio of 5.66. The message is clear: Windtech wants to follow in the footsteps of the success in 2000 and open up the German market again.\n\n**Construction and Finish**\n\n![](/images/products/tempest/reviews/gs_1.jpg)\n\n*Tempest wing tip - many small ribs clearly visible.*\n\n![](/images/products/tempest/reviews/gs_2.jpg)\n\n*Reinforcements sewn into the folded top sail.*\n\nThe most striking and immediately visible differences in construction are the many additional Mylar reinforcements at the leading edge of the Tempest paraglider. Every single cell is strengthened with reinforcements in the middle of the cell. This gives the appearance of a high performance wing with twice as many cells as it really has.\n\nConstructor Alvaro Valdez first used this technique on the competition paraglider Silex, fine tuning it over the following 4 years in the Nitro and Tactic, and has now imported this enhanced design into the Tempest.\n\nTo be able to sew the reinforcements to the wing without creases, the cloth is folded at the leading edge and doubled right down to the end of the Mylar reinforcement on both top and bottom sail. This is meant to define the leading edge to perfection and improve the wing’s performance and stability, particularly in accelerated glide. The whole wing is built with lots of attention to detail, diagonal ribs and broad cross bands. Windtech like their wings built robustly!\n\nAll hang points, except the A-lines, are generously worked with Mylar and long pull distributions. This kind of construction comes of course with some extra weight: 7.1kgs might not be everyone’s idea for “walk & fly”.\n\nThe overall impression of line sewing and riser finish is also very good. Anyone buying a Tempest gets a top result of solid craftsmanship.\n\nYou will also get the brake lines long. After my first flight I had to shorten them about 10cms. Windtech commented: Because brake setting is a very individual thing we give the pilot the option to set the brake length to comfort. After all, shortening is easier than lengthening…\n\n**Launch Characteristics**\nThe Tempest is very quickly prepared for launch. The lines are colour coded and the glider easily laid out. The wing launches a little slowly but very consistently and dead straight above the pilot, showing no tendency to over-fly. In difficult conditions the wing launches impressively too. If the canopy gets pulled sideways it is easily corrected during launch. On reverse launch the Tempest fills evenly and launches very cleanly. It is easy to keep the wing into wind and stabilize it above your head.\n\n**Flight Characteristics**\n\n![](/images/products/tempest/reviews/gs_3.jpg)\n\nThe Tempest runs on rails through the air, cutting cleanly through turbulence and staying exactly on course at all times. This appears to be the overall flight characteristic of this new Windtech glider. In every turn the wing impresses by staying on track, carving through turbulence and only coming out of the turn when the pilot so chooses.\n\nIt reacts very precisely to even only moderate inputs. Flying into a thermal the Tempest stays neutral above the pilot and hardly pitches leaving the thermal, showing how well the wing dampens the blows.\n\nThermalling with this XC wing is child’s play. It turns ‘round and sound’ and centres on the core skilfully all the way up, giving superb feedback via the brakes. It is very responsive and just the pressure of a fingertip maintains a flat turning circle. Even in rough thermals the wing is extremely calm and does not jump around, responding well to weight-shift.\n\nOn the whole this performance intermediate shows its great strength in thermic flying. Be it cranking-it up on a wingtip in small punchy cores - and even then it turns impressively flat and efficient - or in broad broken thermals, the Tempest is always in its element.\n\nAlthough the Tempest seems almost too well behaved with its ability to dampen any turbulence through the canopy, it’s handling is also wonderfully dynamic. Wingovers are great fun, and with only quite moderate brake input I could easily get up over the wing. Again the canopy stays on track even in aggressive turns and, unimpressed by turbulence, the wing stays inflated at all times.\n\nOn speed-bar the wing remains very stable, the leading edge dents only slightly and the Tempest looks good even when fully accelerated. The Mylar reinforcements in the leading edge surely improve the performance and stability of this glider.\n\nThis wing has to be one of the very best in its class as regards asymmetric tucks. Without pilot input, the wing reacts to a large collapse with only a moderately slow turn, opening again within 90 to 180 degrees, and with hardly any dive. If the pilot does help, the wing is easily stabilised and opens on its own incredibly quickly.\n\n**Descent Manoeuvres**\n\n![](/images/products/tempest/reviews/gs_4.jpg)\n\n  **Big Ears:** Pulling big ears with the split A-risers is easy. The wingtips fold in cleanly with moderate resistance and are easy to maintain there. But the manoeuvre is not particularly effective when just using the split-A’s. The decent rate can be increased by pulling down further on the lines and/or using the speed bar at the same time. Steering is easy and excellent, and the ears come out with little impulse.\n\n**B-Stall:** Getting into a B-stall requires moderate effort and some sensitivity. A short travel on the B-risers is enough to enter a stable stall with high efficiency. With even pull on both B-risers the airflow brakes cleanly and the Tempest descends with a stable 8m/sec. If the risers are pulled too far down, the wing becomes a little snaky. Once the pilot releases the B-risers the canopy regains airspeed without delay and returns to normal flight quickly and reliably.\n\n**Spiral Dive:** With consummate ease this happy-to-turn Spaniard can be put into a spiral dive, quickly achieving high descent rates. Once in the spiral the Tempest once again excels in it’s excellent manoeuvrability, and with relatively small inputs the pilot can easily control the intensity of the spiral dive. It can also be taken out of a spiral very quickly, the wing transforming any built-up energy very efficiently into height – a little care should therefore be taken when fast-recovering this wing from of a deep spiral as it could climb up and fly back through it's own wake turbulence.\n\n**Specification**\n\n### size\n\n### 23\n\n### 25\n\n### 27\n\n### 29\n\nnº cells\n\n61\n\n61\n\n61\n\n61\n\nall-up weight (kg)\n\n60-80\n\n75-95\n\n90-110\n\n105-130\n\nspan (m)\n\n11.45\n\n11.95\n\n12.38\n\n12.84\n\nprojected span (m)\n\n9.58\n\n10\n\n10.36\n\n10.74\n\narea (m2)\n\n23.11\n\n25.2\n\n27.06\n\n29.1\n\nprojected area (m2)\n\n20.75\n\n22.59\n\n24.26\n\n26.1\n\naspect ratio\n\n5.66\n\n5.66\n\n5.66\n\n5.66\n\ncanopy weight (kg)\n\n6.7\n\n7\n\n7.3\n\n7.7\n\nline length (m)\n\n7.36\n\n7.68\n\n7.96\n\n8.25\n\nDHV certification\n\npend.\n\n2\n\n2\n\npend.\n\nmin speed (km/h)\n\n24\n\n24\n\n24\n\n24\n\nmax speed trim (km/h)\n\n38\n\n38\n\n38\n\n38\n\nmax speed (km/h)\n\n58\n\n58\n\n58\n\n58\n\n**Material**\n\nupper sail cloth:\n\nNCV Porcher New Skytex 9092 E85A 45 g/m2\n\nlower sail cloth:\n\nNCV Porcher New Skytex 9017 E77A 40 g/m2\n\nrib cloth:\n\nNCV Porcher New Skytex 9017 E29A 40 g/m2\n\nmain lines:\n\nEdelrid Aramid 1.7 mm\n\nupper lines:\n\nEdelrid Aramid 1.1 mm\n\n### In short\n\n**Finish/material:** Solid and accurate workmanshp combined with very high quality materials.\n\n**\\*\\*\\*\\*\\***\n\n**Launch:** A little slow to start coming up, otherwise exemplary in all types of conditions.\n\n**\\*\\*\\*\\***\n\n**Flying:** Superb DHV 2 wing with outstanding thermalling attributes and high safety reserves. Excellent handling!\n\n**\\*\\*\\*\\*\\***\n\n**Big Ears:** Easy and no problem. Not very effective when only using split A’s. Good steering ability with Bi-Ears in.\n\n**\\*\\*\\*\\***\n\n**B-Stall:** A practical and effective manoeuvre which needs to be sensitively induced.\n\n**\\*\\*\\*\\***\n\n**Spiral dive:**A grand master of spiral flight! Easy entry and precise reaction to small inputs. Excels in this manoeuvre.\n\n**\\*\\*\\*\\*\\***\n\n### \\*\n\ndeficient\n\n### \\*\\*\n\nfair\n\n### \\*\\*\\*\n\ngood\n\n### \\*\\*\\*\\*\n\nvery good\n\n### \\*\\*\\*\\*\\*\n\nexcelent\n\n**Resume**\nWindtech offers with the Tempest an excellent compromise between high passive safety, well-balanced dampening characteristics and great fun factor in the DHV 2 category. It will make the XC pilot who wants an easy to fly wing with outstanding performance very happy, but also a thermal hound who just loves nice handling. The wings excellent steering capability and agile flying will be loved by both pilot groups.\n\n![](/images/products/tempest/planform.gif)"
+        },
+        {
+          "id": "02",
+          "title": "ojovolador.com, April 2005",
+          "image": "/images/products/tempest/reviews/ov_cover_icon.jpg",
+          "excerpt": "«One of the qualities we liked the most in the Tempest concerning dynamic behavior was its great pitch stability. It is a solid glider, with a healthy tendency to recover normal flight with no big surges or dives.» «Construction wise the Tempest is a flawless glider. We did not find any wrinkles in the sail and it has a clean brake-fan. The definition of the leading edge and the internal definition of the cell-structure is remarkable.»",
+          "body": "![](/images/products/tempest/reviews/ov_cover.jpg)\n\n**Test - Windtech Tempest**\n**[www.ojovolador.com](http://www.ojovolador.com)** The Spanish paraglider manufacturer Windtech, celebrating their 12th anniversary this year, has surprised us with this new advanced intermediate model, the Tempest, a DHV2 glider that replaces both their intermediate Quarx 2 (DHV2) and their high performance model Syncro (DHV2-3).\n\n![](/images/products/tempest/reviews/ov_01.jpg)\n\nThe reason for this unusual double succession can be found in the significant performance of this paraglider for its level of security, and the design solutions introduced in it to achieve such balance. Among these, we can mention the floating ribs and the small pockets inside the inner sail of the leading edge, to grant better performance and resistance to collapses, especially at speeds.\n\nThe Tempest is a completely new glider, with a relatively deep profile and open cells. The planform and aerofoil sections have been computer designed with “a perfect aerodynamic tension” for the best possible glide throughout the speed range, according to Windtech.\n\nThe aspect ratio of this glider is 5.66, one of the highest in its category. It feels fast at trim speed and stepping on the speedbar we can reach more than 55k/h, depending on the conditions and the load.\n\nWindtech expects to cover the needs of a wide scope of pilots with this glider. We believe that many will like its stability, the handling and the ease of use of the speedbar.\n\nWe received a Tempest M for this test, just on time to take it with us to Chile. It was there where we flew it, in diverse conditions and places: From a smooth soaring flight in front of the sea in Valdivia, Andean thermals in Santiago, strong windy conditions in La Serena, or the famous thermal-soaring of Iquique, in the Atacama desert.\n\n![](/images/products/tempest/reviews/ov_02.jpg)\n\n**Safety**\nOne of the qualities we liked the most in the Tempest concerning dynamic behavior was its great pitch stability. It is a solid glider, with a healthy tendency to recover normal flight with no big surges or dives.\n\nWe induced many collapses for testing. Pulling down an A riser the glider tends to stay open until the hand is very low, then the leading edge folds down but the wing remains half inflated. It requires a strong input to fully collapse one side of the wing. The entrance in the turn is gentle, with no tendency to accelerate. Just by using weight shift we could maintain our course. Once we released the riser, the glider re-opened on its own.\n\n![](/images/products/tempest/reviews/ov_03.jpg)\n\nDuring the test flights we had the opportunity to fly in different types of thermals, some smooth flights and some not so smooth, with narrow thermals and strong cores. In such conditions we noticed that if one side of the wing suffers a loss of pressure it rarely collapses. The loss of pressure comes as an ‘accordion-like’ shape, which means that the wing does not collapse but seems to contract on itself along the span, to quickly recover its internal pressure and shape. A few times we had some small wing-tip tucks that reopened almost immediately without pilot input. Apart from that we did not suffer any significant involuntary collapses.\n\n**Big ears** are easy to pull thanks to the split As. They remain in, allowing the pilot to use weight shift. They don’t come out without pilot input, but with a pair of gentle turn reversals they re-open.\n\nUsing weight-shift and the brakes together, you can be spiralling down in just one 360, achieving high descent rates although with a significant physical force, like all high-g manoeuvres. Thanks to the profile’s own ability to recover flight without big surges or pitching, the exit can be quite gradual.\n\nTrying **‘dolphins’** we again noticed the pitch control of the Tempest: We found it hard to make the glider dive more than 45º and we never felt that the leading edge lost pressure; the glider stayed solid and fully inflated all the time.\n\nThe **B-stall** enters after a good effort, but it is quite stable and the sink rate goes between -5 and -8 m/s, with no tendency to make a \"croissant\" of the glider. The exit is benign; the glider quickly recovers its shape, gaining speed, and recovers flight without any sudden dive.\n\nThe **speedbar** of the Tempest is easy to use throughout the speed-range, not heavy at all, which helps the pilot get the most out of all of the virtues of this paraglider. At high speeds, it keeps its stability and a good sink rate.\n\n**Well-finished**\nConstruction wise the Tempest is a flawless glider. We did not find any wrinkles in the sail and it has a clean brake-fan. The definition of the leading edge and the internal definition of the cell-structure is remarkable. The openings are small, with floating ribs or profiles (part of Windtech’s SSS or Security Speed System) to maintain a very regular leading edge in flight. It has internal pockets inside the inner sail of the leading edge to prevent it from \"fluttering\" in accelerated flight, and to get optimal performance throughout the polar. This seems to work just as claimed.\n\n![](/images/products/tempest/reviews/ov_04.jpg)\n\nThe lines and the internal diagonal ribs (two types of diagonal ribs depending on the thickness and width of the cell, without intermediate cells) help obtain a very clean outer sail, specially at the leading edge, which translates into a greater efficiency of the profile and better overall performance.\n\n**Inflation**\nAs a counterpoint to these technological solutions of design, we have to mention that the leading edge is a bit heavier than usual, so the pilot needs to learn how to handle this extra weight, especially in reverse inflations in light wind. When you set the glider on the ground the cells already show the starting shape, ready to be filled with air. But if there’s no defined wind you will need to pull the risers strongly to prevent the leading edge from falling ahead under its own weight. Once the air has entered in the cells, however, the weight of the leading edge no longer affects the process and the Tempest rises evenly and consistently, with no tendency to overshoot or hang back.\n\n**Handling and senses**\n\n![](/images/products/tempest/reviews/ov_05.jpg)\n\nThe Tempest has a relatively short brake travel. In about 20 cm we have almost all the dynamic control of the glider, for “happy” turns or to take the most out of the thermal cores, before reaching acro flying. The brake has a moderate pressure –not too hard, not too soft– precise enough to \"feel\" everything going on in the glider.\n\nOf all the Windtech gliders we’ve had the chance to test fly, the Tempest seems to be the best all round and the most fun to fly, with a direct handling and a good feeling of control over the canopy. With the first third of brake we could make flat turns and seek the best sink rate. To make steeper / acrobatic turns the Tempest demands more brake, especially to round-up more aggressive wingovers or to find the stall point. Otherwise, 95% of the time we will stay within the first 20cm.\n\nA peculiar detail: the Tempest comes from factory with very long brakes and we had to shorten them more than 10 cm to be comfortable with them.\n\n**Performance and references.**\n\n![](/images/products/tempest/reviews/ov_06.jpg)\n\nThis is a glider with an auto-stable profile that works very well across a wide speed range. It can be flown smoothly to climb in weak lift and it can also turn dynamically to center narrow cores. Performance wise, the Tempest is one of the fastest and highest performing gliders we have flown in its class.\n\nOur test pilot Nacho Montoro, who flew the Tempest 27 at 98kg all up, found it fast, dynamic and solid. Compared to his usual glider, a UP Trango (DHV2-3), he thinks that the Tempest has better performance, is faster and offers greater solidity and stability.\n\nThe manufacturer claims more than 9 points as best glide, which corresponds with our conclusions (to achieve this glide we need to fly efficiently, using an aerodynamic harness and a bit of speedbar). The best sink rate is near 1m/s with about 3-4 kg of brake, at 30 k/h approx. At trim speed we reached 38k/h, as quoted by the manufacturer.\n\nThe max speed of 58 k/h claimed by Windtech seems realistic to us, as long as the glider is flown near the top of the weight range. The sink rate at high speeds is very good, which makes the Tempest a fast and surely very competitive glider in the DHV2 category.\n\n**For whom?**\n\n![](/images/products/tempest/reviews/ov_07.jpg)\n\nThe Tempest is accessible to pilots who are already experienced with a DHV1-2 glider, and who wish to take the step up to the higher category. This glider is dynamic and responds well to the controls, so they will have to be careful about over-reactions. Inflation requires some skill in light wind.\n\nPilots used to DHV2 gliders will find that the Tempest is at the top of the class regarding performance, but it’s still not difficult to handle. For them it would probably be a “natural”.\n\nPilots coming from higher categories (AFNOR Performance or DHV2-3) will probably get more performance from the Tempest than from their higher rated gliders of more than one year ago, but with a safer behavior. For them it would be a good change if they are looking for safer flights without sacrificing the performance they are used to.\n\nIts qualities make it a good option for pilots who want to compete in serial class / DHV2."
+        },
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre Magazine, March-April 2005",
+          "image": "/images/products/tempest/reviews/pvl_cover_icon.jpg",
+          "excerpt": "«Excellent speed, glide and handling…» «Take-off is easy, the cell-openings remain pre-inflated at all times because of the reinforcements and you just need to consider the extra loading with nil-wind reverse-launches.» «The most remarkable thing in-flight is its handling, which is both swift and agile. The wing responds very well to the controls, which are neither too heavy nor too soft for the first third of the travel.»",
+          "body": "![](/images/products/tempest/reviews/pvl_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech Tempest SSS**\n*(Translated by Carlo Borsattino)*\nThe long awaited Quarx 2 replacement comes with more performance, and exceptional handling and speed capabilities.\n\nIt has inherited the floating double-layer reinforcements in the secondary cell-ribs of the leading edge which were developed for the Tactic, but without it's trapezoidal half-closed cell openings.\n\nIn reality, everything is new: profile, planform and cell structure, with the aerodynamic tension tuned for flying fast. The line layout is simplified to two levels to reduce parasitic drag.\n\n![](/images/products/tempest/reviews/pvl_01.jpg)\n\nIt has open cells of variable width and a very solid leading edge. It's handling is very agile, easy to get to grips with and control with just a touch of brake (it has little tendency to surge forwards).\n\nIt thermals with the greatest of ease and the turn can be nicely flattened with a little outside brake. The speed system offers a net gain which is both substantial and usable without any drawbacks whatsoever up to half-bar, and you can push it all the way to full-bar without the leading edge creasing or fluttering.\n\nExcellent speed, glide and handling are common qualities (according to their respective category) of all the current Windtech models: Tempus, Pulsar, Kinetik, Tempest, Tactic and Bantoo.\n\n**4** years with the Quarx (1 and 2), and it was time for a renewal. This time there has not been just small adjustments in the trim and line layout, they have made a completely new wing. Its planform, aspect ratio and the complexity of the leading edge suggest more of a high performance model than an intermediate.\n\n![](/images/products/tempest/reviews/pvl_02.jpg)\n\n*S.S.S. (Security Speed System): A system of floating reinforcements in the inter-cell ribs, with doubled-over material. They give rigidity to the leading edge, eliminate creases and improve the behaviour and performance of the wing in accelerated flight. On the downside, more load in inflation and a degree of complexity in manufacture.*\n\nA very simplified 2-stage line layout (in favour of increased performance), fully-opened cells and a rigid leading edge thanks to the 'S3' system of double layered inter-cell reinforcements. The front part of each rib is highly reinforced with stiff Dacron. The whole new wing profile has a level of definition which is quite remarkable, featuring a considerably rounded leading edge and the somewhat forward position of it's maximum depth.\n\nThe wingtips keep with the classic Windtech design (which gives a distinctiveness to all of their models, together with the tricolour-arrow pattern of the inverted 'W' motif).\n\nTo improve internal pressure, it has diagonal and transversal trapezoidal ribs, internal load-bearing cross-webbing straps to link up the line cascades, and a leading edge which is equipped with sufficient stiffening-reinforcements of the principal and secondary ribs, as well as the borders of the cell openings.\n\nThe trailing edge is protected with a stitched Mylar strip, and the brake lines are attached one and a half cell-widths apart.\n\nThe risers have an extensive speed-bar travel (which is light), with a double pulley system, and the A's are split - not just for pulling big-ears, but also so that the wing tips have a less-reduced angle of attack, compared to the centre when accelerated, making it more stable.\n\n**Turn as you wish**\n\n![](/images/products/tempest/reviews/pvl_03.jpg)\n\nTake-off is easy, the cell-openings remain pre-inflated at all times because of the reinforcements and you just need to consider the extra loading with nil-wind reverse-launches.\n\nThe most remarkable thing in-flight is its handling, which is both swift and agile. The wing responds very well to the controls, which are neither too heavy nor too soft for the first third of the travel.\n\nIf you don’t flatten the turn with the outer brake, the wing swiftly increases it's angle of bank and if you keep pulling the inside brake it will start to enter a spiral without any sticking point in pitch. On the other hand if you counter-balance the turn with the outer brake, everything changes. This increases the angle of attack in turns and proves it to be an exceptional glider for thermalling, with enough feedback and resistance via the controls to void abusing the wing without realizing it, whilst at the same time not so much as to make it tiring.\n\n![](/images/products/tempest/reviews/pvl_04.jpg)\n\n*Extremely pronounced internal cell-structure. Open cells and high aspect ratio, streamlined for an advanced level 2 glider.*\n\nIn turbulence (for example, with winter thermals, with very dense, cold air), the centre of the wing may sometimes lose some tension and cause the wing-tips to curl in a little towards the middle. Instead of tucking from the front, it tends rather to cause a couple of cells to roll in from the tip. You just hear a rustling above your head, feel the wing move slightly but by the time you look up it has already popped back out.\n\nThe speed system is light and it's effect very noticeable, with a clear net increase in speed even just in the first half of the travel, which then keeps on increasing without the leading edge feeling like it loses any solidity (with virtually zero creasing) so it seems that this [Security Speed] System which it's designer (Alvaro 'Waldo' Valdez) defends really works very well, although aesthetically speaking some of the reinforcements can be seen unloaded during normal flight.\n\nThe level of security is around the middle of the DHV 2 spectrum.\n**Technical Sheet**\n**Inflation:** Just right, doesn't overshoot or hang back.\n**Turn initiation:** Immediate and direct.\n**Turn reversal:** Responsive, agile banking.\n**Slow turn:** Changes completely, docile.\n\n**Stabilty**\n**Slow flight:** Brake travel is long, firm at the end.\n**Normal flight:** Fast and solid.\n**Fast flight:** Marked acceleration.\n**Pitch:** The centre of the wing may lose some tension.\n**Roll:** Light or rapid depending on pilot input.\n**Turn:** Responds well to the use of the outside brake.\n**Stall:** Very low down, very unlikely to reach it accidentally.\n**Pressure:** The wig tip occasionally tucks.\n\n**Equipment**\nDacron reinforcement in the leading edge.\nBrake attachment point every 1.5 cells.\nFloating secondary ribs.\nTrapezoidal-shaped diagonal ribs.\nFirm brake handle.\nTwo-level line layout.\nMagnetic brake handle attachments.\nSpeed-system pulley travel: 16cm.\nPlastic maillon line-tidies.\nSpeed-bar travel: 29cm.\nSplit A-risers for the speed system and big-ears.\nRectangular cell openings.\n12 closed cells (at wing tips).\nCentral cell-opening: 24 x 11 cm.\nSmallest cell-opening: 16 x 6 cm.\nCell widths: Reducing from 24 cm down to 16 cm.\nMylar webbing-tape reinforcement along the trailing edge.\n\n**Materials** Cloth: Nylon NCV Skytex E85A, E77A and E29A de 45 grs/m2.\nLines: Edelrid Aramide 1.1 - 1.3 - 1.5 - 1.7 and 2 mm.\n\n**Performance (Tempest 27)**\n\nwing loading\n\n108 kg (3.99 kg/m2)\n\nminimum speed\n\n24 Km/h\n\nspeed at minimum sink-rate (50% brake)\n\n32 Km/h\n\nspeed at maximum glide\n\n38 Km/h\n\nmaximum speed\n\n52 Km/h\n\nminimum sink-rate\n\n1.1 m/s at 32 Km/h\n\nmaximum glid\n\napprox. 8.8 at 38 Km/h\n\nTest conditions: at 1300 m QNH and 2º C, (Skywatch Pro and Compeo).\n\n**Specifications**\n\n### size\n\n### 23\n\n### 25\n\n### 27\n\n### 29\n\narea (m2)\n\n23.11\n\n25.2\n\n27.06\n\n29.1\n\nprojected area (m2)\n\n20.75\n\n22.59\n\n24.26\n\n26.1\n\nspan (m)\n\n11.45\n\n11.95\n\n12.38\n\n12.84\n\nprojected span (m)\n\n9.58\n\n10\n\n10.36\n\n10.74\n\naspect ratio\n\n5.66\n\n5.66\n\n5.66\n\n5.66\n\nprojected aspect ratio\n\n4.42\n\n4.42\n\n4.42\n\n4.42\n\nmax chord (m)\n\n2.50\n\n2.61\n\n2.70\n\n2.80\n\nmed chord (m)\n\n2.02\n\n2.11\n\n2.19\n\n2.27\n\nmin chord (m)\n\n0.64\n\n0.65\n\n0.67\n\n0.69\n\nnº cells\n\n61\n\n61\n\n61\n\n61\n\nbands\n\n4\n\n4\n\n4\n\n4\n\nline length (m)\n\n7.36\n\n7.68\n\n7.96\n\n8.25\n\ncanopy weight (kg)\n\n6.7\n\n7\n\n7.3\n\n7.7\n\nall-up weight (kg)\n\n60-80\n\n75-95\n\n90-110\n\n105-130\n\nDHV certification\n\npend.\n\n2\n\n2\n\npend.\n\nDesigner: Alvaro Valdés.\nManufacturer: Windtech (Gijón, Spain).\nProduction: Spain."
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tempest > introducción",
+      "tagline": "altas prestaciones",
+      "description": [
+        "La Tempest es la nueva vela intermedia-avanzada para la gran mayoría de pilotos iniciados, desde el ocasional al de competición.",
+        "Homologada DHV 2 incorpora la última evolución del SSS (Security Speed System) con unas minicostillas flotantes que definen y refuerzan perfectamente el borde de ataque, mejorando su seguridad y las prestaciones en toda la gama de velocidades.",
+        "El giro es mas eficaz y preciso que el de su antecesor nivel 2, gracias a un perfil innovador y además, con su gran alargamiento y sistema SSS, el rendimento también es mucho mayor.",
+        "Por fín una vela con prestaciones de competición, para una gran gama de pilotos."
+      ],
+      "characteristics": [
+        "La planta y bóveda calculadas para dar una torsión areodinámica capaz de conseguir máximo planeo a todas velocidades.",
+        "Anchura de celdas y espesor variables a lo largo de la envergadura. Diagonales de 2 tipos diferentes dependiendo del ancho de cajon y perfil. Sin intercajones, todo costuras internas.",
+        "El suspentaje es muy reducido para reducir la resistencia inducida. Las bocas son abiertas dando al borde de ataque una definición muy alta y gracias al SSS muchísima rigidez. Todo esto se traduce en las mejores prestaciones y un nivel de seguridad desconocido en entre los parapentes intermedios."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "23.11",
+              "25.2",
+              "27.06",
+              "29.1"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "20.75",
+              "22.59",
+              "24.26",
+              "26.1"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11.45",
+              "11.95",
+              "12.38",
+              "12.84"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.58",
+              "10",
+              "10.36",
+              "10.74"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.66",
+              "5.66",
+              "5.66",
+              "5.66"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4.42",
+              "4.42",
+              "4.42",
+              "4.42"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.50",
+              "2.61",
+              "2.70",
+              "2.80"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.64",
+              "0.65",
+              "0.67",
+              "0.69"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7.36",
+              "7.68",
+              "7.96",
+              "8.25"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "6.7",
+              "7",
+              "7.3",
+              "7.7"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "24-58",
+              "24-58",
+              "24-58",
+              "24-58"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "pend.",
+              "2",
+              "2",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado DHV 2 (25-27-29) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "27",
+        "29",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "black-orange",
+        "blue-grey",
+        "red-blue",
+        "red-gold"
+      ],
+      "reviews": [
+        {
+          "id": "03",
+          "title": "Gleitschirm, Junio 2005",
+          "image": "/images/products/tempest/reviews/gs_cover_icon.jpg",
+          "excerpt": "«La Tempest va sobre raíles una vez en vuelo. Atraviesa muy bien las turbulencias y no cambia de dirección. Esta es la característica más importante de esta nuevo parapente de Windtech.» «Este parapente es uno de los mejores de su categoría en la resolución de las plegadas asimétricas.» «Volar en térmica con esta vela de cross es un juego de niños. Tiene un giro suave y perfecto y centra el núcleo con facilidad hasta lo más alto, transmitiendo todas las sensaciones a través de los mandos.»",
+          "body": "![](/images/products/tempest/reviews/gs_cover.jpg)\n\n![](/images/products/topics/reviews/logo_gs.gif)**Prueba del Windtech Tempest** **por Peter Feichtinger**\n**Por cortesía de [Gleitschirm Magazine](http://www.gleitschirm-magazin.com/)**\nDespués del éxito de la vela perfo Quarx en el 2000, las siguiente homologaciones de la Quarx 2 y la Syncro no fueron tan bien como estaba previsto. Pero una vez más Windtech posee en sus establos un caballo de carreras con el nuevo Tempest DHV 2.\n\nHace 5 años Windtech entró en el mercado alemán con el Quarx, donde esta hermosa ala, fue recibida con una calurosa acogida y con bastante éxito. El responsable de diseño Alvaro Valdés presentó el Serak, otra ala con muy buena aceptación, con lo que consiguieron establecer su nombre en el mercado.\n\nPero estos éxitos fueron seguido por algún pequeño contratiempo con la DHV: La Quarx 2 sòlo consiguió la certificación de DHV 2 en la talla L y la vela de altas prestaciones, la Syncro, no consiguió pasar la DHV. Pero tras conversaciones con los representantes de esta marca, Windtech está de nuevo en alza.\n\nLa gama nueva empezó el año pasado con bastante éxito con la Tempus, DHV 1. Sólo coincide ligeramente con la Tempest en el nombre ahora que Windtech ataca con esta nueva vela. Sólo hay que mirar el impresionante alargamiento de 5.66 para ver la diferencia. El mensaje es claro: Windtech quiere seguir los pasos de su buen hacer del 2000 y abrir de nuevo el mercado germánico.\n\n**Construcción y acabados**\n\n![](/images/products/tempest/reviews/gs_1.jpg)\n\n*El truco de la Tempest - muchas pequeñas costillas claramente visibles.*\n\n![](/images/products/tempest/reviews/gs_2.jpg)\n\n*Refuerzos cosidos en el doblez de la vela superior.*\n\nLo que más sorprende y las diferencia más visibles a primera vista son la multitud de refuerzos de mylar adicionales en el borde de ataque del Tempest. Cada cajón está revestido y reforzado en la mitad de la celda. Con esto da la apariencia de ser una vela de alto rendimiento con el doble de cajones de los que realmente tiene.\n\nEl diseñador Álvaro Valdés utiliza la técnica de construcción parapente de competición, el Silex, mejorado y afinado durante los últimos 4 años con el Nitro y el Tactic. Estas mejoras se han implantado y afinado en el nuevo Tempest.\n\nPara ser capaz de coser los refuerzos en la vela sin crear arrugas la tela se dobla en el borde de ataque y vuelve a doblar hacia abajo al final del refuerzo de Mylar en la parte superior e inferior de la misma. Esto se hace para definir a la perfección el borde de ataque y mejorar las prestaciones y la estabilidad del ala, sobre todo acelerada. Todo el parapente está construido con mucha atención en los detalles, costillas diagonales y cintas de refuerzo cruzadas. !A los de Windtech les gustan sus alas robustas!\n\nTodos los anclajes, excepto las banda A , son reforzadas generosamente con piezas largas de Mylar. Este tipo de construcción acarrea un extra de peso: 7,1 kg. tal vez no sea la idea de alguien que quiera caminar y volar.\n\nLa impresión general de costura y terminaciones de banda es muy buena. Cualquiera que compre un Tempest va a tener lo mejor de una robusta manufactura.\n\nLas líneas de freno vienen largas. Tras mi primer vuelo tuve que acortarlas unos 10 cm. Windtech comenta al respecto: el ajuste del freno es algo muy personal y ofrecemos al piloto la opción de ajustar el freno a su medida. Después de todo, acortarlo es mejor que alargarlo.\n\n**Comportamiento en el despegue**\nLa Tempest se prepara rápidamente para el despegue. Las líneas tienen una clave de colores y el parapente se extiende fácilmente. El parapente despega un poco lento pero sube de una pieza encima del piloto sin ninguna tendencia a adelantarse. En condiciones difíciles el ala sigue despegando impresionantemente bien. Si el ala se va de lado se corrige fácilmente durante el despegue. En el despegue de espaldas la vela se infla toda a la vez y despega sin problemas. Es fácil mantener y estabilizar la vela arriba con el viento de cara.\n\n**Comportamiento en vuelo**\n\n![](/images/products/tempest/reviews/gs_3.jpg)\n\nLa Tempest va sobre raíles una vez en vuelo. Atraviesa muy bien las turbulencias y no cambia de dirección. Esta es la característica más importante de esta nuevo parapente de Windtech. Incluso en el giro impresiona como se mantiene en él, tragando las turbulencias sin que ello le afecte y sólo se sale del giro cuando el piloto lo desea.\n\nIncluso responde muy bien a los pequeños toques de freno. Volando las térmicas el Tempest se mantiene neutro encima del piloto y rara vez abate saliendo de la térmica, lo que muestra lo bien que esta vela soporta las mismas.\n\nVolar en térmica con esta vela de cross es un juego de niños. Tiene un giro suave y perfecto y centra el núcleo con facilidad hasta lo más alto, transmitiendo todas las sensaciones a través de los mandos. La respuesta es muy buena y con sólo la punta de los dedos se mantiene en un giro plano. Incluso en las térmicas fuertes la vela se mantiene muy estable sin moverse y respondiendo bien a los cambios de peso.\n\nEn general las prestaciones de esta vela muestra un potencial tremendo para el vuelo en térmica, ya sea inclinándola sobre el extremos para girar un núcleo pequeño y fuerte donde incluso gira bastante plano y con rendimiento o en las térmicas rotas, el Tempest siempre está en su elemento.\n\nA pesar de que el Tempest posee un comportamiento excelente para salir airosa de cualquier turbulencia, su comportamiento dinámico es maravilloso. Los wingover son muy divertidos y con tan sólo un poco de mando nos ponemos al revés. De nuevo la vela se mantiene sobre raíles e incluso en los giros fuertes la vela se mantiene inflada todo el tiempo.\n\nLa vela es muy estable con el acelerador. El borde de ataque se arruga un poco y el Tempest tiene muy buena pinta incluso acelerada a fondo. Los refuerzos de Mylar en el borde de ataque ayudan a mejorar las prestaciones y la estabilidad de este parapente\n\nEste parapente es uno de los mejores de su categoría en la resolución de las plegadas asimétricas. Sin la intervención del piloto, la vela responde a un plegada grande con tan sólo un pequeño giro, abriendo entre los 90 y los 180 grados sin apenas abatida. Con la ayuda del piloto la vela se estabiliza y abre con increíble rapidez.\n\n**Maniobras de descenso rápido**\n\n![](/images/products/tempest/reviews/gs_4.jpg)\n\n  **Orejas:** Meter las orejas con la banda A dividida es muy fácil. Los extremos se meten con una resistencia moderada y son fáciles de mantener. Pero la maniobra no es demasiado efectiva usando la banda A dividida. Conviene coger las líneas más arriba o usar el acelerador al mismo tiempo para aumentar la tasa de caída. El pilotaje con orejas es fácil y muy bueno, y las orejas salen con una pequeño toque a los mandos.\n\n**Bandas B:** Meter las Bes requiere un esfuerzo moderado y un poco de tacto. Una pequeña tracción a las bandas bes es suficiente para conseguir una pérdida estable y eficaz. Al meter las Bes al mismo tiempo el flujo de aire se interrumpe claramente y el Tempest baja a 8 m/s. de manera muy estable. Si se mete demasiado las bandas el ala se retuerce un poco. Una vez que el piloto suelta las bandas el Tempest vuelve a volar sin tardanza y vuelve al vuelo controlado rápidamente y con confianza.\n\n**Barrena:** Con la facilidad de giro de esta vela española meterla al meterla en barrena se consigue un tasa de descenso muy alta. Una vez en la barrena la Tempest destaca por su excelente maniobrabilidad y con pequeños toques de freno el piloto controla la intensidad de la barrena. También sale muy rápido de la barrena convirtiendo la energía acumulada en ganancia de altura. Hay que tener cuidado si se sale muy rápido de la barrena ya que el ala sube muy rápido y atraviesa su propia turbulencia.\n\n**Especificaciones**\n\n### tallas\n\n### 23\n\n### 25\n\n### 27\n\n### 29\n\nnº de celdas\n\n61\n\n61\n\n61\n\n61\n\npeso en vuelo (kg)\n\n60-80\n\n75-95\n\n90-110\n\n105-130\n\nenvergadura (m)\n\n11,45\n\n11,95\n\n12,38\n\n12,84\n\nenv. proyectada (m)\n\n9,58\n\n10\n\n10,36\n\n10,74\n\nsuperficie (m2)\n\n23,11\n\n25,2\n\n27,06\n\n29,1\n\nsup. proyectada (m2)\n\n20,75\n\n22,59\n\n24,26\n\n26,1\n\nalargamiento\n\n5,66\n\n5,66\n\n5,66\n\n5,66\n\npeso de la vela (kg)\n\n6,7\n\n7\n\n7,3\n\n7,7\n\naltura suspentaje (m)\n\n7,36\n\n7,68\n\n7,96\n\n8,25\n\nhomologación DHV\n\npend,\n\n2\n\n2\n\npend,\n\nvelocidad min. (km/h)\n\n24\n\n24\n\n24\n\n24\n\nvel. frenos sueltos\n\n38\n\n38\n\n38\n\n38\n\nvelocidad max.\n\n58\n\n58\n\n58\n\n58\n\n**Materiales**\n\ntela intradós:\n\nNCV Porcher New Skytex 9092 E85A 45 g/m2\n\ntela extradós:\n\nNCV Porcher New Skytex 9017 E77A 40 g/m2\n\ntela de refuerzo:\n\nNCV Porcher New Skytex 9017 E29A 40 g/m2\n\nlíneas principales:\n\nEdelrid Aramid 1,7 mm\n\nlíneas superiores:\n\nEdelrid Aramid 1,1 mm\n\n### En breve\n\n**Terminación/materiales:** Construcción sólida y cuidadosa de gran calidad.\n\n**\\*\\*\\*\\*\\***\n\n**Despegue:** A excepción de una subida un poco lenta, el inflado de la Tempest es ejemplar en todo tipo de condiciones\n\n**\\*\\*\\*\\***\n\n**Vuelo:** Un parapente DHV 2 sobresaliente. Capacidades excepcionales para el vuelo en térmica y una alto nivel de seguridad. Ofrece un gran placer de pilotaje.\n\n**\\*\\*\\*\\*\\***\n\n**Orejas:** Fáciles y sin problemas. A los tiradores les falta un poco de eficacia. El pilotaje se mantiene muy ágil con las orejas.\n\n**\\*\\*\\*\\***\n\n**Bandas B:** Maniobra práctica y eficaz. Hay que soltarlas con suavidad.\n\n**\\*\\*\\*\\***\n\n**Barrena:**Muy bueno en los giros. Entrada fácil y reacciones precisas a la mínima solicitud del piloto. El Tempest se sale en este apartado.\n\n**\\*\\*\\*\\*\\***\n\n### \\*\n\ndeficiente\n\n### \\*\\*\n\ncorrecto\n\n### \\*\\*\\*\n\nbueno\n\n### \\*\\*\\*\\*\n\nmuy bueno\n\n### \\*\\*\\*\\*\\*\n\nexcelente\n\n**Resumen**\nWindtech ofrece con el Tempest un excelente compromiso entre la alta seguridad pasiva y el equilibrio de una vela amortiguada y divertida categoría DHV 2. Hará muy feliz all piloto de cross que quiera volar una vela fácil y con prestaciones excepcionales, pero también es para el cazador de térmicas al que le encantará su giro. Su maniobrabilidad y agilidad de vuelo enamorará a ambos grupos de pilotos.\n\n![](/images/products/tempest/planform.gif)"
+        },
+        {
+          "id": "02",
+          "title": "ojovolador.com, Abril 2005",
+          "image": "/images/products/tempest/reviews/ov_cover_icon.jpg",
+          "excerpt": "«Una de las cualidades que más nos gustó de la Tempest en cuanto a su comportamiento dinámico es su gran estabilidad en el eje de cabeceo. Es una vela sólida, con una sana tendencia a recuperar el vuelo recto sin grandes trepadas o abatidas.» «Da gusto ver el ala, no tiene arrugas y tiene una línea de freno limpia. El borde de ataque y la definición interna de los cajones son una maravilla. Las bocas son pequeñas, con costillas flotantes para mantener el borde de ataque muy regular en vuelo.»",
+          "body": "![](/images/products/tempest/reviews/ov_cover.jpg)\n\n**Prueba - Windtech Tempest**\n**[www.ojovolador.com](http://www.ojovolador.com)** La fábrica española de parapentes Windtech, que celebra este año su 12º aniversario, ha sorprendido con su nuevo modelo intermedio avanzado, la Tempest, una vela DHV2 destinada a reemplazar a la vez a la Quarx 2 (DHV2) y a la Syncro, el modelo perfo (DHV2-3) de la casa.\n\n![](/images/products/tempest/reviews/ov_01.jpg)\n\nLas razones las encontramos en las notables prestaciones de este parapente para su nivel de seguridad y a las soluciones que la marca ha introducido en ella para conseguir este equilibrio. Entre éstas destacan sus costillas flotantes o los pequeños bolsillos interiores en el intradós del borde de ataque, para otorgarle mejor rendimiento y resistencia a plegadas.\n\nSe trata de una vela completamente nueva, con un perfil más bien grueso, de cajones abiertos, y con una planta y bóveda “calculadas” para dar una torsión aerodinámica que permitiera alcanzar el planeo máximo a todas velocidades, según explican en Windtech. El alaragamiento de la vela llega a 5,66 que la hace una de las más alargadas en su categoría. Es una vela bastante rápida a manos libres y con el acelerador pisado puede llegar sin problema a más de 55k/h, dependiendo de las condiciones y la carga.\n\nWindtech aspira a cubrir las necesidades de un amplio espectro de pilotos con este parapente.\n\nNosotros creemos que a muchos les gustará la estabilidad, su forma de girar y lo fácil que resulta utilizar el pedal del acelerador.\n\nRecibimos una Tempest M para esta prueba, justo a tiempo para llevarla con nosotros a Chile. Fue allí donde la volamos en diversas condiciones y lugares, desde una suave ladera frente al mar en Valdivia, térmicas andinas en Santiago, un ventarrón en La Serena, o la famosa termo-ladera de Iquique, en el desierto de Atacama.\n\n![](/images/products/tempest/reviews/ov_02.jpg)\n\n**Seguridad**\nUna de las cualidades que más nos gustó de la Tempest en cuanto a su comportamiento dinámico es su gran estabilidad en el eje de cabeceo. Es una vela sólida, con una sana tendencia a recuperar el vuelo recto sin grandes trepadas o abatidas.\n\nProbamos muchas plegadas. Tirando una banda A, la vela tiende a mantenerse abierta hasta muy abajo la mano, luego pliega el borde de ataque manteniéndose el ala medio llena. Hay que ser muy enérgico para tumbar toda el ala.\n\n![](/images/products/tempest/reviews/ov_03.jpg)\n\nEl inicio del giro es blando, sin tendencia a dispararse. Con sólo contrarrestar con el cuerpo se podía mantener la trayectoria. Una vez que soltábamos la banda, la vela tendía a reabrirse por sí misma.\n\nDurante las pruebas tuvimos oportunidad de volar en diversos tipos de térmica, algunos vuelos suaves y otros no tanto, con térmicas estrecha y núcleos potentes. En estas condiciones notamos que si un plano se queda sin presión cuesta que pliegue. La pérdida de presión llega más bien en forma de ‘acordeón’, es decir que no se descuelga el ala sino que da la impresión de encogerse sobre sí misma perdiendo envergadura, para volver a recuperarse generalmente sola. Algunas veces nos sorprendió una pequeña plegadita, en que la orejilla se enroscaba un poco pero reabría en el acto. Aparte de eso no llegamos a sufrir ninguna plegada involuntaria importante.\n\n**Las orejas** se meten fácilmente gracias a las A divididas. Se quedan metidas y permiten pilotar con el cuerpo. No salen solas pero con un par de penduleos ya reabren.\n\nUsando cuerpo y freno se puede conseguir entrar en una **espiral centrifugada** en un solo 360, consiguiendo altas tasas de descenso aunque con un esfuerzo físico significativo, como toda maniobra con altas g. Gracias a la característica propia del perfil, que consigue recuperar el vuelo sin grandes trepadas o abatidas, la salida puede ser muy gradual.\n\nProbando **delfines** notamos como está contenida en cabeceo: costaba hacer que la vela abatiera en un ángulo mayor a 45º y en ningún momento se sentía que el borde de ataque quisiera meterse, la vela se mantenía sólida y llena de presión\n\nLas **bandas B** entran tras un buen esfuerzo, pero son muy estables (permiten bajar a entre -5 y -8 m/s.) sin tendencia al \"croisant\" La salida es sana, la vela se arma pronto ganando velocidad y sale por delante sin abatida brusca.\n\nEl **acelerador** de la Tempest no resulta duro y se deja pisar bien en todo el recorrido, algo útil para sacar provecho de las virtudes de este parapente. Volando rápido, mantiene la estabilidad y buenas tasas de caída.\n\n**Buenos acabados**\nDa gusto ver el ala, no tiene arrugas y tiene una línea de freno limpia. El borde de ataque y la definición interna de los cajones son una maravilla. Las bocas son pequeñas, con costillas flotantes (parte del SSS o Security Speed System de Windtech) para mantener el borde de ataque muy regular en vuelo. Lleva bolsillos internos en la parte inferior para evitar que el borde de ataque “flamee” en vuelo acelerado y el rendimiento se mantenga óptimo a traves de toda la polar.\n\n![](/images/products/tempest/reviews/ov_04.jpg)\n\nEl suspentaje y las costillas diagonales internas (dos tipos diferentes de diagonales según el ancho de cajón y perfil, sin intercajones) consiguen un extradós muy limpio, sobretodo a nivel del borde de ataque, lo que se traduce en una mayor eficiencia del perfil y mejor rendimiento en todo el rango de velocidades.\n\n**Inflado**\nComo contrapunto a estas soluciones tecnológicas del diseño, podemos señalar que el borde de ataque es un poco más pesado de lo normal, de forma que hay que aprender a manejar ese peso extra, sobre todo inflando de espalda. Cuando tienes preparada la vela en el suelo los cajones ya mantienen la forma, listos para llenarse de aire. Pero si no hay un viento definido hay que dar un tirón enérgico a las bandas para evitar que el borde de ataque se caiga por su peso. Una vez que infla, sin embargo, el peso del borde de ataque ya no afecta en nada a la vela, que sube pareja y se mantiene compacta, sin apenas tendencia a adelantar o retrasarse.\n\n**Pilotaje y tacto**\n\n![](/images/products/tempest/reviews/ov_05.jpg)\n\nLa Tempest tiene un recorrido de freno relativamente corto. En unos 20 cm podemos acceder al pilotaje dinámico, hacer giros “alegres”, aprovechar las térmicas, sin llegar a la acrobacia. El freno no es ni duro ni blando, con la presión justa para \"sentir\" todo lo que ocurre en el ala.\n\nDe todas las velas Windtech que hemos tenido oportunidad de probar nos parece la más conseguida y divertida a nivel de pilotaje, con un mando directo y mucha sensacion de control sobre el ala. El primer tercio de freno permite hacer giros planos y buscar la tasa de caída mínima. Para hacer giros más escarpados y acrobáticos, la Tempest pide más freno especialmente para terminar de redondear los wingover más inclinados, o para acercarse al punto de la pérdida. De otro modo, en el 95% de los casos nos mantendremos en los primeros 20 cm.\n\nUn detalle curioso: la Tempest viene de fábrica con los frenos muy largos y tuvimos que acortarlos más de 10 cm para poder volar a gusto.\n\n**Rendimiento y referencias**\n\n![](/images/products/tempest/reviews/ov_06.jpg)\n\nSe trata de un ala con un perfil autoestable que funciona muy bien en un amplio espectro de velocidades, se deja llevar con suavidad para aprovechar suaves ascendencias y también es capaz de girar enérgicamente para centrar núcleos estrechos. En cuanto al rendimiento, es una de las velas más rápidas y performantes que hemos probado en su categoría.\n\nNuestro piloto Nacho Montoro, quien voló la Tempest 27 con 98kg, la encontró rápida, dinámica y sólida. Tomando como referencia la UP Trango (DHV2-3), que es su vela habitual, la sensación que tuvo es que la Tempest vuela más, es algo más rápida y ofrece mayor solidez y estabilidad.\n\nEl mejor planeo que le otorga el fabricante es de más de 9 puntos, que coincide con nuestras apreciaciones (para conseguir esa fineza habrá que volar muy fino, con un arnés aerodinámico, pisando un poco el acelerador).\n\nLa tasa de caída mínima es cercana a 1m/s con unos 3 ó 4 kg de freno, a alrededor de 30 k/h. A manos libres alcanza los 38 km/h anunciados por el fabricante.\n\nLos 58 k/h de velocidad máxima anunciados por el fabricante nos parecen realistas, siempre y cuando el ala vaya cargada. La tasa de caída a altas velocidades se mantiene muy bien, con lo cual es una vela rápida y seguramente muy competitiva en la categoría DHV2.\n\n**¿Para quién?**\n\n![](/images/products/tempest/reviews/ov_07.jpg)\n\nEs asequible a pilotos confirmados en DHV1-2 que deseen dar el paso a la categoría superior. La vela es viva y responde muy bien a los frenos, así que hay que cuidar el sobrepilotaje. El inflado requiere algo de pericia.\n\nLos pilotos acostumbrados a la categoría 2 se encontrarán con un parapente en el tope de su clase pero que se deja llevar muy bien; para ellos podría ser una evolución natural.\n\nLos pilotos de categorías superiores (perfo o DHV 2-3) van a encontrarse con un parapente que posiblemente vuela más que su actual 2-3, pero con un comportamiento más seguro. Para ellos sería un buen cambio si lo que buscan es volar más seguro sin perder rendimiento.\n\nPor sus prestaciones es una buena opción para competidores que quieran participar en la categoría DHV 2."
+        },
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Marzo-Abril 2005",
+          "image": "/images/products/tempest/reviews/pvl_cover_icon.jpg",
+          "excerpt": "«Velocidad, planeo y mando…» «El despegue es fácil, las bocas quedan siempre pre-infladas por sus refuerzos y sólo hay que considerar el peso adicional a la hora de subirla de espaldas sin viento.» «Lo más destacable en vuelo es su giro, ágil y rápido. Responde muy bien al freno, el cual no es ni duro ni blando en su primer tercio. Si no se compensa el giro con el mando exterior, el ala aumenta la inclinación de forma franca…»",
+          "body": "![](/images/products/tempest/reviews/pvl_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech Tempest SSS**\nEl esperado reemplazo del Quark 2 trae más rendimiento, con una capacidad de giro y aceleración sobresalientes.\n\nHereda los refuerzos flotantes de doble vela en los intercajones del borde de ataque, desarrollados para el Tactic, pero sin sus bocas trapezoidales semi-cerradas.\n\nEn realidad todo es nuevo: perfil, planta y bóveda, con la torsión adaptado para el vuelo rápido. Suspentaje simplificado a dos pisos para reducir la resistencia parásita.\n\n![](/images/products/tempest/reviews/pvl_01.jpg)\n\nCajones abiertos, de espesor variable, con el borde de ataque muy sólido. Permitiendo un pilotaje ágil, fácil de entender y modular con la dosis de freno (abate poco).\n\nEnrosca con gran facilidad y el giro se templa a nada que se sujete el mando exterior. El acelerador brinda una ganancia neta evidente y explotable sin miramientos hasta medio pedal e incluso se deja pisar para llegar al límite sin que el borde de ataque ceda o se arrugue.\n\nVelocidad, planeo y mando son cualidades comunes (adaptadas a cada categoría) en los modelos actuales de Windtech: Tempus, Pulsar, Kinetik, Tempest, Tactic y Bantoo.\n\n**4** years with the Quarx (1 and 2), and it was time for a renewal. This time there has not been just small adjustments in the trim and line layout, they have made a completely new wing. Its planform, aspect ratio and the complexity of the leading edge suggest more of a high performance model than an intermediate.\n\n![](/images/products/tempest/reviews/pvl_02.jpg)\n\n*S.S.S.: sistema de costillas flotantes en los intercajones, con doble vela. Da rigidez al borde de ataque, elimina arrugas y mejora el comportamiento y rendimiento del ala acelerada. A cambio, más peso en el inflado y cierta complejidad de fabricación.*\n\n  **4** años con los Quark (1 y 2) pedían una renovación. Esta vez no han sido pequeños cambios en el calado y suspentaje sino hacer un ala nueva. Su planta, alargamiento y el complejo borde de ataque hablan más de un modelo “perfo” avanzado que de una intermedia básica.\n\nSuspentaje a 2 pisos muy simplificado (en favor del rendimiento), bocas de cajón abiertas y borde de ataque rígido gracias al sistema S3 de refuerzos de intercajón y doble vela. Cada costilla va muy reforzada en la parte delantera con dacron grueso.\n\nToda el ala tiene un nivel de definición remarcable para un perfil nuevo, caracterizado por la gran redondez del borde de ataque y la posición algo avanzada del espesor máximo.\n\nLos estabilos siguen siendo los clásicos de Windech (definen la personalidad de todos sus modelos, junto a la estética tricolor con los brazos de la W invertida).\n\nPara la cohesión interna, paneles trapezoidales diagonales y transversales, cintas de carga internas para unir las cascadas y borde de ataque lleno de refuerzos gruesos y ribeteados en las costillas e intercostillas, así como en el perímetro de las bocas.\n\nBorde de salida galonado con mylar, freno cada costilla y media y bandas con un acelerador largo de doble polea (blando) y la A desdoblada no sólo para hacer orejas sino para que las puntas no piquen tanto como el centro al acelerar (mayor estabilidad).\n\n**Gira como quieras**\n\n![](/images/products/tempest/reviews/pvl_03.jpg)\n\nEl despegue es fácil, las bocas quedan siempre pre-infladas por sus refuerzos y sólo hay que considerar el peso adicional a la hora de subirla de espaldas sin viento.\n\nLo más destacable en vuelo es su giro, ágil y rápido. Responde muy bien al freno, el cual no es ni duro ni blando en su primer tercio. Si no se compensa el giro con el mando exterior, el ala aumenta la inclinación de forma franca y de seguir insistiendo con el mando interior se va hacia la barrena sin bloqueos en el alabeo. Pero si se cadencia con el mando exterior, todo cambia. Aumenta su incidencia en giro y se muestra muy apta para el vuelo de térmica, con suficiente esfuerzo al freno como para no abusar sin darse cuenta ni una dureza excesiva para fatigarse.\n\n![](/images/products/tempest/reviews/pvl_04.jpg)\n\n*Bóveda pronunciada en los extremos. Bocas abiertas y línea alargada y estilizada para un ala avanzada nivel 2.*\n\nSi hay turbulencia (como la de las térmicas invernales, con aire muy frío y denso), el centro puede perder tensión y el estabilo doblarse hacia adentro. No se pliega por delante sino que intentan enrollarse un par de cajones del propio estabilo sobre sí mismos. Escuchas el ruido, sientes la vela y cuando miras, está de nuevo en su sitio.\n\nEl acelerador es blando y su respuesta franca, con una ganancia neta de velocidad clara en la primera mitad del recorrido, que sigue aumentando sin sentir debilidad alguna en el borde de ataque (no se aplasta apenas) así que el sistema que tanto defiende su diseñador (Waldo) la verdad es que funciona aunque estéticamente esos refuerzos se vean destensados en vuelo normal.\n\nLa seguridad, acorde con el centro del espectro DHV-2.\n**Ficha Técnica**\n**Inflado:** correcto, no adelanta y pesa\n**Inicio de viraje:** inmediato y directo\n**Inversión de giro:** viva, banqueo ágil\n**Giro lento:** cambia completamente, dócil\n\n**Estabilidad**\n**Vuelo lento:** aguanta el freno y endurece\n**Vuelo normal:** rápido y sólido\n**Vuelo rápido:** aceleración franca\n**Cabeceo:** el centro puede destensarse\n**Alabeo:** ligero o rápido según se pique\n**Giro:** sensible al uso del mando exterior\n**Pérdida:** alejada, es raro pasarse\n**Tensión:** el estabilo llega a doblarse\n\n**Equimamiento**\nRefuerzo b. ataque dacron\nFreno cada 1,5 celdas\nIntercostillas flotantes\nTrapecios diagonales\nPuños de freno rígidos\nSuspentaje en 2 pisos\nCierres de freno con imán Acelerador: 16 cm\nGuías plástico en maillones\nRecorrido pedal: 29 cm\nBanda A desdoblada en B (para acelerador y orejas)\nBocas de cajón rectangulares\n12 cajones cerrados\nBoca central: 24 x 11 cm - boca menor: 16 x 6 cm\nAncho de cajones: Reducción de 24 a 16 cm\nGalón de mylar en el borde de fuga\n\n**Materiales** Tejido: Nylon NCV Skytex E85A, E77A y E29A de 45 grs/m2\nSuspentaje: Aramida Edelrid de 1,1 - 1,3 - 1,5 - 1,7 y 2 mm ø\n\n**Prestaciones (Tempest 27)**\n\ncarga alar\n\n108 kg (3,99 kg/m2)\n\nvelocidad mínima\n\n24 Km/h\n\ntasa de caída mínima 50% freno\n\n32 Km/h\n\nmáximo planeo (frenos libres)\n\n38 Km/h\n\nmáxima 100% acelerador\n\n52 Km/h\n\ntasa de caída mínima\n\n1,1 m/s a 32 Km/h\n\nplaneo máximo\n\naprox. 8,8 a 38 Km/h\n\nMediciones: a 1.300 m QNH y 2º C, (Skywatch Pro y Compeo)\n\n**Características**\n\n### talla\n\n### 23\n\n### 25\n\n### 27\n\n### 29\n\nsuperficie real (m2)\n\n23,11\n\n25,2\n\n27,06\n\n29,1\n\nsup. proyectada (m2)\n\n20,75\n\n22,59\n\n24,26\n\n26,1\n\nenvergadura (m)\n\n11,,45\n\n11,95\n\n12,38\n\n12,84\n\nenv. proyectada (m)\n\n9,58\n\n10\n\n10,36\n\n10,74\n\nalagramiento real\n\n5,66\n\n5,66\n\n5,66\n\n5,66\n\nalagamiento proy.\n\n4,42\n\n4,42\n\n4,42\n\n4,42\n\ncuerda máxima (m)\n\n2,50\n\n2,61\n\n2,70\n\n2,80\n\ncuerda media (m)\n\n2,02\n\n2,11\n\n2,19\n\n2,27\n\ncuerda mímima (m)\n\n0,64\n\n0,65\n\n0,67\n\n0,69\n\nnº de celdas\n\n61\n\n61\n\n61\n\n61\n\nbandas\n\n4\n\n4\n\n4\n\n4\n\naltura suspentaje (m)\n\n7,36\n\n7,68\n\n7,96\n\n8,25\n\npeso de la vela (kg)\n\n6,7\n\n7\n\n7,3\n\n7,7\n\npeso en vuelo (kg)\n\n60-80\n\n75-95\n\n90-110\n\n105-130\n\nhomologación DHV\n\nen curso\n\n2\n\n2\n\nen curso\n\nDiseño: Alvaro Valdés.\nFabricante: Windtech (Gijón, España).\nProducción: España."
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tempest > introduction",
+      "tagline": "haute rendement",
+      "description": [
+        "La Tempest est notre nouvelle aile intermédiaire avancé destinée au plus grand nombre, du pilote régulier au pilote de compétition.",
+        "Homologuée DHV 2, elle est équipée de l'ultime évolution de notre système SSS (Security Speed System) constitué d'une serie de mini cloisons flottantes. Ce procédé inovant exclusif renforce le bord d'attaque et améliore la sécurité ainsi que les prestations de l'aile sur toute la polaire de vitesse.",
+        "Grâce à ce système et à l'utilisation d'un profil auto-stable, l'allongement de la Tempest est le plus elevé de sa catégorie. Le virage, vraiment exceptionnel, est plus rapide, plus homogène et plus précis que sur nos précédents modèles intermédiaires.",
+        "En conclusion, la Tempest est une aile qui possède des performances d'aile de compétition mais qui reste accessible à la grande majorité des pilotes réguliers."
+      ],
+      "characteristics": [
+        "Le profil à été calculé afin de donner une torsion aérodynamique capable d'obtenir un plané maximal à toutes les vitesses.",
+        "La tailles des cellules et leur épaisseur et variable tout au long de l'envergure. Des cloisons diagonales de 2 types différents sont disposées en fonction de la taille des caissons et de leur emplacement sur le profil. L'aile est réalisée sans intercaissons et sans coutures extérieures.",
+        "Le suspentage à été réduit afin de diminuer la traînée induite. Les cellules sont toutes ouvertes, la rigidité exceptionnelle du bord d'attaque étant obtenue grâce à notre système exclusif : le SSS (Security Speed System). Tout ceci se traduit par des prestations en hausse et un niveau de sécurité jamais atteint à ce jour sur une aile de cette catégorie."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "23,11",
+              "25,2",
+              "27,06",
+              "29,1"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "20,75",
+              "22,59",
+              "24,26",
+              "26,1"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,45",
+              "11,95",
+              "12,38",
+              "12,84"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,58",
+              "10",
+              "10,36",
+              "10,74"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,66",
+              "5,66",
+              "5,66",
+              "5,66"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,42",
+              "4,42",
+              "4,42",
+              "4,42"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,50",
+              "2,61",
+              "2,70",
+              "2,80"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,64",
+              "0,65",
+              "0,67",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,36",
+              "7,68",
+              "7,96",
+              "8,25"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "6,7",
+              "7",
+              "7,3",
+              "7,7"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "24-58",
+              "24-58",
+              "24-58",
+              "24-58"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "pend,",
+              "2",
+              "2",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée DHV 2 (25-27-29) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23",
+        "25",
+        "27",
+        "29",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "black-orange",
+        "blue-grey",
+        "red-blue",
+        "red-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/tempest/01.jpg",
+      "/images/products/tempest/02.jpg",
+      "/images/products/tempest/03.jpg"
+    ],
+    "planform": "/images/products/tempest/planform.gif",
+    "colours": [
+      "/images/products/tempest/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5962_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5962_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5962_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5963_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5963_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5963_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5964_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5964_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5964_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5967_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5967_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5967_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5985_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5985_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5985_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5984_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5984_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5984_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5989_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5989_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5989_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5974_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5974_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5974_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5993_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5993_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5993_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5999_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5999_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5999_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5995_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5995_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5995_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6000_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6000_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6000_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6003_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6003_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6003_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6021_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6021_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6021_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6024_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6024_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6024_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6027_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6027_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6027_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6031_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6031_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6031_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_6033_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_6033_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_6033_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest-swiss_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest-swiss_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest-swiss_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest-swiss1_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest-swiss1_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest-swiss1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest-swiss2_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest-swiss2_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest-swiss2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5674_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5674_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5674_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5675_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5675_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5675_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempest/gallery/tempest_5671_lr.jpg",
+        "mr": "/images/products/tempest/gallery/tempest_5671_mr.jpg",
+        "hr": "/images/products/tempest/gallery/tempest_5671_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/tempest/manual.jpg",
+      "pdf": "/images/products/tempest/windtech_tempest_mn-en.pdf",
+      "file": "windtech_tempest_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

@@ -1,0 +1,811 @@
+{
+  "slug": "tecno",
+  "oldSlug": "tecno",
+  "name": "Tecno",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tecno > features",
+      "tagline": "high performance · intermediate",
+      "description": [
+        "The Tecno is an advanced intermediate suitable for a wide range of paraglider pilots. It has an excellent glide, even at high speeds, and is a veritable tour-de-force when it comes to long transitions against headwinds and valley breezes, making it possible to achieve those big-distance XC flights. However, the greatest feature of the Tecno is its high level of safety making it well suited for the recreational weekend pilot as well as the serial competitor.",
+        "The Tecno excels is turbulent air; its new cutting-edge profile and the balance of inner aerodynamic tension across the wing give a smooth ride even in rough conditions. The floating reinforcements of the double leading edge (S.A.S) have an even better definition than the Tempest. They are smaller, improving the airflow around the wing and increasing collapse resistance.",
+        "The Tecno turns incredibly tightly and efficiently, so you can exploit every thermal bubble and fly with your wing tip almost touching the slope, to make the most out of every single bit of lift. The speed bar is light and direct, giving a very high top speed whilst maintaining an excellent glide."
+      ],
+      "characteristics": [
+        "New profile, which is very solid with the aerofoil thickness moved forwards to reduce over-pitching and give outstanding levels of safety.",
+        "Optimized tension across the leading and trailing edges, to improve general balance and turn radius.",
+        "Cell width reduces across the span, towards the tips. There are two kinds of diagonal ribs, depending on the thickness and width of the cell. No external seams on either top or bottom surface. No intermediate cells.",
+        "The line layout has been optimised to drastically reduce the total line length, greatly reducing total drag - especially at high speeds.",
+        "Fully-open, ultra-high definition leading edge; the SAS also makes the L/E extremely rigid. This makes the Tecno's incredible balance of high safety, top performance and consummate handling the cream of the crop amongst intermediate wings."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "23.21",
+              "25.30",
+              "27.10",
+              "29.15"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "20.51",
+              "22.40",
+              "24.00",
+              "25.85"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.50",
+              "11.96",
+              "12.41",
+              "12.88"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.30",
+              "9.79",
+              "10.16",
+              "10.55"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.7",
+              "5.7",
+              "5.7",
+              "5.7"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.4",
+              "4.4",
+              "4.4",
+              "4.4"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.50",
+              "2.61",
+              "2.70",
+              "2.80"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.64",
+              "0.65",
+              "0.67",
+              "0.69"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.40",
+              "7.70",
+              "7.95",
+              "8.30"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "6.7",
+              "6.9",
+              "7.3",
+              "7.6"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "21-57",
+              "21-57",
+              "21-57",
+              "21-57"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "2",
+              "2",
+              "2",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 10 mm"
+        }
+      ],
+      "certification": "Certified DHV 2 in sizes 23, 25, 27 and 29 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "blue-orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, May 2007",
+          "image": "/images/products/tecno/reviews/pvl_69_cover_icon.jpg",
+          "excerpt": "The successor to the Tempest retains many of its qualities: good handling, speed, good tension in the leading edge once it is fully accelerated. It is robust and has a well finished construction and has the special floating ribs system in the secondary cells around the leading edge of the glider. They have changed the profile, taking advantage of the new generation of profiles more stable with its maximum thickness more forward…",
+          "body": "![](/images/products/tecno/reviews/pvl_69_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «TECNO»**\nThe successor to the Tempest retains many of its qualities: good handling, speed, good tension in the leading edge once it is fully accelerated. It is robust and has a well finished construction and has the special floating ribs system in the secondary cells around the leading edge of the glider.\n\nThey have changed the profile, taking advantage of the new generation of profiles more stable with its maximum thickness more forward. They have reduced weight in the leading edge dacron pieces and the risers suffered a diet process (now they are thinner, but with a reinforced accelerator line). It has new aesthetic, higher speed and higher stability in dutch roll. The fact is that they have improved a wing that was already very highly classified in its category, and this was not an easy job.\n\n![](/images/products/tecno/reviews/pvl_69_01.jpg)\n\nThe designer Alvaro Valdes has refined the twist angles, he has elongated a bit the stabilos and he has made better a wing, a wing that is an easy intermediate, safe and great performance wise paraglider. A wing to make xc flights with dignity. It weights almost a kilo less than the Tempest but is still very reinforced, especially in the leading edge and the in the inner structure of v-ribs.\n\n**S.A.S.** is the acronym for the ribs floating parts in the leading edge of the advanced Windtech wings. This are some reinforcements pockets in the secondary cells with a double fabric in top and bottom surface which gives stiffness without changing the profile at the leading edge. These ones in the Tecno model are lighter and more efficient. Yes, another pillar of its structural cohesion and great tension throughout the speed range and in turbulent air. The trapezoid v-ribs (attached in the middle of the main profiles) are bind to each other with large transversal and horizontal panels. The stabilo is also increased its size by 20cm. This changes the glider tension since they are pulling out the canopy and contributes to the smooth appearance from the surface of the extrados. For the same reason the canopy now is more difficult to collapse and the wing improves in stability and safety. It has a elliptical planform (new aesthetics), line setup every 3 cells, mostly 2-floors (very easy to unravel and prepare before takeoff), but at the wing-tips where it has 3 floors for a better adjustment of the twist and angle of attack.\n\nThe new profile has its maximum thickness more advanced. It is the same used in the new wing Arial, now all A certified in the EN certification.\nThe leading edge is thick and solid (when fully accelerated barely loses its shape). The vault is fairly flat, except in the corners where there is an ellipse which descends toward the cells closed and the small stabilo fully profiled. The twist angle effect have more benefits in the stabilo that in the Tempest and it looks more negative the middle. It has big air in takes, always open for a comfortable inflation. It comes up nicely but does not overshoot the pilot and tolerates a lot of brake without being sensitive to the changes in the load. It is extremely easy to maintain the wing inflated and the brake responds from low speeds. Easy handling on the ground.\n\n**«HI-TEC» Thin risers**\n\n![](/images/products/tecno/reviews/pvl_69_02.jpg)\n\nThey are thin (10mm), made out of aramid in the inner section. The are nicely manufactured and aerodynamic. With double aluminum pulley and strong dynemma line for the accelerator. The A is divided (to make big ears) and easily adjust the depth of the tip during the acceleration process. The brake handles are rigid and have magnets. A plastic cover protects the small maillons and prevents openings and an O-ring prevents the lines from moving.\n\nThe speed system allows to speed up up to 53km/h when removing the lower pulley and according to the manufacturer it reaches 57km/h in the X-trem Lite version with unsheathed lines. With the serial configuration (certified), you can be speed it up as much as possible with full confidence since the leading edge shows no sign of weakness. But always use it with caution in turbulence or near the ground. Quick but stable, which makes it more usable at high speed.\n\n**In flight**\n\n![](/images/products/tecno/reviews/pvl_69_03.jpg)\n\nHands up also flies fast and turns quickly. First it turns more slowly but then when you pull the brakes harder and with 30cm of brake input (when not playing with the outside brake) it accelerates and truly begins to turn. This capability allows you to adjust the radio and speed of rotation depending on the momentum of the flight (or descent maneuver). It responds back to you with a lot of good energy. The brake travel is long, a bit heavy but very transmitting. The big ears are not big and you have to use the brakes to reinflate them quickly. They increase 2km/h the glider speed.\nWhen you use half of the speed bar, the glide angle is only decreased by one third, which gives you an idea of how great is this wing to make XC distance and progress. Handling, speed and stability\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *fast inflation, does not anticipate*\n\n• • •\n\nInitiation of the turn : *instant and agile*\n\n• • •\n\nTurn reversal : *dynamic and speedy*\n\n• • •\n\nTurns in very slow flight : *temper the warping*\n\n• • •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *holds heavy braking*\n\n• • •\n\nNormal flight : fast with free braking\n\n• • •\n\nAccelerated flight : *stable*\n\n• • •\n\nPitch : *neutral*\n\n• •\n\nRoll : *vigorous from medium brake*\n\n• •\n\nTurns : *use external brake to adjust*\n\n• •\n\nStall : *delayed, long brake, informs*\n\n• • •\n\nTension : *solid, good internal structure*\n\n• • •\n\n### Homologation > [see Tecno M DHV test](http://www.dhv.de/typo/Paragliding_and_Hang.651.0.html)\n\nDHV 2\n\n### Materials\n\nFabric\n\nTop surface: Skytex Evolution 44 grs/m2\nBottom: 40 grs/m2. Ribs: (hard finish), 40 g/m2\n\nLines\n\nAramida 1.1 - 1.7 mm ø\n\n**Performance (Tecno M)**\n\n### Speed\n\nMin speed\n\n22 km/h\n\nSpeed 50% brake\n\n32 km/h\n\nTrim speed\n\n39 km/h\n\nMax speed (100% accelerator)\n\n50-53\\* km/h\n\nMin sink rate\n\n1.1 m/s at 32 km/h\n\nBest glide\n\n9 to 39 km/h\n\nWing loading\n\n110 kg (4,06 kg/m2)\n\n*\\*Measures at 750m QNH and 18ºC*\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés\n**Production** Gijón (Spain) and Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tecno > introducción",
+      "tagline": "altas prestaciones · intermedia",
+      "description": [
+        "La Tecno es una nueva intermedia avanzada. Posee un excelente planeo a alta velocidad con lo que es ideal para transiciones con el viento de cara y contra las brisas de valle y conseguir grandes vuelos. No obstante su nivel de seguridad es muy alto con lo que está indicada para el piloto ocasional de fin de semana hasta el competidor de clase serial. En condiciones turbulentas es donde la Tecno más brilla. Su nuevo perfil y el equilibrio de tensiones la permite atravesar masas de aire turbulento con tranquilidad.",
+        "Los refuerzos flotantes del doble borde de ataque del S.A.S. está más conseguido que en el Tempest con refuerzos más pequeños que permiter mejorar el flujo de aire alrededor del ala y prevenir las plegadas.",
+        "El eficiente radio de giro de la Tecno es muy reducido lo que permite explotar cualquier burbuja térmica y pegarse al relieve para aprovechar la ascendencia. El acelerador es suave y directo permitiendo una alta velocidad máxima y un gran planeo."
+      ],
+      "characteristics": [
+        "Nuevo perfil más estable y con el espesor más adelantado para reducir el cabeceo y aumentar la seguridad.",
+        "Tensión optimizada del borde de ataque y borde de fuga para mejorar el balance general y el radio de giro.",
+        "Anchura de celdas y espesor variables a lo largo de la envergadura.",
+        "Diagonales de 2 tipos diferentes dependiendo del ancho de cajon y perfil.",
+        "Sin intercajones, todo costuras internas.",
+        "El suspentaje es muy reducido para reducir la resistencia inducida. Las bocas son abiertas dando al borde de ataque una definición muy alta y gracias al S.A.S. muchísima rigidez. Todo esto se traduce en las mejores prestaciones y un nivel de seguridad desconocido en entre los parapentes intermedios."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "23,21",
+              "25,30",
+              "27,10",
+              "29,15"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "20,51",
+              "22,40",
+              "24,00",
+              "25,85"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,50",
+              "11,96",
+              "12,41",
+              "12,88"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,30",
+              "9,79",
+              "10,16",
+              "10,55"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,7",
+              "5,7",
+              "5,7",
+              "5,7"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,4",
+              "4,4",
+              "4,4",
+              "4,4"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,50",
+              "2,61",
+              "2,70",
+              "2,80"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,64",
+              "0,65",
+              "0,67",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,40",
+              "7,70",
+              "7,95",
+              "8,30"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "6,7",
+              "6,9",
+              "7,3",
+              "7,6"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "21-57",
+              "21-57",
+              "21-57",
+              "21-57"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "2",
+              "2",
+              "2",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 10 mm"
+        }
+      ],
+      "certification": "Homologado DHV 2 (23-25-27-29) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "blue-orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Mayo 2007",
+          "image": "/images/products/tecno/reviews/pvl_69_cover_icon.jpg",
+          "excerpt": "La sucesora de la Tempest conserva muchas de sus cualidades: giro, velocidad, buena tensión del borde de ataque en turbulencia al acelerar, construcción robusta y el sistema de costillas flotantes de intercajón en todo el borde de ataque. Le han cambiado el perfil, aprovechando la nueva generación de perfiles más estables con su espesor máximo adelantado. Han aligerado un poco los numerosos refuerzos de las bocas de cajón y han puesto a dieta las bandas…",
+          "body": "![](/images/products/tecno/reviews/pvl_69_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «TECNO»**\nLa sucesora de la Tempest conserva muchas de sus cualidades: giro, velocidad, buena tensión del borde de ataque en turbulencia al acelerar, construcción robusta y el sistema de costillas flotantes de intercajón en todo el borde de ataque.\n\nLe han cambiado el perfil, aprovechando la nueva generación de perfiles más estables con su espesor máximo adelantado. Han aligerado un poco los numerosos refuerzos de las bocas de cajón y han puesto a dieta las bandas (que ahora son delgadas, pero con el cordón del acelerador reforzado). Nueva estética, mayor velocidad y estabilidad en alabeo. Mejorar un ala que ya estaba muy conseguida en esta categoría no es fácil.\n\n![](/images/products/tecno/reviews/pvl_69_01.jpg)\n\nSu diseñador Álvaro Valdés ha afinado las torsiones, alargado un poco los estabilos y mejorado la que es un ala intermedia fácil, segura y de buenas prestaciones, para avanzar y hacer distancia dignamente. Pesa casi un kilo menos que la Tempest y sigue estando reforzada, especialmente en el borde de ataque y la estructura de diagonales con sus puentes interiores.\n\n**S.A.S.** son las siglas para las costillas flotantes del borde de ataque de las velas avanzadas de Windtech. Unos refuerzos de intercajón con bolsillos de doble tela en intradós y extradós que dan rigidez sin quitar libertad a la piel del borde de ataque. En esta Tecno aún son más ligeros y eficientes. Otro pilar de su cohesión estructural y excelente tensión en todo el rango de velocidades y en turbulencia, son los trapecios diagonales (llegan a media costilla) y se unen entre sí con grandes paneles transversales horizontales. Además, han aumentado el tamaño del estabilo en 20 cm haciendo que éste tire más del ala dando mayor tensión y contribuyendo al buen aspecto (liso) de la superficie del extradós. Por el mismo motivo, ahora las puntas son más difíciles de plegar y el ala gana estabilidad. Planta elíptica (nueva estética), suspentaje cada 3 cajones, a 2 pisos mayoritariamente (muy fácil de desenredar y preparar para el despegue), salvo en las puntas (3 pisos para un mejor ajuste de la torsión y el giro).\n\nEl nuevo perfil tiene su espesor máximo más adelantado. Es el mismo usado en la nueva vela Arial, que ha pasado ¡Todo A! en la homologación EN.\nEl borde de ataque se muestra grueso y sólido (ni acelerando al máximo pierde apenas su forma). La bóveda es bastante plana, salvo las puntas donde desciende en elipse, hacia los cajones cerrados y la pequeña aleta de estabilo carenada. Las torsiones de incidencia son más positivas en los extremos que en el Tempest y un pelín más picadas en el centro. Con bocas grandes, siempre abiertas para un inflado cómodo. Sube bien, no adelanta y tolera mucho freno sin ser sensible a las pérdidas de carga. El ala se aguanta con gran facilidad arriba inflada y el freno responde desde velocidades bajas. Manejo fácil en tierra.\n\n**Bandas Finas «HI-TECH»**\n\n![](/images/products/tecno/reviews/pvl_69_02.jpg)\n\nMás delgadas (10 mm), reforzadas con el alma de aramida. Limpias y aerodinámicas. Con doble polea de aluminio y cordón de dynemma (fuerte) para el acelerador. La A está dividida (para hacer orejas con facilidad y ajustar el calado de la punta al acelerar). Puños rígidos y cierre de imán. Termorretráctiles protegiendo los pequeños maillones superiores y su rosca, además de una junta tórica para que no se muevan las líneas abajo.\n\nEl sistema de acelerador permite alcanzar 53 km/h si se prescinde de la polea inferior y según el fabricante llega a 57 km/h en la versión XT con cuerdas finas. Con el reglaje de serie (y homologado), puede acelerarse al máximo en total confianza porque el borde de ataque no da muestras de debilidad. Pero usarlo siempre con precaución en turbulencia o cerca del suelo. Rápida pero estable, lo que hace su velocidad más aprovechable.\n\n**En vuelo**\n\n![](/images/products/tecno/reviews/pvl_69_03.jpg)\n\nA frenos libres también vuela deprisa y gira enseguida. Primero se inclina más despacio y a partir de 30 cm de freno o cuando no se toca el mando exterior, empieza abanquear y acelera de verdad. Esa capacidad permite ajustar el radio y velocidad del giro según la fase de vuelo (ascendencia o maniobra). Restituye bien la energía y el mando es largo, poco duro (aún así transmite). Las orejas no son grandes y hay que frenar para sacarlas, aumentan 2 km/h la velocidad y con el acelerador a la mitad, el planeo apenas se degrada un tercio, lo que da la medida de lo adecuada que es la Tecno para hacer distancia y progresar. Giro, velocidad y estabilidad.\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado, *preinfla enseguida, no adelanta*\n\n• • •\n\nInicio de viraje, *inmediato y ágil*\n\n• • •\n\nInversión de giro, *dinámica y rápida*\n\n• • •\n\nGiro muy lento, *templa el alabeo*\n\n• • •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento, *aguanta mucho freno*\n\n• • •\n\nVuelo normal, *rápida a frenos libres*\n\n• • •\n\nVuelo rápido, *estable, no aplasta la boca*\n\n• • •\n\nCabeceo, *neutro, avanza con el banqueo*\n\n• •\n\nAlabeo, *vigoroso desde medio freno*\n\n• •\n\nGiro, *usar el freno exterior para ajustarlo*\n\n• •\n\nPérdida, *tardía, freno largo, avisa*\n\n• • •\n\nTensión, *sólida, buena estructura interna*\n\n• • •\n\n### Homologación > [ver test DHV Tecno M](http://www.dhv.de/typo/Paragliding_and_Hang.651.0.html)\n\nDHV 2\n\n### Equipamiento\n\nEspesor perfil: 17% Freno cada 1,5 costillas\n\nTrapecios diagonales Cierres de puño con imán\n\nVelcro de limpieza Puño de freno rígido\n\nAcelerador: 15 cm Recorrido pedal: 33 cm\n\nSuspentaje: 5 bandas, 2 y 3 pisos, líneas cada 3 celdas.\n\nBandas finas 10 mm kévlar. A dividida (orejas y acel.)\n\nMaillones inoxidables con termorretráctil\n\nBocas de cajón: de 24x10 a 16x7 cm\n\nCajones: 47 abiertos (con intercostillas b.a.) y 14 cerrados\n\nGalón mylar borde fuga y refuerzo borde ataque dacron.\n\n### Materiales\n\nTejido\n\nExtradós borde ataque: Skytex Evolution 44 grs/m2\nResto: 40 grs/m2. Costillas: (hard finish), 40 g/m2\n\nSuspentaje\n\nAramida 1,1 - 1,7 mm ø\n\n**Prestaciones (Tecno M)**\n\n### Velocidades\n\nMínima\n\n22 km/h\n\nTasa de caída mínima 50% freno\n\n32 km/h\n\nMáximo planeo (frenos libres)\n\n39 km/h\n\nMáxima: 100% acelerador\n\n50-53\\* km/h\n\nTasa de caída mínima\n\n1.1 m/s a 32 km/h\n\nPlaneo Máximo\n\n9 a 39 km/h\n\nCarga\n\n110 kg (4,06 kg/m2)\n\n*\\*Mediciones a 750 m QNH y 18º C (\\*) usando una sola polea*\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés\n**Producción** Gijón (España) y Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tecno > introduction",
+      "tagline": "haute rendement · intermédiaire",
+      "description": [
+        "La Tecno est un nouvelle intermédiaire avancée. Il possède un vol plané excellent à haute vitesse avec ce qu'il est idéal pour transitions avec le vent de cara et contre les brises de vallée et d'obtenir de grands vols. Cependant son niveau de sécurité est très alto avec ce qu'elle est indiquée pour le pilote occasionnel de week-end jusqu'au concurrent de classe serial. Dans des conditions turbulentes il est où la Tecno brille plus. Son nouveau profil et l'équilibre tensiones de la permet de traverser des masses d'air turbulent avec tranquillité.",
+        "Les renforcements flottants du double bord d'attaque del S.A.S est plus obtenu que dans le Tempest avec des renforcements plus petits que permiter améliorer le flux d'air autour de l'ala et prévoir celles pliées.",
+        "L'efficace rayon de virement de la Tecno est très réduit ce qui permet d'exploiter toute bulle thermique et être collé au relief pour profiter l'ascendencia. de l'accélérateur est lisse et direct en permettant une haute vitesse maximale et un grand planeo."
+      ],
+      "characteristics": [
+        "Nouveau profil plus stable et avec l'épaisseur la plus avancée pour réduire le tangage et augmenter la sécurité.",
+        "Tension optimisée du bord attaque et bord de vol pour améliorer le bilan général et le rayon de virement.",
+        "Largeur cellules et épaisseur variables le long de l'envergure.",
+        "Diagonales de 2 types différents suivant le large tiroir et profil.",
+        "Sans intertiroir, tout veines internes.",
+        "Le suspentaje est très réduit pour réduire la résistance induite.",
+        "Les bouches sont ouvertes en donnant au bord d'attaque une définition très haute et grâce au S.A.S. énormément de rigidité. Tout ceci est traduit dans les meilleures prestations et un niveau de sécurité inconnu dans entre les parapentes intermédiaires."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "23,21",
+              "25,30",
+              "27,10",
+              "29,15"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "20,51",
+              "22,40",
+              "24,00",
+              "25,85"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,50",
+              "11,96",
+              "12,41",
+              "12,88"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,30",
+              "9,79",
+              "10,16",
+              "10,55"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,7",
+              "5,7",
+              "5,7",
+              "5,7"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,4",
+              "4,4",
+              "4,4",
+              "4,4"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,50",
+              "2,61",
+              "2,70",
+              "2,80"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,64",
+              "0,65",
+              "0,67",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,40",
+              "7,70",
+              "7,95",
+              "8,30"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "6,7",
+              "6,9",
+              "7,3",
+              "7,6"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-95",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "21-57",
+              "21-57",
+              "21-57",
+              "21-57"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "2",
+              "2",
+              "2",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 10 mm"
+        }
+      ],
+      "certification": "Homologuée DHV 2 (23-25-27-29) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/tecno/01.jpg",
+      "/images/products/tecno/02.jpg",
+      "/images/products/tecno/03.jpg"
+    ],
+    "planform": "/images/products/tecno/planform.gif",
+    "colours": [
+      "/images/products/tecno/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2533_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2533_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2533_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2470_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2470_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2470_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2534_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2534_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2534_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_1432_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_1432_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_1432_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2501_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2501_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2501_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_1487_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_1487_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_1487_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2566_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2566_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2566_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2495_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2495_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2495_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2565_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2565_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2565_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2598_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2598_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2598_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2607_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2607_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2607_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2482_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2482_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2482_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2846_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2846_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2846_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2820_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2820_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2820_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tecno/gallery/tecno_2850_lr.jpg",
+        "mr": "/images/products/tecno/gallery/tecno_2850_mr.jpg",
+        "hr": "/images/products/tecno/gallery/tecno_2850_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/tecno/manual.jpg",
+      "pdf": "/images/products/tecno/windtech_tecno_mn-en.pdf",
+      "file": "windtech_tecno_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

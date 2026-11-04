@@ -1,0 +1,824 @@
+{
+  "slug": "fenix",
+  "oldSlug": "fenix",
+  "name": "Fenix",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "fenix > features",
+      "tagline": "high tec · competition serial class",
+      "description": [
+        "Fenix is the new high performance wing from Windtech for experienced pilots wishing to accomplish long cross country flights or pilots that want to compete in Serial Class with the best performances in the market but in an easy and relax way avoiding the stress and tension of a competition glider.",
+        "Now you can exploit any weak and broken thermal thanks to the direct and accurate handling characteristic plus an amazing sink rate. However the Fenix excels at full speed even in rough air with the long and efficient speed system and the optimized wingtip torsion for full speed flying looking for stability. These characteristics make possible to add a plus in safety compared with the other competitors.",
+        "The Fenix line plan is minimized to improve performances especially in turbulent air. With only 3 rows of lines it has an astonishing performance at full speed without sacrificing any safety and the fact that we use advance an light materials and the special nylon wires in the leading edge (SBS) we achieve an easy inflation during launch in spite of being a high aspect ratio wing. This is shown in the spectacular C class certification in three sizes.",
+        "It will be very difficult to improve this design and it represents a huge leap forward in technology and aeronautical design, special when you know we started this project from a blank sheet. The Fenix is a superb wing that will cause admiration and passion among pilots in all the take off of planet earth."
+      ],
+      "characteristics": [
+        "High aspect ratio with only three rows of line and a direct and efficient speed system with a maximum speed of almost 60Km/h.",
+        "Evolutive profile span wise making possible more stability when using the pedal.",
+        "Minirbis in trailing edge improving turns at low speed and sink rate during turbulent and wake thermal flying in leading edge",
+        "Optimized construction in all details such as SBS wires, socket velcro for debris/sand cleaning, puffy handles equipped with swivels or special coating in competition lines form Liros that reduce parasite drag to a minimum and improve material fatigue over the long term."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "22",
+          "24",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "21.76",
+              "24.87",
+              "26.8",
+              "28.84"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "18.67",
+              "21.32",
+              "23.05",
+              "24.76"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "12.03",
+              "12.83",
+              "13.34",
+              "13.83"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "10.18",
+              "10.59",
+              "10.97"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "6.65",
+              "6.65",
+              "6.65",
+              "6.65"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.86",
+              "4.86",
+              "4.86",
+              "4.86"
+            ]
+          },
+          {
+            "label": "max. root",
+            "unit": "cm",
+            "values": [
+              "2.27",
+              "2.43",
+              "2.53",
+              "2.61"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "67",
+              "67",
+              "67",
+              "67"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.38",
+              "7.88",
+              "8.2",
+              "8.49"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.9",
+              "6.2",
+              "6.5",
+              "6.8"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "45-60",
+              "55-75",
+              "70-95",
+              "80-110"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-75",
+              "70-95",
+              "85-110",
+              "100-130"
+            ]
+          },
+          {
+            "label": "max. speed*",
+            "unit": "Km/h",
+            "values": [
+              "58 (±2)",
+              "58 (±2)",
+              "58 (±2)",
+              "58 (±2)"
+            ]
+          },
+          {
+            "label": "glide",
+            "unit": "",
+            "values": [
+              "10.6",
+              "10.6",
+              "10.6",
+              "10.6"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "C pend.",
+              "C",
+              "C",
+              "C"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Dynema/Kevlar 0.6/1.1/1.7/2.1 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Certified EN C in sizes 22, 27 and 29 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "22",
+        "24",
+        "27",
+        "29",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Five Standard Colours:",
+      "colourNames": [
+        "red",
+        "blue",
+        "white",
+        "orange",
+        "green"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "fenix > introducción",
+      "tagline": "alta tecnología · competición clase serial",
+      "description": [
+        "Fenix es la nueva vela de alto rendimiento de Windtech para pilotos experimentados que desean realizar largos vuelos de \"cross\" o competir en Clase Serial con las mejores prestaciones del momento y de una manera tranquila y relajada sin la tensión y el stress de una vela de competición.",
+        "El mando es directo y preciso y la excelente tasa de caída en giro permite explotar térmicas rotas y débiles. Pero la Fenix también destaca por un acelerador largo, eficiente e increíblemente estable a velocidad máxima incluso en aire turbulento gracias a las torsiones optimizadas para el vuelo acelerado de las puntas del ala. Todo esto permite disponer de un plus de seguridad sobre el resto de competidores.",
+        "El mapa de líneas de la Fenix se ha reducido al máximo para mejorar las prestaciones, sobre todo en aire turbulento. Con tan sólo tres líneas de suspentaje las prestaciones son inmejorables a máxima velocidad sin quitar un ápice de seguridad y gracias a los materiales más avanzados y ligeros y al sistema de sables en el borde de ataque (SBS) el inflado es sencillo y fácil a pesar de ser un parapente con bastante alargamiento prueba de ello es su excelente homologación en clase C.",
+        "Será difícil mejorar esta Fenix ya que representa sin duda un paso de gigante en tecnología y diseño aeronáutico partiendo de una hoja en blanco y que será sin duda la admiración de los pilotos en cualquier despegue del planeta."
+      ],
+      "characteristics": [
+        "Vela de gran alargamiento con tres líneas de suspentaje y acelerador directo y eficaz permitiendo alcanzar una velocidad máxima de casi 60 km/h.",
+        "Perfil evolutivo a lo largo de la envergadura permitiendo mayor estabilidad a la hora de usar el pedal del acelerador.",
+        "Mini costillas en el borde de fuga para mejorar la precisión en el giro a baja velocidad y la tasa de caída en situaciones de térmica débil o rota.",
+        "Construcción optimizada cuando los detalles más mínimos como el SBS en el borde de ataque; velcros de vaciado de suciedad en el estabilos; puños de freno acolchados y con quitavueltas o la inducción especial de las líneas de competición de Liros que permiten reducir la resistencia parásita a la mínima expresión, y mejorar la durabilidad y la resistencia a la abrasión."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "22",
+          "24",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "21,76",
+              "24,87",
+              "26,8",
+              "28,84"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "18,67",
+              "21,32",
+              "23,05",
+              "24,76"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "12,03",
+              "12,83",
+              "13,34",
+              "13,83"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,53",
+              "10,18",
+              "10,59",
+              "10,97"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "6,65",
+              "6,65",
+              "6,65",
+              "6,65"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,86",
+              "4,86",
+              "4,86",
+              "4,86"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,27",
+              "2,43",
+              "2,53",
+              "2,61"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "67",
+              "67",
+              "67",
+              "67"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,38",
+              "7,88",
+              "8,2",
+              "8,49"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,9",
+              "6,2",
+              "6,5",
+              "6,8"
+            ]
+          },
+          {
+            "label": "peso del piloto",
+            "unit": "kg",
+            "values": [
+              "45-60",
+              "55-75",
+              "70-95",
+              "80-110"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-75",
+              "70-95",
+              "85-110",
+              "100-130"
+            ]
+          },
+          {
+            "label": "velocidad máx*",
+            "unit": "Km/h",
+            "values": [
+              "58 (±2)",
+              "58 (±2)",
+              "58 (±2)",
+              "58 (±2)"
+            ]
+          },
+          {
+            "label": "planeo",
+            "unit": "",
+            "values": [
+              "10,6",
+              "10,6",
+              "10,6",
+              "10,6"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "C pend.",
+              "C",
+              "C",
+              "C"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Dynema/Kevlar 0,6/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologado EN C (en las tallas 24, 27 y 29) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "22",
+        "24",
+        "27",
+        "29",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cinco Colores de Serie:",
+      "colourNames": [
+        "red",
+        "blue",
+        "white",
+        "orange",
+        "green"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "fenix > introduction",
+      "tagline": "haute technologie · compétition",
+      "description": [
+        "La Fenix est la nouvelle voile de performance EN C développée par Windtech pour les pilotes expérimentés, amateurs de vols de distance ou qui désirent participer aux compétitions «Sérial Class» avec une voile offrant le meilleur niveau de performances du moment en toute tranquillité et confiance, sans le stress des machines de compétition.",
+        "Le pilotage est direct et précis, avec un très bon taux de chute en virage qui permet d’exploiter parfaitement les thermiques les plus faibles. La Fenix est cependant remarquable par l’efficacité de son accélérateur qui offre une incroyable stabilité à vitesse max même en air turbulent grâce à un calage optimisé pour le vol rapide des bouts d’aile. Tout cela contribue à offrir un des meilleur compromis sécurité/performance de la catégorie.",
+        "Le plan de suspentage de la Fenix en trois lignes a été optimisé et réduit au maximum pour réduire la trainée. L’utilisation des meilleurs matériaux en termes de technicité et légèreté, ainsi que le système de joncs SBS en bord d’attaque qui permet un gonflage d’une déconcertante facilité au regard de l’allongement. Partie d’une page blanche, développée en toute indépendance avec les dernières innovations du design aéronautique qui expliquent son excellente homologation en classe C, la Fenix ne laisse aucun pilote indifférent sur tous les sites de vol de la planète."
+      ],
+      "characteristics": [
+        "Voile a grand allongement totalement maitrisé et exploitable.",
+        "Suspentage en trois lignes, accélérateur direct et efficace permettant d’atteindre une vitesse max de 60 km/h.",
+        "Profil évolutif sur l’ensemble de l’envergure permettant un usage total de l’accélérateur grâce a un parfait contrôle des variations d’incidences.",
+        "Minis inter caissons en bord de fuite pour optimiser la précision et le taux de chute du virage, en particulier à basse vitesse, et pour l’exploitation des thermiques les plus faibles et désorganisés.",
+        "Construction optimisée dans les moindres détails : système SBS en bord d’attaque, ouvertures de vidange avec velcros aux stabilos, poignées de freins ergonomiques avec émerillons, enduction spéciale des suspentes non gainées Liros pour minimiser la résistance parasite et améliorer la longévité ainsi que la résistance à l’abrasion."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "22",
+          "24",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "21,76",
+              "24,87",
+              "26,8",
+              "28,84"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "18,67",
+              "21,32",
+              "23,05",
+              "24,76"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "12,03",
+              "12,83",
+              "13,34",
+              "13,83"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,53",
+              "10,18",
+              "10,59",
+              "10,97"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "6,65",
+              "6,65",
+              "6,65",
+              "6,65"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,86",
+              "4,86",
+              "4,86",
+              "4,86"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,27",
+              "2,43",
+              "2,53",
+              "2,61"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "67",
+              "67",
+              "67",
+              "67"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,38",
+              "7,88",
+              "8,2",
+              "8,49"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,9",
+              "6,2",
+              "6,5",
+              "6,8"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "45-60",
+              "55-75",
+              "70-95",
+              "80-110"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-75",
+              "70-95",
+              "85-110",
+              "100-130"
+            ]
+          },
+          {
+            "label": "vitesse max*",
+            "unit": "Km/h",
+            "values": [
+              "58 (±2)",
+              "58 (±2)",
+              "58 (±2)",
+              "58 (±2)"
+            ]
+          },
+          {
+            "label": "finesse",
+            "unit": "",
+            "values": [
+              "10,6",
+              "10,6",
+              "10,6",
+              "10,6"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "C pend.",
+              "C",
+              "C",
+              "C"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Dynema/Kevlar 0,6/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologuée EN C (24, 27 et 29) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "size",
+        "22",
+        "24",
+        "27",
+        "29",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Cinq Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "blue",
+        "white",
+        "orange",
+        "green"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/fenix/01.jpg",
+      "/images/products/fenix/02.jpg",
+      "/images/products/fenix/03.jpg"
+    ],
+    "planform": "/images/products/fenix/planform.gif",
+    "colours": [
+      "/images/products/fenix/colours.png"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0006_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0006_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0006_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0017_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0017_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0017_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0013_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0013_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0013_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_p1020034_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_p1020034_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_p1020034_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_p1020041_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_p1020041_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_p1020041_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_p1020037_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_p1020037_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_p1020037_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0406_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0406_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0406_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0444_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0444_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0444_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0440_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0440_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0440_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_p1020140_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_p1020140_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_p1020140_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_xago4_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_xago4_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_xago4_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_xago_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_xago_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_xago_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0064_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0064_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0064_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0073_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0073_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0073_hr.jpg"
+      },
+      {
+        "lr": "/images/products/fenix/gallery/fenix_0078_lr.jpg",
+        "mr": "/images/products/fenix/gallery/fenix_0078_mr.jpg",
+        "hr": "/images/products/fenix/gallery/fenix_0078_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/fenix/manual.jpg",
+      "pdf": "/images/products/fenix/windtech-fenix_mn-en.pdf",
+      "file": "windtech-fenix_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2006-01",
+  "year": 2006,
+  "n": 1,
+  "date": "2006-01-12",
+  "icon": "/images/news/2006/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "First paramotor flight over «Las Médulas»!",
+      "excerpt": "We started 2006 with a beautiful historic flight over the 'Las Medulas' roman gold mines, a famous Cultural Landscape…",
+      "body": "![](/images/news/2006/01.jpg)\n\n[more info about Las Médulas](http://www.fundacionlasmedulas.com)\n\nWe started 2006 with a beautiful historic flight over the 'Las Medulas' roman gold mines, a famous Cultural Landscape and World Heritage Site in northern Spain, to complete the photo gallery for the Spiro, Windtech's new intermediate paramotor wing.\n\n*The Spanish Champions Jesús Vega and Juanjo were with us during this magnificent flight, and the views of the Spiro over the roman gold mines, with the amazing red landscape formations and deep crevasses cut into the cliff faces below us, were truly spectacular.*"
+    },
+    "es": {
+      "title": "Primer vuelo de paramotor sobre Las Médulas.",
+      "excerpt": "El 2006 los empezamos sobrevolando las minas de oro de las Médulas para completar la galería de imágenes del Spiro…",
+      "body": "![](/images/news/2006/01.jpg)\n\nEl 2006 los empezamos sobrevolando las minas de oro de las Médulas para completar la galería de imágenes del **Spiro**.\n\nLos campeones de España de paramotor Jesús Vega y Juanjo nos acompañaron en el vuelo. Las imágenes de **Spiro**s en las minas de oro romanas con sus espectacualres carcavas y formaciones rojizas son realmente espectaculares."
+    },
+    "fr": {
+      "title": "Premier vol en paramoteur au dessus de «Las Médulas».",
+      "excerpt": "",
+      "body": "![](/images/news/2006/01.jpg)\n\nNous avons démarré l'année 2006 avec un magnifique et historique survol de \"Las Médulas\". \"Las Médulas\" sont d'anciennes mines d'or romaines faisant partie du patrimoine culturel Mondial situées dans le Nord de de l'Espagne. De quoi enrichir la gallerie photo de la **Spiro**, la nouvelle aile intermédiaire paramoteur de chez Windtech.\n\nLe champion d'Espagne Jesus Vega et Juanjo étaient en notre compagnie durant ce vol magnifique. Les vues de la **Spiro** au dessus des mines d'or romaines, avec ces étonnantes formations minérales rouges et ces profondes crevasses entaillant les falaises sous nous, sont vraiment spectaculaires."
+    }
+  }
+}

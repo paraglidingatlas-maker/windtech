@@ -1,0 +1,785 @@
+{
+  "slug": "eos",
+  "oldSlug": "eos",
+  "name": "Eos",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "eos > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "Eos, the new intermediate paraglider by Windtech. Eos is the latest intermediate paraglider from Windtech. It falls between the Bios and the Duster in terms of performance. While its capabilities match the best ENB wings, its ease of use and passive safety make it one of the safest wings in its category.",
+        "The updated suspension distribution and a more closed canopy help improve internal pressure and prevent collapses in turbulent conditions or at maximum speeds.",
+        "The profile is more refined than previous models, and the brake lines feature special tensioners that reduce line length, resulting in more direct and less physical control. With this handling and excellent sink rate, the Eos performs well in any type of condition and thermals, even in narrow or challenging cores.",
+        "The accelerator is smooth and highly efficient, allowing for maximum speed without compromising glide performance. This enables you to maximize glide ratio during transitions and embark on long cross-country flights or even venture into competition flying.",
+        "Constructed with semi-lightweight materials, the Eos allows you to enjoy Hike and Fly adventures while fitting all your gear into a compact backpack. Additionally, the materials used are highly resistant, ensuring durability over time.",
+        "The Eos is also available with trimmer-equipped risers, making it suitable for powered flights. Its easy inflation, performance, and stability make it ideal for both free-flying and powered flight activities."
+      ],
+      "characteristics": [
+        "New profile and canopy design. The canopy is closed at the ends for improved stability and roll control. Takeoffs are even smoother, providing better pilot control, especially in smooth ascending air.",
+        "The Eos is lightweight without compromising fabric strength, extending its lifespan. The different sizes have a weight ranging from 4kg for the smallest to 5kg for the largest.",
+        "Optimized construction with cross-linked Rigid Foil on the leading edge, dirt discharge Velcro on the stabilo, padded brake handles with twist removers, and ergonomic balls for easier piloting.",
+        "The accelerator is highly efficient and smooth to operate, with a high maximum speed that maintains a flat polar curve at all times, allowing for seamless transitions between thermals at high speeds.",
+        "Four certified sizes available, accommodating a weight range of 65 to 120kg."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23 (XS)",
+          "25 (S)",
+          "27 (M)",
+          "29 (L)"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "22.9",
+              "24.8",
+              "27.3",
+              "29.3"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "19.4",
+              "21.8",
+              "23.7",
+              "25.6"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.33",
+              "11.85",
+              "12.41",
+              "12.90"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "9.13",
+              "9.69",
+              "10.11",
+              "10.50"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.65",
+              "5.65",
+              "5.65",
+              "5.65"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.2",
+              "4.2",
+              "4.2",
+              "4.2"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.57",
+              "2.68",
+              "2.76",
+              "2.87"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.97",
+              "7.27",
+              "7.48",
+              "7.77"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "228",
+              "236",
+              "274",
+              "302"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "4.2",
+              "4.6",
+              "4.9",
+              "5.3"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "upper & lower surface",
+          "value": "Dominico D 20 32 gr/m2"
+        },
+        {
+          "label": "supported ribs",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "unsupported and diagonal ribs",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "main lines",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "mid and upper lines",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "risers",
+          "value": "Cousin 12 mm aramid"
+        }
+      ],
+      "certification": "Certified EN B in sizes XS, S, M and L with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23 (XS)",
+        "25 (S)",
+        "27 (M)",
+        "29 (L)",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "orange",
+        "green",
+        "light blue",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "sports · intermediate",
+      "blurb": "Excellent performance in all areas, without compromising the security and safety aspects for the advancing pilot."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "eos > introducción",
+      "tagline": "deportiva · intermedia",
+      "description": [
+        "Eos es la nueva vela intermedia de Windtech. Una intermedia situada entre la Bios y la Duster . Las prestaciones están a la altura de las mejores velas ENB pero su facilidad de uso y su seguridad pasiva la colocan entre las velas más seguros de la categoría.",
+        "La nueva distribución del suspentaje y un bóveda más cerrada ayudan a mejorar la presión interna y evitar plegadas en condiciones turbulentas o cuando volamos a velocidad máxima.",
+        "El perfil está más afinado que en modelos precedentes y el freno lleva unos tensores especiales que reducen las lineas del freno y ayudan a conseguir más directo y menos físico. Con este giro y una gran tasa de caída la Eos sube en cualquier tipo de condición y en cualquier tipo de térmica por más que sean con núcleos estrechos o difíciles de centrar.",
+        "El acelerador es blando y muy eficiente permitiendo una velocidad máxima sin degradar el planeo lo que te permite maximizar la fineza entre transiciones y poder ambicionar largos vuelos de cross country e iniciarse en la competición",
+        "Se trata de una vela con una construcción semi-ligera lo que te permite disfrutar de vuelos de Hike and Fly y meter todo el equipo en una mochila de reducido tamaño. Además los materiales utilizados son los más resistentes al paso del tiempo.",
+        "La Eos también se puede pedir con bandas con trimers par poder usarla en motor ya que su facilidad de inflado y su rendimiento y estabilidad la hacen ideal para la practica del vuelo libre y del vuelo con motor."
+      ],
+      "characteristics": [
+        "Nuevo perfil y nueva bóveda. La bóveda se cierra en los extremos para conseguir más la estabilidad y control de alabeo. Los despegues mejoran son aún más sencillos y transmite un mejor control al piloto sobre todo en aire suave ascendente.",
+        "La Eos es ligera sin usar tejidos de poco gramaje con lo que se alarga la vida util de la misma. Así todo las tallas tienen un peso contenido entre 4 kg las mas pequeñas 5 kg las más grandes.",
+        "Construcción optimizada con Rigid Foil cruzado en el borde de ataque; velcros de vaciado de suciedad en el estabilo; puños de freno acolchados y con quita vueltas y bolas ergonómicas para facilitar el pilotaje.",
+        "Acelerador eficiente muy suave de accionar y con una alta velocidad máxima que mantiene la polar plana en todo momento permitiendo transiciones entre térmicas sin degradar el planeo a altas velocidades.",
+        "4 tallas homologadas con un rango de pesos de 65 a 120 kg."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23 (XS)",
+          "25 (S)",
+          "27 (M)",
+          "29 (L)"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "22,9",
+              "24,8",
+              "27,3",
+              "29,3"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "19,4",
+              "21,8",
+              "23,7",
+              "25,6"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,33",
+              "11,85",
+              "12,41",
+              "12,90"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "9,13",
+              "9,69",
+              "10,11",
+              "10,50"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,65",
+              "5,65",
+              "5,65",
+              "5,65"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consumo líneas",
+            "unit": "m",
+            "values": [
+              "228",
+              "236",
+              "274",
+              "302"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "4,2",
+              "4,6",
+              "4,9",
+              "5,3"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extradós & intradós",
+          "value": "Dominico D 20 32 gr/m2"
+        },
+        {
+          "label": "costillas con anclaje",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "costillas sin anclaje y diagonales",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "lineas principales",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "lineas medias y superiores",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "bandas",
+          "value": "Cousin 12 mm aramid"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas XS, S, M y L) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23 (XS)",
+        "25 (S)",
+        "27 (M)",
+        "29 (L)",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "orange",
+        "green",
+        "light blue",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "deportivo · intermedio",
+      "blurb": "De rendimiento excelente en todos los aspectos sin perder compromiso en seguridad y aptitudes para el piloto avanzado."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "eos > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "Eos, la nouvelle voile intermédiaire de Windtech. Eos est la dernière voile intermédiaire de Windtech. Elle se situe entre la Bios et la Duster en termes de performances. Bien que ses prestations correspondent aux meilleures voiles ENB, sa facilité d'utilisation et sa sécurité passive en font l'une des voiles les plus sûres de sa catégorie.",
+        "La répartition optimisée du suspentage et des ouvertures plus étroites en bord d’attaque contribuent à améliorer la pression interne et à éviter les fermetures en conditions turbulentes ou à vitesse accélérée.",
+        "Le profil est plus fin que celui des modèles précédents, et les lignes de freins sont dotées de tenseurs spéciaux qui en réduise le nombre et la longueur, offrant un contrôle plus direct et moins physique. Cette maniabilité associé à un excellent taux de chute, font de l'Eos une redoutable machine à exploiter les thermiques ; même les plus étroits et difficiles.",
+        "L'accélérateur est doux et très efficace, permettant d'atteindre une vitesse maximale sans compromettre la finesse, ce qui vous permet de maximiser la plané lors des transitions et de réaliser de longs vols en cross-country ou de vous initier à la compétition.",
+        "Construite avec des matériaux semi-légers, l'Eos vous permet de profiter de vols \"Hike and Fly\" tout en rangeant tout votre équipement dans un sac à dos compact. De plus, les matériaux utilisés sont sélectionnés pour offrir une très bonne tenue dans le temps.",
+        "L'Eos est également disponible avec des élévateurs équipés de trims, ce qui la rend adaptée au vol motorisé. Sa facilité de gonflage, ses performances et sa stabilité en font un choix idéal pour le vol libre et le vol motorisé."
+      ],
+      "characteristics": [
+        "Nouveau profil et design de voilure. La voûte se ferme aux extrémités pour améliorer la stabilité et le contrôle en roulis. Les décollages sont encore plus faciles en offrant au pilote un parfait contrôle même dans les conditions les plus délicates.",
+        "L'Eos est légère, sans compromis sur la qualité et la résistance des tissus, ce qui favorise sa durée de vie. Les différentes tailles ont un poids compris entre 4 kg pour les plus petites et 5 kg pour les plus grandes.",
+        "Construction optimisée avec Rigid Foil croisé en bord d'attaque, velcros d'évacuation de la saleté au niveau du stabilo, poignées de frein confort avec des émerillons anti-vrille et des boules ergonomiques pour faciliter le pilotage.",
+        "L'accélérateur est très efficace et facile à actionner, avec une vitesse maximale élevée qui maintient une courbe polaire plate sur tout le débattement, permettant des transitions entre les thermiques sans grande dégradation de la finesse à haute vitesse.",
+        "Quatre tailles homologuées sont disponibles, couvrant une plage de poids de 65 à 120 kg."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23 (XS)",
+          "25 (S)",
+          "27 (M)",
+          "29 (L)"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "22,9",
+              "24,8",
+              "27,3",
+              "29,3"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "19,4",
+              "21,8",
+              "23,7",
+              "25,6"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,33",
+              "11,85",
+              "12,41",
+              "12,90"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,13",
+              "9,69",
+              "10,11",
+              "10,50"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,65",
+              "5,65",
+              "5,65",
+              "5,65"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "corde max.",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consommation en ligne",
+            "unit": "m",
+            "values": [
+              "228",
+              "236",
+              "274",
+              "302"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "4,2",
+              "4,6",
+              "4,9",
+              "5,3"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extrados & intrados",
+          "value": "Dominico D 20 32 gr/m2"
+        },
+        {
+          "label": "profils principaux",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "profils secondaires",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "suspentes supérieures et moyennes",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Cousin 12 mm aramid"
+        }
+      ],
+      "certification": "Homologuée EN B (XS, S, M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23 (XS)",
+        "25 (S)",
+        "27 (M)",
+        "29 (L)",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "orange",
+        "green",
+        "light blue",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "sport · intermédiaire",
+      "blurb": "Notre aile intermédiaire destinée au plus grand nombre. Pour tous ceux qui souhaitent progresser avec sérénité."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/eos/01.jpg",
+      "/images/products/eos/02.jpg",
+      "/images/products/eos/03.jpg"
+    ],
+    "planform": "/images/products/eos/planform.gif",
+    "colours": [
+      "/images/products/eos/colours.png"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_orange_1_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_orange_1_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_orange_1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_orange_2_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_orange_2_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_orange_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_orange_3_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_orange_3_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_orange_3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_green_1_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_green_1_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_green_1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_green_2_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_green_2_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_green_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_green_3_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_green_3_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_green_3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_ligth_blue_1_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_ligth_blue_1_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_ligth_blue_1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_ligth_blue_2_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_ligth_blue_2_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_ligth_blue_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_ligth_blue_3_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_ligth_blue_3_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_ligth_blue_3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_lime_1_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_lime_1_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_lime_1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_lime_2_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_lime_2_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_lime_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/eos/gallery/windtech_eos_lime_3_lr.jpg",
+        "mr": "/images/products/eos/gallery/windtech_eos_lime_3_mr.jpg",
+        "hr": "/images/products/eos/gallery/windtech_eos_lime_3_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "ZxG5U4YNZ90"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/eos/manual.jpg",
+      "pdf": "/images/products/eos/windtech_eos_mn.pdf",
+      "file": "windtech_eos_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/eos.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 3
+}

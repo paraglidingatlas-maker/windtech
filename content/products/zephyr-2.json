@@ -1,0 +1,719 @@
+{
+  "slug": "zephyr-2",
+  "oldSlug": "zephyr-2",
+  "name": "Zephyr-2",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr-2 > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "The Zephyr-2 is the latest intermediate wing designed by Windtech to satisfy the maximum number of pilots looking for a paraglider with many new and unique features that excels for its sink rate combined with an efficient and fun handling to maximize performance when climbing in weak and broken thermals. This is a complete new design starting from zero and there are plenty of new features that put this design above all the others wings in the market in safety and comfort.",
+        "The amazing performance on this wing is the result of a new profile that keeps stability and is a user friendly as any school glider but offers a plus in glide and speed and at the same time is very forgiving when making mistakes when deep braking. The result is a direct handling and the wing is responding immediately to brake input without any delay to profit from any lift we may find in our flight.",
+        "This is an three line concept -a pure three liner- without cascades in the rear part (the typical C-D cascade). Therefore the glide angle at high speed is not so badly degraded as in other recreational wings. The glide at maximum speed excels in the Zephyr-2. It is one point higher than in the Zephyr-1, which was already one of the best in the market in this type of wings.",
+        "Certified EN B the Zephyr-2 is the perfect balance for pilots looking for confidence, comfort and the performances of a modern XC wing. It is a wing unmatched among competitors when climbing and going fast and far in all type of flying conditions."
+      ],
+      "characteristics": [
+        "The cell openings have been reduced and their positioning optimized. Therefore performances are improved but low speed flying behaviour is also optimized. The pressure inside the canopy thanks to this new setup is greatly improved making this wing very collapse resistant.",
+        "New profile and new arch. The vault is flatter in the middle and has a more balanced and constant arch toward the wing tips for a slightly increased aspect ratio. This feature improves stability and pitch control. Launching is easier now and the pilot feels the wing closer at all moments.",
+        "New diagonals. The Zephyr-2 is constructed with partial V-ribs improving the top sail without increasing weight which translates directly into better behaviour in rough air and a better inflation in no wind conditions.",
+        "New set up of the attachment points to reduce the number of them and new V-rib internal structure making possible to have a unique three liner with very little line consumption and not loosing any comfort or safety.",
+        "Miniribs in trailing edge improving turns at low speed and sink rate during turbulent and weak thermal flying.",
+        "Optimized construction in all details such as SBS leading edge battens, socket Velcro for debris/sand cleaning, puffy handles equipped with swivels or special coating in competition lines form Liros that reduce parasite drag to a minimum and improve material fatigue over the long term."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "26.30",
+              "28.36",
+              "30.30"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "22.7",
+              "24.5",
+              "26.2"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "12.0",
+              "12.6",
+              "13.0"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9.90",
+              "10.24"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.6",
+              "5.57",
+              "5.57"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.46",
+              "7.75",
+              "8.02"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.2",
+              "5.6",
+              "5.9"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "50-75",
+              "60-85",
+              "85-100"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "70-95",
+              "80-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "max. speed",
+            "unit": "km/h",
+            "values": [
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "glide",
+            "unit": "",
+            "values": [
+              "9.5",
+              "9.7",
+              "9.9"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B pend.",
+              "B",
+              "B pend."
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Dynema/Kevlar 0.6/1.1/1.7/2.1 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Certified EN B in size S, M and L with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "orange",
+        "gray"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr-2 > introducción",
+      "tagline": "alta tecnología · competición clase serial",
+      "description": [
+        "La Zephyr-2 es la última intermedia diseñada por Windtech para satisfacer al mayor número de pilotos que busquen una intermedia rápida pero con muy buena tasa de caída y un giro divertido a la vez que eficaz para poder subir en térmicas flojas y rotas.",
+        "La Zephyr-2 se ha diseñado desde cero y son numerosas las novedades e innovaciones que la permiten destacar y ponerse por encima del resto de intermedias del mercado.",
+        "Las excelentes prestaciones son fruto de un nuevo perfil que permite mantener las estabilidad y confort como si se tratara de una vela de escuela pero ofreciendo un plus en prestaciones y perdonando a la vez errores de pilotaje a la hora de sobre mandar con los frenos. El mando es más directo y la vela reacciona inmediatamente sin demoras ni titubeos para poder explotar todo tipo de ascendencias que podamos encontrar en vuelo.",
+        "Se trata de una intermedia con solo tres líneas y sin cascadas piramidales en la parte de atrás con los que al acelerar el planeo no se degrada como en otras 3 líneas en las que el borde de salida se dobla al tener una cascada C-D que frena y degrada la senda de planeo. Sin duda el planeo a alta velocidad es la característica más llamativa de esta nueva intermedia. De hecho está un punto por encima de la anterior Zephyr-1 que ya de por si era uno de los mejores en este tipo de parapentes.",
+        "Homologada EN B la Zephyr-2 es la combinación perfecta para aquellos pilotos que buscan confianza, comodidad prestaciones de una vela de cross moderna y sin rival a la hora de subir, correr y llegar lejos en todo tipo de condiciones."
+      ],
+      "characteristics": [
+        "las aberturas del borde de ataque se ha reducido y se ha optimizado su posición. Esto aumenta las prestaciones pero también mejora el vuelo a velocidades lentas y la presión general del parapente que hace que sea muy resistente a las plegadas.",
+        "Nuevo perfil y nueva bóveda. La bóveda se aplana y es más progresiva en los extremos para mejorar el alargamiento proyectado y la estabilidad y control de alabeo. Los despegues son aún más sencillos y transmite un mejor control al piloto en todo momento.",
+        "Nuevas diagonales. La Zephyr-2 está equipada con diagonales a trozos que mejoran la limpieza del extradós sin incrementar el peso. Todo ello mejora el comportamiento de la vela en turbulencia y los despegues sin viento.",
+        "Nueva disposición de los puntos de anclaje para reducir los mismos a la mínima expresión y nueva disposición de la estructura interna de la vela optimizando las diagonales. El resultado es que la Zephyr-2 es una auténtica tres líneas con poquísimos metros de suspentaje sin perder un ápice de seguridad y comodidad.",
+        "Mini costillas en el borde de fuga para mejorar la precisión en el giro a baja velocidad y la tasa de caída en situaciones de térmica débil o rota.",
+        "Construcción optimizada cuando los detalles más mínimos como el SBS en el borde de ataque; velcros de vaciado de suciedad en el estabilos; puños de freno acolchados y con quita vueltas o la inducción especial de las líneas de competición de Liros que permiten reducir la resistencia parásita a la mínima expresión, y mejorar la durabilidad y la resistencia a la abrasión."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "26,30",
+              "28,36",
+              "30,30"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "22,7",
+              "24,5",
+              "26,2"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "12,0",
+              "12,6",
+              "13,0"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "9,53",
+              "9,90",
+              "10,24"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,57",
+              "5,57"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,46",
+              "7,75",
+              "8,02"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,2",
+              "5,6",
+              "5,9"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "50-75",
+              "60-85",
+              "85-100"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "70-95",
+              "80-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "velocidad max",
+            "unit": "km/h",
+            "values": [
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "planeo",
+            "unit": "",
+            "values": [
+              "9,5",
+              "9,7",
+              "9,9"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B pend.",
+              "B",
+              "B pend."
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Dynema/Kevlar 0,6/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas S, M y L) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "orange",
+        "gray"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr-2 > introduction",
+      "tagline": "haute technologie · compétition",
+      "description": [
+        "La Zephyr-2 est la dernière création de voile intermédiaire développée par Windtech pour répondre à l’attente de la majorités des pilotes qui cherchent une voile intermédiaire rapide avec un très bon taux de chute, ainsi qu’un virage homogène et efficace pour l’exploitation des thermiques en toutes conditions.",
+        "Le concept de la Zephyr-2 a été développé a partir d’une page blanche en intégrant les dernières innovations afin d’offrir un produit majeur dans la gamme des parapentes intermédiaires sur le marché.",
+        "Les remarquables prestations offertes par cette voile sont le fruit d’un travail sur un nouveau profil offrant la stabilité et le confort en vol d’une voile école, avec en particulier une grande tolérance sur les approximations de pilotage au niveau de la gestion des freins. Les commandes sont plus directes et la voile réagit immédiatement pour exploiter au mieux tout type d’ascendances.",
+        "Il s’agit d’une voile intermédiaire en vraie 3 lignes (pas de ramification pyramidale en partie supérieure de la cascade C-D) dont le point remarquable est le plané à haute vitesse.",
+        "Homologuée EN B la Zephyr-2 combine tous les avantages de cette catégorie pour les pilotes à la recherche d’une voile performante et sûre pour fréquenter toutes les aérologies dans une pratique de loisir et d‘accès au vol de distance ou de compétition.",
+        "Le résultat : la Zephyr-2 est une vraie trois lignes avec une réduction optimisée du suspentage sans concession sur la sécurité."
+      ],
+      "characteristics": [
+        "Ouvertures en bord d’attaque réduites et positionnement optimisé. Cette combinaison augmente les prestations en performances, mais améliore aussi le comportement a basse vitesse ainsi que la pression générale de la voile.",
+        "Nouveau profil et nouvelle voute. La voute est plus plate et plus progressive afin d’améliorer l’allongement projeté ainsi que la stabilité et le contrôle en tangage. La phase de décollage est plus facile et le retour d’informations au pilote optimal à tout moment.",
+        "Nouvelles diagonales. La Zephyr-2 est développée avec un système de diagonales en tronçons qui améliorent la définition de l’extrados sans augmentation de poids. Ce système améliore le comportement de la voile en turbulences et lors du décollage par vent nul.",
+        "Nouvelle disposition des points d’ancrage pour en réduire le nombre au minimum et nouvelle disposition de la structure interne pour favoriser de manière idéale le travail des diagonales.",
+        "Mini inter-caissons en bord de fuite pour améliorer la précision du virage en particulier à basse vitesse et pour favoriser le taux de chute dans l’exploitation des thermiques les plus faibles.",
+        "Construction optimisée dans les moindres détails : Système SBS en bord d‘attaque avec joncs plastiques, ouvertures de vidange avec velcros en bouts d’ailes, poignées de freins ergonomiques avec émerillons, suspentes non gainées Liros avec enduction spéciale afin de réduire la résistance parasite à la trainée et améliorer la longévité et la résistance à l’abrasion."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "26,30",
+              "28,36",
+              "30,30"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "22,7",
+              "24,5",
+              "26,2"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "12,0",
+              "12,6",
+              "13,0"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,53",
+              "9,90",
+              "10,24"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,57",
+              "5,57"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,46",
+              "7,75",
+              "8,02"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,2",
+              "5,6",
+              "5,9"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "50-75",
+              "60-85",
+              "85-100"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "70-95",
+              "80-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "vitesse maxi.",
+            "unit": "km/h",
+            "values": [
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "finesse",
+            "unit": "",
+            "values": [
+              "9,5",
+              "9,7",
+              "9,9"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B pend.",
+              "B",
+              "B pend."
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Dynema/Kevlar 0,6/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologuée EN B (S, M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "orange",
+        "gray"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/zephyr-2/01.jpg",
+      "/images/products/zephyr-2/02.jpg",
+      "/images/products/zephyr-2/03.jpg"
+    ],
+    "planform": "/images/products/zephyr-2/planform.gif",
+    "colours": [
+      "/images/products/zephyr-2/colours.png"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_5834_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_5834_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_5834_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_5875_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_5875_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_5875_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_1020089_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_1020089_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_1020089_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_9849_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_9849_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_9849_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_9833_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_9833_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_9833_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_9864_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_9864_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_9864_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_9794_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_9794_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_9794_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_9780_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_9780_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_9780_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr-2/gallery/zephyr-2_9742_lr.jpg",
+        "mr": "/images/products/zephyr-2/gallery/zephyr-2_9742_mr.jpg",
+        "hr": "/images/products/zephyr-2/gallery/zephyr-2_9742_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/zephyr-2/manual.jpg",
+      "pdf": "/images/products/zephyr-2/windtech-zephyr-2_mn-en.pdf",
+      "file": "windtech-zephyr-2_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

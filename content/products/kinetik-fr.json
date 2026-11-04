@@ -1,0 +1,870 @@
+{
+  "slug": "kinetik-fr",
+  "oldSlug": "kinetik_fr",
+  "name": "Kinetik FR",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik full reflex > features",
+      "tagline": "supreme paramotor ultra-fast reflex wing",
+      "description": [
+        "Kinetik Full Reflex is our new full reflex Paramotor Wing with an enhanced new reflex profile for maximizing speed and performances during motor flight. Above all this motor wing is very stable and we have worked with great success the handling at different speeds.",
+        "The result is a wing with a great passive safety aimed to intermediate pilots who want to get the most during their motor flight without compromising handling or an extremely easy take off behavior. Also the long trim allows the pilot to cruise a high speeds without the need to push down the accelerator, although this last one is very friendly to use: soft, direct and precise Maximum speed on the Kinetik Full Reflex is one of the best in the market and you will pass all the other motor wing flying near you.",
+        "The KFR is equipped with nylon wire with the SBS (spiral battens system). This aids the inflations and you need very little input to take off with this wing and no more than a few steps are necessary to be airborne even in nil wind conditions.",
+        "This easy Reflex wing excels for its handling, much better than other reflex wings improving the safety of this wing when flying at full speed near the ground or slaloming between objects. In accelerated position you can use the tip steering system to get the most out of the steep turns at full speed. A clean and convenient ‘closed’ steering system for the brakes and tip steering keeps your controls organized as you switch between them in flight and during launch and land"
+      ],
+      "characteristics": [
+        "Kinetik Full Reflex is equipped with very practical and useful risers, specially designed for paramotor flight with a reflex profile wing and it is also equipped with Windtech PPG Steering system allowing to control your wing in an accelerated position safely and effectively",
+        "The overall construction is reinforced and very durable, passing easily the certification tests for structural integrity under load.",
+        "Newly modified higher rib profiles in the center of the glider guarantee stable and secure flight at cruise speed.",
+        "The useful range of speed is from 23 to 60 km/h.",
+        "EN load test certified."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "20",
+          "22",
+          "24",
+          "26",
+          "28"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "20.5",
+              "22.61",
+              "24",
+              "26.7",
+              "28.6"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "18.1",
+              "19.76",
+              "21.6",
+              "23.3",
+              "25.02"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "10.4",
+              "11.27",
+              "11.79",
+              "12.16",
+              "12.68"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "8.3",
+              "9.2",
+              "9.6",
+              "10",
+              "10.3"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28"
+            ]
+          },
+          {
+            "label": "max. root",
+            "unit": "m",
+            "values": [
+              "2.4",
+              "2.50",
+              "2.61",
+              "2.72",
+              "2.81"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.31",
+              "6.68",
+              "7.08",
+              "7.36",
+              "7.61"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "4.9",
+              "5.2",
+              "5.6",
+              "6.1",
+              "6.4"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "40-65",
+              "45-65",
+              "55-75",
+              "70-90",
+              "85-110"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "65-120",
+              "80-130",
+              "95-150",
+              "110-170"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "",
+            "values": [
+              "22-65",
+              "22-65",
+              "22-60",
+              "22-60",
+              "22-60"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "EN certification**",
+            "unit": "",
+            "values": [
+              "paramotor",
+              "paramotor",
+              "paramotor",
+              "paramotor",
+              "paramotor"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with middle weight range pilot and standard lines at sea level in Km/h ** load test",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 40 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN class PARAMOTOR with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "20",
+        "22",
+        "24",
+        "26",
+        "28",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik full reflex > introducción",
+      "tagline": "vela reflex de paramotor ultrarápida",
+      "description": [
+        "La Kinetik Full Reflex (KFR) es nuestra nueva vela de paramotor con un perfil reflex mejorado para sacar el máximo en prestaciones y velocidad en el vuelo con motor. Destaca por ser muy estable y hemos trabajado con éxito en conseguir un gran giro en toda la gama de velocidades.",
+        "El resultado es un ala con una gran seguridad pasiva dirigida a pilotos intermedios que quieren sacar los máximo de su vuelo sin comprometer el inflado o un giro optimo y eficiente. Unas bandas equipadas con un trim largo permiten que la pilotes a altas velocidades sin tener que usar el acelerador a pesar de que este últimos sea muy fácil y agradable de usar además de blando, directo y preciso. La velocidad máxima del Kinetik Full Reflex es una de las mejores del mercado que te permitirá adelantar a todas las velas de paramotor que tengas al lado.",
+        "La KFR está equipada con varillas SBS (spiral battem system) que ayudan el el inflado. Apenas hay que tirar pra poner arriba la KFR y con unos pocos pasos estarás en el aire enseguida incluso en condiciones de viento cero.",
+        "Esta accesible vela reflex destaca por su maniobrabilidad, mucho mejor que en otras velas reflex, mejorando la seguridad a máxima velocidad cuando vuelas cerca del suelo o haces slalom entre objetos. En posición acelerada puedes usar el doble mando o tirador de estabilo parar conseguir giros con mucha inclinación. Las bandas están muy optimizadas para poder cambiar de un mando a otro durante le despegue o el aterrizaje."
+      ],
+      "characteristics": [
+        "Kinetik Full Reflex está equipada con unos elevadores muy prácticos para el vuelo en paramotor con unos largos trimers para mejorar el reflex y un doble mando de estabilo para poder controlar de manera efectiva los giros a máxima velocidad.",
+        "La construcción se ha reforzado para poder pasar la prueba de carga satisfactoriamente.",
+        "El rango de velocidades va de 23 a 60 km/h",
+        "Homologada en prueba de carga para paramotor por la EN"
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "20",
+          "22",
+          "24",
+          "26",
+          "28"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "20,5",
+              "22,61",
+              "24",
+              "26,7",
+              "28,6"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "18,1",
+              "19,76",
+              "21,6",
+              "23,3",
+              "25,02"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "10,4",
+              "11,27",
+              "11,79",
+              "12,16",
+              "12,68"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "8,3",
+              "9,2",
+              "9,6",
+              "10",
+              "10,3"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,4",
+              "2,50",
+              "2,61",
+              "2,72",
+              "2,81"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,31",
+              "6,68",
+              "7,08",
+              "7,36",
+              "7,61"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "4,9",
+              "5,2",
+              "5,6",
+              "6,1",
+              "6,4"
+            ]
+          },
+          {
+            "label": "peso del piloto",
+            "unit": "kg",
+            "values": [
+              "40-65",
+              "45-65",
+              "55-75",
+              "70-90",
+              "85-110"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "65-120",
+              "80-130",
+              "95-150",
+              "110-170"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-65",
+              "22-65",
+              "22-60",
+              "22-60",
+              "22-60"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación EN**",
+            "unit": "",
+            "values": [
+              "paramotor",
+              "paramotor",
+              "paramotor",
+              "paramotor",
+              "paramotor"
+            ]
+          },
+          {
+            "label": "* ** test de carga.",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 40 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN clase PARAMOTOR con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "20",
+        "22",
+        "24",
+        "26",
+        "28",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik full reflex > introduction",
+      "tagline": "la voile paramoteur reflex ultra rapide",
+      "description": [
+        "La Kinetik Full Reflex (KFR) est notre nouvelle voile paramoteur à profil reflex développée pour offrir un maximum de prestations et de vitesse pour le vol moteur. Stabilité et facilité à la mise en virage dans toute la gamme de vitesses ont été pris en compte dans sa conception.",
+        "Le résultat est une voile avec une grande sécurité passive en direction des pilotes intermédiaires qui attendent un maximum de prestations en vol sans compromis sur la facilité du gonflage et l’optimisation du virage. Des élévateurs équipés de trims efficaces permettant un vol de croisière à vitesses élevées pouvant être augmenté par l’utilisation d’un accélérateur souple, direct et efficace. La vitesse maximum de la Kinetik Full Reflex est l’une des plus élevée des voiles sur le marché, permettant un net avantage sur la concurrence.",
+        "La KFR est équipée de joncs souples SBS (spiral batten system) en bord d’attaque pour faciliter le gonflage. Le gonflage de la KFR est d’une incroyable facilité dans toutes les conditions avec une prise en charge immédiate.",
+        "Cette voile reflex est d’une incroyable accessibilité, avec une maniabilité remarquable pour une voile reflex et une sécurité remarquable à vitesse élevée pour évoluer prés du sol ou en slalom. En position accélérée l’utilisation de la double commande qui agit sur le stabilo permet des virages à forte inclinaison. Les élévateurs ont optimisés pour pouvoir changer rapidement de configuration pour le décollage ou l’atterrissage."
+      ],
+      "characteristics": [
+        "Elévateurs étudiés pour la pratique paramoteur avec des trims développés pour la configuration reflex et double commande de stabilo pour contrôler de manière optimum les virages à vitesse max.",
+        "Construction renforcée pour satisfaire aux tests de charge.",
+        "Gamme de vitesses de 23 à 60 km/h.",
+        "Homologuée au test de charge EN paramoteur."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "20",
+          "22",
+          "24",
+          "26",
+          "28"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "20,5",
+              "22,61",
+              "24",
+              "26,7",
+              "28,6"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "18,1",
+              "19,76",
+              "21,6",
+              "23,3",
+              "25,02"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "10,4",
+              "11,27",
+              "11,79",
+              "12,16",
+              "12,68"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "8,3",
+              "9,2",
+              "9,6",
+              "10",
+              "10,3"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,4",
+              "2,50",
+              "2,61",
+              "2,72",
+              "2,81"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "",
+            "values": [
+              "6,31",
+              "6,68",
+              "7,08",
+              "7,36",
+              "7,61"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "4,9",
+              "5,2",
+              "5,6",
+              "6,1",
+              "6,4"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "40-65",
+              "45-65",
+              "55-75",
+              "70-90",
+              "85-110"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "65-120",
+              "80-130",
+              "95-150",
+              "110-170"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "",
+            "values": [
+              "22-65",
+              "22-65",
+              "22-60",
+              "22-60",
+              "22-60"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation EN**",
+            "unit": "",
+            "values": [
+              "paramotor",
+              "paramotor",
+              "paramotor",
+              "paramotor",
+              "paramotor"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal (Km/h). ** test de charge.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 40 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN - PARAMOTOR avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "20",
+        "22",
+        "24",
+        "26",
+        "28",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/kinetik_fr/01.jpg",
+      "/images/products/kinetik_fr/02.jpg",
+      "/images/products/kinetik_fr/03.jpg"
+    ],
+    "planform": "/images/products/kinetik_fr/planform.gif",
+    "colours": [
+      "/images/products/kinetik_fr/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8812_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8812_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8812_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8803_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8803_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8803_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8802_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8802_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8802_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_playa_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_playa_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_playa_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8151_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8151_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8151_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8134_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8134_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8134_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8725_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8725_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8725_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_8806_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_8806_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_8806_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_colina_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_colina_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_colina_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_2266_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_2266_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_2266_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_2291_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_2291_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_2291_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik_fr/gallery/kinetik_fr_2300_lr.jpg",
+        "mr": "/images/products/kinetik_fr/gallery/kinetik_fr_2300_mr.jpg",
+        "hr": "/images/products/kinetik_fr/gallery/kinetik_fr_2300_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "4gHJ5aT3g2c",
+      "Pw87yg1htfQ"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/kinetik_fr/manual.jpg",
+      "pdf": null,
+      "file": "windtech_kinetik_fr_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 999
+}

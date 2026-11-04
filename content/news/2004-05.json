@@ -1,0 +1,24 @@
+{
+  "id": "2004-05",
+  "year": 2004,
+  "n": 5,
+  "date": "2004-05-28",
+  "icon": "/images/news/2004/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Brand-new Windtech website!",
+      "excerpt": "You're now looking at Windtech brand-new website, put together by superb Spanish web designer Iván Alonso…",
+      "body": "![](/images/news/2004/05-1.jpg)\n\n![](/images/news/2004/05-2.jpg)\n\n![](/images/news/2004/05-3.jpg)"
+    },
+    "es": {
+      "title": "Nueva página web de Windtech.",
+      "excerpt": "Estás viendo nuestra nueva página web. Está super-novedosa visión del mundo del vuelo libre diseñada por Iván Alonso…",
+      "body": "![](/images/news/2004/05-1.jpg)\n\n![](/images/news/2004/05-2.jpg)\n\n![](/images/news/2004/05-3.jpg)"
+    },
+    "fr": {
+      "title": "Brand-new Windtech website!",
+      "excerpt": "",
+      "body": "![](/images/news/2004/05-1.jpg)\n\n![](/images/news/2004/05-2.jpg)\n\n![](/images/news/2004/05-3.jpg)"
+    }
+  }
+}

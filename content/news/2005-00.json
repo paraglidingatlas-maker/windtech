@@ -1,0 +1,24 @@
+{
+  "id": "2005-00",
+  "year": 2005,
+  "n": 0,
+  "date": "2004-02-28",
+  "icon": "/images/news/2005/00-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Takeshi Fukuda: latest addition to our staff.",
+      "excerpt": "Takeshi Fukuda is the latest addition to our staff. Takeshi comes from Okayama, Japan…",
+      "body": "![](/images/news/2005/00.jpg)\n\nTakeshi Fukuda is the latest addition to our staff. Takeshi comes from Okayama, Japan.\n\nHe is 26 years old and he's helping us with the test in flight, canopy check, photo shooting and factory quality control."
+    },
+    "es": {
+      "title": "Takeshi Fukuda: nuestro nuevo fichaje.",
+      "excerpt": "Takeshi Fukuda es el último fichaje llegado a la fábrica. Takeshi es de Okayama, Japón…",
+      "body": "![](/images/news/2005/00.jpg)\n\nTakeshi Fukuda es el último fichaje llegado a la fábrica.\n\nTakeshi es de Okayama, tiene 26 años y nos ayuda con las pruebas en vuelo, los chequeos de velas, las fotos y el control de calidad en la fábrica."
+    },
+    "fr": {
+      "title": "Takeshi Fukuda est le dernier ajout.",
+      "excerpt": "",
+      "body": "![](/images/news/2005/00.jpg)\n\nTakeshi Fukuda est le dernier ajout à notre personnel. Takeshi vient d'Okayama, Japon.\n\nIl a 26 ans et il nous aide avec l'essais en vol, le contrôle des voiles, les sessions de photos et le contrôle de qualité dans l'usine."
+    }
+  }
+}

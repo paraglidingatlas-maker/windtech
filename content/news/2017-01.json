@@ -1,0 +1,24 @@
+{
+  "id": "2017-01",
+  "year": 2017,
+  "n": 1,
+  "date": "2017-02-24",
+  "icon": "/images/news/2017/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Ru-Bi tandem and trike wing video",
+      "excerpt": "Check out this amazing video of our new tandem wing. The Ru-Bi is avalilable in sizes 39 and 42, also…",
+      "body": "Check out this amazing video of our new tandem wing. The [Ru-Bi](/en/products/ru-bi/) is avalilable in sizes 39 and 42, also in paramotor version for trike up to 360Kg maximum load.\n\n**> [Ru-Bi product info](/en/products/ru-bi/)**\n\n{{youtube:-WwLAxSF-Wg}}"
+    },
+    "es": {
+      "title": "Ru-Bi biplaza y paramotor/trike, vídeo",
+      "excerpt": "Mira este increíble vídeo de nuestro tandem. El Ru-Bi está disponible en tallas 39 y 42, así como…",
+      "body": "Mira este increíble vídeo de nuestro tandem. El [Ru-Bi](/es/products/ru-bi/) está disponible en tallas 39 y 42, así como una versión paramotor/trike con una carga máxima de 360 kg.\n\n**> [información del Ru-Bi](/es/products/ru-bi/)**\n\n{{youtube:-WwLAxSF-Wg}}"
+    },
+    "fr": {
+      "title": "Ru-Bi tandem et motour/trike, vidéo",
+      "excerpt": "Regardez cette vidéo étonnante de notre tandem. Ru-Bi est disponible dans les tailles 39 et 42, en plus…",
+      "body": "Regardez cette vidéo étonnante de notre tandem. [Ru-Bi](/fr/products/ru-bi/) est disponible dans les tailles 39 et 42, en plus d'une version motour/trike avec une charge maximale de 360 kg.\n\n**> [Ru-Bi produit information](/fr/products/ru-bi/)**\n\n{{youtube:-WwLAxSF-Wg}}"
+    }
+  }
+}

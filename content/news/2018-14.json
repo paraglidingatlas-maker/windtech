@@ -1,0 +1,24 @@
+{
+  "id": "2018-14",
+  "year": 2018,
+  "n": 14,
+  "date": "2018-12-25",
+  "icon": "/images/news/2018/14-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bye 2018, welcome 2019",
+      "excerpt": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year…",
+      "body": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year.\n\n![](/images/news/2018/14.gif)"
+    },
+    "es": {
+      "title": "Adiós 2018, bienvenido 2019",
+      "excerpt": "Todo el equipo de Windtech os deseamos felices fiestas y un feliz año con fantásticos días de vuelo…",
+      "body": "Todo el equipo de Windtech os deseamos felices fiestas y un feliz año con fantásticos días de vuelo.\n\n![](/images/news/2018/14.gif)"
+    },
+    "fr": {
+      "title": "Au revoir 2018, bienvenue 2019",
+      "excerpt": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol…",
+      "body": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol.\n\n![](/images/news/2018/14.gif)"
+    }
+  }
+}

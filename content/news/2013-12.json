@@ -1,0 +1,24 @@
+{
+  "id": "2013-12",
+  "year": 2013,
+  "n": 12,
+  "date": "2013-12-25",
+  "icon": "/images/news/2013/12-icon.gif",
+  "i18n": {
+    "en": {
+      "title": "Bye 2013, welcome 2014",
+      "excerpt": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year…",
+      "body": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year.\n\n![](/images/news/2013/12.gif)"
+    },
+    "es": {
+      "title": "Adiós 2013, bienvenido 2014",
+      "excerpt": "Todo el equipo de Windtech os deseamos un feliz año con fantásticos días de vuelo…",
+      "body": "Todo el equipo de Windtech os deseamos un feliz año con fantásticos días de vuelo.\n\n![](/images/news/2013/12.gif)"
+    },
+    "fr": {
+      "title": "Au revoir 2013, bienvenue 2014",
+      "excerpt": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol… en savoir plus",
+      "body": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol.\n\n![](/images/news/2013/12.gif)"
+    }
+  }
+}

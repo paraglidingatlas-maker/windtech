@@ -1,0 +1,24 @@
+{
+  "id": "2003-02",
+  "year": 2003,
+  "n": 2,
+  "date": "2003-04-01",
+  "icon": "/images/news/2003/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New Windtech sports intermediate, the Pulsar.",
+      "excerpt": "The Pulsar is our new intermediate glider which now replaces the Serak. Certification is already done for sizes S, M, and L…",
+      "body": "![](/images/news/2003/02-1.jpg)\n\nThe Pulsar is our new sports intermediate glider, which now replaces the Serak.\n\nCertification is already done for sizes S, M, and L. Size XS will be certified Afnor Standard.\n\n[Pulsar product info](/en/products/pulsar/)"
+    },
+    "es": {
+      "title": "New Windtech sports intermediate, the Pulsar.",
+      "excerpt": "The Pulsar is our new intermediate glider which now replaces the Serak. Certification is already done for sizes S, M, and L…",
+      "body": "![](/images/news/2003/02-1.jpg)\n\nThe Pulsar is our new sports intermediate glider, which now replaces the Serak.\n\nCertification is already done for sizes S, M, and L. Size XS will be certified Afnor Standard.\n\n[Pulsar product info](/es/products/pulsar/)"
+    },
+    "fr": {
+      "title": "New Windtech sports intermediate, the Pulsar.",
+      "excerpt": "",
+      "body": "![](/images/news/2003/02-1.jpg)\n\nThe Pulsar is our new sports intermediate glider, which now replaces the Serak.\n\nCertification is already done for sizes S, M, and L. Size XS will be certified Afnor Standard.\n\n[Pulsar product info](/fr/products/pulsar/)"
+    }
+  }
+}

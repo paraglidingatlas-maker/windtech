@@ -1,0 +1,829 @@
+{
+  "slug": "impulse",
+  "oldSlug": "impulse",
+  "name": "Impulse",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "impulse > features",
+      "tagline": "beginner · entry level",
+      "description": [
+        "The Impulse is our new glider for new pilots, certified EN A. In this wing we have applied all of the technical innovations and evolutions that we have developed over the last few years: 3 risers, high arch, new system of diagonals and line layout structure, etc…",
+        "The Impulse is incredibly easy to launch, and it is extremely responsive despite the big brake travel. It can be piloted very precisely and sensitively in thermals. Impulse has an extremely wide speed range, and the stall speed has been purposefully set out of the range of the brake travel.",
+        "The Impulse has been especially designed and developed so that you can start your flying off with a great security margin, without forsaking an excellent performance. The Impulse is your best and safest bet to progressing rapidly into the world of free flight."
+      ],
+      "characteristics": [
+        "3 risers with a high arc. Impulse's planform and rib structure have been carefully crafted to give it maximum stability, with a phenomenal resistance to tucking.",
+        "If one manages to have a tuck when flying in heavy turbulence, the Impulse has a strong pre-disposition to re-inflate immediately, and with minimal height loss.",
+        "Some of the Impulse's features are: Ample diagonals from the attachment points of the A, B, C; All cells are independent, and without any external stitching; A new profile with optimum behaviour in turbulence.",
+        "Changed brake geometry: we have improved the turning behaviour considerably with the new brake setup. Despite the large available brake travel, the Impulse can be piloted very precisely with relatively small brake input.",
+        "The Impulse has really superb performances thanks to a perfectly formed upper surface and the glider's greatly reduced number of attachment points, and overall line length."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.51",
+              "28.35",
+              "30.38",
+              "32.49"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "23.71",
+              "25.36",
+              "27.18",
+              "29.06"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.36",
+              "11.75",
+              "12.17",
+              "12.58"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9.86",
+              "10.21",
+              "10.55"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.8",
+              "4.8",
+              "4.8",
+              "4.8"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.8",
+              "3.8",
+              "3.8",
+              "3.8"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.91",
+              "3.01",
+              "3.12",
+              "3.23"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.8",
+              "7.05",
+              "7.3",
+              "7.59"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.55",
+              "5.7",
+              "5.9",
+              "6.1"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "-",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN A (sizes S, M, L) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "impulse > introducción",
+      "tagline": "iniciación · nivel básico",
+      "description": [
+        "Impulse es nuestra nueva vela para nuevos pilotos, homologada EN A. En ella están aplicadas todas nuestras evoluciones técnicas de los últimos años: 3 bandas, bóveda cerrada, nuevo sistemas de diagonales, estructura de suspentage y cascadas optimizadas etc.",
+        "Fácil de despegue, con un giro homogéneo, sin brusquedad ni sorpresas. El recorrido del freno es enorme pero es muy sensible en el vuelo en térmica a pesar de ello. La Velocidad de pérdida está fuera del margen de los frenos. Pensada y desarrollada para que comiences a volar con un gran margen de seguridad, sin renunciar a las prestaciones. Tu mejor garantía, para progresar rápido en el mundo del vuelo."
+      ],
+      "characteristics": [
+        "Tres bandas con una bóveda cerrada Su planta y bóveda están concebidas para darle la máxima estabilidad, difícilmente se pliega, y si lo hace en una gran turbulencia, tiende a la reapertura inmediata.",
+        "Amplias diagonales desde los anclajes A, B, C.",
+        "Cajones todos independientes, sin costuras exteriores.",
+        "Nuevo perfil con óptimo comportamiento en turbulencia.",
+        "Cambios en la geometría de los frenos que mejoran el giro considerablemente. A pesar de un recorrido largo de frenos no precisa mucho esfuerzo para ser pilotado de manera precisa en térmica.",
+        "Magnificas prestaciones gracias una superficie de extradós perfecta y a su reducido número de anclajes y líneas."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25,51",
+              "28,35",
+              "30,38",
+              "32,49"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "23,71",
+              "25,36",
+              "27,18",
+              "29,06"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,36",
+              "11,75",
+              "12,17",
+              "12,58"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9,86",
+              "10,21",
+              "10,55"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,8",
+              "4,8",
+              "4,8",
+              "4,8"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8",
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "3,01",
+              "3,12",
+              "3,23"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,8",
+              "7,05",
+              "7,3",
+              "7,59"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,55",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. mín-max*",
+            "unit": "",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "-",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologado EN A (tallas S, M y L) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "impulse > introduction",
+      "tagline": "débutant · niveau d'entrée",
+      "description": [
+        "La Impulse c'est notre nouvelle aile homologuée EN A destinée aux pilotes débutants. Elle bénéficie de toutes les évolutions techniques acquises au cours de ces dernières années : système de cloisonnage diagonal, cône de suspentage optimisé…",
+        "Son décollage est facile, son virage homogène, doux et sans surprise. La vitesse de décrochage se situe au delà du débattement des commandes de freins.",
+        "La Impulse a été pensé et développé afin que les apprentis pilotes découvrent le vol avec une grande marge de sécurité sans toutefois renoncer aux prestations d'une vraie aile de parapente. C'est la meilleure garantie pour progresser rapidement dans le monde du vol libre."
+      ],
+      "characteristics": [
+        "Le profil et le cloisonnage de la Impulse ont été conçu pour procurer une stabilité maximale. Il est très difficile de provoquer une fermeture. Si jamais celle-ci devait se produire, en cas de vol en conditions turbulentes, la réouverture serait immédiate.",
+        "La Impulse possède un cloisonnage diagonal au niveau des lignes A, B, C. Tous les caissons sont indépendants et sans couture externe. Son nouveau profil assure un comportement optimal en turbulence.",
+        "Changements dans la géométrie du frein de rotation qui améliorent considérablement. Malgré une longue parcour de frein n'exige pas beaucoup d'efforts pour être pilotée correctement dans thermiques.",
+        "Les qualités de l'aile sont optimales en raison d'un état de surface parfait ainsi que de la réduction du nombre de points d'ancrage et de la longueur des suspentes."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,51",
+              "28,35",
+              "30,38",
+              "32,49"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "23,71",
+              "25,36",
+              "27,18",
+              "29,06"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,36",
+              "11,75",
+              "12,17",
+              "12,58"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9,86",
+              "10,21",
+              "10,55"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,8",
+              "4,8",
+              "4,8",
+              "4,8"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8",
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "3,01",
+              "3,12",
+              "3,23"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,8",
+              "7,05",
+              "7,3",
+              "7,59"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,55",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "v. max-min*",
+            "unit": "km/h",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "-",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN A (tailes S,M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/impulse/01.jpg",
+      "/images/products/impulse/02.jpg",
+      "/images/products/impulse/03.jpg"
+    ],
+    "planform": "/images/products/impulse/planform.gif",
+    "colours": [
+      "/images/products/impulse/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4835_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4835_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4835_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4827_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4827_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4827_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4811_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4811_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4811_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4821_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4821_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4821_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4820_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4820_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4820_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4803_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4803_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4803_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_2650_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_2650_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_2650_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_2648_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_2648_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_2648_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4469_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4469_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4469_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4831_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4831_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4831_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4466_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4466_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4466_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4822_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4822_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4822_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4804_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4804_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4804_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4470_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4470_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4470_hr.jpg"
+      },
+      {
+        "lr": "/images/products/impulse/gallery/impulse_4818_lr.jpg",
+        "mr": "/images/products/impulse/gallery/impulse_4818_mr.jpg",
+        "hr": "/images/products/impulse/gallery/impulse_4818_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/impulse/manual.jpg",
+      "pdf": "/images/products/impulse/windtech_impluse_mn-en.pdf",
+      "file": "windtech_impluse_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

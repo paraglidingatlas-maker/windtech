@@ -1,0 +1,24 @@
+{
+  "id": "2005-02",
+  "year": 2005,
+  "n": 2,
+  "date": "2005-03-10",
+  "icon": "/images/news/2005/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Tim Hall and Kinetik in the Antartic.",
+      "excerpt": "Tim Hall is the first pilot to do a paramotor flight in the Antartic with a Windtech Kinetik…",
+      "body": "![](/images/news/2005/02-1.jpg)![](/images/news/2005/02-2.jpg)"
+    },
+    "es": {
+      "title": "Tim Hall con Kinetik en la Antártida.",
+      "excerpt": "Tim Hall, el primer piloto en realizar un vuelo en paramotor en la Antártida con una Kinetik de Windtech…",
+      "body": "![](/images/news/2005/02-1.jpg)![](/images/news/2005/02-2.jpg)"
+    },
+    "fr": {
+      "title": "Tim Hall avec Kinetik en Antartique.",
+      "excerpt": "",
+      "body": "![](/images/news/2005/02-1.jpg)![](/images/news/2005/02-2.jpg)"
+    }
+  }
+}

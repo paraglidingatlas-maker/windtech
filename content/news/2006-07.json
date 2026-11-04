@@ -1,0 +1,24 @@
+{
+  "id": "2006-07",
+  "year": 2006,
+  "n": 7,
+  "date": "2006-03-15",
+  "icon": "/images/news/2006/07-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Kali info - PDF download.",
+      "excerpt": "Now you can read the latest information on the Kali in Adobe PDF format. This five page document explains details…",
+      "body": "[![](/images/products/kali/brochure.jpg)](/images/products/kali/windtech_kali_en.pdf)\n\nNow you can read the latest information on the [Kali](/en/products/kali/) in Adobe PDF format.\n\nThis five page document explains details about the design process, new features, innovations and performances for this latest of intermediate paragliders.\n\n[windtech\\_kali\\_en.pdf](/images/products/kali/windtech_kali_en.pdf) (578 KB)\n\nThis file is a portable document format (PDF).\n\nRequires [Adobe® Reader®](http://www.adobe.com/prodindex/acrobat/readstep.html) to view or print it."
+    },
+    "es": {
+      "title": "Kali: PDF informativo listo para descargar.",
+      "excerpt": "Ahora puedes encontrar toda la información sobre el nuevo Kali en formato PDF. En este documento encontrarás…",
+      "body": "[![](/images/products/kali/brochure.jpg)](/images/products/kali/windtech_kali_es.pdf)\n\nAhora puedes encontrar toda la información sobre el nuevo [Kali](/es/products/kali/) en formato PDF.\n\nEn este documento de cinco páginas encontrarás todas las características, innovaciones, prestaciones de la última de las velas intermedias:\n\n[windtech\\_kali\\_es.pdf](/images/products/kali/windtech_kali_es.pdf) (578 KB)\n\nEste documento está en formato PDF.\n\nNecesita [Adobe® Reader®](http://www.adobe.es/products/acrobat/readstep2.html) para ver o imprimirse."
+    },
+    "fr": {
+      "title": "Kali info téléchargeable au format PDF.",
+      "excerpt": "",
+      "body": "[![](/images/products/kali/brochure.jpg)](/images/products/kali/windtech_kali_fr.pdf)\n\nVous pouvez maintenant consulter le dossier complet de la [Kali](/fr/products/kali/) au format PDF.\n\nCe document trés complet de 5 pages détaille les secrets de la conception, les caractéristiques et les performance de cette dernière aile intermédiaire tout public :\n\n[windtech\\_kali\\_fr.pdf](/images/products/kali/windtech_kali_fr.pdf) (578 KB)\n\nCe fichier est au portable document format (PDF).\n\nNécessite [Adobe® Reader®](http://www.adobe.fr/prodindex/acrobat/readstep.html) pour la visualisation."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2019-05",
+  "year": 2019,
+  "n": 5,
+  "date": "2019-04-22",
+  "icon": "/images/news/2019/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bios promotional video",
+      "excerpt": "Our new intermediate wing is a success for pilots who want to entry the sport of paragliding…",
+      "body": "Check out the latest promotional video on the [Bios](/en/products/bios/). Our new intermediate wing is a success for pilots who want to entry the sport of paragliding with a wing that shows maximum performance and a great level of safety to enter and discover the sport of paragliding.\n\n{{youtube:f7egiD4YAF8}}\n\n**> [Bios product info](/en/products/bios/)**"
+    },
+    "es": {
+      "title": "Video promocional de la Bios",
+      "excerpt": "Nuestra nueva intermedia es un éxito y está dirigida a pilotos que desean iniciarse y descubrir el deporte del parapente…",
+      "body": "Mira el último video promocional de la [Bios](/es/products/bios/). Nuestra nueva intermedia es un éxito y está dirigida a pilotos que desean iniciarse y descubrir el deporte del parapente con un ala que muestra el máximo nivel de seguridad y unas prestaciones envidiables.\n\n{{youtube:f7egiD4YAF8}}\n\n**> [información de la Bios](/es/products/bios/)**"
+    },
+    "fr": {
+      "title": "Vidéo promotionnelle de la Bios",
+      "excerpt": "Notre nouvelle voile intermédiaire est un succès et s’adresse aux pilotes désireux de découvrir le sport du parapente…",
+      "body": "Regardez la dernière vidéo promotionnelle de la [Bios](/fr/products/bios/). Notre nouvelle voile intermédiaire est un succès et s’adresse aux pilotes désireux de découvrir le sport du parapente avec une aile offrant le plus haut niveau de sécurité et des performances enviables.\n\n{{youtube:f7egiD4YAF8}}\n\n**> [Bios produit information](/fr/products/bios/)**"
+    }
+  }
+}

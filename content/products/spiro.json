@@ -1,0 +1,799 @@
+{
+  "slug": "spiro",
+  "oldSlug": "spiro",
+  "name": "Spiro",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "spiro > features",
+      "tagline": "paramotor wing · entry level",
+      "description": [
+        "Spiro is our new beginner paramotor wing designed to all PPG pilots who want to entry the amazing sport of motor flying. It is a entry motor wing with ultimate ease inflation and it goes above the pilot's head with a very light input making possible to be airborne with a short run even in no wind conditions.",
+        "During flight the wing is very solid and stable and the risers are equipped with trim tabs to adjust the torch tendency at full thrust and the cruising speed. Also it is equipped a soft and direct speed system that contributes to achieve a higher speed specially indicated to fly against the wind. The Spiro transmits lots of sensations to improve the pilot's progression learning curve while motor flying.",
+        "We have used a very stable profile with a great handling at all speeds. It is certified EN A so is probable the safest paramotor wing available."
+      ],
+      "characteristics": [
+        "the manufacturing of the Spiro is reinforced and longevity is the best. Load test requirement are much higher that the European certification requirement.",
+        "risers are specially designed for motor flying. It is possible to make big ears and change easily the trim positions.",
+        "Spiro has a long brake travel. It is very direct but is very forgiving also. The handling is progressive and doesn't need weight shift to become efficient.",
+        "the Spiro closed vault helps a lot to have a uniform inflation and the canopy does stabilize over the pilot before taking off."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.51",
+              "28.35",
+              "30.38",
+              "32.49"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "23.71",
+              "25.36",
+              "27.18",
+              "29.06"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.36",
+              "11.75",
+              "12.17",
+              "12.58"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9.86",
+              "10.21",
+              "10.55"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.8",
+              "4.8",
+              "4.8",
+              "4.8"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.8",
+              "3.8",
+              "3.8",
+              "3.8"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.91",
+              "3.01",
+              "3.12",
+              "3.23"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.8",
+              "7.05",
+              "7.3",
+              "7.59"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.55",
+              "5.7",
+              "5.9",
+              "6.1"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "75-130",
+              "90-145",
+              "105-165"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "-",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN A (sizes S, M, L) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "spiro > introducción",
+      "tagline": "vela de paramotor · iniciación",
+      "description": [
+        "Spiro es la nueva vela de iniciación al paramotor que reúne todas las características necesarias para empezar en este fascinante deporte. Se trata de parapente muy sencillo con un inflado realmente ligero que se pone encima de la cabeza con nada de esfuerzo y que es capaz de despegar en pocos pasos incluso en condiciones de viento cero. Una vez en vuelo la vela se muestra realmente sólida en turbulencia y unos pequeños trimers la ayudan a compensar el par motor y a conseguir una velocidad de crucero más elevada. Además un sistema de acelerador de pie ayuda a mejorar el rango de velocidades y controlar el cabeceo de la vela en vuelo. La Spiro transmite muchas sensaciones que ayudan a mejorar el pilotaje durante el aprendizaje",
+        "El perfil usado es realmente estable además de conseguir un giro realmente agradable en todas las velocidades. Homologada EN A es una de la velas más seguras del sector."
+      ],
+      "characteristics": [
+        "la construcción del Spiro está reforzada y es muy duradera pasando con mucho margen los requisitos máximos de carga de la homologación europea.",
+        "las bandas están diseñadas específicamente para el vuelo motorizado, permitiendo realizar orejas y modificar la posición de los trimers con facilidad.",
+        "la Spiro tiene un largo recorrido de frenos y es directo pero tiene mucho mando y perdona errores. El mando progresivo de la Spiro tiene un comportamiento ideal en vuelo, incluso sin apoyarse en el pilotaje con la silla.",
+        "la bóveda cerrada de la Spiro ayuda a conseguir un inflado uniforme y a estabilizarse sobre el piloto antes de iniciar el despegue."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25,51",
+              "28,35",
+              "30,38",
+              "32,49"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "23,71",
+              "25,36",
+              "27,18",
+              "29,06"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,36",
+              "11,75",
+              "12,17",
+              "12,58"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9,86",
+              "10,21",
+              "10,55"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,8",
+              "4,8",
+              "4,8",
+              "4,8"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8",
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "3,01",
+              "3,12",
+              "3,23"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,8",
+              "7,05",
+              "7,3",
+              "7,59"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,55",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "75-130",
+              "90-145",
+              "105-165"
+            ]
+          },
+          {
+            "label": "vel. mín-max*",
+            "unit": "",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "-",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologado EN A (tallas S, M y L) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "spiro > introduction",
+      "tagline": "voile paramoteur · initiation",
+      "description": [
+        "La spiro est la nouvelle voile d’initiation pour le paramoteur qui réunit toutes les caractéristiques nécessaires pour découvrir et débuter dans cette merveilleuse activité.",
+        "Il s’agit d’une voile facile avec des capacités de gonflage étonnantes, avec ou sans vent.",
+        "En vol, la voile est particulièrement solide en air agité, des petites trims aident à compenser le couple moteur et à assurer une vitesse de croisière élevée.",
+        "De plus, le système d’accélérateur au pied permet d’augmenter la gamme de vitesse et le contrôle en tangage de la voile en vol.",
+        "La spiro de part sa conception transmet de nombreuses sensations qui favorisent l’apprentissage et la compréhension du pilotage."
+      ],
+      "characteristics": [
+        "construction renforcée très largement au dessus des normes requises par l’homologation européenne.",
+        "elévateurs spécifiques pour le vol moteur permettant de faire facilement les oreilles et l’utilisation des trims.",
+        "débattement des freins étudié pour un contrôle optimal en vol.",
+        "excellente maniabilité pour un pilotage ne nécessitant pas d’appuis sellette.",
+        "conception offrant un gonflage uniforme et aisé permettant une temporisation au dessus du pilote dans la phase de décollage."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,51",
+              "28,35",
+              "30,38",
+              "32,49"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "23,71",
+              "25,36",
+              "27,18",
+              "29,06"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,36",
+              "11,75",
+              "12,17",
+              "12,58"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9,86",
+              "10,21",
+              "10,55"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,8",
+              "4,8",
+              "4,8",
+              "4,8"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8",
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "3,01",
+              "3,12",
+              "3,23"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,8",
+              "7,05",
+              "7,3",
+              "7,59"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,55",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "75-130",
+              "90-145",
+              "105-165"
+            ]
+          },
+          {
+            "label": "v. max-min*",
+            "unit": "km/h",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "-",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN A (tailes S,M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/spiro/01.jpg",
+      "/images/products/spiro/02.jpg",
+      "/images/products/spiro/03.jpg"
+    ],
+    "planform": "/images/products/spiro/planform.gif",
+    "colours": [
+      "/images/products/spiro/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/spiro/gallery/spiro_p1000088_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_p1000088_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_p1000088_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_p1000078_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_p1000078_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_p1000078_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_p1000089_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_p1000089_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_p1000089_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_6272_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_6272_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_6272_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_6277_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_6277_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_6277_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_6260_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_6260_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_6260_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_6201_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_6201_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_6201_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_6252_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_6252_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_6252_hr.jpg"
+      },
+      {
+        "lr": "/images/products/spiro/gallery/spiro_6217_lr.jpg",
+        "mr": "/images/products/spiro/gallery/spiro_6217_mr.jpg",
+        "hr": "/images/products/spiro/gallery/spiro_6217_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/spiro/manual.jpg",
+      "pdf": null,
+      "file": "windtech_spiro_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 999
+}

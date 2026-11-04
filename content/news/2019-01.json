@@ -1,0 +1,24 @@
+{
+  "id": "2019-01",
+  "year": 2019,
+  "n": 1,
+  "date": "2019-02-18",
+  "icon": "/images/news/2019/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Latest video on Windtech Hydro",
+      "excerpt": "Hydro is a mini-wing to discover free-style flying and start speed-riding. When wind is blowing more than 40km/h…",
+      "body": "[Hydro](/en/products/hydro/) is a mini-wing to discover free-style flying and start speed-riding. When wind is blowing more than 40km/h on the ridge you can keep flying and add hours of experience in strong conditions with maximum safety.\n\n[Hydro](/en/products/hydro/) comes in 15 and 17m2.\n\n{{youtube:5ofIrKmYz8I}}\n\n**> [Hydro product info](/en/products/hydro/)**"
+    },
+    "es": {
+      "title": "Último video de la Windtech Hydro",
+      "excerpt": "Hydro es una vela pequeña de freestlye o iniciación al speed-riding. Cuando soplen 40 por hora en la ladera…",
+      "body": "[Hydro](/es/products/hydro/) es una vela pequeña de freestlye o iniciación al speed-riding. Cuando soplen 40 por hora en la ladera no te quedes sin volar y aumenta tus horas de vuelo y tu experiencia en condiciones fuertes con total seguridad.\n\n[Hydro](/es/products/hydro/) esta disponible en 15 y 17 m2.\n\n{{youtube:5ofIrKmYz8I}}\n\n**> [información del Hydro](/es/products/hydro/)**"
+    },
+    "fr": {
+      "title": "Dernière vidéo de la Windtech Hydro",
+      "excerpt": "L'Hydro est une mini voile pour le free-style ou l’initiation au speed-riding. Lorsque le vent souffle a plus de 40 km/h…",
+      "body": "L'[Hydro](/fr/products/hydro/) est une mini voile pour le free-style ou l’initiation au speed-riding. Lorsque le vent souffle a plus de 40 km/h dans la pente ne restez pas sans voler et augmentez vos heures de vol et votre expérience dans des conditions fortes en toute sécurité.\n\nL'[Hydro](/fr/products/hydro/) existe en 15 et 17 m2.\n\n{{youtube:5ofIrKmYz8I}}\n\n**> [Hydro produit information](/fr/products/hydro/)**"
+    }
+  }
+}

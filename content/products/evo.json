@@ -1,0 +1,747 @@
+{
+  "slug": "evo",
+  "oldSlug": "evo",
+  "name": "Evo",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "evo > features",
+      "tagline": "ultra-fast paramotor wing",
+      "description": [
+        "The Evo is a last generation paramotor wing designed for pilots dreaming flying a high safe wing and a top trim speed for long cruising. We have created a wing with a hybrid profile with the safety of the free flying winds aimed for the intermediate recreational pilots.",
+        "The evo has been developed from zero to achieve an ultra-fast and safe wing responding the mutliple demands of the ppg pilot. This is a easy launch with nihil wind conditions and and a high safety flying in tubulence. The double leading edge, S.A.S. system improves the canopy take off behavior and at high speed the airflow around the profile is highly improved."
+      ],
+      "characteristics": [
+        "S.A.S system in the leading edge making possible high speed at a low angle of attack.",
+        "Hybrid profile making possible the free flight and the motor flight with complete safety.",
+        "Special short risers and a long trim for specific motor use. The foot accelerator is also included to use in free flight and turbulent air.",
+        "The overall construction is reinforced and very durable, with stronger seams than usual and thicker liner for higher loads",
+        "EN load test certification up to 12 G"
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.10",
+              "25.80",
+              "27.70",
+              "30.10"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.27",
+              "22.75",
+              "24.40",
+              "26.70"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.12",
+              "11.50",
+              "11.85",
+              "12.49"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.22",
+              "9.55",
+              "9.86",
+              "10.40"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.2",
+              "5.2",
+              "5.2",
+              "5.2"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.1",
+              "4.1",
+              "4.1",
+              "4.1"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.70",
+              "2.80",
+              "2.91",
+              "3.04"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.61",
+              "0.63",
+              "0.65",
+              "0.68"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.71",
+              "6.94",
+              "7.20",
+              "7.55"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "70-130",
+              "85-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-60+",
+              "22-60+",
+              "22-60+",
+              "22-60+"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "load test",
+              "load test",
+              "load test",
+              "load test"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN with paramotor-specific load testing.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "30",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "gray",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "evo > introducción",
+      "tagline": "vela de paramotor ultra-rápida",
+      "description": [
+        "La Evo es una vela de paramotor de última generación diseñada para los pilotos que quieren volar una vela segura con el paramotor y disfrutar de una alta velocidad de crucero. Hemos creaado una vela equipada con un perfil híbrido con lo que posee la seguridad de las velas de vuelo libre y la hace ideal para los pilotos con un nivel intermedio.",
+        "La Evo se ha desarrollado desde cero para conseguir una vela ultra rápida y segura que atienda a las demandas de los pilotos de paramotor, esto es una facilidad de despegue con viento cero,un crucero rápido y una alta estabilidad en turbulencia. El doble borde de ataque, sistema S.A.S, contribuye a facilitar los inflado y a mejorar el fujo del aire a altas velocidades."
+      ],
+      "characteristics": [
+        "Sistema S.A.S. en el borde de ataque que permite altas velocidadess y un bajo ángulo de ataque.",
+        "Perfil híbrido que permite el uso en vuelo libre y en paramotor con total seguridad.",
+        "Bandas específicas de paramotor más cortas y con un trim largo que permite un uso específico en motor. Acelerador de pie para combinarlo y usar en vuelo libre y turbulencia.",
+        "Construcción reforzado y duradera con costuras más robustas y líneas de mayor resistencia para soportar mayores cargas.",
+        "Homlogación EN con prueba de carga hasta 12 G."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24,10",
+              "25,80",
+              "27,70",
+              "30,10"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,27",
+              "22,75",
+              "24,40",
+              "26,70"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,12",
+              "11,50",
+              "11,85",
+              "12,49"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,22",
+              "9,55",
+              "9,86",
+              "10,40"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,2",
+              "5,2"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,1",
+              "4,1",
+              "4,1",
+              "4,1"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,70",
+              "2,80",
+              "2,91",
+              "3,04"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,61",
+              "0,63",
+              "0,65",
+              "0,68"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,71",
+              "6,94",
+              "7,20",
+              "7,55"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "70-130",
+              "85-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-60+",
+              "22-60+",
+              "22-60+",
+              "22-60+"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "load test",
+              "load test",
+              "load test",
+              "load test"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN paramotor (load test) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "27",
+        "30",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "gray",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "evo > introduction",
+      "tagline": "voile de paramoteur ultra-rapide",
+      "description": [
+        "L'Evo est une aile paramoteur de la dernière génération. Elle est destinée à des pilotes qui veulent voler en sureté avec leur moteur et profiter d’une grande vitesse en vol de croisière. Nous avons créé une aile (venant du vol libre) équipée d'un profil hybride avec ce qu’elle possède de plus sûr, ce qui la rend idéale pour les pilotes d’un niveau intermédiaire.",
+        "L'Evo s'est développée, depuis le début de sa conception, pour obtenir une aile ultra-rapide et sûre qui prend en compte les demandes des pilotes de paramoteur Elle est d’une très grande facilité de décollage avec un vent nul, d’une vitesse de croisière rapide et d’une très grande stabilité dans les turbulences. Le double bord d'attaque, du système S.A.S, contribue à faciliter le gonflage et à améliorer l’écoulement de l'air à grande vitesse."
+      ],
+      "characteristics": [
+        "Un système S.A.S sur le bord d’attaque permet de grandes vitesses et un angle d’incidence réduit.",
+        "Un profil hybride qui permet l’utilisation en libre et de permettre au moteur une sécurité totale.",
+        "Les élévateurs spécifiques paramoteur sont plus courts et les trims rallongés permettent une utilisation spécifique au moteur.",
+        "Un accélérateur au pied pour la combinaison des deux et pour l’utilisation en libre dans les turbulences.",
+        "Construction renforcée et durable avec des coutures robustes et des suspentes de plus grande résistance pouvant supporter plus de poids.",
+        "Homologation EN avec des tests à la charge de 12G."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,10",
+              "25,80",
+              "27,70",
+              "30,10"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,27",
+              "22,75",
+              "24,40",
+              "26,70"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,12",
+              "11,50",
+              "11,85",
+              "12,49"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,22",
+              "9,55",
+              "9,86",
+              "10,40"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,2",
+              "5,2"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,1",
+              "4,1",
+              "4,1",
+              "4,1"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,70",
+              "2,80",
+              "2,91",
+              "3,04"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,61",
+              "0,63",
+              "0,65",
+              "0,68"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,71",
+              "6,94",
+              "7,20",
+              "7,55"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "70-130",
+              "85-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "22-60+",
+              "22-60+",
+              "22-60+",
+              "22-60+"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "load test",
+              "load test",
+              "load test",
+              "load test"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN paramoteur (load test) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "30",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "gray",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/evo/01.jpg",
+      "/images/products/evo/02.jpg",
+      "/images/products/evo/03.jpg"
+    ],
+    "planform": "/images/products/evo/planform.gif",
+    "colours": [
+      "/images/products/evo/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/evo/gallery/evo_011_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_011_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_011_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_024_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_024_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_024_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_057_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_057_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_057_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_0843_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_0843_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_0843_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_0897_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_0897_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_0897_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_0910_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_0910_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_0910_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_1702_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_1702_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_1702_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_0922_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_0922_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_0922_hr.jpg"
+      },
+      {
+        "lr": "/images/products/evo/gallery/evo_1706_lr.jpg",
+        "mr": "/images/products/evo/gallery/evo_1706_mr.jpg",
+        "hr": "/images/products/evo/gallery/evo_1706_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/evo/manual.jpg",
+      "pdf": "/images/products/evo/windtech_evo_mn-en.pdf",
+      "file": "windtech_evo_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/evo/brochure.jpg",
+      "pdf": "/images/products/evo/windtech_evo_en.pdf",
+      "file": "windtech_evo_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 999
+}

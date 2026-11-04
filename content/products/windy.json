@@ -1,0 +1,437 @@
+{
+  "slug": "windy",
+  "oldSlug": "windy",
+  "name": "Windy",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windy > features",
+      "tagline": "ground handling glider",
+      "description": [
+        "The Windy is a small windy perfect to practice inflation and ground handling. This is perfect for the windy days, where the rest of the paragliders remains packed in the car you can have fun with the little windy.",
+        "This is a simple design for easy training and helps the pilot to improve his flying skills. The pilot can progress and learn different inflation techniques in light and strong gusty winds with safety. The school will operate and teach many more days than before and normal pilots can afford an inexpensive wing to continue the learning curve."
+      ],
+      "characteristics": [
+        "Small size, 12 m2 to prevent the student to be dragged or picked up in gusty conditions.",
+        "2 risers to simplify the inflation techniques.",
+        "this equipment is not designed for flying."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "one size"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "11.5"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "10.0"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "7.5"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "6.2"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.9"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.8"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "25"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "one size",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in One Standard Colour:",
+      "colourNames": [
+        "orange-blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windy > introducción",
+      "tagline": "vela para practicar inflados",
+      "description": [
+        "La Windy es una vela pequeña para realizar inflado. Es perfecta para los días ventosos y realizar inflados y control de campana mientras el resto de parapentes siguen plegados en el maletero del coche.",
+        "Es un diseño sencillo para la enseñanza y mejorar las habilidades del piloto y su dominio de la vela en vuelo. El piloto puede progresar y aprender diferentes técnicas de inflado en viento suave y en vientos fuertes y racheados. Las escuelas pueden operar muchos más días que antes y los pilotos no tienen que gastar mucho dinero en seguir ampliando el aprendizaje."
+      ],
+      "characteristics": [
+        "talla pequeña, 12 m2 que evita que el alumno sea arrastrado o levantado en condiciones de viento racheado.",
+        "bandas con 2 elevadores para simplificar la técnica de inflado.",
+        "este equipo no está diseñado para volar."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "talla única"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "11,5"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "10,0"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "7,5"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "6,2"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,9"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,8"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "25"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "talla única",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Un Color de Serie:",
+      "colourNames": [
+        "orange-blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windy > introduction",
+      "tagline": "voile pour la pratique de gonflés",
+      "description": [
+        "Windy est une voile de découverte et d’apprentissage pour le parapente ou le paramoteur.",
+        "Développée pour le travail au sol sous voile, elle ouvre de nouvelles perspectives dans le cursus de formation. Elle permet d’acquérir les bons gestes et les réflexes nécessaires à l’évolution du pilotage.",
+        "Sa conception permet en particulier aux écoles de l’intégrer dans leur pédagogie et d’optimiser leur offre d’enseignement (en particulier les jours où les voiles classiques restent dans les coffres de voiture)."
+      ],
+      "characteristics": [
+        "surface réduite (12 m2) permettant une utilisation par vents forts et raf alleux.",
+        "elévateurs 2 branches pour faciliter la technique de gonflage.",
+        "equipement non homologué pour le vol."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "une taille"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "11,5"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "10,0"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "7,5"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "6,2"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,9"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,8"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "25"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "une taille",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Une Standard Couleur :",
+      "colourNames": [
+        "orange-blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/windy/01.jpg",
+      "/images/products/windy/02.jpg",
+      "/images/products/windy/03.jpg"
+    ],
+    "planform": "/images/products/windy/planform.gif",
+    "colours": [
+      "/images/products/windy/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/windy/gallery/windy_6478_lr.jpg",
+        "mr": "/images/products/windy/gallery/windy_6478_mr.jpg",
+        "hr": "/images/products/windy/gallery/windy_6478_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windy/gallery/windy_6479_lr.jpg",
+        "mr": "/images/products/windy/gallery/windy_6479_mr.jpg",
+        "hr": "/images/products/windy/gallery/windy_6479_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windy/gallery/windy_6480_lr.jpg",
+        "mr": "/images/products/windy/gallery/windy_6480_mr.jpg",
+        "hr": "/images/products/windy/gallery/windy_6480_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windy/gallery/windy_6495_lr.jpg",
+        "mr": "/images/products/windy/gallery/windy_6495_mr.jpg",
+        "hr": "/images/products/windy/gallery/windy_6495_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windy/gallery/windy_6493_lr.jpg",
+        "mr": "/images/products/windy/gallery/windy_6493_mr.jpg",
+        "hr": "/images/products/windy/gallery/windy_6493_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windy/gallery/windy_6483_lr.jpg",
+        "mr": "/images/products/windy/gallery/windy_6483_mr.jpg",
+        "hr": "/images/products/windy/gallery/windy_6483_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "ebFJjRRgeCA"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/windy/manual.jpg",
+      "pdf": null,
+      "file": "windtech_windy_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

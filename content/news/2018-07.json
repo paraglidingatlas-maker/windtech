@@ -1,0 +1,24 @@
+{
+  "id": "2018-07",
+  "year": 2018,
+  "n": 7,
+  "date": "2018-07-02",
+  "icon": "/images/news/2018/07-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Loop-2 radical manoeuvres video",
+      "excerpt": "Alvaro SK shows some radical manoeuvres with his Windtech Loop-2. Video shoot in Lleida, Organya Magic Mountian…",
+      "body": "Alvaro SK shows some radical manoeuvres with his Windtech [Loop-2](/en/products/loop-2/). Video shoot in Lleida, Organya Magic Mountian. Probably the best Acro site in the world.…\n\n{{youtube:KhPsJ_77vGw}}\n\n**> [Loop-2 product info](/en/products/loop-2/)**"
+    },
+    "es": {
+      "title": "Video Loop-2 radical",
+      "excerpt": "Alvaro SK nos enseña algunos trucos radicales con su Loop-2. El video se grabó en Organya Lleida, Magic Mountain…",
+      "body": "Alvaro SK nos enseña algunos trucos radicales con su [Loop-2](/es/products/loop-2/). El video se grabó en Organya Lleida, Magic Mountain. Probablemente unos de los mejores sitios acro del mundo*…*\n\n{{youtube:KhPsJ_77vGw}}\n\n**> [información del Loop-2](/es/products/loop-2/)**"
+    },
+    "fr": {
+      "title": "Vidéo Loop-2 radical",
+      "excerpt": "Alvaro SK nous apprend quelques trucs radicaux avec son Loop-2. La vidéo a été enregistrée à Organya Lleida, Magic Mountain…",
+      "body": "Alvaro SK nous apprend quelques trucs radicaux avec son [Loop-2](/fr/products/loop-2/). La vidéo a été enregistrée à Organya Lleida, Magic Mountain. Probablement l'un des meilleurs sites acro du monde…\n\n{{youtube:KhPsJ_77vGw}}\n\n**> [Loop-2 produit information](/fr/products/loop-2/)**"
+    }
+  }
+}

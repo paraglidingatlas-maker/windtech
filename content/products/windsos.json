@@ -1,0 +1,522 @@
+{
+  "slug": "windsos",
+  "oldSlug": "windsos",
+  "name": "WindSOS",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos > features",
+      "tagline": "emergency parachute",
+      "description": [
+        "The advanced design of this emergency parachute has allowed it to achieve an extremely fast opening time, combined with a smooth and stable descent and a very slow descent speed, which are the most important features of these systems.",
+        "We are extremely proud of our achievement in bringing to pilots one of the very best products now available on the market!"
+      ],
+      "characteristics": [
+        "The WindSOS reserve is a high quality emergency parachute and the result of extensive research and design.",
+        "We have selected the best available materials on the market and we developed several innovative solutions to improve both the performance and the resistance of this emergency parachute."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "31",
+          "35",
+          "PW",
+          "BI"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "31",
+              "35",
+              "39",
+              "50"
+            ]
+          },
+          {
+            "label": "sink rate",
+            "unit": "m/s",
+            "values": [
+              "4.4",
+              "4.4",
+              "4.6",
+              "4.7"
+            ]
+          },
+          {
+            "label": "gores",
+            "unit": "",
+            "values": [
+              "16",
+              "18",
+              "18",
+              "20"
+            ]
+          },
+          {
+            "label": "central line",
+            "unit": "m",
+            "values": [
+              "5.5",
+              "5.5",
+              "6",
+              "6.2"
+            ]
+          },
+          {
+            "label": "bridle",
+            "unit": "m",
+            "values": [
+              "0.3",
+              "0.3",
+              "0.4",
+              "0.4"
+            ]
+          },
+          {
+            "label": "max. total weight",
+            "unit": "kg",
+            "values": [
+              "<105",
+              "<120",
+              "<150",
+              "<220"
+            ]
+          },
+          {
+            "label": "weight of sytem",
+            "unit": "kg",
+            "values": [
+              "1.6",
+              "1.9",
+              "2.2",
+              "2.7"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "AFNOR",
+              "AFNOR",
+              "Pend.",
+              "AFNOR"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "canopy fabric",
+          "value": "F111 ripstop nylon or equal material"
+        },
+        {
+          "label": "reinforcements",
+          "value": "15 mm polyamide bridle"
+        },
+        {
+          "label": "suspension lines",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "apex lines",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "central ine",
+          "value": "6 mm nylon cord - 8 mm nylon cord"
+        },
+        {
+          "label": "bridle",
+          "value": "25 mm high resistance polyamide"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "31",
+        "35",
+        "PW",
+        "BI",
+        "construction",
+        "certification"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "emergency parachute",
+      "blurb": "High quality standard emergency parachute and the result of extensive research and design."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "videos",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos > introducción",
+      "tagline": "paracaídas de emergencia",
+      "description": [
+        "El diseño avanzado de este paracaídas de emergencia permite una apertura muy rápida, combinada con un descenso suave, estable y a muy baja velocidad, factores primordiales en estos sistemas de emergencia.",
+        "Estamos muy orgullosos de poder ofrecer a los pilotos de uno de los mejores productos disponibles en el mercado."
+      ],
+      "characteristics": [
+        "El WindSOS reserve es un paracaídas de emergencia de muy alta calidad, resultado de un intenso trabajo de investigación y diseño",
+        "Con una cuidadosa selección de los mejores materiales disponibles en el mercado, hemos aplicado diversas soluciones innovadoras para mejorar las prestaciones y la resistencia de este sistema de emergencia."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "31",
+          "35",
+          "PW",
+          "BI"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "31",
+              "35",
+              "39",
+              "50"
+            ]
+          },
+          {
+            "label": "velocidad de caída",
+            "unit": "m/s",
+            "values": [
+              "4,4",
+              "4,4",
+              "4,6",
+              "4,7"
+            ]
+          },
+          {
+            "label": "secciones",
+            "unit": "",
+            "values": [
+              "16",
+              "18",
+              "18",
+              "20"
+            ]
+          },
+          {
+            "label": "línea central",
+            "unit": "m",
+            "values": [
+              "5,5",
+              "5,5",
+              "6",
+              "6,2"
+            ]
+          },
+          {
+            "label": "brida",
+            "unit": "m",
+            "values": [
+              "0,3",
+              "0,3",
+              "0,4",
+              "0,4"
+            ]
+          },
+          {
+            "label": "peso total",
+            "unit": "kg",
+            "values": [
+              "<105",
+              "<120",
+              "<150",
+              "<220"
+            ]
+          },
+          {
+            "label": "peso del sistema",
+            "unit": "kg",
+            "values": [
+              "1,6",
+              "1,9",
+              "2,2",
+              "2,7"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "AFNOR",
+              "AFNOR",
+              "Pend.",
+              "AFNOR"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "F111 ripstop nylon o material equivalente"
+        },
+        {
+          "label": "refuerzos",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "líneas de suspentaje",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "líneas de ápice",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "línea central",
+          "value": "6 mm nylon cord - 8 mm nylon cord"
+        },
+        {
+          "label": "brida",
+          "value": "25 mm high resistance polyamide"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "31",
+        "35",
+        "PW",
+        "BI",
+        "construcción",
+        "homologación"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "paracaídas",
+      "class": "paracaídas de emergencia",
+      "blurb": "El WindSOS reserve es un paracaídas de alta seguridad resultado de un cuidado proceso de diseño y desarrollo."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos > introduction",
+      "tagline": "parachute de secours",
+      "description": [
+        "Le profil élaboré de ce parachute de secours lui confère les caractéristiques essentielles à ce type d’équipement : une ouverture rapide en douceur, une grande stabilité pendulaire et un taux de chute excellent.",
+        "Nous sommes très fiers de pouvoir proposer aux parapentistes l’un des meilleurs parachute de secours actuellement disponible sur le marché."
+      ],
+      "characteristics": [
+        "Le parachute de secours WindSOS est un secours de grande qualité. Il est le fruit d’un long travail en matière de recherché & développement.",
+        "Nous avons sélectionné les meilleurs matériaux actuellement disponibles sur le marché. De plus, nous avons développé plusieurs concepts novateurs visant à améliorer la résistance et les performances de ce parachute de secours."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taille",
+        "sizes": [
+          "31",
+          "35",
+          "PW",
+          "BI"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "31",
+              "35",
+              "39",
+              "50"
+            ]
+          },
+          {
+            "label": "taux de chute",
+            "unit": "m/s",
+            "values": [
+              "4,4",
+              "4,4",
+              "4,6",
+              "4,7"
+            ]
+          },
+          {
+            "label": "nbr de panneaux",
+            "unit": "",
+            "values": [
+              "16",
+              "18",
+              "18",
+              "20"
+            ]
+          },
+          {
+            "label": "suspente centrale",
+            "unit": "m",
+            "values": [
+              "5,5",
+              "5,5",
+              "6",
+              "6,2"
+            ]
+          },
+          {
+            "label": "sangle",
+            "unit": "m",
+            "values": [
+              "0,3",
+              "0,3",
+              "0,4",
+              "0,4"
+            ]
+          },
+          {
+            "label": "poids total volant max.",
+            "unit": "kg",
+            "values": [
+              "<105",
+              "<120",
+              "<150",
+              "<220"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "1,6",
+              "1,9",
+              "2,2",
+              "2,7"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "AFNOR",
+              "AFNOR",
+              "Pend.",
+              "AFNOR"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "F111 ripstop nylon or equal material"
+        },
+        {
+          "label": "renforts",
+          "value": "15 mm polyamide bridle"
+        },
+        {
+          "label": "suspentes",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "suspente d'apex",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "csuspente centrale",
+          "value": "6 mm nylon cord - 8 mm nylon cord"
+        },
+        {
+          "label": "sangle",
+          "value": "25 mm high resistance polyamide"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taille",
+        "31",
+        "35",
+        "PW",
+        "BI",
+        "materiaux",
+        "homologation"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "parachute de secours",
+      "blurb": "D’une réalisation très soignée, nos secours sont le fruit de considérables efforts de conception et de recherche."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/windsos/01.jpg",
+      "/images/products/windsos/02.jpg",
+      "/images/products/windsos/03.jpg"
+    ],
+    "planform": "/images/products/windsos/planform.gif",
+    "gallery": [
+      {
+        "lr": "/images/products/windsos/gallery/windsos-03_lr.jpg",
+        "mr": "/images/products/windsos/gallery/windsos-03_mr.jpg",
+        "hr": "/images/products/windsos/gallery/windsos-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos/gallery/windsos-06_lr.jpg",
+        "mr": "/images/products/windsos/gallery/windsos-06_mr.jpg",
+        "hr": "/images/products/windsos/gallery/windsos-06_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos/gallery/windsos-09_lr.jpg",
+        "mr": "/images/products/windsos/gallery/windsos-09_mr.jpg",
+        "hr": "/images/products/windsos/gallery/windsos-09_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos/gallery/windsos-08_lr.jpg",
+        "mr": "/images/products/windsos/gallery/windsos-08_mr.jpg",
+        "hr": "/images/products/windsos/gallery/windsos-08_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos/gallery/windsos-05_lr.jpg",
+        "mr": "/images/products/windsos/gallery/windsos-05_mr.jpg",
+        "hr": "/images/products/windsos/gallery/windsos-05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos/gallery/windsos-07_lr.jpg",
+        "mr": "/images/products/windsos/gallery/windsos-07_mr.jpg",
+        "hr": "/images/products/windsos/gallery/windsos-07_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/windsos/manual.jpg",
+      "pdf": "/images/products/windsos/windtech_windsos_mn.pdf",
+      "file": "windtech_windsos_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/windsos.jpg"
+  },
+  "status": "current",
+  "category": "reserves",
+  "discipline": "reserve",
+  "order": 11
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2012-01",
+  "year": 2012,
+  "n": 1,
+  "date": "2012-01-09",
+  "icon": "/images/news/2012/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New Windtech caps",
+      "excerpt": "It is about time you get our latest cap which is very trendy. This is the new Windtech cap with the flyman logo…",
+      "body": "It is about time you get our latest cap which is very trendy. This is the new Windtech cap with the flyman logo embroided in the frontal part. It is built with the best materials and it is available at your Windtech dealer. You can also write us an e-mail and we can tell how to get one.\n\n![](/images/news/2012/01.jpg)"
+    },
+    "es": {
+      "title": "Nuevas gorras Windtech",
+      "excerpt": "Por fin ya puedes conseguir nuestro último producto textil. Las gorras de Windech están hechas con la mejor calidad…",
+      "body": "Por fin ya puedes conseguir nuestro último producto textil. Las gorras de Windech están hechas con la mejor calidad y el famoso flyman logo bordado en la parte frontal.\n\n![](/images/news/2012/01.jpg)"
+    },
+    "fr": {
+      "title": "Casquettes Windtech",
+      "excerpt": "Dès à présent vous pouvez vous munir de notre tout dernier produit textile. Les casquettes Windtech sont faites de…",
+      "body": "Dès à présent vous pouvez vous munir de notre tout dernier produit textile. Les casquettes Windtech sont faites de la meilleure qualité et sont brodées avec le puissant Flyman sur la partie avant.\n\n![](/images/news/2012/01.jpg)"
+    }
+  }
+}

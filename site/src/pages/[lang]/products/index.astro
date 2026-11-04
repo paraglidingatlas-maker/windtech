@@ -1,0 +1,33 @@
+---
+import Base from "../../../layouts/Base.astro";
+import ProductCard from "../../../components/ProductCard.astro";
+import { LANGS, currentProducts, categories, type Lang } from "../../../lib/content";
+import { t } from "../../../i18n/ui";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const products = currentProducts();
+---
+<Base lang={lang} title={`${s.home.rangeEyebrow} | Windtech`} description={s.home.lead}>
+  <section class="section wrap range-page">
+    <p class="eyebrow">{s.home.rangeEyebrow}</p>
+    <h1 class="h-1">{s.home.rangeTitle}</h1>
+    {categories.map((c) => (
+      <section class="cat-block" id={c} aria-labelledby={`h-${c}`}>
+        <header>
+          <h2 id={`h-${c}`} class="h-2">{s.cat[c].name}</h2>
+          <p class="muted">{s.cat[c].line}</p>
+        </header>
+        <ul class="grid">{products.filter((p) => p.category === c).map((p) => <li><ProductCard product={p} lang={lang} /></li>)}</ul>
+      </section>
+    ))}
+  </section>
+</Base>
+<style>
+  .range-page > h1 { margin: 14px 0 8px; max-width: 18ch; }
+  .cat-block { margin-top: clamp(48px, 7vw, 88px); scroll-margin-top: calc(var(--header-h) + 24px); }
+  .cat-block header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; padding-bottom: 18px; margin-bottom: 26px; border-bottom: 2px solid var(--ink); }
+  .cat-block header p { margin: 0; }
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+</style>

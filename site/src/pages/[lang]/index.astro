@@ -1,0 +1,250 @@
+---
+import Base from "../../layouts/Base.astro";
+import Picture from "../../components/Picture.astro";
+import ProductCard from "../../components/ProductCard.astro";
+import Icon from "../../components/Icon.astro";
+import {
+  LANGS, currentProducts, categories, curated, latestNews, newsImage, totalModels, yearsFlying,
+  company, url, type Lang,
+} from "../../lib/content";
+import { t } from "../../i18n/ui";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const products = currentProducts();
+const counts = Object.fromEntries(categories.map((c) => [c, products.filter((p) => p.category === c).length]));
+const news = latestNews(3);
+const dateFmt = new Intl.DateTimeFormat({ en: "en-GB", es: "es-ES", fr: "fr-FR" }[lang], { day: "numeric", month: "long", year: "numeric" });
+const stats = [
+  { n: String(yearsFlying()), label: s.home.stats.years },
+  { n: String(totalModels()), label: s.home.stats.models },
+  { n: "2", label: s.home.stats.warranty },
+  { n: "100%", label: s.home.stats.tested },
+];
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Windtech Paragliders",
+  legalName: company.legalName,
+  url: "https://www.windtech.es/",
+  email: company.email,
+  telephone: company.phone,
+  foundingDate: String(company.founded),
+  address: { "@type": "PostalAddress", streetAddress: "C/ Francisco Rodríguez, 7", postalCode: "33201", addressLocality: "Gijón", addressRegion: "Asturias", addressCountry: "ES" },
+  sameAs: Object.values(company.social),
+};
+---
+<Base lang={lang} title={`Windtech Paragliders — ${s.home.title}`} description={s.home.lead} image={curated.homeHero} overlayHeader jsonLd={jsonLd}>
+  <!-- HERO -->
+  <section class="hero">
+    <Picture src={curated.homeHero} alt={s.home.photo} priority sizes="100vw" class="hero__img" />
+    <div class="hero__shade"></div>
+    <div class="wrap hero__inner">
+      <p class="eyebrow eyebrow--light">{s.home.eyebrow}</p>
+      <h1 class="h-display hero__title">{s.home.title}</h1>
+      <p class="hero__lead">{s.home.lead}</p>
+      <div class="hero__ctas">
+        <a class="btn btn--signal" href="#range">{s.home.ctaRange}<Icon name="arrow" /></a>
+        <a class="btn btn--ghost-light" href={url.dealers(lang)}>{s.home.ctaDealer}</a>
+      </div>
+    </div>
+    <p class="hero__caption wrap"><span>{s.home.photo}</span></p>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="cats wrap" aria-label={s.home.rangeEyebrow}>
+    {categories.map((c) => (
+      <a class="cat" href={url.range(lang, c)}>
+        <Picture src={curated.categories[c]} alt="" sizes="(min-width: 900px) 31vw, 92vw" class="cat__img" />
+        <span class="cat__shade"></span>
+        <span class="cat__text">
+          <span class="cat__count">{counts[c]} {s.cat[c].unit}</span>
+          <span class="cat__name">{s.cat[c].name}</span>
+          <span class="cat__line">{s.cat[c].line}</span>
+        </span>
+        <span class="cat__go"><Icon name="arrow" /></span>
+      </a>
+    ))}
+  </section>
+
+  <!-- RANGE -->
+  <section class="section range" id="range">
+    <div class="wrap">
+      <div class="range__head">
+        <div>
+          <p class="eyebrow">{s.home.rangeEyebrow}</p>
+          <h2 class="h-1">{s.home.rangeTitle}</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label={s.home.rangeEyebrow} data-filters>
+          <button role="tab" aria-selected="true" data-filter="all">{s.home.all} <span>{products.length}</span></button>
+          {categories.map((c) => <button role="tab" aria-selected="false" data-filter={c}>{s.cat[c].name} <span>{counts[c]}</span></button>)}
+        </div>
+      </div>
+      <ul class="grid" data-grid>
+        {products.map((p) => <li data-category={p.category}><ProductCard product={p} lang={lang} /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story">
+    <div class="wrap story__inner">
+      <div class="story__media">
+        <Picture src={curated.storyImage} alt="" sizes="(min-width: 960px) 46vw, 92vw" />
+      </div>
+      <div class="story__text">
+        <p class="eyebrow eyebrow--light">{s.home.storyEyebrow}</p>
+        <h2 class="h-2">{s.home.storyTitle}</h2>
+        <p class="story__body">{{
+          en: "Each and every wing passes a checklist in our factory quality control: line measurement, ground inflation and a test flight. Every glider carries a unique sticker in the centre cell with its serial number, model, size and weight range.",
+          es: "Cada vela pasa una lista de control en el control de calidad de nuestra fábrica: medición de líneas, inflado en suelo y vuelo de prueba. Cada parapente lleva en el cajón central una etiqueta única con su número de serie, modelo, talla y rango de peso.",
+          fr: "Chaque voile passe une liste de contrôle qualité dans notre usine : mesure du suspentage, gonflage au sol et vol d'essai. Chaque voile porte dans le caisson central une étiquette unique avec son numéro de série, son modèle, sa taille et sa fourchette de poids.",
+        }[lang]}</p>
+        <dl class="stats">
+          {stats.map((x) => <div><dt>{x.label}</dt><dd>{x.n}</dd></div>)}
+        </dl>
+        <a class="btn btn--light" href={url.about(lang)}>{s.home.storyCta}<Icon name="arrow" /></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section news">
+    <div class="wrap">
+      <div class="news__head">
+        <div>
+          <p class="eyebrow">{s.home.newsEyebrow}</p>
+          <h2 class="h-1">{s.home.newsTitle}</h2>
+        </div>
+        <a class="link-arrow" href={url.news(lang)}>{s.home.newsAll}<Icon name="arrow" /></a>
+      </div>
+      <ul class="news__grid">
+        {news.map((n) => {
+          const tx = n.i18n[lang] ?? n.i18n.en;
+          return (
+            <li>
+              <a class="ncard" href={url.news(lang)}>
+                <div class="ncard__media"><Picture src={newsImage(n)} alt="" sizes="(min-width: 900px) 30vw, 92vw" /></div>
+                <time datetime={n.date}>{dateFmt.format(new Date(n.date))}</time>
+                <h3>{tx.title}</h3>
+                <p>{tx.excerpt}</p>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </section>
+
+  <!-- DEALER CTA -->
+  <section class="dealer">
+    <div class="wrap dealer__inner">
+      <div>
+        <h2 class="h-1">{s.home.dealerTitle}</h2>
+        <p>{s.home.dealerText}</p>
+      </div>
+      <div class="dealer__ctas">
+        <a class="btn btn--light" href={url.dealers(lang)}>{s.home.dealerCta}<Icon name="arrow" /></a>
+        <a class="btn btn--ghost-light" href={url.contact(lang)}>{s.home.contactCta}</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>("[data-filters] button");
+  const items = document.querySelectorAll<HTMLElement>("[data-grid] > li");
+  const apply = (f: string) => {
+    tabs.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.filter === f)));
+    items.forEach((li) => (li.hidden = f !== "all" && li.dataset.category !== f));
+  };
+  tabs.forEach((b) => b.addEventListener("click", () => apply(b.dataset.filter!)));
+</script>
+
+<style>
+  /* hero */
+  .hero { position: relative; min-height: max(620px, 100svh); max-height: 1100px; display: grid; align-items: end; color: var(--on-dark); overflow: hidden; background: var(--ink); }
+  .hero :global(.hero__img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 40%; }
+  .hero__shade { position: absolute; inset: 0; background:
+      linear-gradient(to top, rgba(8, 18, 26, 0.86) 0%, rgba(8, 18, 26, 0.35) 42%, rgba(8, 18, 26, 0) 70%),
+      linear-gradient(to right, rgba(8, 18, 26, 0.5), rgba(8, 18, 26, 0) 60%); }
+  .hero__inner { min-width: 0; position: relative; padding-bottom: clamp(88px, 12vh, 140px); padding-top: calc(var(--header-h) + 40px); }
+  .hero__title { max-width: 11ch; margin: 18px 0 22px; font-size: clamp(2.7rem, 1.6rem + 4.2vw, 5.6rem); }
+  .hero__lead { max-width: 54ch; font-size: var(--step-1); color: var(--on-dark-2); line-height: 1.5; }
+  .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .hero__caption { position: absolute; bottom: 22px; left: 0; right: 0; margin: 0; display: flex; justify-content: flex-end; font-size: 0.78rem; color: rgba(244, 242, 237, 0.7); letter-spacing: 0.04em; }
+
+  /* categories */
+  .cats { display: grid; gap: 16px; margin-top: -56px; position: relative; z-index: 2; }
+  .cat { position: relative; display: block; min-height: 300px; border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--on-dark); box-shadow: var(--shadow); background: var(--ink); }
+  .cat :global(.cat__img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease); }
+  .cat:hover :global(.cat__img) { transform: scale(1.05); }
+  .cat__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 18, 26, 0.82), rgba(8, 18, 26, 0.05) 65%); }
+  .cat__text { position: absolute; left: 24px; right: 80px; bottom: 22px; display: grid; gap: 4px; }
+  .cat__count { font-size: var(--step--1); font-weight: 650; letter-spacing: 0.12em; text-transform: uppercase; font-stretch: var(--wide); color: rgba(244, 242, 237, 0.8); }
+  .cat__name { font-size: clamp(1.8rem, 1.3rem + 1.4vw, 2.5rem); font-weight: 800; font-stretch: var(--x-wide); line-height: 1; letter-spacing: -0.02em; }
+  .cat__line { font-size: 0.92rem; color: var(--on-dark-2); }
+  .cat__go { position: absolute; right: 22px; bottom: 22px; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 999px; background: var(--on-dark); color: var(--ink); transition: background 0.25s var(--ease), color 0.25s var(--ease); }
+  .cat__go :global(svg) { width: 20px; height: 20px; }
+  .cat:hover .cat__go { background: var(--signal); color: #fff; }
+
+  /* range */
+  .range__head, .news__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 40px; }
+  .range__head h2, .news__head h2 { margin-top: 14px; max-width: 18ch; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filters button {
+    border: 1.5px solid var(--line-2); background: transparent; border-radius: 999px; padding: 9px 16px; cursor: pointer;
+    font-weight: 650; font-stretch: var(--wide); font-size: 0.9rem; transition: all 0.2s var(--ease);
+  }
+  .filters button span { color: var(--ink-3); font-weight: 500; margin-left: 2px; }
+  .filters button:hover { border-color: var(--ink); }
+  .filters button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .filters button[aria-selected="true"] span { color: rgba(244, 242, 237, 0.65); }
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+  .grid li[hidden] { display: none; }
+
+  /* story */
+  .story { background: var(--ink); color: var(--on-dark); padding-block: clamp(64px, 9vw, 120px); }
+  .story__inner { display: grid; gap: 40px; align-items: center; }
+  .story__media { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; }
+  .story__media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: 92% 50%; }
+  .story__text h2 { margin: 16px 0 20px; }
+  .story__body { color: var(--on-dark-2); font-size: var(--step-1); line-height: 1.55; max-width: 52ch; }
+  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin: 32px 0 36px; background: rgba(244, 242, 237, 0.14); border-radius: var(--radius); overflow: hidden; }
+  .stats div { background: var(--ink); padding: 18px 18px 16px; display: flex; flex-direction: column; }
+  .stats dd { order: -1; }
+  .stats dd { margin: 0; font-size: var(--step-3); font-weight: 800; font-stretch: var(--x-wide); line-height: 1; color: var(--on-dark); }
+  .stats dt { margin-top: 8px; font-size: 0.85rem; color: var(--on-dark-2); }
+
+  /* news */
+  .news__grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+  .ncard { display: block; text-decoration: none; }
+  .ncard__media { aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; background: var(--paper-2); margin-bottom: 18px; }
+  .ncard__media :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+  .ncard:hover .ncard__media :global(img) { transform: scale(1.04); }
+  .ncard time { font-size: var(--step--1); font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; color: var(--signal); font-stretch: var(--wide); }
+  .ncard h3 { font-size: var(--step-1); margin: 8px 0 8px; line-height: 1.2; }
+  .ncard:hover h3 { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+  .ncard p { color: var(--ink-2); font-size: 0.95rem; margin: 0; }
+
+  /* dealer */
+  .dealer { background: var(--sea); color: var(--on-dark); padding-block: clamp(56px, 7vw, 96px); position: relative; overflow: hidden; }
+  .dealer::after { content: ""; position: absolute; right: -120px; top: -160px; width: 520px; height: 520px; border-radius: 50%; border: 70px solid rgba(255, 255, 255, 0.05); }
+  .dealer__inner { position: relative; z-index: 1; display: grid; gap: 28px; align-items: end; }
+  .dealer h2 { max-width: 16ch; margin-bottom: 16px; }
+  .dealer p { color: var(--on-dark-2); max-width: 54ch; font-size: var(--step-1); line-height: 1.5; margin: 0; }
+  .dealer__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  @media (min-width: 900px) {
+    .cats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cat { min-height: 380px; }
+    .story__inner { grid-template-columns: 1fr 1fr; gap: 72px; }
+    .story__media { aspect-ratio: 4 / 5; }
+    .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .dealer__inner { grid-template-columns: 1.4fr auto; }
+  }
+  @media (max-width: 899px) { .cats { margin-top: 24px; } .hero__caption { display: none; } }
+</style>

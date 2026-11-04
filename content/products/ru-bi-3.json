@@ -1,0 +1,776 @@
+{
+  "slug": "ru-bi-3",
+  "oldSlug": "ru-bi-3",
+  "name": "Ru-Bi-3",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ru-bi-3 > features",
+      "tagline": "tandem · the tandem for the most demanding professional",
+      "description": [
+        "The Ru-Bi-3 is the logical evolution of our biplace saga with undeniable success throughout the world and desired by professionals who want to get the most out of their flights with passengers. A new profile optimized for all flight situations allows for an even easier launch in zero wind conditions while being easy to control in gusty inflations or crosswinds. Much lighter than the previous versions and with evolved risers with more trim travel, it is certified ENB in all sizes.",
+        "The new fabric not only manages to have a lighter wing, which helps inflation, but also guarantees better porosity on the long run. The chosen profile is much more stable and makes it easier to enter the thermal while being able to bite and centre it in an easy and intuitive way. This profile is slightly thinner than previous models and helps to have a wider speed range.",
+        "The risers are nicely finished with markings for take-off position or slow thermal flight, at the same time, the higher marks allow you to choose a higher speed and a better glide ratio for long transitions in cross-country flights. The shark nose on the leading edge helps to position the wing on take-off and it makes it easier, making it unnecessary to pre-inflate to place the glider in position.",
+        "The Ru-Bi-3 tandem is, without a doubt, the best option for professional and recreational use that has the latest technology and materials, being a great increase in comfort, durability and ease of use, especially in difficult take-offs."
+      ],
+      "characteristics": [
+        "EN-B approval in both sizes.",
+        "D20 and D 30 fabric with proven durability.",
+        "A very light and durable construction with optimized diagonal and secondary ribs to maintain perfect shape specially throughout the high speed range.",
+        "Tense and clean top surface with 3D on the leading edge to achieve the best internal pressure.",
+        "Crossed nylon rods forming a shark nose in the leading edge to improve inflation and guarantee extra pressure when flying at maximum speed.",
+        "Smooth and precise brake setup which, with the help of the slow trim position, prevents pilot fatigue even when centering broken and marginal thermals."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "36",
+          "39",
+          "41"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "35.9",
+              "39.9",
+              "41.9"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "32.0",
+              "34.3",
+              "38.1"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "13.60",
+              "14.58",
+              "15.30"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "11.60",
+              "12.10",
+              "12.60"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.40",
+              "5.40",
+              "5.40"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.20",
+              "4.20",
+              "4.20"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.15",
+              "3.35",
+              "3.51"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.65",
+              "0.66",
+              "0.69"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "8.25",
+              "8.86",
+              "9.30"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "6.9",
+              "7.3",
+              "7.6"
+            ]
+          },
+          {
+            "label": "all-up weight - recommended",
+            "unit": "kg",
+            "values": [
+              "90-200",
+              "115-220",
+              "130-235"
+            ]
+          },
+          {
+            "label": "all-up weight - certified",
+            "unit": "kg",
+            "values": [
+              "90-200",
+              "125-200",
+              "140-225"
+            ]
+          },
+          {
+            "label": "all-up weight - motor",
+            "unit": "kg",
+            "values": [
+              "90-330",
+              "115-350",
+              "130-360"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 38g/m2 / Bottom surface: 32g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 38-32g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7/2.4mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25mm"
+        }
+      ],
+      "certification": "This glider is certified EN B in all sizes with the standard production trimmers closed.",
+      "techHeadings": [
+        "size",
+        "36",
+        "39",
+        "41",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "red",
+        "blue"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Test by «ojovolador» online mag",
+          "image": "/images/products/ru-bi-3/reviews/ojovolador_ru-bi-3_icon.jpg",
+          "excerpt": "«It has a good feeling in inflation… I really like the brake handles, they're a bit damped, a bit elastic, but they're smooth, comfortable, and perfect for working with. In thermals, it takes little effort, the glider is very stable, it's quite noble, comfortable to carry»…",
+          "body": "[![](/images/products/ru-bi-3/reviews/ojovolador_logo.png)](https://ojovolador.com/rubi-3-probando-el-parapente-biplaza-de-windtech/)\n\n**Ru-Bi-3, testing Windtech's tandem paraglider**\n**Unboxing and product testing video by Daniel Crespo\nfor Ojovolador of Windtech's Ru-Bi-3 tandem paraglider**\n\n{{youtube:1k5Ha80goJI}}\n\nIn this video, you can enjoy a test tandem flight of the [Ru-Bi-3](/en/products/ru-bi-3/) with Daniel, who shares his impressions of the product with a passenger on board. \"It has a good feeling in inflation,\" begins Daniel on the ground. In flight, he says, \"I really like the brake handles, they're a bit damped, a bit elastic, but they're smooth, comfortable, and perfect for working with. In thermals, it takes little effort, the glider is very stable, it's quite noble, comfortable to carry. I really like the trim system. It's very practical, very operational. It's well thought out, simple, and practical, and it's the best I've seen. It has these little bands here with their different positions, and they run perfectly, both for setting them and releasing them… The controls are smooth, damped, and absorb turbulence well. It holds the brake very well, and in the end, I braked a lot to approach and everything went perfectly, with a lot of stability and interesting performance in the landing round. Well,\" concludes Daniel. \"I already flew the Ru-Bi-1, which was the Spanish champion paraglider, and this one, of course, is better, showing a good level of performance for an EN B and good thermal turn... we had a lot of fun.\n\nWindtech's optimized new [Ru-Bi-3](/en/products/ru-bi-3/) tandem paraglider is much lighter than its previous versions. This tandem paraglider has an aspect ratio of 5.40 points and is available in three sizes, 36, 39 and 41, certified EN B. It is manufactured with proven durability and lightweight D20 and D30 fabrics. The 3D designed top surface has crossed nylon rods and a sharknose leading edge. The [Ru-Bi-3](/en/products/ru-bi-3/) comes in two standard colors, red and blue.\n\nIncluded: manual, inner bag, compression strap, repair material, Windtech Flyman t-shirt, stickers, and merchandise.\n\n**Source link:** [ojovolador.com testing Windtech Ru-Bi-3](https://ojovolador.com/en/testing-wintechs-rubi-3-tandem-paraglider/)"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "tandem · the professional's choice",
+      "blurb": "Our deluxe Tandem wing. Wonderful characteristics: refined handling, performance and inflation."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ru-bi-3 > introducción",
+      "tagline": "biplaza · el tandem para el profesional más exigente",
+      "description": [
+        "El Ru-Bi-3 es la lógica evolución de una saga de velas biplazas con un éxito incontestable en todo el mundo y deseado por los profesionales que quieran sacar el mayor partido a sus vuelos con pasajeros. Un nuevo perfil optimizado para todas las situaciones de vuelo permite un despegue aún más sencillo en condiciones de viento cero, a la vez que es fácil de controlar en inflados racheados o con vientos cruzados. Mucho más ligero que las anteriores versiones y con unas bandas evolucionadas y muy bien terminadas poseen un recorrido de trim más largo que mejora las prestaciones. Está homologado EN B en todas las tallas.",
+        "El nuevo tejido que hemos usado no sólo consigue aligerar la vela, con lo que ayuda al inflado, sino que además garantiza una mejor porosidad con el paso del tiempo. El nuevo perfil es mucho más estable y facilita la entrada en la térmica a la vez que consigue morderla y centrarla de una manera fácil e intuitiva. Este perfil es ligeramente más fino que en los anteriores modelos y ayuda a tener un rango de velocidades más amplio.",
+        "Las bandas están muy bien rematadas con marcas para la posición de despegue o para el vuelo lento en térmica, a la vez las marcas superiores permiten escoger una mayor velocidad para las transiciones largas en los vuelos de distancia. El morro de tiburón en el borde de ataque ayuda a posicionar la vela en el despegue y facilitar el mismo siendo innecesario realizar pre inflados para colocar el parapente en posición de despegue.",
+        "El tándem Ru-Bi-3 es, sin duda, la mejor opción para uso profesional y recreativo que usa la última tecnología y materiales siendo un gran incremento en prestaciones confort, durabilidad y facilidad de uso sobre todo en despegues comprometidos."
+      ],
+      "characteristics": [
+        "Homologación EN-B en las dos tallas.",
+        "Tejido de D20 y D 30 con una durabilidad muy probada.",
+        "Una construcción muy ligera a la vez que duradera con unas costillas diagonales y secundarias optimizadas para mantener la forma en todo el régimen de velocidades.",
+        "Extradós tenso con 3D en el borde de ataque, sin arrugas, para conseguir la mejor presión interna.",
+        "Varillas de nylon cruzadas conformando un morro de tiburón para mejorar el inflado y garantizar una presión extra cuando se vuela a máxima velocidad.",
+        "Freno suave y preciso que con la ayuda de la posición lenta del trim evita la fatiga del piloto incluso centrando térmicas rotas y marginales."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "36",
+          "39",
+          "41"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "35,9",
+              "39,9",
+              "41,9"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "32,0",
+              "34,3",
+              "38,1"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "13,60",
+              "14,58",
+              "15,30"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "11,60",
+              "12,10",
+              "12,60"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,40",
+              "5,40",
+              "5,40"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,20",
+              "4,20",
+              "4,20"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3,15",
+              "3,35",
+              "3,51"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,65",
+              "0,66",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "8,25",
+              "8,86",
+              "9,30"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "6,9",
+              "7,3",
+              "7,6"
+            ]
+          },
+          {
+            "label": "peso en vuelo - recomendado",
+            "unit": "kg",
+            "values": [
+              "90-200",
+              "115-220",
+              "130-235"
+            ]
+          },
+          {
+            "label": "peso en vuelo - homologado",
+            "unit": "kg",
+            "values": [
+              "90-200",
+              "125-200",
+              "140-225"
+            ]
+          },
+          {
+            "label": "peso en vuelo - motor",
+            "unit": "kg",
+            "values": [
+              "90-330",
+              "115-350",
+              "130-360"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 38 g/m2 / Superficie Inferior: 32 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 38-32 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN B en todas las tallas con los trimmers de serie.",
+      "techHeadings": [
+        "talla",
+        "36",
+        "39",
+        "41",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "red",
+        "blue"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Revista online «ojovolador»",
+          "image": "/images/products/ru-bi-3/reviews/ojovolador_ru-bi-3_icon.jpg",
+          "excerpt": "«En vuelo me gusta mucho el mando que tiene, es un mando un poquito amortiguado, un poquito elástico, pero es suave, es cómodo, está perfecto para trabajar. En térmica, poco esfuerzo, la vela va muy estable, es bastante noble, cómoda de llevar… En térmica, poco esfuerzo…»",
+          "body": "[![](/images/products/ru-bi-3/reviews/ojovolador_logo.png)](https://ojovolador.com/rubi-3-probando-el-parapente-biplaza-de-windtech/)\n\n**Ru-Bi-3, probando el parapente biplaza de Windtech**\n**Unboxing y video prueba de producto de Daniel Crespo\npara Ojovolador del parapente biplaza Ru-Bi-3 de Windtech**\n\n{{youtube:1k5Ha80goJI}}\n\nEn este video puedes disfrutar de un vuelo biplaza de prueba del [Ru-Bi-3](/es/products/ru-bi-3/) junto a Daniel quien comparte sus impresiones del producto con pasajero a bordo. “Tiene buena sensación en el inflado”, inicia Daniel en tierra. Ya en vuelo dice “Me gusta mucho el mando que tiene, es un mando un poquito amortiguado, un poquito elástico, pero es suave, es cómodo, está perfecto para trabajar. En térmica, poco esfuerzo, la vela va muy estable, es bastante noble, cómoda de llevar. Me gusta mucho el sistema de trims. Es muy práctico, muy operativo. Está bien pensado, es sencillo y práctico y es el mejor que yo he visto. Tiene estas banditas aquí con sus diferentes posiciones y corren perfecto. Tanto para ponerlos como para soltarlos…. Los mandos son suaves, amortiguados y absorben bien las turbulencias. Aguanta muchísimo el freno, al final para aproximar frené mucho y todo salió perfecto, mucha estabilidad y el redondeo en el aterrizaje con un nivel de prestaciones interesante. Bueno”, concluye Daniel. “Ya volé el Ru-Bi-1, fue el parapente campeón de España, y éste por supuesto va mejor, muestra un buen nivel de rendimiento para un EN B y buen giro en térmica… hemos disfrutado un montón”.\n\nEl nuevo [Ru-Bi-3](/es/products/ru-bi-3/) optimizado de Windtech es mucho mas ligero que sus anteriores versiones. Este parapente biplaza tiene un alargamiento de 5,40 puntos, y está disponible en tres tamaños, 36, 39 y 41, homologados EN B. Está construido con tejido D20 y D30 de probada durabilidad y ligereza. El extradós ha sido diseñado en 3D y cuenta con varillas de nylon cruzadas y borde de ataque de tiburón. [Ru-Bi-3](/es/products/ru-bi-3/) viene en 2 colores de serie, rojo y azul.\n\nIncluye: manual, bolsa interior, cinta de compresión, material de reparación, camiseta Flyman de Windtech, pegatinas y merchandising.\n\n  **Fuente:** [ojovolador.com prueba Windtech Ru-Bi-3](https://ojovolador.com/rubi-3-probando-el-parapente-biplaza-de-windtech/)"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "biplaza · la elección del profesional",
+      "blurb": "Nuestro tandem de lujo. Maravillosas características: muy buen manejo, prestaciones e inflado."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ru-bi-3 > introduction",
+      "tagline": "le biplace pour les professionnels les plus exigeants",
+      "description": [
+        "Le Ru-Bi-3 est l'évolution logique d'une saga au succès indéniable à travers le monde et souhaitée par les professionnels désireux de tirer le meilleur parti de leurs vols avec leurs passagers. Un nouveau profil optimisé pour toutes les situations de vol permet un décollage encore plus facile dans des conditions de vent nul tout en étant aussi facile à contrôler en conditions rafaleuses ou par vents de travers. Beaucoup plus léger que les versions précédentes et avec des élévateurs évolués avec plus de débattement aux trims. Homologué EN B dans toutes les tailles.",
+        "L'utilisation d'un nouveau tissu permet non seulement d'alléger la voile, ce qui facilite le gonflage, mais garantit également une meilleure durabilité. Le profil choisi est beaucoup plus stable, facilitant l'entrée dans le thermique avec plus de mordant et permettant un centrage plus simple et intuitif. Ce profil est légèrement plus fin que les modèles précédents et permet d'avoir une plage de vitesse plus large.",
+        "Les élévateurs sont optimisés avec un marquage pour la position de décollage ou le vol thermique lent. Dans le même temps, les marques supérieures vous permettent de choisir une vitesse plus élevée pour les longues transitions dans les vols de Cross ou face au vent. Le “shark nose\" sur le bord d'attaque aide à positionner l'aile au décollage et le facilite, rendant inutile le pré-gonflage pour placer le parapente en position.",
+        "Le Ru-Bi-3 est, sans aucun doute, la meilleure option pour une utilisation professionnelle et récréative par l'utilisation des dernières technologies et matériaux, avec une augmentation du confort, de la durabilité et de la facilité d'utilisation, en particulier dans les décollages engagés."
+      ],
+      "characteristics": [
+        "Homologation EN-B dans les deux tailles.",
+        "Tissus D20 et D 30 à la durabilité éprouvée.",
+        "Une construction très légère mais durable avec des nervures diagonales et secondaires optimisées pour maintenir la forme sur toute la plage de vitesse.",
+        "Surface supérieure tendue conception 3D sur le bord d'attaque, sans plis, pour obtenir la meilleure cohésion interne",
+        "Joncs SBS croisées formant un \"shark nose\" pour améliorer le gonflage et garantir une pression supplémentaire lors du vol à vitesse maximale.",
+        "Freinage doux et précis qui, avec l'aide de la position adéquate des trims, évite la fatigue du pilote même lors du centrage des thermiques turbulents et désorganisés."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "36",
+          "39",
+          "41"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "35,9",
+              "39,9",
+              "41,9"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "32,0",
+              "34,3",
+              "38,1"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "13,60",
+              "14,58",
+              "15,30"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "11,60",
+              "12,10",
+              "12,60"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,40",
+              "5,40",
+              "5,40"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,20",
+              "4,20",
+              "4,20"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,15",
+              "3,35",
+              "3,51"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,65",
+              "0,66",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "50",
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "8,25",
+              "8,86",
+              "9,30"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "6,9",
+              "7,3",
+              "7,6"
+            ]
+          },
+          {
+            "label": "PTV - recommandé",
+            "unit": "kg",
+            "values": [
+              "90-200",
+              "115-220",
+              "130-235"
+            ]
+          },
+          {
+            "label": "PTV - homologuée",
+            "unit": "kg",
+            "values": [
+              "90-200",
+              "125-200",
+              "140-225"
+            ]
+          },
+          {
+            "label": "PTV - moteur",
+            "unit": "kg",
+            "values": [
+              "90-330",
+              "115-350",
+              "130-360"
+            ]
+          },
+          {
+            "label": "EN homologation",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 38 g/m2 / Surface inférieur : 32 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 38-32 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée EN B avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "36",
+        "39",
+        "41",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "le biplace des professionnels",
+      "blurb": "Notre biplace plaisir. Des caractéristiques extraordinaires : agrément de pilotage, performances, sécurité et confort."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/ru-bi-3/01.jpg",
+      "/images/products/ru-bi-3/02.jpg",
+      "/images/products/ru-bi-3/03.jpg"
+    ],
+    "planform": "/images/products/ru-bi-3/planform.gif",
+    "colours": [
+      "/images/products/ru-bi-3/colours.jpg"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-01_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-01_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-02_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-02_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-03_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-03_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-04_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-04_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-05_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-05_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-06_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-06_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-blue-06_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-01_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-01_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-02_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-02_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-03_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-03_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-04_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-04_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-05_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-05_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-06_lr.jpg",
+        "mr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-06_mr.jpg",
+        "hr": "/images/products/ru-bi-3/gallery/ru-bi-3-red-06_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "YO8C0tVduxI",
+      "1k5Ha80goJI"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/ru-bi-3/manual.jpg",
+      "pdf": null,
+      "file": "windtech_ru-bi-3_mn.pdf",
+      "available": false
+    },
+    "card": "/images/products/index/ru-bi-3.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "tandem",
+  "order": 7
+}

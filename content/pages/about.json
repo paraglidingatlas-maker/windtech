@@ -1,0 +1,24 @@
+{
+  "key": "about",
+  "i18n": {
+    "en": {
+      "title": "about us > intro",
+      "body": "The past year has been exceptionally good for **Windtech**, with our brand becoming universally known within the free-flying world.\n\n**We are currently celebrating our {{years_since_1995}} anniversary,** since we first started making paragliders, and are happy to say that we have been enjoying a meteoric rise to the top in the paragliding world over the past few years.\n\n**Windtech are becoming renowned across the globe for their excellent products,** great innovations and absolutely the highest standards, all coupled together with our helpful, skilled and professional service.\n\nAs well as our inspirational range of refined and sophisticated paragliding wings and reserve parachutes, we also produce a fine range of merchandise and accessories.\n\n![](/images/about/world.gif)\n\n**We have an ever growing network of distributors worldwide,** and every magazine has been glowing in it's praise for our products, and this trend is sure to continue with the fantastic range that we have at the moment and the great plans that we have for the future!\n\nWe are becoming known in the most remote parts of the World!…"
+    },
+    "es": {
+      "title": "la empresa > introducción",
+      "body": "El año pasado fue excepcionalmente bueno para **Windtech**. La marca se ha hecho más universal y conocida en el mundo del vuelo libre.\n\n**Estamos celebrando nuestro {{years_since_1995}} aniversario,** desde que empezamos a fabricar parapentes y nos congratula haber conseguido una ascensión meteórica en el mundo del vuelo en tan pocos años.\n\n**Windtech esta adquiriendo una gran reputación mundial por sus excelentes productos,** con sus grandes innovaciones y los estándares de calidad más altos del mercado. Todo ésto acompañado con un servicio profesional y experimentado.\n\nAl igual que nuestra sofisticada línea de parapentes y paracaídas de emergencia también producimos una gama amplia de merchandising y accesorios.\n\n![](/images/about/world.gif)\n\n**Tenemos una red internacional de distibuidores cada vez más amplia,** y todas las revistas especializadas nos elogian por nuestros productos y, a buen seguro, nuestra marca continuará en esta línea con interesantes proyectos en el futuro.\n\nCada día vamos siendo más conocidos en todo el mundo…"
+    },
+    "fr": {
+      "title": "qui sommes-nous? > introduction",
+      "body": "L'année qui vient de s'écouler à été particulièrement bonne pour **Windtech**, notre marque devenant universellement reconnue dans le monde des parapentistes et des kite-surfers.\n\n**Nous célébrons actuellement notre {{years_since_1995}} anniversaire,** et nous sommes heureux de vous annoncer que notre croissance est exponentielle.\n\n**Windtech s’est fait connaître dans le monde par ses innovations permanentes,** par l’excellence de ses produits et par un service très professionnel.\n\nOutre notre gamme de parapentes, nous concevons et produisons des kite-surf et des accessoires.\n\n![](/images/about/world.gif)\n\n**Notre réseau de distribution ne cesse de s’étendre aux quatre coins de la planète,** et la plupart des magazines ont consacré nos produits. La gamme très étendue que nous vous proposons en ce moment et les projets que nous avons en développement devraient confirmer cette tendance dans le futur.\n\nNous sommes désormais connus dans les parties les plus reculées du globe!"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/about/01.jpg",
+      "/images/about/02.jpg",
+      "/images/about/03.jpg"
+    ]
+  }
+}

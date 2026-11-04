@@ -1,0 +1,37 @@
+---
+// Click-to-load YouTube player: nothing is requested from YouTube until the visitor presses play.
+import Icon from "./Icon.astro";
+import { ytThumb } from "../lib/content";
+interface Props { id: string; title: string; playLabel: string }
+const { id, title, playLabel } = Astro.props;
+---
+<div class="video" data-video={id}>
+  <button type="button" class="video__btn" aria-label={`${playLabel}: ${title}`}>
+    <img src={ytThumb(id)} alt="" loading="lazy" decoding="async" width="960" height="540" />
+    <span class="video__play"><Icon name="play" /></span>
+  </button>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-video]").forEach((el) => {
+    el.querySelector("button")?.addEventListener("click", () => {
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${el.dataset.video}?autoplay=1&rel=0`;
+      f.title = "YouTube video";
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      f.allowFullscreen = true;
+      el.replaceChildren(f);
+    });
+  });
+</script>
+
+<style>
+  .video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--ink); }
+  .video :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video__btn { position: absolute; inset: 0; padding: 0; border: 0; cursor: pointer; background: none; }
+  .video__btn img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease), filter 0.3s; filter: brightness(0.82); }
+  .video__btn:hover img { transform: scale(1.03); filter: brightness(0.92); }
+  .video__play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 76px; height: 76px; border-radius: 999px; background: var(--signal); color: #fff; box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.5); transition: transform 0.25s var(--ease); }
+  .video__play :global(svg) { width: 30px; height: 30px; margin-left: 4px; }
+  .video__btn:hover .video__play { transform: scale(1.08); }
+</style>

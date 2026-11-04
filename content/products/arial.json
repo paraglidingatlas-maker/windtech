@@ -1,0 +1,809 @@
+{
+  "slug": "arial",
+  "oldSlug": "arial",
+  "name": "Arial",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "arial > features",
+      "tagline": "beginner · entry level",
+      "description": [
+        "The Arial is our new entry level paragliding wing designed for all paraglider pilots. It is certified DHV 1 in all 4 sizes. Its wide range of use goes all the way from the school training hill right up to the first thermals and cross-country flights.",
+        "The Arial's wonderful user-friendliness makes a swift progression easily achievable for the paragliding apprentice. It is a very forgiving paraglider which offers great in-flight safety during the learning process and beyond.",
+        "The inflation is excellent, with no tendency to over-fly the pilot, and brake travel is long. The wing is very stable with almost no tendency to surge forwards when flying in turbulence, making it an ideal schoolparaglider. In addition, the extremely high quality of the materials with which the Arial has been made ensures long durability."
+      ],
+      "characteristics": [
+        "The Arial is a relatively low aspect ratio paraglider with special characteristics, since it is very forgiving for the beginner whilst at the same time offering excellent performance, allowing for quick progress tothermalling and cross country flights.",
+        "The new aerodynamic profile evolves along the span, giving excellent handling and improving slow flying characteristics.",
+        "Leading- and trailing- edge tensions have been redefined to achieve a better canopy cohesion and maximum stability when flying in turbulence. When flying at full speed the wing is more rigid, and offers greater tuck resistance, than previous designs."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS (25)",
+          "S (27)",
+          "M (29)",
+          "L (31)"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.45",
+              "27.45",
+              "29.55",
+              "31.69"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "22.48",
+              "24.33",
+              "26.10",
+              "28.01"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "10.82",
+              "11.25",
+              "11.65",
+              "12.07"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.07",
+              "9.07",
+              "9.40",
+              "9.73"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.64",
+              "4.64",
+              "4.64",
+              "4.64"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.4",
+              "3.65",
+              "3.65",
+              "3.65"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.95",
+              "3.06",
+              "3.16",
+              "3.28"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.65",
+              "0.67",
+              "0.69",
+              "0.71"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.12",
+              "7.40",
+              "7.66",
+              "7.92"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.5",
+              "5.7",
+              "5.9",
+              "6.1"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "20-48+",
+              "21-48+",
+              "21-48+",
+              "21-48+"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "-",
+              "24A-1B",
+              "A",
+              "-"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN and DHV 1 (sizes 25, 27, 29, 31) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "arial > introducción",
+      "tagline": "iniciación · nivel básico",
+      "description": [
+        "El Arial es la útlima vela de iniciación que hemos diseñado para todos los pilotos. Homologada en 4 tallas DHV 1. Su rango de uso va desde la iniciación en la pendiente escuela hasta los primeros vuelos de térmicas y cross.",
+        "Su facilidad de uso permite al alumno progresar rápidamente, perdonando los errores y ofreciendo seguridad en todos los momentos del vuelo. Su inflado es muy bueno, sin tendencia a adelantar al piloto y su recorrido de frenos es muy largo. La vela es estable y apenas abate en tubulencia.",
+        "Se trata de una opción ideal para las escuelas. Además la calidad de los materiales garantiza su uso y abuso durante centenares de horas."
+      ],
+      "characteristics": [
+        "Se ha diseñado una vela de bajo alargamiento con unas características especiales para perdonar los errores del debutante y poder garantizar, con unas buenas prestaciones, una rápida progresión al vuelo en térmica.",
+        "El nuevo perfil evoluciona a lo largo de la envergadura sin comprometer la maniobrabilidad que sigue siendo muy buena y mejorando las características del vuelo lento.",
+        "Las tensiones del borde de ataque y del borde salida se han optimizado para garantizar una mayor cohesión de la vela y una máxima estabilidad en vuelo turbulento. En vuelo acelerado al vela es mucho más rígida y muestra una resistencia superior a las plegadas que nuestros antecesores diseños."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS (25)",
+          "S (27)",
+          "M (29)",
+          "L (31)"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25,45",
+              "27,45",
+              "29,55",
+              "31,69"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "22,48",
+              "24,33",
+              "26,10",
+              "28,01"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "10,82",
+              "11,25",
+              "11,65",
+              "12,07"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,07",
+              "9,07",
+              "9,40",
+              "9,73"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,64",
+              "4,64",
+              "4,64",
+              "4,64"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,4",
+              "3,65",
+              "3,65",
+              "3,65"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,95",
+              "3,06",
+              "3,16",
+              "3,28"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,65",
+              "0,67",
+              "0,69",
+              "0,71"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,12",
+              "7,40",
+              "7,66",
+              "7,92"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "20-48+",
+              "21-48+",
+              "21-48+",
+              "21-48+"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "-",
+              "24A-1B",
+              "A",
+              "-"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologado EN y DHV 1 (tallas 26, 27, 29 y 31) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "arial > introduction",
+      "tagline": "débutant · niveau d'entrée",
+      "description": [
+        "Arial est la petite dernière des voiles d’initiation que nous avons conçu pour tous les pilotes. Elle est certifiée DHV1 en 4 tailles. Sont utilisation est très large, elle va du débutant en école aux premiers thermiques et petits cross.",
+        "Sa facilité d’utilisation rend la progression très rapide. Avec son grand débattement aux freins, c’est une voile qui pardonne beaucoup les petites erreurs du début. Son gonflage est léger et facile. La voile ne dépasse pas le pilote.",
+        "En l’air la voile est très stable en tangage, ses abatés sont donc très douces en turbulences. Ses matériaux de grande qualité lui confère une grande résistance à l’utilisation intensive d’une voile école."
+      ],
+      "characteristics": [
+        "Nous avons conçu une voile avec un très faible allongement pour pardonner les erreurs des débutants, tout en offrant de bonnes performances pour une progression rapide vers les vols en thermique.",
+        "Le nouveau profil évolue tout au long de l’envergure ce qui améliore la sécurité en vol lent, sans compromettre la manoeuvrabilité de la voile.",
+        "La tension du bord d’attaque et du bord de fuite a été optimisée pour garantir une excellente cohésion de la voile, spécialement pendant le vol en turbulence ainsi qu’en vol accéléré. L’Arial est beaucoup plus rigide et montre une résistance aux fermetures bien supérieure à nos précédentes conceptions."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS (25)",
+          "S (27)",
+          "M (29)",
+          "L (31)"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,45",
+              "27,45",
+              "29,55",
+              "31,69"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "22,48",
+              "24,33",
+              "26,10",
+              "28,01"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "10,82",
+              "11,25",
+              "11,65",
+              "12,07"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,07",
+              "9,07",
+              "9,40",
+              "9,73"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,64",
+              "4,64",
+              "4,64",
+              "4,64"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,4",
+              "3,65",
+              "3,65",
+              "3,65"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,95",
+              "3,06",
+              "3,16",
+              "3,28"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,65",
+              "0,67",
+              "0,69",
+              "0,71"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,12",
+              "7,40",
+              "7,66",
+              "7,92"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "20-48+",
+              "21-48+",
+              "21-48+",
+              "21-48+"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "-",
+              "24A-1B",
+              "A",
+              "-"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN et DHV 1 (tailes 25, 27, 29 et 31) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/arial/01.jpg",
+      "/images/products/arial/02.jpg",
+      "/images/products/arial/03.jpg"
+    ],
+    "planform": "/images/products/arial/planform.gif",
+    "colours": [
+      "/images/products/arial/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/arial/gallery/arial_2739_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_2739_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_2096_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_2096_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_2050_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_2050_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_1304_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_1304_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_2082_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_2082_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_1292_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_1292_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_1300_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_1300_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_2066_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_2066_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_1281_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_1281_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_1298_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_1298_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_2069_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_2069_hr.jpg"
+      },
+      {
+        "lr": "/images/products/arial/gallery/arial_1322_lr.jpg",
+        "mr": "/en/products/arial/index.html",
+        "hr": "/images/products/arial/gallery/arial_1322_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/arial/manual.jpg",
+      "pdf": "/images/products/arial/windtech_arial_mn-en.pdf",
+      "file": "windtech_arial_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

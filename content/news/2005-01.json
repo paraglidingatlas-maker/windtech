@@ -1,0 +1,24 @@
+{
+  "id": "2005-01",
+  "year": 2005,
+  "n": 1,
+  "date": "2005-03-01",
+  "icon": "/images/news/2005/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Tempus review in GLEITSCHIRM magazine.",
+      "excerpt": "An excelent review of our Tempus have been recently published in the march issue of GLEITSCHIRM magazine…",
+      "body": "![](/images/news/2005/01.jpg)\n\nAn excelent review of our Tempus have been recently published in the march issue of GLEITSCHIRM magazine.\n\nWe forward you this quotes:\n\n*«Agile in the air, and this is not only a feeling, its trim speed is 37-38, one of the quickest in its glider class. This is almost brand style in all Windtech wings, they are all arranged to fly fast, a consequence due to its flying site in the north of Spain, a location with strong winds».*\n\n[Tempus product info](/en/products/tempus/)"
+    },
+    "es": {
+      "title": "Prueba del Tempus en GLEITSCHIRM.",
+      "excerpt": "Acaba de ser publicada una excelente prueba del Tempus en la revista alemana GLEITSCHIRM de Marzo…",
+      "body": "![](/images/news/2005/01.jpg)\n\nAcaba de ser publicada una excelente prueba del Tempus en la revista GLEITSCHIRM de Marzo.\n\nOs adelantamos una reseña:\n\n*«En el aire uno se siente ágil, y no es solo una sensación, pues con su velocidad de trim, 37-38 es uno de los mas rápidos de su categoría. Esto casi es un estilo de marca de todas las velas Windtech, pues todas están ajustadas para volar bastante rápido, quizás sea el tributo a su zona de vuelo, norte de España, zona de vientos fuertes».*\n\n[información de la Tempus](/es/products/tempus/)"
+    },
+    "fr": {
+      "title": "Tempus publié dans GLEITSCHIRM.",
+      "excerpt": "",
+      "body": "![](/images/news/2005/01.jpg)\n\nUn excellent essai de la Tempus vient d'être publié dans la revue Allemande GLEITSCHIRM (numéro de Mars 05)\n\nEn voici un extrait :\n\n*«En l'air, l'agilité de la Tempus est flagrante, elle se confirme par les chiffres : avec une vitesse bras haut de 37-38 km/h, la Tempus est une des plus rapide de sa catégorie. Ceci constitue d'ailleurs une des marques de fabrique des parapentes Windtech qui sont tous conçus pour voler vite. Peut-être est-ce la conséquence de la localisation de l'entreprise : Windtech se situe dans le nord de l'Espagne, une zone ou les vents soufflent forts.»*\n\n[savoir plus de la Tempus](/fr/products/tempus/)"
+    }
+  }
+}

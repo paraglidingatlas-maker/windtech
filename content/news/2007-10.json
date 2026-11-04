@@ -1,0 +1,24 @@
+{
+  "id": "2007-10",
+  "year": 2007,
+  "n": 10,
+  "date": "2007-08-08",
+  "icon": "/images/news/2007/10-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Tecno Extreme Lite.",
+      "excerpt": "Finally we have decided to release the lightweight-mountain version of our highly desired advanced intermediate paraglider…",
+      "body": "![](/images/news/2007/10-1.jpg)![](/images/news/2007/10-2.jpg)"
+    },
+    "es": {
+      "title": "Tecno Extreme Lite.",
+      "excerpt": "Por fin nos hemos decidido ha sacar una versión montaña de nuestra vela intermedia más deseada, la Tecno…",
+      "body": "![](/images/news/2007/10-1.jpg)![](/images/news/2007/10-2.jpg)"
+    },
+    "fr": {
+      "title": "Tecno Extrême Lite.",
+      "excerpt": "Nous avons finalement décidé de commercialiser une version lite de notre voile intermédiaire…",
+      "body": "![](/images/news/2007/10-1.jpg)![](/images/news/2007/10-2.jpg)"
+    }
+  }
+}

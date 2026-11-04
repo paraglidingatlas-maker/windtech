@@ -1,0 +1,24 @@
+{
+  "id": "2021-05",
+  "year": 2021,
+  "n": 5,
+  "date": "2021-12-22",
+  "icon": "/images/news/2021/05-icon.gif",
+  "i18n": {
+    "en": {
+      "title": "Bye 2021, welcome 2022",
+      "excerpt": "From all the Windtech Team, we'd like to wish you blue skies and a happy New Year…",
+      "body": "All the Windtech team wish you a happy new year with fantastic flying days. 2021 has not been a bad thing and we hope that in 2022 with all the news that we are preparing will allow us to take off again to the skies that we always sail together.\n\n![](/images/news/2021/05.gif)"
+    },
+    "es": {
+      "title": "Adiós 2021, bienvenido 2022",
+      "excerpt": "Todo el equipo de Windtech os deseamos felices fiestas y un feliz año con fantásticos días de vuelo…",
+      "body": "Todo el equipo de Windtech os deseamos un feliz año con fantásticos días de vuelo. 2021 no ha sido nada malo y esperamos que en el 2022 con todas las novedades que estamos preparando nos permitan despegar de nuevo a los cielos que siempre surcamos juntos.\n\n![](/images/news/2021/05.gif)"
+    },
+    "fr": {
+      "title": "Au revoir 2021, bienvenue 2022",
+      "excerpt": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol… en savoir plus",
+      "body": "Toute l'équipe Windtech vous souhaite une bonne année avec des journées de vol fantastiques. 2021 n'a pas été une mauvaise chose et nous espérons qu'en 2022 avec toutes les nouvelles que nous préparons nous permettra de repartir vers les cieux que nous naviguons toujours ensemble.\n\n![](/images/news/2021/05.gif)"
+    }
+  }
+}

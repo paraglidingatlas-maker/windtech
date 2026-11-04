@@ -1,0 +1,24 @@
+{
+  "id": "2004-00",
+  "year": 2004,
+  "n": 0,
+  "date": "2004-03-08",
+  "icon": "/images/news/2004/00-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "WindSOS sizes renamed according to their m2.",
+      "excerpt": "Windtech's range of reserves have been renamed to reflect their superior size to other reserves: 31m2, 35m2 and 48m2.",
+      "body": "![](/images/news/2004/00-1.jpg)"
+    },
+    "es": {
+      "title": "WindSOS cambia el nombre de tallas.",
+      "excerpt": "La gama Windtech de paracaídas de emergencia cambia el nombre de sus tallas para reflejar sus medidas superiores…",
+      "body": "![](/images/news/2004/00-1.jpg)"
+    },
+    "fr": {
+      "title": "WindSOS sizes renamed according to their m2.",
+      "excerpt": "",
+      "body": "![](/images/news/2004/00-1.jpg)"
+    }
+  }
+}

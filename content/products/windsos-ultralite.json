@@ -1,0 +1,525 @@
+{
+  "slug": "windsos-ultralite",
+  "oldSlug": "windsos_ultralite",
+  "name": "WindSOS Ultralite",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos ultralite > features",
+      "tagline": "emergency parachute · light gear",
+      "description": [
+        "WindSOS UltraLite a PDA design with great stability and minimum sink rate for its size. The new materials employed and the sophisticated Edelrid lines make a small pack than can fit in your hands. The fabric is extermly high tear resistance and long wear and it has a ultra fast opening that can save your life even when you are flying at low altitude.",
+        "The external container is a simple solution when you want to carry your WindsSOS UltraLite in front of you with several attachment option and a top rigid velcro to carry your instruments."
+      ],
+      "characteristics": [
+        "The WindSOS Ultralite is a high quality emergency parachute and the result of extensive research and design.",
+        "We have selected the best available materials on the market and we developed several innovative solutions to improve both the performance and the resistance of this emergency parachute."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "BI"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "20",
+              "25",
+              "30",
+              "42"
+            ]
+          },
+          {
+            "label": "sink rate",
+            "unit": "m/s",
+            "values": [
+              "<5.5",
+              "<5.5",
+              "<5.5",
+              "<5.5"
+            ]
+          },
+          {
+            "label": "gores",
+            "unit": "",
+            "values": [
+              "14",
+              "14",
+              "16",
+              "18"
+            ]
+          },
+          {
+            "label": "central line",
+            "unit": "m",
+            "values": [
+              "5.1",
+              "5.5",
+              "5.5",
+              "6.2"
+            ]
+          },
+          {
+            "label": "bridle",
+            "unit": "m",
+            "values": [
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1"
+            ]
+          },
+          {
+            "label": "max. total weight",
+            "unit": "kg",
+            "values": [
+              ">85",
+              ">100",
+              ">115",
+              ">180"
+            ]
+          },
+          {
+            "label": "weight of sytem",
+            "unit": "kg",
+            "values": [
+              "1.1",
+              "1.2",
+              "1.4",
+              "2.3"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "EN",
+              "EN",
+              "EN",
+              "Pend."
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "canopy fabric",
+          "value": "F111 ripstop nylon ultra light"
+        },
+        {
+          "label": "reinforcements",
+          "value": "10 mm polyamide bridle"
+        },
+        {
+          "label": "suspension lines",
+          "value": "2 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "apex lines",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "central ine",
+          "value": "6 mm nylon cord"
+        },
+        {
+          "label": "bridle",
+          "value": "12 mm high resistance kevlar"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "S",
+        "M",
+        "L",
+        "BI",
+        "construction",
+        "certification"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "light gear",
+      "blurb": "The Windsos ultralite is a great concept of reserve system with very low volume and minimum weight."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "videos",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos ultralite > introducción",
+      "tagline": "paracaídas de emergencia · ultraligero",
+      "description": [
+        "WindSOS UltraLite es un diseño PDA con una estabilidad pendular alta y una tasa de caída pequeña para su tamaño. Los nuevos materiales usados y las sofisticadas líneas de Edelrid hacen que el paquete sea tan pequeño que puede abarcarse con la mano.",
+        "La tela usada es de alta resistencia y envejece realmente bien. La apertura ultrarápida de este sistema de emergencia te puede llegar a salvar la vida incluso volando cerca del suelo."
+      ],
+      "characteristics": [
+        "El WindSOS UltraLite es un paracaídas de emergencia de muy alta calidad, resultado de un intenso trabajo de investigación y diseño",
+        "Con una cuidadosa selección de los mejores materiales disponibles en el mercado, hemos aplicado diversas soluciones innovadoras para mejorar las prestaciones y la resistencia de este sistema de emergencia."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "BI"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "20",
+              "25",
+              "30",
+              "42"
+            ]
+          },
+          {
+            "label": "velocidad de caída",
+            "unit": "m/s",
+            "values": [
+              "<5,5",
+              "<5,5",
+              "<5,5",
+              "<5,5"
+            ]
+          },
+          {
+            "label": "secciones",
+            "unit": "",
+            "values": [
+              "14",
+              "14",
+              "16",
+              "18"
+            ]
+          },
+          {
+            "label": "línea central",
+            "unit": "m",
+            "values": [
+              "5,1",
+              "5,5",
+              "5,5",
+              "6,2"
+            ]
+          },
+          {
+            "label": "brida",
+            "unit": "m",
+            "values": [
+              "0,1",
+              "0,1",
+              "0,1",
+              "0,1"
+            ]
+          },
+          {
+            "label": "peso total",
+            "unit": "kg",
+            "values": [
+              ">85",
+              ">100",
+              ">115",
+              ">180"
+            ]
+          },
+          {
+            "label": "peso del sistema",
+            "unit": "kg",
+            "values": [
+              "1,1",
+              "1,2",
+              "1,4",
+              "2,3"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "EN",
+              "EN",
+              "EN",
+              "Pend."
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "F111 ripstop nylon ultra light"
+        },
+        {
+          "label": "refuerzos",
+          "value": "10 mm polyamide bridle"
+        },
+        {
+          "label": "líneas de suspentaje",
+          "value": "2 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "líneas de ápice",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "línea central",
+          "value": "6 mm nylon cord"
+        },
+        {
+          "label": "brida",
+          "value": "12 mm high resistance kevlar"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "S",
+        "M",
+        "L",
+        "BI",
+        "construcción",
+        "homologación"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "paracaídas",
+      "class": "paracaídas ultraligero",
+      "blurb": "El Windsos ultralite es un gran diseño de sistema de emergencia con un volumen bajo y un peso mínimo."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos ultralite > introduction",
+      "tagline": "parachute de secours · matériel léger",
+      "description": [
+        "Après une longue recherche voici une nouvelle gamme de parachutes de secours. Les WindSOS UltraLite sont des parachutes très légers parfaits pour la montagne ou pour les pilotes qui ne souhaitent pas porter du volume et du poids jusqu'aux décollages.",
+        "Le WindSOS Lite est un PDA (Pull Down Apex) avec un temps d’ouverture ultra rapide, un excellent taux de chute et un effet pendulaire contrôlé en raison de son design et des matériaux utilisés."
+      ],
+      "characteristics": [
+        "Toutes les suspentes sont faites avec les nouvelles fibres dynéma de chez Edelrid, garantissant une résistance à la charge plus grande et un poids inférieur.",
+        "Grâce à ces suspentes et au nouveau tissu, ce parachute est très compact. Vous pouvez pratiquement le tenir au creux de la main.",
+        "Pour ce parachute nous avons conçu un container frontal qui se connecte aux maillons de la sellette avec de nombreux réglages (voir avec votre modèle de sellette).",
+        "Un velcro pour les instruments est prévu sur le dessus du container.",
+        "En charge maximale le taux de chute varie entre 5 et 5.5 m/s. Homologué EN il suit la norme."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taille",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "BI"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "20",
+              "25",
+              "30",
+              "42"
+            ]
+          },
+          {
+            "label": "taux de chute",
+            "unit": "m/s",
+            "values": [
+              "<5,5",
+              "<5,5",
+              "<5,5",
+              "<5,5"
+            ]
+          },
+          {
+            "label": "nbr de panneaux",
+            "unit": "",
+            "values": [
+              "14",
+              "14",
+              "16",
+              "18"
+            ]
+          },
+          {
+            "label": "suspente centrale",
+            "unit": "m",
+            "values": [
+              "5,1",
+              "5,5",
+              "5,5",
+              "6,2"
+            ]
+          },
+          {
+            "label": "sangle",
+            "unit": "m",
+            "values": [
+              "0,1",
+              "0,1",
+              "0,1",
+              "0,1"
+            ]
+          },
+          {
+            "label": "poids total volant max.",
+            "unit": "kg",
+            "values": [
+              ">85",
+              ">100",
+              ">115",
+              ">180"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "1,1",
+              "1,2",
+              "1,4",
+              "2,3"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "EN",
+              "EN",
+              "EN",
+              "Pend."
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "F111 ripstop nylon ultra light"
+        },
+        {
+          "label": "renforts",
+          "value": "10 mm polyamide bridle"
+        },
+        {
+          "label": "suspentes",
+          "value": "2 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "suspente d'apex",
+          "value": "3 mm nylon cord - 4 mm nylon cord"
+        },
+        {
+          "label": "csuspente centrale",
+          "value": "6 mm nylon cord"
+        },
+        {
+          "label": "sangle",
+          "value": "12 mm high resistance kevlar"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taille",
+        "S",
+        "M",
+        "L",
+        "BI",
+        "materiaux",
+        "homologation"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "parachute de matériel léger",
+      "blurb": "L'UltraLite Windsos est une grande conception d'un secours avec un faible volume et un poids minimal."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/windsos_ultralite/01.jpg",
+      "/images/products/windsos_ultralite/02.jpg",
+      "/images/products/windsos_ultralite/03.jpg"
+    ],
+    "planform": "/images/products/windsos_ultralite/planform.gif",
+    "gallery": [
+      {
+        "lr": "/images/products/windsos_ultralite/gallery/windsos_ul_6539_lr.jpg",
+        "mr": "/images/products/windsos_ultralite/gallery/windsos_ul_6539_mr.jpg",
+        "hr": "/images/products/windsos_ultralite/gallery/windsos_ul_6539_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_lr.jpg",
+        "mr": "/images/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_mr.jpg",
+        "hr": "/images/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000140_lr.jpg",
+        "mr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000140_mr.jpg",
+        "hr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000140_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000136_lr.jpg",
+        "mr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000136_mr.jpg",
+        "hr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000136_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000138_lr.jpg",
+        "mr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000138_mr.jpg",
+        "hr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000139_lr.jpg",
+        "mr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000139_mr.jpg",
+        "hr": "/images/products/windsos_ultralite/gallery/windsos_ul_P1000139_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/windsos/manual.jpg",
+      "pdf": "/images/products/windsos/windtech_windsos_mn.pdf",
+      "file": "windtech_windsos_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/windsos_ultralite.jpg"
+  },
+  "status": "current",
+  "category": "reserves",
+  "discipline": "reserve",
+  "order": 13
+}

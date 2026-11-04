@@ -1,0 +1,24 @@
+{
+  "id": "2015-02",
+  "year": 2015,
+  "n": 2,
+  "date": "2015-02-14",
+  "icon": "/images/news/2015/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Win a parachute in Facebook",
+      "excerpt": "Go to our Facebook page and join our contest to win an Anti-G parachute or a Windtech Flyman T-shirt…",
+      "body": "Go to our [Facebook](https://es-es.facebook.com/pages/Windtech/141174735892995) page and join our contest to win an Anti-G parachute or a Windtech Flyman T-shirt…\n\n[![](/images/news/2015/02.jpg)](https://es-es.facebook.com/pages/Windtech/141174735892995)"
+    },
+    "es": {
+      "title": "Gana un paracaídas en Facebook",
+      "excerpt": "Entra en nuestro Facebook y participa en un concurso para ganar un paracaídas Anti-g o una camiseta con el Flyman…",
+      "body": "Entra en nuestro [Facebook](https://es-es.facebook.com/pages/Windtech/141174735892995) y participa en un concurso para ganar un paracaídas Anti-g o una camiseta con el Flyman de Windtech…\n\n[![](/images/news/2015/02.jpg)](https://es-es.facebook.com/pages/Windtech/141174735892995)"
+    },
+    "fr": {
+      "title": "Gagnez un parachute dans Facebook",
+      "excerpt": "Joignez notre Facebook et participe à un concours pour gagner un parachute anti-g ou des T-shirts…",
+      "body": "Joignez notre [Facebook](https://es-es.facebook.com/pages/Windtech/141174735892995) et participe à un concours pour gagner un parachute anti-g ou des T-shirts avec le Flyman logo de Windtech.\n\n[![](/images/news/2015/02.jpg)](https://es-es.facebook.com/pages/Windtech/141174735892995)"
+    }
+  }
+}

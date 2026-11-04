@@ -1,0 +1,24 @@
+{
+  "id": "2004-09",
+  "year": 2004,
+  "n": 9,
+  "date": "2004-07-04",
+  "icon": "/images/news/2004/09-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Spanish Record on Tactic by Steve Ham!!!",
+      "excerpt": "A new Spanish record is broken in Piedrahita by Steve Ham, fiying a Windtech Tactic: 244.6 km and 8 hours above…",
+      "body": "![](/images/news/2004/09-1.jpg)![](/images/news/2004/09-2.jpg)"
+    },
+    "es": {
+      "title": "Record Español con Tactic por Steve Ham.",
+      "excerpt": "Un nuevo récord de distancia se acaba de batir en Piedrahita por Steve Ham volando con su nueva Windtech Tactic…",
+      "body": "![](/images/news/2004/09-1.jpg)![](/images/news/2004/09-2.jpg)"
+    },
+    "fr": {
+      "title": "Record d’Espagne en Tactic par Steve Ham!!!",
+      "excerpt": "",
+      "body": "![](/images/news/2004/09-1.jpg)![](/images/news/2004/09-2.jpg)"
+    }
+  }
+}

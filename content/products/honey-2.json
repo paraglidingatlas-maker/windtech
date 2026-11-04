@@ -1,0 +1,763 @@
+{
+  "slug": "honey-2",
+  "oldSlug": "honey-2",
+  "name": "Honey-2",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "honey-2 > features",
+      "tagline": "beginner · intermediate",
+      "description": [
+        "Honey-2 is our recreational glider for non experienced pilots searching for an all around glider for all kink of flying conditions. This is the ideal wing to evolve in the sport of paragliding and discover the world of XC flights without compromising the safety, in spite of having amazing performances for an entry wing. This paraglider is an evolution of the successful Honey and we have improved the sink rate and the glide ratio.",
+        "Inflating the wing in the take off is simple and the rigid foil with the plastic rods in the leading edge help the wing launch preparation and give extra pressure when fully accelerated.. The Honey-2 is surpassingly stable in all axes and it has a long brake travel that avoids mistake by pulling too much the handles, therefore is almost impossible for the pilot to stall the wing or enter a full stall. The handling is great with a new brake geometry that improves the sink rate in all the speed range. This is one of the main improvements compared to the previous Honey. This new wing climbs and glide much better.",
+        "The Honey-2 is a EN A certified glider but with so many cells (44) and a high aspect ratio (5.06) it is comparable to the low EN B wings of our concurrents but with the behavior and maneuver exits of an EN A wing. It is manufactured with the best materials and it will last for hundreds of hours without wearing down. Also a unique quality control at the Windtech factory assures a perfect product with the best finishing and a great level of small details.."
+      ],
+      "characteristics": [
+        "Honey-2 is an intermediate wing with a great glide ration and certified EN A.",
+        "Total line consumption is minimum to improve performances: speed and finesse without compromising safety.",
+        "Three risers made out of kevlar and nylon rods in the leading edge to improve inflation and the inner pressure when fully accelerated.",
+        "A unique brake geometry to achieve a great handling without being too physical."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "26.30",
+              "28.42",
+              "29.90",
+              "31.80"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "23.00",
+              "24.21",
+              "25.53",
+              "28.13"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.54",
+              "11.99",
+              "12.30",
+              "12.69"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "10.00",
+              "10.20",
+              "10.47",
+              "10.85"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.06",
+              "5.06",
+              "5.06",
+              "5.06"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.10",
+              "4.10",
+              "4.10",
+              "4.10"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.86",
+              "2.93",
+              "3.00",
+              "3.10"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.10",
+              "7.28",
+              "7.46",
+              "7.68"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "4.9",
+              "5.3",
+              "5.5",
+              "5.7"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "45-65",
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "85-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "A",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 38g/m2 / Bottom surface: 38g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 38-32g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar & dyneema"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 12mm"
+        }
+      ],
+      "certification": "Certified EN A (sizes XS, S, M, L) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "orange",
+        "lime",
+        "bordeaux",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "honey-2 > introducción",
+      "tagline": "iniciación · intermedia",
+      "description": [
+        "La Honey-2 es nuestra vela intermedia para aquellos pilotos no experimentados que desean un ala para todo tipo de condiciones. La Honey-2 es ideal para evolucionar en los cursos de alto rendimiento y en los primeros vuelos largos de cross-country, ya que además de ser muy accesible y tener un nivel de seguridad incomparable tiene un gran rendimiento. Es una evolución de nuestra exitosa Honey: se ha mejorado en tasa de caída y el planeo.",
+        "El inflado y control de campana es sencillo ya que las varillas del borde de ataque ayudan a colocar y prepara el ala en el despegue además de mejorar el vuelo acelerado. La Honey-2 es muy estable en todos los ejes y su largo recorrido de frenos ayuda a prevenir que entre en pérdida en caso de sobremando. El giro es muy bueno gracias a una especial geometría en el freno; tiene un tasa de caída mejorada respecto a su predecesor el Honey. Este parapente sube mejor y planea mas.",
+        "El Honey-2 es una vela homologada nivel A, pero dado su gran numero de celdas (44) y su alargamiento (5,06) equivale en vuelo a muchas velas homologadas B de otras marcas, pero con la seguridad de maniobras y el manejo de un nivel A. Solo los mejores materiales son usados y su vida útil sobrepasa los cientos de horas sin que apenas se note desgaste. También un control de calidad único en la fábrica de Windtech asegura un producto perfecto con las mejores terminaciones y nivel de detalles."
+      ],
+      "characteristics": [
+        "La Honey 2 una intermedia alta con un elevado planeo homologada EN A.",
+        "El consumo total de líneas es mínimo para mejorar la fineza y la velocidad sin comprometer la seguridad.",
+        "Tres bandas en cinta de kevlar, varillas de nylon en el borde de ataque para mejorar el inflado y la presión interna en vuelo acelerado.",
+        "Un freno con geometría única para conseguir un buen giro y freno poco físico."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "26,30",
+              "28,42",
+              "29,90",
+              "31,80"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "23,00",
+              "24,21",
+              "25,53",
+              "28,13"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,54",
+              "11,99",
+              "12,30",
+              "12,69"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "10,00",
+              "10,20",
+              "10,47",
+              "10,85"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,06",
+              "5,06",
+              "5,06",
+              "5,06"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,10",
+              "4,10",
+              "4,10",
+              "4,10"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,86",
+              "2,93",
+              "3,00",
+              "3,10"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,10",
+              "7,28",
+              "7,46",
+              "7,68"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "4,9",
+              "5,3",
+              "5,5",
+              "5,7"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "45-65",
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "85-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vel. mín-max*",
+            "unit": "",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "A",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 38 g/m2 / Superficie Inferior: 38 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 38-32 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar & dyneema"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 12 mm"
+        }
+      ],
+      "certification": "Homologado EN A (tallas XS, S, M y L) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "orange",
+        "lime",
+        "bordeaux",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "honey-2 > introduction",
+      "tagline": "débutant · intermédiaire",
+      "description": [
+        "La Honey-2 est notre aile intermédiaire facile pour les pilotes à la recherche d'une aile qui leur permettra de progresser dans l'activité et ce, dans tous les types de conditions. La Honey-2 sera votre partenaire idéale dans la découverte de nouveaux horizons tel que le vol de distance, avec un niveau d'accessibilité et de sécurité remarquable.",
+        "La préparation au sol et le gonflage sont d'une grande facilité grâce aux petits joncs en bord d'attaque qui de même, améliorent l'efficacité et la sécurité en vol accéléré. La Honey-2 est très stable sur tous les axes et le débattement aux freins étudié afin de prévenir tout risque de décrochage non intentionnel. La géométrie de la cascade des freins et son positionnement a fait l'objet d'un développement tout particulier afin d'offrir un effort et une efficacité en virage quasi parfaite. Par rapport à sa devancière, l'amélioration du taux de chute et du plané est significative.",
+        "La Honey-2 est homologuée EN A malgré des caractéristiques techniques (44 cellules - allongement 5.06) que l'on retrouve sur des voiles de la catégorie supérieure (EN B). Cependant fidèle à notre philosophie, la Honey-2 se positionne clairement dans cette classe EN A ans aucun compromis à son cahier des charges. L'utilisation pour sa construction des meilleurs matériaux actuellement sur le marché laisse entrevoir une longévité remarquable, a laquelle s'ajoute un nouveau niveau de contrôle/qualité mis en place au niveau de l'usine Windtech afin de satisfaire au mieux nos clients."
+      ],
+      "characteristics": [
+        "Le Honey-2 est certifiée EN A avec des performances de la catégorie supérieure.",
+        "Suspentage optimisé pour améliorer la finesse et la vitesse sans compromis sur la sécurité.",
+        "Trois bandes de renfort et répartition des charges, joncs en bord d'attaque pour améliorer le gonflage et la pression interne en vol accéléré.",
+        "Système de freins à géométrie unique pour une efficacité et un confort aux commandes remarquable."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "26,30",
+              "28,42",
+              "29,90",
+              "31,80"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "23,00",
+              "24,21",
+              "25,53",
+              "28,13"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,54",
+              "11,99",
+              "12,30",
+              "12,69"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "10,00",
+              "10,20",
+              "10,47",
+              "10,85"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,06",
+              "5,06",
+              "5,06",
+              "5,06"
+            ]
+          },
+          {
+            "label": "allongement projetée",
+            "unit": "",
+            "values": [
+              "4,10",
+              "4,10",
+              "4,10",
+              "4,10"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,86",
+              "2,93",
+              "3,00",
+              "3,10"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,10",
+              "7,28",
+              "7,46",
+              "7,68"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "4,9",
+              "5,3",
+              "5,5",
+              "5,7"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "45-65",
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "75-95",
+              "85-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "v. max-min*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "A",
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 38 g/m2 / Surface inférieur : 38 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 38-32 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar & dyneema"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 12 mm"
+        }
+      ],
+      "certification": "Homologuée EN A (tailes XS, S, M, L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "orange",
+        "lime",
+        "bordeaux",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/honey-2/01.jpg",
+      "/images/products/honey-2/02.jpg",
+      "/images/products/honey-2/03.jpg"
+    ],
+    "planform": "/images/products/honey-2/planform.gif",
+    "colours": [
+      "/images/products/honey-2/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/honey-2/gallery/honey-2_lime_lr.jpg",
+        "mr": "/images/products/honey-2/gallery/honey-2_lime_mr.jpg",
+        "hr": "/images/products/honey-2/gallery/honey-2_lime_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey-2/gallery/honey-2_orange_lr.jpg",
+        "mr": "/images/products/honey-2/gallery/honey-2_orange_mr.jpg",
+        "hr": "/images/products/honey-2/gallery/honey-2_orange_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey-2/gallery/honey-2_red_lr.jpg",
+        "mr": "/images/products/honey-2/gallery/honey-2_red_mr.jpg",
+        "hr": "/images/products/honey-2/gallery/honey-2_red_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey-2/gallery/honey-2_bordeaux_lr.jpg",
+        "mr": "/images/products/honey-2/gallery/honey-2_bordeaux_mr.jpg",
+        "hr": "/images/products/honey-2/gallery/honey-2_bordeaux_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/honey-2/manual.jpg",
+      "pdf": null,
+      "file": "windtech_honey-2_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

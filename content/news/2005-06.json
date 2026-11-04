@@ -1,0 +1,24 @@
+{
+  "id": "2005-06",
+  "year": 2005,
+  "n": 6,
+  "date": "2005-08-01",
+  "icon": "/images/news/2005/06-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Spiro, our new paramotor wing for beginners.",
+      "excerpt": "The new Windtech Spiro completes the paramotor wing brand together with the Kinetik…",
+      "body": "![](/images/news/2005/06.jpg)\n\nThe **Spiro** completes the paramotor wing brand together with the [Kinetik](/en/products/kinetik/).\n\nAt the moment only size 29 is available.\n\nThe **Spiro** is the paramotor version of the [Tempus](/en/products/tempus/) with some changes specifically done for the paramotor use and it has a sexy design. It is a very easy glider with an amazing and forgiving launch in all conditions. It has a little trimmer for a high trim speed."
+    },
+    "es": {
+      "title": "Spiro, nueva vela paramotor de iniciación.",
+      "excerpt": "La Windtech Spiro completa la gama de velas de paramotor junto con el Kinetik…",
+      "body": "![](/images/news/2005/06.jpg)\n\nLa **Spiro** completa la gama de velas de paramotor junto con el [Kinetik](/es/products/kinetik/). De momento sólo disponible en la talla 29.\n\nLa **Spiro** es la versión paramotor de la [Tempus](/es/products/tempus/) con los cambios específicos para uso con el motor y un agresivo diseño. Se trata de una vela muy fácil de usar. Posee un gran inflado en todo tipo de condiciones y unos pequeños trimmers que ayudan a conseguir una alta velocidad de crucero."
+    },
+    "fr": {
+      "title": "Spiro. La nouvelle aile initiation paramoteur.",
+      "excerpt": "",
+      "body": "![](/images/news/2005/06.jpg)\n\nLa **Spiro**, avec la [Kinetik](/fr/products/kinetik/), complète la gamme des ailes paramoteur. À ce jour seule la taille 29 est disponible.\n\nLa **Spiro** est la version paramoteur de la [Tempus](/fr/products/tempus/) avec quelques petites modifications spécifiques à un usage motorisé et un logo exclusif.\n\nC'est une aile très facile à utiliser. Le gonflage est évident en tout type de conditions et des trims permettent d'atteindre une vitesse de croisière élevée."
+    }
+  }
+}

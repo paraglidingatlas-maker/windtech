@@ -1,0 +1,925 @@
+{
+  "slug": "zenith",
+  "oldSlug": "zenith",
+  "name": "Zenith",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zenith > features",
+      "tagline": "high performance · intermediate",
+      "description": [
+        "The new high intermediate from Windtech is a revolutionary wing aiming for the best market performances for the recreational pilots, and pilots seeking an easy, fun and solid design without compromising the safety.",
+        "This is the first Sport wing certified in a lower category and the result of a great design and research work and three years of testing and development in prototypes. The Zenith has the speed, agility and turbulent air comfort like no other wing in the market.",
+        "The safety in the air is simply amazing and the capacity of lift in weak and broken thermals incomparable. The maximum glide is by far the best in the Sport category and it can compete with Open Class wing in certain conditions. The new Zenith tension cut and the stiffness of its unique profile make possible to use the full potential of its flat polar curve and high speed during any XC flight.",
+        "The Zenith design aim is just to be referenced as a fun, polyvalent and simple recreational wing with the possibility of getting the most out of it in the long XC flight in turbulent air conditions and performing like no other wing in long glides against the wing."
+      ],
+      "characteristics": [
+        "Three risers with a high vault and a minimum line consumption, only 277m in the M size. The projected surface does excel in thermal flying and poor lift. The glider is always at the top of the stack.",
+        "New tension cut that enhances the pressure in the leading edge and trailing edge. This does improve the general balance and turn radius. Now only little brake input is necessary to have a great handling.",
+        "Cell width reduces across the span, towards the tips. There are two kinds of diagonal ribs, depending on the thickness and width of the cell. No external seams on either top or bottom surface. No intermediate cells.",
+        "Minimum canopy weight. a little more of 6Kg. in the M size. And extent R&D has been applied here to save every gram. Minimum double leading edge reinforcements and a new profile air flow hole system to save fabric in the internal structure. Result is a light inflation in any wind condition.",
+        "Line set is made from highly durable sheathed Aramid lowers and UV treated unsheathed mids and uppers.",
+        "Low drag risers. 3 ultra slim 10mm risers with swivels and reinforcements in the harness connection for minimum weariness."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "S/M",
+          "M/L",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "23.5",
+              "25.6",
+              "27.2",
+              "28.9",
+              "31.4"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "20.7",
+              "22.5",
+              "24.2",
+              "26.0",
+              "28.1"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.84",
+              "12.35",
+              "12.85",
+              "13.27",
+              "13.80"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.66",
+              "10.08",
+              "10.40",
+              "10.82",
+              "11.21"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "6",
+              "6",
+              "6",
+              "6",
+              "6"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.48",
+              "4.48",
+              "4.48",
+              "4.48",
+              "4.48"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.50",
+              "2.61",
+              "2.70",
+              "2.86",
+              "2.90"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.49",
+              "0.50",
+              "0.52",
+              "0.55",
+              "0.57"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.32",
+              "6.58",
+              "6.80",
+              "7.06",
+              "7.30"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.5",
+              "5.8",
+              "6.1",
+              "6.3",
+              "6.8"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-95",
+              "85-105",
+              "95-115",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-59",
+              "22-59",
+              "22-59",
+              "22-59",
+              "22-59"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "pend.",
+              "B",
+              "B",
+              "B",
+              "-"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Dynema/Kevlar 0.6/1.1/1.7/2.1 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Certified EN B in sizes S, S/M and M/L with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "S/M",
+        "M/L",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "grey-orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, September 2010",
+          "image": "/images/products/zenith_evolution/reviews/pvl_79_cover_icon.jpg",
+          "excerpt": "This is the replacement wing for the Tecno of this Spanish brand. It did surprise everybody when it passed the certification in Class B. Remember this is a high intermediate wing very ambitious. It is fast and has a great handling. Only three risers although the rear one is doubled in the top floor and the front one has a split riser for big ear maneuvers. The line set up is only in two floors (the top one unsheathed). Each cell out of three has a line. It has a thick profile with the center of pressure well advanced and an elliptical vault short and compact…",
+          "body": "![](/images/products/zenith_evolution/reviews/pvl_79_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Zenith»**\nThis is the replacement wing for the Tecno of this Spanish brand. It did surprise everybody when it passed the certification in Class B. Remember this is a high intermediate wing very ambitious.\n\nIt is fast and has a great handling. Only three risers although the rear one is doubled in the top floor and the front one has a split riser for big ear maneuvers.\n\nThe line set up is only in two floors (the top one unsheathed). Each cell out of three has a line. It has a thick profile with the center of pressure well advanced and an elliptical vault short and compact. V risers and no battens. Thin risers and a soft and very effective speed system. It comes with a 4 colors design very original and it profits from the bottom surface transparence to show the brand image \"flyman\" of the top surface.\n\n![](/images/products/zenith_evolution/reviews/pvl_79_01.jpg)\n\nThe virtues are speed, handling and performance unheard on the Class B gliders (Class Club pilot must watch out for this glider). The secret: few lines, a good profile with the torsion well adjusted in the wing-tips and a correct vault and canopy definition.\n\nIt was a surprise that the swiss certification manager, Alain Zoller, rated the new Windtech intermediate wing in Class B. The B rating is associated to advanced beginners gliders but not for an expected class 2 glider with such performances. Whatever the case is this is a guarantee of the high passive safety and the well behave of its reaction in collapses, shooting forward, turns and so on.\n\nThe XS is missing but the other 3 sizes are B rated (spin , frontal and asymmetrical collapse), all the other maneuvers are A.\n\n**How this wing is?**\n\n![](/images/products/zenith_evolution/reviews/pvl_79_02.jpg)\n\nThe plan-form has an elliptical leading edge and a straight trailing edge. Both converge in a straight stabilo producing a compact shape for an aspect ratio of six with a central part quite thick. The vault is elliptical with a short radius and arch.. The profile is thick with the center of pressure well advanced and a big curve near the leading edge and a small refex near the trailing edge. The front openings are now rectangular placed in a zig-zag way to become better oriented to all the different angles of attack and therefore smaller in surface than the traditional ones. Double dacron reinforcements in the inside. Windtech has not joined yet the nylon wires trend. the line setup is placed each 3 cells as the competition wings and has only two floors. The result is a wing with a small line consumption. To multiply the positive effects of this the top floor line are unsheathed. In order to joint the lines load so much distant ones from others the inner structure has load webbing across the wingspan. On the bottom there are only three risers although in the canopy the top floor branch off in C and D rows. However you will see four risers since the A riser has a baby A for big ears manoevers. The risers are thin with a double pulley speed system very soft and effective. All the fabric is Skytex 44 and 40gr. (it wears well long term and the weight increase is minimum).\n\n![](/images/products/zenith_evolution/reviews/pvl_79_03.jpg)\n\nThe profile wash out in the wing tips is quite positive quite a contract with the center torsion a bit negative. This is reflected in a high trim speed of 40 km/h, almost reaching 60 km/h at full speed.\n\nThe top surface is quite flat, clean and well defined.\n\nThe brake handle is rigid has a swivel and is connected to the riser with a clip. These ones are long and well separated making B descents quite simple. The big ears reopen by itself and the stall arrives first in the wing tip, going backward and twisting before the full canopy goes backward. This arrives below 23 Km/h (depending on the size and load).\n\n**In flight**\nInflation is very easy. It has a good preinflation very ligh and does not shoot forward when is above your head staying still and stable. You only need then to load your weight and go forward then you are airborne.\n\nWhen there is nil wing you need to run fast since the trim speed is high.\n\nThe brake does respond quickly it is not hard but neither soft. You fell very well the wing and has a quick answer to side movement with a light pitch control during the first degrees. This is very welcome when turning and enter the thermal, it bites it very effectively.\n\nThe canopy is very solid and you don't feel the wing tips going forward or flying on their own. The wing goes in the turn quickly and maintains one of the best Windtech quality, this is the ability to turn tighter without changing the inclination. To achieve this you have to apply more brake input during the turn and when the wing goes slower apply more inside brake without changing the angle of inclination. This does work much better with low angles of inclination and is a perfect solution to center quickly and grasp firmly the thermal core.\n\nThis is not a panacea but brings forward a surplus in handling when piloting with accuracy.\n\n![](/images/products/zenith_evolution/reviews/pvl_79_04.jpg)\n\n*Aspect ratio is not big but is a fast and agile glider*\n\nWhen flying at full gas it keeps the stability even when the airflow is above the front openings.\n\nThe best virtues of the Zenith are the speed and the high glide angle for such a moderate aspect ratio. Also the handling is great.\n\nSome details need to be improves, for instance all lines are the same color (although this will change in next production units). Some wrinkles are visible around the frontal attachment points probably due to the separation between lines and also the rises fun out loosing the aerodynamic advantage of the thin risers well in line.\n\nHowever the glide is quite remarkable, it belong to a high intermediate but with a B rating (you can compete in Class Club).\n\n4 sizes (the big size is removed) but with a good weight range between one another between 60 and 115 kg so you can choose the prefered weight load.\n\nIf flies really well with the maximum load but since it does not need more speed it also flies great at the middle of the load. You have to forget about the B rating and think as this is a high intermediate with performances and piloting of a 2 wing but with a high passive safety.\n\nWindtech's experience of 15 years.\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *light you. Very compact*\n\n• • •\n\nInitiation of the turn : *efective, good handling*\n\n• • •\n\nTurn reversal : *quick answer*\n\n• • •\n\nTurns in very slow flight : *it maintains, no problem*\n\n• • •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *not nervous*\n\n• • •\n\nNormal flight : *confort, perfect*\n\n• • •\n\nAccelerated flight : *stable fast, acceleration*\n\n• • •\n\nPitch : *turning fast, you have to brake*\n\n• • •\n\nRoll : *confort, stable*\n\n• • •\n\nTurns : *agile*\n\n• • •\n\nStall : *in the brake trable*\n\n• •\n\nTension : *stabilo may loose tension*\n\n• •\n\n**Performance (Zenith)**\n\nWing loading\n\n110 kg (3,8 kg/m2)\n\nMin speed\n\n23 Km/h\n\nSpeed 50% brake\n\n32 Km/h\n\nTrim speed\n\n40 Km/h\n\nMax speed (100% accelerator)\n\n58 Km/h\n\nMin sink rate\n\n1,1 a 32 km/h\n\nBest glide\n\n9,5 to 40 km/h\n\n*\\*Measures at 1500m QNH and 28ºC*\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés\n**Production** Gijón (Spain) and Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zenith > introducción",
+      "tagline": "altas prestaciones · intermedia",
+      "description": [
+        "La nueva intermedia alta de Windtech se trata de una vela revolucionaria que busca ofrecer las mejores prestaciones del mercado a todos los pilotos que quieren volar en el sector de las velas intermedias. Se trata del primera vela de categoría Sport homologado en una categoría inferior y esto es debido a un intenso trabajo de estudio, evolución y pruebas de más de 3 años. La Zenith reúne velocidad, agilidad y confort en aire turbulento como ninguna vela en el mercado.",
+        "La seguridad en vuelo es fantástica y la capacidad de subir en térmicas débiles y turbulentas es altísima. El planeo máximo no tiene parangón con otras intermedias de este nivel e incluso rivaliza con las velas de competición y la solidez que proporciona el nuevo perfil y el nuevo ajuste de tensiones permite explotar una polar plana y la velocidad máxima de la Zenith en cualquier tipo de transición.",
+        "La Zenith tiene una objetivo en su diseño muy claro, ser una vela divertida y polivalente que permita explotar su potencial en los vuelos de distancia incluso en condiciones de aire turbulento y de planeos contra la brisa."
+      ],
+      "characteristics": [
+        "3 bandas con una bóveda cerrada que se traduce en un récord de consumo mínimo de líneas (277 m en la talla M) y una superficie proyectada muy eficiente para un mejor ascenso en térmica. La Zenith siempre estará arriba de todas.",
+        "Un nuevo diseño de las tensiones optimizada del borde de ataque y borde de fuga para mejorar el balance general la presión interior y el radio de giro aplicando una mínima fuerza a los frenos.",
+        "Anchura de celdas y espesor variables a lo largo de la envergadura.",
+        "Peso optimizado al máximo, (talla M poco más de 6 kg) con unos refuerzos mínimos y dobles en el borde de ataque y un sistema de troquelado de los perfiles para ahorrar al máximo peso en la estructura interior. El resultado es un inflado realmente ligero y en cualquier condición de viento.",
+        "Acelerador muy fácil de usar con una desmultiplicación corta y eficiente, siendo ligero y permitiendo usuario todo el día, sin esfuerzo extra ni cansancio.",
+        "La líneas están realizadas con aramida con funda en el piso inferior con una vida útil muy duradera y de dinema con protección ultravioleta sin funda en las cascadas superiores.",
+        "Elevadores de baja resistencia. Tres bandas finas de 10 mm con quitavueltas en los puños y refuerzos en el anclaje a la silla para conseguir el mínimo desgaste."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "S/M",
+          "M/L",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "23,5",
+              "25,6",
+              "27,2",
+              "28,9",
+              "31,4"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "20,7",
+              "22,5",
+              "24,2",
+              "26,0",
+              "28,1"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,84",
+              "12,35",
+              "12,85",
+              "13,27",
+              "13,80"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,66",
+              "10,08",
+              "10,40",
+              "10,82",
+              "11,21"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "6",
+              "6",
+              "6",
+              "6",
+              "6"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,48",
+              "4,48",
+              "4,48",
+              "4,48",
+              "4,48"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,50",
+              "2,61",
+              "2,70",
+              "2,86",
+              "2,90"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.49",
+              "0.50",
+              "0.52",
+              "0.55",
+              "0,57"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,32",
+              "6,58",
+              "6,80",
+              "7,06",
+              "7,30"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,8",
+              "6,1",
+              "6,3",
+              "6,8"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-95",
+              "85-105",
+              "95-115",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-59",
+              "22-59",
+              "22-59",
+              "22-59",
+              "22-59"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "pend.",
+              "B",
+              "B",
+              "B",
+              "-"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Dynema/Kevlar 0,6/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas S, S/M y M/L) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "S/M",
+        "M/L",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "grey-orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Septiembre 2010",
+          "image": "/images/products/zenith_evolution/reviews/pvl_79_cover_icon.jpg",
+          "excerpt": "Es el relevo para la Tecno de esta marca asturiana. Sorprendió al pasar la homologación EN con nivel B, cuando se trata de una vela intermedia ambiciosa. Es rápida y manejable, con tres bandas (aunque la trasera se ramifica en el piso superior y la delantera se desdobla para hacer orejas). Suspentaje en dos pisos (el superior sin funda) cada tres celdas, un perfil grueso de espesor adelantado, en una bóveda elíptica, baja y compacta. Con diagonales y sin varilla alguna. Bandas estrechas, acelerador blando y eficaz…",
+          "body": "![](/images/products/zenith_evolution/reviews/pvl_79_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Zenith»**\nEs el relevo para la Tecno de esta marca asturiana. Sorprendió al pasar la homologación EN con nivel B, cuando se trata de una vela intermedia ambiciosa.\n\nEs rápida y manejable, con tres bandas (aunque la trasera se ramifica en el piso superior y la delantera se desdobla para hacer orejas).\n\nSuspentaje en dos pisos (el superior sin funda) cada tres celdas, un perfil grueso de espesor adelantado, en una bóveda elíptica, baja y compacta. Con diagonales y sin varilla alguna. Bandas estrechas, acelerador blando y eficaz. Con una estética cuatricolor original que sabe aprovechar el efecto de la transparencia del intradós y luce la silueta de su característico “flyman” sobre el extradós.\n\n![](/images/products/zenith_evolution/reviews/pvl_79_01.jpg)\n\nSus virtudes, velocidad, mando y prestaciones inauditas para la categoría B (prestad ateción los competidores de clase Club a esta vela).\n\nEl secreto, pocas líneas, un buen perfil con las torsiones muy ajustadas y una correcta definición del ala y su bóveda.\n\nFue una sorpresa que Alain Zoller, de la homologación suiza diera una B a la nueva vela intermedia de Windtech. La etiqueta EN “B” está asociada a las velas de iniciación avanzadas, pero no a un ala con vocación de nivel 2 y con tales prestaciones. Sea como sea, es un aval que habla de su elevada seguridad pasiva y lo templado de sus reacciones (abatidas, plegadas, giro, etc).\n\nFalta ver cómo saldría la talla XS, pero las otras tres son B (en barrena, plegada frontal y asimétrica al 75%), y el resto todo A.\n\n**¿Cómo es?**\n\n![](/images/products/zenith_evolution/reviews/pvl_79_02.jpg)\n\nPlanta con el borde de ataque elíptico y el de fuga recto, termina en un estabilo truncado y la forma muy compacta, a pesar de su alargamiento de 6 (centro ancho). La bóveda elíptica sin excesivo arco ni gran altura. El perfil grueso, con el espesor adelantado, una generosa curvatura en el borde de ataque y un leve reflex atrás. Las bocas pasan a ser cuadrangulares en zig-zag, para recibir mejor el flujo a todas las incidencias, sin que tengan que ser unas bocas mayores. Dentro, refuerzos dobles de dacron, iguales en todas las costillas. Windtech todavía no se apunta a la moda de las varillas. El suspentaje cada 3 cajones (como las velas de competición) y sólo con dos pisos, el resultado son muy pocas líneas. Además, el piso superior sin funda. Para cohesionar las cascadas tan separadas, cintas de carga intermitentes, diagonales y puentes. Abajo llegan 3 bandas, aunque arriba, el piso superior trasero se ramifica formando los rangos C y D. Aunque si las cuentas, verás 4 bandas, porque la A está desdoblada, para facilitar las orejas. Son bandas estrechas con un acelerador de doble polea, blando y eficaz. Toda la tela en Skytex de 44 y 40 grs (durabilidad sin que el peso sea notorio).\n\n![](/images/products/zenith_evolution/reviews/pvl_79_03.jpg)\n\nLlama la atención la torsión de la incidencia de los perfiles, positiva en las puntas y bastante más picada en el centro del ala, lo que contribuye a su elevada velocidad de vuelo a frenos libres (40 km/h, que llegan a casi 60 con el acelerador).\n\nExtradós plano y limpio, con una buena definición de la forma.\n\nEl puño de freno es rígido y su cierre de clip, con emerillón y unas bandas largas y separadas, que permiten hacer bandas B sin dificultad. Las orejas abren solas y la pérdida entra primero por las puntas, retrocediendo y deformándose levemente antes de que toda el ala se descuelgue, algo que sucede por debajo de los 23 km/h (según talla y carga).\n\n**En vuelo**\nInflado muy fácil, buen preinflado, sube ligera y no adelanta, se queda arriba y sólo pide cargar peso y avanzar, con poca tendencia a adelantar ni pereza.\n\nSi no hay viento, hay que correr con ganas porque la velocidad de vuelo normal es elevada.\n\nEl freno responde enseguida, no es duro pero tampoco blando, sientes la vela y responde deprisa en alabeo, con un cabeceo ligero en los primeros grados, lo que se agradece al maniobrar y también para morder la térmica.\n\nLa planta es compacta, no sientes que las puntas quieran adelantar o sean independientes, toda el ala gira enseguida y conserva una de las virtudes más apreciadas de las mejores velas de Windtech, la capacidad para cerrar algo más el radio de giro sin cambiar de inclinación. Si en pleno giro dejas que el ala restituya un poco frenando, al llegar al “cénit”, un toque de freno interno cierra el giro sin cambiar la inclinacion que tengas. Funciona mucho mejor con niveles bajos de inclinación y es perfecto para centrar deprisa la térmica y amarrar el núcleo.\n\nNo es una panacea, pero brinda un toque extra de manejabilidad si se pilota con precisión.\n\nEn vuelo rápido, incluso con el aire golpeando por encima de las bocas, mantiene la estabilidad.\n\nLas mayores virtudes de la Zenith son velocidad y elevado planeo para un alargamiento moderado, también su mando.\n\nDetalles que podrían mejorar: que todas las líneas no sean del mismo color (eso cambia en las próximas unidades). Quitarle algunas arrugas del intradós delantero, que rodean los puntos de anclaje, forzadas quizás por lo separados que están. Y que el conjunto de bandas se abre en abanico, sin aprovechar todo el potencial de reducción de resistencia aerodinámica que tienen unas bandas estrechas alineadas.\n\n![](/images/products/zenith_evolution/reviews/pvl_79_04.jpg)\n\n*No es tan alargada (efecto óptico por el uso de un gran angular para la foto).\nPero sí es más rápida, segura y un kilo más ligera que su predecesora (Tecno).*\n\nAún así su planeo es remarcable, de intermedia avanzada, pero con homologación B (puede competir en clase club).\n\n4 tallas (suprimen la talla L) con un buen solape de pesos entre 85 y 115 kg, para poder elegir el nivel de carga preferido. Vuela bien en el peso máximo y como sobra velocidad, tampoco se resiente a mitad de la horquilla. Olvidar la B y pensar que se trata de un ala intermedia avanzada, con prestaciones y pilotaje de nivel 2, pero con una seguridad pasiva elevada.\n\nLos 15 años de experiencia de Windtech les permiten ofrecer un ala segura, optimizada para el rendimiento y con buen mando.\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado, *preinfla bien, muy sólida*\n\n• • •\n\nInicio de viraje, *maniobrable, directa*\n\n• • •\n\nInversión de giro, *muy ágil*\n\n• • •\n\nGiro muy lento, *lo aguanta perfectamente*\n\n• • •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento, *baja la velocidad gradualmente*\n\n• • •\n\nVuelo normal, *muy tranquilo*\n\n• • •\n\nVuelo rápido, *acelerador blando y efectivo*\n\n• • •\n\nCabeceo, *ligero primero, templado luego*\n\n• • •\n\nAlabeo, *inclina con facilidad*\n\n• • •\n\nGiro, *preciso, radio de viraje ajustable*\n\n• • •\n\nPérdida, *correcta, primero por las puntas*\n\n• •\n\nTensión, *el centro se destensa antes*\n\n• •\n\n**Prestaciones (Zenith)**\n\nVelocidades de Carga\n\n110 kg (3,8 kg/m2)\n\nMínima\n\n23 Km/h\n\nTasa de caída mínima 50% freno\n\n32 Km/h\n\nMáximo planeo (frenos libres)\n\n40 Km/h\n\nMáxima: 100% acelerador\n\n58 Km/h\n\nTasa de caída mínima\n\n1,1 a 32 km/h\n\nPlaneo Máximo\n\n9,5 to 40 km/h\n\n*\\*Mediciones a 1.500 m QNH y 28°C*\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés\n**Producción** Gijón (España) y Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zenith > introduction",
+      "tagline": "haute rendement · intermédiaire",
+      "description": [
+        "Le nouveau haut intermédiaire de Windtech est une voile révolutionnaire qui cherche à offrir les meilleures performances du marché à tous les pilotes qui veulent voler dans la catégorie de voile intermédiaire. Il s'agit de la première aile de la catégorie Sport homologuée à un niveau inférieur et cela est le résultat dû au travail de R&D énorme, plusieurs développements et l'essai de plus de 3 ans. La Zenith rassemble vitesse, agilité et confort, même dans des conditions turbulentes et pas stables.",
+        "La sécurité en vol est fantastique et la capacité à monter dans les thermiques secs et faibles est très élevé. La finesse maxi n'est pas comparable à d'autres ailes dans ce niveau et rivalise même avec les voiles Open Class dans certaines conditions. Le nouveau profil et le nouveau réglage de tensions et pinces dans le bord d'attaque et de fuite vous permettent d'exploiter une polaire très plate et la vitesse maximale du Zénith dans toutes les transitions.",
+        "Le Zenith a un but très clair dans sa conception, être une voile fun et polyvalent à exploiter son potentiel dans les vols de distance, même en air turbulent et dans le glisse contre le vent."
+      ],
+      "characteristics": [
+        "3 élévateurs avec un voûte très prononcée. Suspentage avec très peu de mètres linéaires. Ce qui réduit la traînée parasite et par conséquent augmente la vitesse et la finesse. La polaire des vitesses est plus plate quand on accélère. (277 m en taille M). Surface projetée très efficace pour le vol en thermique. Le Zenith est toujours supérieur à tous dans des conditions faibles.",
+        "Un nouveau design optimisé avec des tensions et pinces en borde d'attaque et bord de fuite très efficace que améliorèrent l'équilibre global, a pression interne et le rayon de virement en utilisant une petite force sur les freins.",
+        "Largeur cellules et épaisseur variables le long de l'envergure.",
+        "Poids entièrement optimisé (taille M peu plus de 6 kg) avec des renforts minimum et double dans le bord d'attaque et découpe des profils avec une système de communication très léger dans la structure intérieure. Le résultat est vraiment la légèreté dans le gonflage dans toutes les conditions de vent.",
+        "Accélérateur facile à gérer avec un parcours à court et efficace, étant léger et permettant une utilisation toute la journée sans effort supplémentaire ou de la fatigue.",
+        "Les lignes sont en aramide gainé sur l'étage inférieur d'une longue vie et dynema non gainé avec protection contre les UV dans les étages supérieurs.",
+        "Élévateurs a faible résistance. Trois élévateurs, sangle de 10 mm avec des renforts dans l'ancrage de la sellette et émerillons pour assurer une fatigue minimale."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talile",
+        "sizes": [
+          "XS",
+          "S",
+          "S/M",
+          "M/L",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "23,5",
+              "25,6",
+              "27,2",
+              "28,9",
+              "31,4"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "20,7",
+              "22,5",
+              "24,2",
+              "26,0",
+              "28,1"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,84",
+              "12,35",
+              "12,85",
+              "13,27",
+              "13,80"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,66",
+              "10,08",
+              "10,40",
+              "10,82",
+              "11,21"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "6",
+              "6",
+              "6",
+              "6",
+              "6"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,48",
+              "4,48",
+              "4,48",
+              "4,48",
+              "4,48"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,50",
+              "2,61",
+              "2,70",
+              "2,86",
+              "2,90"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0.49",
+              "0.50",
+              "0.52",
+              "0.55",
+              "0,57"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,32",
+              "6,58",
+              "6,80",
+              "7,06",
+              "7,30"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,8",
+              "6,1",
+              "6,3",
+              "6,8"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-95",
+              "85-105",
+              "95-115",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-59",
+              "22-59",
+              "22-59",
+              "22-59",
+              "22-59"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "pend.",
+              "B",
+              "B",
+              "B",
+              "-"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Dynema/Kevlar 0,6/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologuée EN B (S, S/M et M/L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "talile",
+        "XS",
+        "S",
+        "S/M",
+        "M/L",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "orange-blue",
+        "black-red",
+        "grey-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/zenith/01.jpg",
+      "/images/products/zenith/02.jpg",
+      "/images/products/zenith/03.jpg"
+    ],
+    "planform": "/images/products/zenith_evolution/planform.gif",
+    "colours": [
+      "/images/products/zenith_evolution/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4805_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4805_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4805_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4799_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4799_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4799_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4801_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4801_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4801_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4859_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4859_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4859_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4816_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4816_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4816_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4850_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4850_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4850_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4868_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4868_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4868_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4828_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4828_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4828_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4826_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4826_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4826_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4813_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4813_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4813_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4834_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4834_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4834_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4845_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4845_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4845_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4808_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4808_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4808_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4847_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4847_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4847_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4824_lr.jpg",
+        "mr": "/en/products/zenith/index.html",
+        "hr": "/images/products/zenith/gallery/zenith_4824_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4890_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4890_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4890_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4913_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4913_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4913_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4933_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4933_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4933_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4922_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4922_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4922_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4645_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4645_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4645_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zenith/gallery/zenith_4921_lr.jpg",
+        "mr": "/images/products/zenith/gallery/zenith_4921_mr.jpg",
+        "hr": "/images/products/zenith/gallery/zenith_4921_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/zenith_evolution/manual.jpg",
+      "pdf": "/images/products/zenith_evolution/windtech_zenith_mn-en.pdf",
+      "file": "windtech_zenith_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

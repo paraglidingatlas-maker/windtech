@@ -1,0 +1,74 @@
+{
+  "key": "dealers",
+  "i18n": {
+    "en": {
+      "formFields": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "comments",
+          "type": "textarea"
+        }
+      ],
+      "title": "dealers > international",
+      "body": "Our international\ndealers network,\nis constantly\nexpanding\n\n![](/images/about/world.gif)"
+    },
+    "es": {
+      "formFields": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "comments",
+          "type": "textarea"
+        }
+      ],
+      "title": "distribución > internacional",
+      "body": "Nuestra red\nde distribuidores\ninternacionales\nestá en constante\nexpansión\n\n![](/images/about/world.gif)"
+    },
+    "fr": {
+      "formFields": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "comments",
+          "type": "textarea"
+        }
+      ],
+      "title": "distributeurs > international",
+      "body": "Notre réseau\nde distributeurs international est\nen expansion\nconstant\n\n![](/images/about/world.gif)"
+    }
+  },
+  "media": {
+    "slides": []
+  }
+}

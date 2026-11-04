@@ -1,0 +1,24 @@
+{
+  "id": "2005-05",
+  "year": 2005,
+  "n": 5,
+  "date": "2005-07-28",
+  "icon": "/images/news/2005/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Tempest flight test in Gleitschirm Magazine.",
+      "excerpt": "An impressive test on the Tempest done by the Austrian magazine Gleitschirm…",
+      "body": "[![](/images/products/tempest/reviews/gs_3.jpg)](/en/products/tempest/#reviews)\n\nAn impressive test on the Tempest done by the Austrian magazine Gleitschirm.\n\nThe journalist is amazed by the handling and safety of this glider. It has a glide of 8.4 and a max speed of 53 km/h in the standard version, one of the best DHV 2 at the moment.\n\nIt also mentions the manufacture and the ability to eat turbulences even in the strongest thermals.\n\n[Gleitschirm review of Tempest](/en/products/tempest/#reviews)\n\n[Tempest product info](/en/products/tempest/)"
+    },
+    "es": {
+      "title": "Prueba del Tempest en la revista Gleitschirm.",
+      "excerpt": "Impresionante prueba del Tempest en la revista austriaca Gleitschirm. Destaca la seguridad y el giro de la Tempest…",
+      "body": "[![](/images/products/tempest/reviews/gs_3.jpg)](/es/products/tempest/#reviews)\n\nImpresionante prueba del Tempest en la revista austriaca Gleitschirm.\n\nDestaca la seguridad y el giro de la Tempest. Un planeo de 8.4 y 53 km/h de velocidad máxima en la versión normal hacen de este parapente el mejor DHV 2 del momento.\n\nDestaca sobre todo la construcción y la facilidad con que se come las turbulencias incluso en las térmicas más duras.\n\n[prueba del Tempest en Gleitschirm](/es/products/tempest/#reviews)\n\n[información del Tempest](/es/products/tempest/)"
+    },
+    "fr": {
+      "title": "Essai de la Tempest dans la revue Gleitschirm.",
+      "excerpt": "",
+      "body": "[![](/images/products/tempest/reviews/gs_3.jpg)](/fr/products/tempest/#reviews)\n\nUn essai très élogieux de la Tempest est paru dans la revue Autrichienne Gleitschirm. Le niveau de sécurité, très élevé, ainsi que le virage, ont impressionné les essayeurs. Une finesse importante et une vitesse élevée font de cette aile la meilleure dhv2 du moment.\n\nL'essai souligne la qualité de la fabrication et des matériaux ainsi que le haut niveau de sécurité passive, y compris dans les conditions les plus dures.\n\n[essai de la Tempest en Gleitschirm](/fr/products/tempest/#reviews)\n\n[savoir plus de la Tempest](/fr/products/tempest/)"
+    }
+  }
+}

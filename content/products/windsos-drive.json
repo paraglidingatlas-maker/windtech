@@ -1,0 +1,450 @@
+{
+  "slug": "windsos-drive",
+  "oldSlug": "windsos_drive",
+  "name": "WindSOS Drive",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos drive lite > features",
+      "tagline": "emergency parachute · rogallo type",
+      "description": [
+        "The Windsos Drive Lite parachute is a fully steerable parachute inspired «Rogallo» model and is especially suitable for pilots who want to be able to control and steer the parachute on their descent. It is the choice of people with experience in long cross-country flights and competition pilots. This system has a very fast opening and a good glide ratio.",
+        "The low sink rate of just 3.5m/s makes landings really smooth preventing further injuries. In case you do not want to steer the parachute, the Drive Lite has a pre-brake system when deploying it, which largely reduces the horizontal advance, behaving like a conventional parachute. Made of a light fabric, it is one of the lightest «Rogallos» on the market."
+      ],
+      "characteristics": [
+        "It is a triangular design that requires special folding to allow quick opening.",
+        "In the homologation they have been opened in less than two seconds with what works well even at low height..",
+        "The presented system allows a docile descent in case of not wanting to release the brakes. It is advisable to pick up the paraglider or release it totally or partially, but the opposite does not prevent it from working properly..",
+        "The fabric is very light «0» porosity and the lines are high-strength dyneema, which guarantees long-lasting durability."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "max load",
+            "unit": "kg",
+            "values": [
+              "110",
+              "130"
+            ]
+          },
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "35.1",
+              "39"
+            ]
+          },
+          {
+            "label": "weight with pod",
+            "unit": "gr",
+            "values": [
+              "1620",
+              "1840"
+            ]
+          },
+          {
+            "label": "pannels",
+            "unit": "",
+            "values": [
+              "14",
+              "14"
+            ]
+          },
+          {
+            "label": "sink rate at maximum load",
+            "unit": "m/s",
+            "values": [
+              "3.8",
+              "3.75"
+            ]
+          },
+          {
+            "label": "opening time",
+            "unit": "seconds",
+            "values": [
+              "1.9",
+              "1.9"
+            ]
+          },
+          {
+            "label": "packed volume",
+            "unit": "cc",
+            "values": [
+              "4458",
+              "4950"
+            ]
+          },
+          {
+            "label": "certificaton",
+            "unit": "",
+            "values": [
+              "EN12491",
+              "EN12491"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "fabric",
+          "value": "F111 ripstop nylon"
+        },
+        {
+          "label": "reinforcements",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "suspension lines",
+          "value": "2.5 mm nylon/dyneema"
+        },
+        {
+          "label": "bridle",
+          "value": "12 mm high resistance polyamide"
+        }
+      ],
+      "certification": "The results and documentation of the certification are available at para-test.com, size M and size L.",
+      "techHeadings": [
+        "size",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "rogallo type",
+      "blurb": "Steerable emergency parachute inspired by the «Rogallo» model, suitable for a controlled and directional descent."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos drive lite > introducción",
+      "tagline": "paracaídas de emergencia · tipo rogallo",
+      "description": [
+        "El paracaídas Windsos Drive Lite es un paracaídas completamente dirigible diseñado en el modelo “Rogallo” y está especialmente indicado para los pilotos que desean poder controlar y dirigir el paracaídas en su descenso. Es la opción de lo pilotos con experiencia en largos vuelos de cross country y pilotos de competición. Este sistema posee una apertura muy rápida y una buena tasa de planeo.",
+        "La baja tasa de caída deja solo 3,5 m/s hace que los aterrizajes sean realmente suaves. En caso de no querer pilotar el paracaídas el Drive Lite dispone de un sistema de pre frenado a la hora de desplegarlo que anula en gran medida el avance horizontal comportándose como un paracaídas convencional. Fabricado en un tejido ligero es uno de los «Rogallos» más ligeros del mercado."
+      ],
+      "characteristics": [
+        "Se trata de un diseño triangular que requiere de un plegado especial para permitir una rápida apertura.",
+        "En la homologación se han abierto en menos de dos segundos con lo que funciona bien incluso a baja altura.",
+        "El sistema de presentado permite un dócil descenso en caso de no querer liberar los frenos. Es recomendable recoger el parapente o liberarlo total o parcialmente, pero lo contrario no impide un buen funcionamiento.",
+        "El tejido es de «0» porosidad muy ligera y las líneas son dyneema de alta resistencia lo que garantiza una larga durabilidad."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "carga máxima",
+            "unit": "kg",
+            "values": [
+              "110",
+              "130"
+            ]
+          },
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "35,1",
+              "39"
+            ]
+          },
+          {
+            "label": "peso con contenedor",
+            "unit": "gr",
+            "values": [
+              "1620",
+              "1840"
+            ]
+          },
+          {
+            "label": "paneles",
+            "unit": "",
+            "values": [
+              "14",
+              "14"
+            ]
+          },
+          {
+            "label": "tasa de caída con carga máxima",
+            "unit": "m/s",
+            "values": [
+              "3,8",
+              "3,75"
+            ]
+          },
+          {
+            "label": "tiempo de apertura",
+            "unit": "segundos",
+            "values": [
+              "1,9",
+              "1,9"
+            ]
+          },
+          {
+            "label": "volumen empaquetado",
+            "unit": "cc",
+            "values": [
+              "4458",
+              "4950"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "EN12491",
+              "EN12491"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "F111 ripstop nylon"
+        },
+        {
+          "label": "refuerzos",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "líneas de suspentaje",
+          "value": "2.5 mm nylon/dyneema"
+        },
+        {
+          "label": "brida",
+          "value": "12 mm high resistance polyamide"
+        }
+      ],
+      "certification": "Los resultados y documentación de las homologaciones están disponibles en para-test.com, talla M y talla L.",
+      "techHeadings": [
+        "talla",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "paracaídas",
+      "class": "tipo rogallo",
+      "blurb": "Paracaídas dirigible diseñado en formato “Rogallo” indicado para poder controlar y dirigir su descenso."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos drive lite > introduction",
+      "tagline": "parachute de secours · type rogallo",
+      "description": [
+        "Le secours WindSos Drive Lite est un parachute dirigeable de type «Rogallo» particulièrement indiqué pour les pilotes souhaitant contrôler et diriger leur descente sous secours. C'est une option intéressante pour les pilotes de compétition et de distance. Ce système offre une ouverture rapide et un bon taux de chute.",
+        "Le taux de chute de 3,5 m/s permet un atterrissage en douceur. Dans le cas d'une utilisation sans action du système dirigeable, le Drive Lite se comporte comme un secours standard. Fabriqué dans un tissu sélectionné pour ses caractéristiques techniques, c'est un des «Rogallo» les plus légers du marché."
+      ],
+      "characteristics": [
+        "Design triangulaire nécessitant un pliage spécifique pour une ouverture rapide.",
+        "Temps d'ouverture en moins de 2 secondes constaté lors de l'homologation.",
+        "Descente stable et douce en configuration standard; il est recommandé de libérer ou affaler la voile principale pour bénéficier de manière optimale de la configuration dirigeable avec utilisation des freins.",
+        "Tissus de porosité «0» léger et suspentes en dyneema haute résistance afin de garantir une grande durabilité."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "charge maxi",
+            "unit": "kg",
+            "values": [
+              "110",
+              "130"
+            ]
+          },
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "35,1",
+              "39"
+            ]
+          },
+          {
+            "label": "poids avec le pod",
+            "unit": "gr",
+            "values": [
+              "1620",
+              "1840"
+            ]
+          },
+          {
+            "label": "panneaux",
+            "unit": "",
+            "values": [
+              "14",
+              "14"
+            ]
+          },
+          {
+            "label": "taux de chute avec la charge maxi",
+            "unit": "m/s",
+            "values": [
+              "3,8",
+              "3,75"
+            ]
+          },
+          {
+            "label": "temps d'ouverture",
+            "unit": "sec",
+            "values": [
+              "1,9",
+              "1,9"
+            ]
+          },
+          {
+            "label": "volume plié",
+            "unit": "cc",
+            "values": [
+              "4458",
+              "4950"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "EN12491",
+              "EN12491"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "F111 ripstop nylon"
+        },
+        {
+          "label": "renforts",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "suspentes",
+          "value": "2,5 mm nylon/dyneema"
+        },
+        {
+          "label": "bride",
+          "value": "12 mm high resistance polyamide"
+        }
+      ],
+      "certification": "Les résultats et la documentation de l'approbation sont disponibles sur para-test.com, taille M et taille L.",
+      "techHeadings": [
+        "taile",
+        "M",
+        "L",
+        "materiaux",
+        "homologation"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "parachute type rogallo",
+      "blurb": "Parachute dirigeable de type «Rogallo» pour les pilotes souhaitant contrôler et diriger leur descente sous secours."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/windsos_drive/01.jpg",
+      "/images/products/windsos_drive/02.jpg",
+      "/images/products/windsos_drive/03.jpg"
+    ],
+    "planform": "/images/products/windsos_drive/planform.gif",
+    "gallery": [
+      {
+        "lr": "/images/products/windsos_drive/gallery/windsos_drive_packed_lr.jpg",
+        "mr": "/images/products/windsos_drive/gallery/windsos_drive_packed_mr.jpg",
+        "hr": "/images/products/windsos_drive/gallery/windsos_drive_packed_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_drive/gallery/windsos_drive_01_lr.jpg",
+        "mr": "/images/products/windsos_drive/gallery/windsos_drive_01_mr.jpg",
+        "hr": "/images/products/windsos_drive/gallery/windsos_drive_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_drive/gallery/windsos_drive_02_lr.jpg",
+        "mr": "/images/products/windsos_drive/gallery/windsos_drive_02_mr.jpg",
+        "hr": "/images/products/windsos_drive/gallery/windsos_drive_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_drive/gallery/windsos_drive_descend_lr.jpg",
+        "mr": "/images/products/windsos_drive/gallery/windsos_drive_descend_mr.jpg",
+        "hr": "/images/products/windsos_drive/gallery/windsos_drive_descend_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_drive/gallery/windsos_drive_03_lr.jpg",
+        "mr": "/images/products/windsos_drive/gallery/windsos_drive_03_mr.jpg",
+        "hr": "/images/products/windsos_drive/gallery/windsos_drive_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_drive/gallery/windsos_drive_04_lr.jpg",
+        "mr": "/images/products/windsos_drive/gallery/windsos_drive_04_mr.jpg",
+        "hr": "/images/products/windsos_drive/gallery/windsos_drive_04_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "dC3Zb5RDXy8",
+      "A83oiQnRL80"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/windsos/manual.jpg",
+      "pdf": "/images/products/windsos/windtech_windsos_mn.pdf",
+      "file": "windtech_windsos_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/windsos_drive.jpg"
+  },
+  "status": "current",
+  "category": "reserves",
+  "discipline": "reserve",
+  "order": 14
+}

@@ -1,0 +1,829 @@
+{
+  "slug": "duster",
+  "oldSlug": "duster",
+  "name": "Duster",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "duster > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "Duster is the latest windtech paraglider just arrived on the market in the category of intermediate wing (ENB+) and it is aimed for a wide spectrum of pilots. It is an original design that maximizes the potential of accessible intermediate paragliders with unmatched performance within the category. It will allow you to discover and expand your horizons on XC flights while having fun like never before when you make soaring flights in small hills or on the coast sites when the sea breeze picks up and gets stronger.",
+        "The profile has been fully refined looking for an increase in its speed range and we have worked on a new brake geometry that allows a precise and fast turn without losing sink rate rate when it comes to center and climb in narrow and broken thermals.",
+        "All this in a design with a lengthening content that facilitates inflation in loose and gusty winds. In addition the sail does not tend to pass the pilot at any time and its lightness is such that it even takes off well with a slight breeze against what it allows. The accelerator is easy to operate and is very effective. Stepped in two stages allows a plus speed that will give you security when escaping from leaks or venturis, also losing very little planning.",
+        "The lightweight materials allow to reduce the weight by more than a kilogram over our previous model. In addition the shark nose and cross rods on the leading edge help to prepare and position the wing better at takeoff and avoid deformations and wrinkles when flying at maximum speed.",
+        "The Duster is probably the most versatile paraglider we have ever designed. Finally a light wing, ideal for expeditions of Fly and Hike and with new materials highly resistant to abrasion and porosity that will extend their life over time and well above other paragliders of similar class."
+      ],
+      "characteristics": [
+        "Shark nose on the leading edge that allows greater inner preassure in turbulence and great gliding at high speeds. The openings of the leading edge have been reduced and its position has been optimized with a 3D cut that reduces wrinkles and increases the tension on the front part of the profile. This increases the performance, but also improves the flight at slow speeds and the overall safety of the paraglider since it is very resistant to collapses.",
+        "New profile and new vault. The vault flattens and is more progressive at the ends to improve projected aspect ratio and stability and pitch and roll control. Take-offs are even easier and transmits better control to the pilot when flying in light climb air.",
+        "The new Duster is lighter than the previous model, contributing to a better inflation and to a better response if a collapse occurs. All sizes have a weight contained between 4 kg for the smallest and 5kg the largest size. There is no 27 gr fabric in the wing. And the lightest fabric used is 32 gr. Therefore we are able to extend the life span of this paraglider.",
+        "Mini ribs on the trailing edge to improve accuracy in low speed turns and the sink rate in situations of weak or broken thermal.",
+        "Optimized construction with Rigid Foil crossed at the leading edge; dirt draining velcro in the stabile Padded brake handles with metal swivels and ergonomic balls to facilitate piloting when flying for many hours.",
+        "Efficient accelerator system in two phases. Thanks to a special profile for flying at high speed, the Duster can be accelerated effectively with little effort. The speed bar pressure and travel of the accelerator changes to adapt to the needs of the pilot: smooth, with a 3:1 ratio when the legs are folded and an effective and more direct 2:1 ratio with the legs extended. It is very easy to choose the best glide according to the mass of air.",
+        "4 certified sizes with a weight range of 65 to 120 kg."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.4",
+              "26.7",
+              "28.1",
+              "30.6"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.10",
+              "22.80",
+              "24.25",
+              "26.15"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.88",
+              "12.35",
+              "12.71",
+              "13.22"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "9.43",
+              "9.79",
+              "10.11",
+              "10.60"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.7",
+              "5.7",
+              "5.7",
+              "5.7"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.2",
+              "4.2",
+              "4.2",
+              "4.2"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.57",
+              "2.68",
+              "2.76",
+              "2.87"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.97",
+              "7.27",
+              "7.48",
+              "7.77"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "211",
+              "223",
+              "234",
+              "239"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "4.5",
+              "4.8",
+              "5.1",
+              "5.3"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "upper & lower surface",
+          "value": "Dominico D 20 32 gr/m2"
+        },
+        {
+          "label": "supported ribs",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "unsupported and diagonal ribs",
+          "value": "Skytex 9017 32 gr/m2"
+        },
+        {
+          "label": "main lines",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "mid and upper lines",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "risers",
+          "value": "Cousin 12 mm aramid"
+        }
+      ],
+      "certification": "Certified EN B in sizes XS, S, M and L with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "red",
+        "white",
+        "blue",
+        "lime"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre 108",
+          "image": "/images/products/duster/reviews/pvl_108_cover_icon.jpg",
+          "excerpt": "«The Duster culminates the Bali saga with even more performance and ease of use than was previously unknown for its performances. It is probably the most accomplished and versatile Windtech wing of all those we have tested in its 25-year history… the Duster will remain an excellent option if you are looking for a lightweight and easy-to-carry high B wing…»",
+          "body": "![](/images/products/duster/reviews/pvl_108_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech Duster\n\n*Spotless***\n\nElliptical wing with the most curved leading edge at the ends, truncated stabilo reinforced with a perimeter rod, large openings with a zig-zag intrados. Shark nose, 3 risers with mini-ribs and ceramic tension rings on the brake.\n\n![](/images/products/duster/reviews/pvl_108_01.jpg)Semi-light construction in a combination of Dominico fabric and Skytex fabric, highly cohesive internal structure. Very few suspension lines, just over 200 m. Minimalist risers without maillons and ceramic rings instead of pulleys. Suspension lines without cover, optimized for maximum performance without resorting to high elongation and long durability. The Duster culminates the Bali saga with even more performance and ease of use than was previously unknown for its performances. It is probably the most accomplished and versatile Windtech wing of all those we have tested in its 25-year history.\n\n![](/images/products/duster/reviews/pvl_108_02.jpg)The successor of the Bali 2, it presents some advances in its design and performance. If the Bali 2 improved on the first Bali in terms of handling and docility, this Duster maintains that fun aspect and easy behavior, but improves its performance through aerodynamic solutions that do not force the design to increasing the aspect ratio. That keeps it compact and solid. How did they achieve this? First, by reducing the amount of suspension lines, studying the cascades, with only two lines in the A and few lines in general, reaching an almost record figure of just over 200 m of lines in total. Other structural changes, with slightly more generous rods, even in the stabilo it carries one to maintain its perfect fin shape. Shark nose, double 3D cut on the leading edge, preserving those large mouths that facilitate inflation and any reinflation, something that is demonstrated with such a good homologation, with only one B (in large asymmetric folding) and in large accelerated folds.\n\nEven so, it is a \"high\" B, which requires certain piloting skills and has a very wide range of speeds, it goes at 40 km/h with free brakes and reaches up to 50 km/h with the accelerator. Formidable performance for such a safe and easy wing. The profile is thick, with mini-ribs at the back and the entire trailing edge with fruncido rings for the brake. Something that does not harden the brake, since it has a pleasant and moderately physical control pulling lightly in the normal range of use for thermal and slope flying.\n\n![](/images/products/duster/reviews/pvl_108_03.jpg)Inflation is easy (very compact), just take the center A's and wait a bit on the rise, tempering it vertically, easy to straighten and recover. The entire wing has a semi-light concept, with minimal bands in which the typical maillons are replaced by flexible connectors hidden in a Lycra cover. It is so minimalist that even the accelerator carries two ceramic rings instead of pulleys, just like the brake and intermediate transmissions for the accelerator. It allows piloting with the B's thanks to a ball inserted in the rear band and another in the handle, which ingeniously hides the emerillon.\n\nIn flight, the first sensation is that it allows easy and harmonious roll and turn. It spirals quickly, which is not always convenient in thermal flying, but also by applying a good dose of outer control we achieve a slow turn with a good sink rate and a correct balance for climbing, it holds a lot of brake. It turns tightly and climbs well, it is more stable when aided by the outer control than when only the inner is used, where it has a freer and more reactive roll.\n\n![](/images/products/duster/reviews/pvl_108_04.jpg)Abbey a little with small amplitude oscillations, but on the other hand, it shows more damping with large swings. Sometimes, there is a small attempt to front collapse only from the center of the paraglider, which does not even fold, only slightly slackens the central A. A slight pumping and it regains its tension, provided you react so quickly that you anticipate what it will do on its own if you let it.\n\nThe ears are large (we have said that it only has two A lines per side), so with a cord, it is as if you were making ears with two lines in a sail that has three cords.\n\nIt spins quickly to initiate the spin, responds well to body and control input, and the stall entry is far away from the brake travel, therefore, it is rare to surprise with any negative or parachuting. A very round wing in all aspects, even entering the territory of semi-lightweight construction wings. This makes it versatile since it equally satisfies competing in the Club class (few wings have the accolades of the Bali series in this category, in large part thanks to the pilots who have flown them, it must be said).\n\n![](/images/products/duster/reviews/pvl_108_05.jpg)Looking back at the three Balis that have been released (1, 2, and this Duster, which would be the 3rd), the wing has been refined over time, improving its performance with each generation while also managing to make it easier to pilot at the same time, which is a great merit considering the little suspension it has.\n\nNow that a new Windtech wing is coming for the Sport class, the Duster will remain an excellent option if you are looking for a lightweight and easy-to-carry high B wing.\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *light and easy control, with central A*\n\n• • •\n\nTurn entry : *direct and efficient, agile*\n\n• • •\n\nTurn reversal : *compact and fast*\n\n• • •\n\nSlow turn : *harden but let go slow*\n\n• • •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *stable, docile flight, does not shake*\n\n• • •\n\nNormal flight : *freer movement*\n\n• •\n\nAccelerated flight : *short and physical pedal*\n\n• •\n\nPitch :  *light at first, then neutral*\n\n• • •\n\nRoll : *pitch and control easy*\n\n• • •\n\nHandling : *requires outside knob to adjust*\n\n• •\n\nStall : *distant, block, healthy*\n\n• • •\n\nTensión : *just a hint of the center*\n\n• •\n\n**Performance**\n\nWing loading\n\n115 kg (3,76 kg/m2)\n\nMin. speed\n\n27 Km/h\n\nSpeed 50% brake\n\n33 Km/h\n\nTrim speed\n\n39 Km/h\n\nMax speed (100% accelerator)\n\n50 Km/h\n\nManufacturer: **Windtech** (Gijón, Spain)\nDesigner: Álvaro Valdés"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "duster > introducción",
+      "tagline": "deportiva · intermedia",
+      "description": [
+        "Duster es el último parapente de Windtech recién llegado al mercado en la categoría de velas intermedias (ENB+) para un amplio espectro de pilotos. Es un diseño original que exprime al máximo el potencial de las velas intermedias accesibles con prestaciones incomparables dentro de la categoría. Te permitirá descubrir y ampliar tus horizontes en los vuelos de distancia a la vez divertirte como nunca cuando hagas ladera en pequeñas colinas o en los sitios de costa con la brisa marina.",
+        "El perfil se ha afinado buscando un aumento de prestaciones y hemos trabajado en una nueva geometría de frenos que permite un giro preciso y rápido sin perder un ápice de tasa de caída a la hora de girar térmicas estrechas y rotas.",
+        "Todo esto en un diseño con un alargamiento contenido que facilita los inflados en vientos flojos y racheados. Además la vela no tiende a pasar al piloto en ningún momento y su ligereza es tal que incluso despega bien con una ligera brisa en contra lo que permite El acelerador es fácil de accionar y es muy efectivo. Escalonado en dos etapas permite un plus de velocidad que te dará seguridad a la hora de escapar de fugas o venturis, perdiendo además muy poco planeo.",
+        "Los materiales ligeros permiten reducir el peso en más de un kilogramos sobre nuestro anterior modelo. Además el morro de tiburón y las varillas cruzada en el borde de ataque ayudan a preparar y posicionar mejor la vela en el despegue y a evitar deformaciones y plegadas cuando se vuela a máxima velocidad.",
+        "La Duster es probablemente el parapente más versátil que hemos diseñado. Por fin una vela ligera, ideal para expediciones de Fly and Hike y con unos materiales altamente resistentes a la abrasión y a la porosidad que permitirán alargar su vida en el tiempo muy por encima de otros parapente de la competencia."
+      ],
+      "characteristics": [
+        "Morro de tiburón en el borde de ataque que permite una mayor cohesión en turbulencias y un gran planeo a altas velocidades. Las aberturas del borde de ataque se han reducido y se ha optimizado su posición con un corte en 3D que permite reducir las arrugas y aumentar la tensión de la parte delantera del perfil. Esto aumenta las prestaciones, pero también mejora el vuelo a velocidades lentas y la presión general del parapente que hace que sea muy resistente a las plegadas.",
+        "Nuevo perfil y nueva bóveda. La bóveda se aplana y es más progresiva en los extremos para mejorar el alargamiento proyectado y la estabilidad y control de alabeo. Los despegues son aún más sencillos y transmite un mejor control al piloto sobre todo en aire suave ascendente.",
+        "La nueva Duster es muy ligera que la anterior contribuyendo a un mejor inflado a una respuesta mejor en las plegadas. Todas las tallas tienen un peso contenido entre 4 kg las mas pequeñas 5 kg las más grandes. Se ha prescindido de usar tejido de 27 gr, siendo el más ligero de 32 gr lo que permite ampliar la vida util de este parapente.",
+        "Mini costillas en el borde de fuga para mejorar la precisión en el giro a baja velocidad y la tasa de caída en situaciones de térmica débil o rota.",
+        "Construcción optimizada con Rigid Foil cruzado en el borde de ataque; velcros de vaciado de suciedad en el estabilo; puños de freno acolchados y con quita vueltas y bolas ergonómicas para facilitar el pilotaje.",
+        "Acelerador eficiente en dos fases. Gracias a su perfil idóneo para el vuelo rápido la Duster puede ser acelerada de manera eficaz con poco esfuerzo. El recorrido del acelerador cambia para adaptarse a las necesidades del piloto: suave, con una relación de 3:1 cuando las piernas están dobladas y una relación 2:1 eficaz y más directa con las piernas extendidas. Es muy fácil escoger el mejor planeo según la masa de aire.",
+        "4 tallas homologadas con un rango de pesos de 65 a 120 kg."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24,4",
+              "26,7",
+              "28,1",
+              "30,6"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,10",
+              "22,80",
+              "24,25",
+              "26,15"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,35",
+              "12,71",
+              "13,22"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "9,43",
+              "9,79",
+              "10,11",
+              "10,60"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,7",
+              "5,7",
+              "5,7",
+              "5,7"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consumo líneas",
+            "unit": "m",
+            "values": [
+              "211",
+              "223",
+              "234",
+              "239"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "4,5",
+              "4,8",
+              "5,1",
+              "5,3"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extradós & intradós",
+          "value": "Dominico D 20 32 gr/m2"
+        },
+        {
+          "label": "costillas con anclaje",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "costillas sin anclaje y diagonales",
+          "value": "Skytex 9017 32 gr/m2"
+        },
+        {
+          "label": "lineas principales",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "lineas medias y superiores",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "bandas",
+          "value": "Cousin 12 mm aramid"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas XS, S, M y L) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "red",
+        "white",
+        "blue",
+        "lime"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre 108",
+          "image": "/images/products/duster/reviews/pvl_108_cover_icon.jpg",
+          "excerpt": "«La Duster culmina la saga Bali con más rendimiento si cabe y una facilidad de pilotaje desconocida para esas prestaciones en su gama. Probablemente sea el ala de Windtech más lograda y polivalente de todas las que hemos probado en sus 25 años de historia… la Duster quedará como una excelente opción si buscas una B alta ligera y fácil de llevar…»",
+          "body": "![](/images/products/duster/reviews/pvl_108_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech Duster**\n***Inpuluta***\n\nPlanta elíptica con el borde de ataque más curvado en los extremos, estabilo truncado y reforzado con una varilla perimetral, bocas grandes con el intradós en zig-zag. Morro de tiburón, 3 bandas con mini-costillas y anillas de fruncido en el freno.\n\n![](/images/products/duster/reviews/pvl_108_01.jpg)Construcción semi-ligera en una combinación de tejido Dominico y Skytex, estructura interna muy cohesionada. Poquísimas líneas de suspentaje, poco más de 200 m. Bandas minimalistas sin maillones y anillas cerámicas en lugar de poleas. Suspentaje sin funda, optimizada para un rendimiento máximo sin recurrir a un alargamiento elevado. La Duster culmina la saga Bali con más rendimiento si cabe y una facilidad de pilotaje desconocida para esas prestaciones en su gama. Probablemente sea el ala de Windtech más lograda y polivalente de todas las que hemos probado en sus 25 años de historia.\n\n![](/images/products/duster/reviews/pvl_108_02.jpg)Sucesora de la Bali 2, presenta algunos avances en su diseño y prestaciones. Si la Bali 2 mejoraba a la primera Bali en cuanto a manejo y docilidad, esta Duster mantiene ese comportamiento agradable y fácil, pero estira sus prestaciones mediante soluciones aerodinámicas que no recurren a subir el alargamiento. Eso la mantiene compacta y solida.\n\n¿Como lo han logrado? Primero reduciendo la cantidad de suspentaje, estudiando las cascadas, con solo dos líneas en la A y pocas cuerdas en general, llegando a una cifra casi récord de poco más de 200 m de líneas en total. Otros cambios de estructura, con varillas un poco más generosas, hasta en el estabilo lleva una para mantener perfecta su forma de aleta. Morro de tiburón, corte 3D doble en el borde de ataque, conservando esas grandes bocas que facilitan el inflado y cualquier reinflado, algo que queda demostrado con una homologación tan buena, con una sola B (en plegada asimétrica grande) y en plegadas grandes acelerada.\n\nAun así, es una B “alta”, que requiere cierto pilotaje y tiene un rango de velocidades muy amplio, va a 40 km/h a frenos libres y llega hasta 50 km/h con el acelerador. Prestaciones formidables para un ala tan segura y fácil. El perfil es grueso, atrás lleva mini-costillas y todo el borde de fuga con anillas de fruncido para el freno. Algo que tampoco endurece el freno, ya que tiene un mando agradable y medianamente físico tirando a ligero en el rango de uso normal para térmica y ladera.\n\n![](/images/products/duster/reviews/pvl_108_03.jpg)El inflado es fácil (muy compacta), solo hay que tomar las A centrales y esperarla un poco en la subida, templándola en la vertical, fácil de enderezar y recuperar. Toda el ala tiene un concepto semi-ligero, con unas bandas mínimas en las que se reemplazan los típicos maillones por conectores flexibles escondidos en una funda de Lycra. Es tan minimalista, que hasta el acelerador lleva dos anillas cerámicas en lugar de poleas, igual que el freno y los reenvíos intermedios para el acelerador. Permite pilotar con las B gracias a una bola insertada en la banda trasera y otra más en el puño, que esconde ingeniosamente el emerillón.\n\nEn vuelo, la primera sensación es de permitir un alabeo y giro fácil y armonioso. Enrosca deprisa, lo que no conviene siempre en térmica, pero también aplicando una buena dosis de mando exterior logramos un viraje lento con una tasa de caída buena y un equilibrio correcto para subir, aguanta mucho freno. Gira cerrada y sube bien, es más estable cuando se ayuda con el mando exterior que si solo usamos el interior, donde tiene un alabeo más libre y reactivo.\n\n![](/images/products/duster/reviews/pvl_108_04.jpg)Abate un poco con oscilaciones de amplitud pequeña, pero en cambio se muestra más amortiguado ante los balanceos grandes. A veces, se nota un pequeño amago de intento de frontal solo del centro del parapente, que ni llega a plegarse, solo destensa un poco la A central. Un leve bombeo y recupera su tensión, eso si vas tan rápido en reaccionar que te adelantas a lo que hará´ por sí misma si la dejas hacer.\n\nLas orejas son grandes (hemos dicho que solo tiene dos líneas A por lado), así´ que con un cordino es como si hicieras orejas con dos líneas en una vela que tenga tres cordinos.\n\nEnrosca deprisa para iniciar la barrena, responde bien al cuerpo y al mando y la entrada en perdida está muy alejada en su recorrido del freno, por lo tanto, raro es que sorprenda con algún negativo o parachutaje. Una vela muy redonda en todos los aspectos, entrando incluso en el terreno de las velas de construcción semi-ligera. Lo que la hace polivalente, ya que igual satisface para competir en clase Club (pocas velas tienen el palmarés de la serie Bali en esta categoría, en buena parte gracias a los pilotos que las han llevado, todo hay que decirlo).\n\n![](/images/products/duster/reviews/pvl_108_05.jpg)Viendo en perspectiva las tres Bali que han salido (1, 2 y esta Duster, que seria la 3a), el ala se ha ido refinando con el tiempo, mejorando sus prestaciones con cada generación, pero logrando también hacerla más fácil de pilotar al mismo tiempo, lo que tiene un gran mérito si pensamos en el poco suspentaje que trae.\n\nAhora que llega una nueva vela de Windtech para la clase Sport, la Duster quedará como una excelente opción si buscas una B alta ligera y fácil de llevar.\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado : *ligero y control fácil, con A central*\n\n• • •\n\nInicio de viraje :  *directo y eficaz, ágil*\n\n• • •\n\nInversión de giro : *compacto y rápida*\n\n• • •\n\nGiro lento : *endurece pero deja ir lento*\n\n• • •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento : *estable, docil, no se agita*\n\n• • •\n\nVuelo normal : *más libre de movimiento*\n\n• •\n\nVuelo rápido : *pedal corto y físico*\n\n• •\n\nCabeceo : *ligero al principio, neutro luego*\n\n• • •\n\nAlabeo : *inclina y se controla fácil*\n\n• • •\n\nGiro : *requiere mando exterior para ajustar*\n\n• •\n\nPérdida : *lejana, en bloque, sana*\n\n• • •\n\nTensión : *solo algún amago del centro*\n\n• •\n\n**Prestaciones**\n\nVelocidades de Carga\n\n115 kg (3,76 kg/m2)\n\nMínima\n\n27 Km/h\n\nTasa de caída mínima 50% freno\n\n33 Km/h\n\nMáximo planeo (frenos libres)\n\n39 Km/h\n\nMáxima: 100% acelerador\n\n50 Km/h\n\nFabricante: **Windtech** (Gijón, España)\nDiseñador: Álvaro Valdés"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "duster > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "Duster est la dernière voile mise au point par Wintech dans la catégorie des voiles intermédiaires (ENB+) pour un large éventail de pilotes. Il s'agit d'une conception originale qui maximise le potentiel des voiles intermédiaires accessibles avec un niveau de performances optimal pour la catégorie. Duster vous permettra de découvrir et d'élargir vos horizons sur les vols de longue distance ou de prendre un maximum de plaisir sur vos sites préférés.",
+        "Le profil a été optimisé à la recherche d'une augmentation des performances et nous avons travaillé sur une nouvelle géométrie des freins afin de permettre une rotation précise et rapide en conservant le meilleur taux de chute possible pour exploiter les thermiques les plus difficiles.",
+        "Tout cela grâce à un design avec un allongement contenu et une légèreté favorisant le gonflage par tout types de conditions de vents. La voile ne présente aucune tendance à dépasser le pilote et transmet efficacement les informations essentielles dans cette phase. L'accélérateur à deux étages permet une prise de vitesse efficace et sure avec peu de dégradation du plané.",
+        "Les matériaux légers permettent de réduire le poids de plus d'un kilogramme par rapport à notre modèle précédent. De plus, le \"shark nose\" et les joncs croisés en bord d'attaque aident à mieux préparer et positionner la voile au décollage, mais aussi à éviter les déformations et fermetures lors du vol à vitesse maximale.",
+        "La Duster est probablement le parapente le plus polyvalent que nous ayons conçu. Une voile légère, idéale pour les expéditions de \"Fly and Hyke\", avec des matériaux de qualité garantissant une durée dans le temps, très résistants à l'abrasion et à la porosité."
+      ],
+      "characteristics": [
+        "\"Shark Nose\" en bord d'attaque qui permet une plus grande cohésion en turbulences et une meilleure glisse à haute vitesse. Les ouvertures du bord d'attaque ont été réduites et leur position a été optimisée avec une découpe 3D qui réduit les plis et augmente la tension de la partie avant du profil. Cela augmente les performances, mais améliore également le vol à basse vitesse et la pression globale du parapente qui le rend très résistant aux fermetures.",
+        "Nouveau profil et nouvelle forme en plan. La voûte s'aplatit et est plus progressive aux extrémités pour améliorer l'allongement projetés, la stabilité et le contrôle en tangage. Les décollages sont encore plus faciles et les informations transmises au pilote bien meilleures.",
+        "La nouvelle Duster est plus légère que ses précédentes, contribuant à un meilleur gonflage et une meilleure réponse aux fermetures. Toutes les tailles ont un poids compris entre 4 kg pour la plus petite taille et 5 kg la plus grande. L'utilisation d'un tissus de 27 gr n'a pas été retenue, nous avons choisis un 32 gr afin de garantir la durée de vie de ce parapente.",
+        "Mini nervures sur le bord de fuite pour améliorer la précision en rotation à basse vitesse et le taux de chute en conditions thermiques faibles ou marginales.",
+        "Construction optimisée avec \"Rigid Foil\" croisé en bord d'attaque; velcro de vidange de saleté au stabilo; poignets de frein rembourrées avec émerillons et boules ergonomiques pour faciliter le pilotage.",
+        "Accélérateur efficace en deux phases. Grâce à un profil spécial, la Duster peut être accéléré efficacement avec peu d'effort. De plus, la Duster possède un accélérateur avec variateur. La pression et la course de l'accélérateur changent pour s'adapter à l'anatomie du pilote : doux, avec un rapport 3 :1 lorsque les jambes sont pliées et un rapport 2 :1 efficace et plus direct avec les jambes tendues. Il est très facile de choisir la meilleure glisse en fonction de la masse d'air.",
+        "4 tailles homologuées avec une gamme de poids de 65 à 120 kg."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,4",
+              "26,7",
+              "28,1",
+              "30,6"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,10",
+              "22,80",
+              "24,25",
+              "26,15"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,35",
+              "12,71",
+              "13,22"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,43",
+              "9,79",
+              "10,11",
+              "10,60"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,7",
+              "5,7",
+              "5,7",
+              "5,7"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "corde max.",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consommation en ligne",
+            "unit": "m",
+            "values": [
+              "211",
+              "223",
+              "234",
+              "239"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "4,5",
+              "4,8",
+              "5,1",
+              "5,3"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extrados & intrados",
+          "value": "Dominico D 20 32 gr/m2"
+        },
+        {
+          "label": "profils principaux",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "profils secondaires",
+          "value": "Skytex 9017 32 gr/m2"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "suspentes supérieures et moyennes",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Cousin 12 mm aramid"
+        }
+      ],
+      "certification": "Homologuée EN B (XS, S, M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "white",
+        "blue",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/duster/01.jpg",
+      "/images/products/duster/02.jpg",
+      "/images/products/duster/03.jpg"
+    ],
+    "planform": "/images/products/duster/planform.gif",
+    "colours": [
+      "/images/products/duster/colours.png"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_red_01_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_red_01_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_red_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_red_02_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_red_02_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_red_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_red_03_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_red_03_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_red_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_white_01_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_white_01_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_white_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_white_02_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_white_02_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_white_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_white_03_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_white_03_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_white_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_blue_01_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_blue_01_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_blue_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_blue_02_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_blue_02_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_blue_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_blue_03_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_blue_03_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_blue_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_blue_04_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_blue_04_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_blue_04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_blue_05_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_blue_05_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_blue_05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_blue_06_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_blue_06_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_blue_06_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_lime_01_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_lime_01_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_lime_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_lime_02_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_lime_02_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_lime_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_lime_03_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_lime_03_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_lime_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_lime_04_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_lime_04_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_lime_04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_lime_05_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_lime_05_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_lime_05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/duster/gallery/windtech_duster_lime_06_lr.jpg",
+        "mr": "/images/products/duster/gallery/windtech_duster_lime_06_mr.jpg",
+        "hr": "/images/products/duster/gallery/windtech_duster_lime_06_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "tmOcnY2A7AA",
+      "E5gHRb8ZIZk"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/duster/manual.jpg",
+      "pdf": null,
+      "file": "windtech_duster_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

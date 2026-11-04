@@ -1,0 +1,432 @@
+{
+  "slug": "windsos-cube",
+  "oldSlug": "windsos_cube",
+  "name": "WindSOS Cube",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos cube > features",
+      "tagline": "emergency parachute · square shape",
+      "description": [
+        "The WindSOS Cube parachute is part of a new generation of square parachutes. Designed with a contained volume and weight, it benefits from greater stability in the descent, avoiding unnecessary swings.",
+        "After many openings in different conditions, we have tested the side valves, arriving at an option that allows the flow to be redirected in the best possible way and achieve a more stable descent than with a conventional square or round parachute."
+      ],
+      "characteristics": [
+        "It is a square design that does not require special folding and allows quick opening.",
+        "Few lines to avoid tangles during folding and opening.",
+        "Stable descent.",
+        "The fabric is «0» porosity, very light, and the lines are made of high-strength dyneema, which guarantees long-lasting durability."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "100",
+          "125"
+        ],
+        "rows": [
+          {
+            "label": "max.total load EN/LT",
+            "unit": "kg",
+            "values": [
+              "100",
+              "125"
+            ]
+          },
+          {
+            "label": "min.total load EN/LT",
+            "unit": "kg",
+            "values": [
+              "60",
+              "70"
+            ]
+          },
+          {
+            "label": "weight with pod",
+            "unit": "gr",
+            "values": [
+              "1250",
+              "1490"
+            ]
+          },
+          {
+            "label": "volume",
+            "unit": "cm3",
+            "values": [
+              "3050 / (24x22x9)",
+              "3408 / (24x22x11)"
+            ]
+          },
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "26",
+              "32.5"
+            ]
+          },
+          {
+            "label": "lines height",
+            "unit": "cm",
+            "values": [
+              "675",
+              "750"
+            ]
+          },
+          {
+            "label": "sink rate at max. load",
+            "unit": "m/s",
+            "values": [
+              "5.3",
+              "5.3"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "fabric",
+          "value": "F111 ripstop nylon"
+        },
+        {
+          "label": "reinforcements",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "lines",
+          "value": "1.5 mm dyneema"
+        },
+        {
+          "label": "main lines",
+          "value": "2 mm tubular dyneema"
+        },
+        {
+          "label": "bridle",
+          "value": "12 mm high resistance polyamide"
+        }
+      ],
+      "certification": "The results and documentation of certifications are available at para-test.com",
+      "techHeadings": [
+        "size",
+        "100",
+        "125",
+        "construction",
+        "certification"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "square shape",
+      "blurb": "Belongs to the new generation of square parachutes. Designed with a contained volume and weight, and enhaced stability."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "videos",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos cube > introducción",
+      "tagline": "paracaídas de emergencia · diseño cuadrado",
+      "description": [
+        "El paracaídas WindsSOS Cube forma parte de una nueva generación de paracaídas de tipo cuadrado. Diseñado con un volumen y peso contenido se beneficia de una mayor estabilidad en el descenso evitando penduleos innecesarios.",
+        "Tras muchas aperturas en diferentes condiciones hemos testado las válvulas laterales llegando a una opción que permite redirigir el flujo de la mejor manera posible y conseguir un descenso más estable que con un paracaídas cuadrado convencional."
+      ],
+      "characteristics": [
+        "Se trata de un diseño cuadrado que no requiere de un plegado especial y permite una rápida apertura.",
+        "Pocas líneas para evitar enredos durante el plegado y las aperturas.",
+        "Descenso estable.",
+        "El tejido es de «0» porosidad muy ligera y las líneas de dyneema de alta resistencia lo que garantiza una larga durabilidad."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "100",
+          "125"
+        ],
+        "rows": [
+          {
+            "label": "carga máxima EN/LT",
+            "unit": "kg",
+            "values": [
+              "100",
+              "125"
+            ]
+          },
+          {
+            "label": "carga mínima EN/LT",
+            "unit": "kg",
+            "values": [
+              "60",
+              "70"
+            ]
+          },
+          {
+            "label": "peso con contenedor",
+            "unit": "gr",
+            "values": [
+              "1250",
+              "1490"
+            ]
+          },
+          {
+            "label": "volumen",
+            "unit": "cm3",
+            "values": [
+              "3050 / (24x22x9)",
+              "3408 / (24x22x11)"
+            ]
+          },
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "26",
+              "32,5"
+            ]
+          },
+          {
+            "label": "altura de líneas",
+            "unit": "cm",
+            "values": [
+              "675",
+              "750"
+            ]
+          },
+          {
+            "label": "tasa de caída con carga máxima",
+            "unit": "m/s",
+            "values": [
+              "5,3",
+              "5,3"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "F111 ripstop nylon"
+        },
+        {
+          "label": "refuerzos",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "líneas de suspentaje",
+          "value": "1,5 mm dyneema"
+        },
+        {
+          "label": "líneas principales",
+          "value": "2 mm tubular dyneema"
+        },
+        {
+          "label": "brida",
+          "value": "12 mm high resistance polyamide"
+        }
+      ],
+      "certification": "Los resultados y documentación de las homologaciones están disponibles en para-test.com",
+      "techHeadings": [
+        "talla",
+        "100",
+        "125",
+        "construcción",
+        "homologación"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "paracaídas",
+      "class": "diseño cuadrado",
+      "blurb": "Nueva generación de paracaídas de tipo cuadrado. Se beneficia de una mayor estabilidad, con un volumen y peso contenido."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "windsos cube > introduction",
+      "tagline": "parachute de secours · type carré",
+      "description": [
+        "Le parachute WindSOS Cube fait partie d'une nouvelle génération de parachutes de secours carrés Conçu avec un volume et un poids contenu, il offre une plus grande stabilité verticale et pendulaire.",
+        "Après de nombreuses ouvertures dans différentes conditions, nous avons testé et adopté des valves latérales qui permettent de rediriger le flux d'air de la meilleure façon possible et obtenir ainsi une descente plus stable qu'avec un parachute carré conventionnel."
+      ],
+      "characteristics": [
+        "C'est un design carré qui ne nécessite pas de pliage particulier et permet une ouverture rapide.",
+        "Peu de lignes pour éviter les enchevêtrements lors du pliage et de l'ouverture.",
+        "Descente stable.",
+        "Le tissu de porosité «0», très léger, les suspentes sont en dyneema haute résistance, ce qui garantit une bonne longévité."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "100",
+          "125"
+        ],
+        "rows": [
+          {
+            "label": "charge maxi EN/LT",
+            "unit": "kg",
+            "values": [
+              "100",
+              "125"
+            ]
+          },
+          {
+            "label": "charge mini EN/LT",
+            "unit": "kg",
+            "values": [
+              "60",
+              "70"
+            ]
+          },
+          {
+            "label": "poids avec le pod",
+            "unit": "gr",
+            "values": [
+              "1250",
+              "1490"
+            ]
+          },
+          {
+            "label": "volume",
+            "unit": "cm3",
+            "values": [
+              "3050 / (24x22x9)",
+              "3408 / (24x22x11)"
+            ]
+          },
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "26",
+              "32,5"
+            ]
+          },
+          {
+            "label": "longueur suspentes",
+            "unit": "cm",
+            "values": [
+              "675",
+              "750"
+            ]
+          },
+          {
+            "label": "taux de chute avec la charge maxi",
+            "unit": "m/s",
+            "values": [
+              "5,3",
+              "5,3"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "F111 ripstop nylon"
+        },
+        {
+          "label": "renforts",
+          "value": "15 mm polyamide"
+        },
+        {
+          "label": "suspentes",
+          "value": "1,5 mm dyneema"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "2 mm tubular dyneema"
+        },
+        {
+          "label": "bride",
+          "value": "12 mm high resistance polyamide"
+        }
+      ],
+      "certification": "Les résultats et la documentation de l'approbation sont disponibles sur para-test.com",
+      "techHeadings": [
+        "taile",
+        "100",
+        "125",
+        "materiaux",
+        "homologation"
+      ],
+      "quality": "quality-parachutes",
+      "warranty": "warranty",
+      "categoryLabel": "parachutes",
+      "class": "parachute type carré",
+      "blurb": "Une nouvelle génération de parachutes de secours carrés Conçu avec un volume et un poids contenu."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/windsos_cube/01.jpg",
+      "/images/products/windsos_cube/02.jpg",
+      "/images/products/windsos_cube/03.jpg"
+    ],
+    "planform": "/images/products/windsos_cube/planform.gif",
+    "gallery": [
+      {
+        "lr": "/images/products/windsos_cube/gallery/windsos_cube_packed_lr.jpg",
+        "mr": "/images/products/windsos_cube/gallery/windsos_cube_packed_mr.jpg",
+        "hr": "/images/products/windsos_cube/gallery/windsos_cube_packed_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_cube/gallery/windsos_cube_01_lr.jpg",
+        "mr": "/images/products/windsos_cube/gallery/windsos_cube_01_mr.jpg",
+        "hr": "/images/products/windsos_cube/gallery/windsos_cube_01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_cube/gallery/windsos_cube_02_lr.jpg",
+        "mr": "/images/products/windsos_cube/gallery/windsos_cube_02_mr.jpg",
+        "hr": "/images/products/windsos_cube/gallery/windsos_cube_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_cube/gallery/windsos_cube_descend_lr.jpg",
+        "mr": "/images/products/windsos_cube/gallery/windsos_cube_descend_mr.jpg",
+        "hr": "/images/products/windsos_cube/gallery/windsos_cube_descend_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_cube/gallery/windsos_cube_03_lr.jpg",
+        "mr": "/images/products/windsos_cube/gallery/windsos_cube_03_mr.jpg",
+        "hr": "/images/products/windsos_cube/gallery/windsos_cube_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/windsos_cube/gallery/windsos_cube_04_lr.jpg",
+        "mr": "/images/products/windsos_cube/gallery/windsos_cube_04_mr.jpg",
+        "hr": "/images/products/windsos_cube/gallery/windsos_cube_04_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/windsos_cube/manual.jpg",
+      "pdf": "/images/products/windsos_cube/windtech_windsos_cube_mn.pdf",
+      "file": "windtech_windsos_cube_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/windsos_cube.jpg"
+  },
+  "status": "current",
+  "category": "reserves",
+  "discipline": "reserve",
+  "order": 12
+}

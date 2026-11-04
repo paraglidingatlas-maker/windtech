@@ -1,0 +1,24 @@
+{
+  "id": "2016-02",
+  "year": 2016,
+  "n": 2,
+  "date": "2016-01-11",
+  "icon": "/images/news/2016/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Loop-2: info on-line",
+      "excerpt": "You can now check out all the Loop-2 information on the Windtech website. It is our new amazing intermediate acro wing…",
+      "body": "**> [Loop-2 product info](/en/products/loop-2/)**\n[![](/images/news/2016/02.jpg)](/en/products/loop-2/)"
+    },
+    "es": {
+      "title": "Loop-2: Información online",
+      "excerpt": "Ahora puedes encontrar en nuestra web información completa sobre nuestros nuevo parapente acrobático…",
+      "body": "**> [información de la Loop-2](/es/products/loop-2/)**\n[![](/images/news/2016/02.jpg)](/es/products/loop-2/)"
+    },
+    "fr": {
+      "title": "Loop-2 : Info en ligne",
+      "excerpt": "La Loop-2 est la nouvelle voile acro chez Windtech. Il est très solide et amusant a piloter en conditions fortes…",
+      "body": "**> [Loop-2 produit information](/fr/products/loop-2/)**\n[![](/images/news/2016/02.jpg)](/fr/products/loop-2/)"
+    }
+  }
+}

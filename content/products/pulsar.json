@@ -1,0 +1,890 @@
+{
+  "slug": "pulsar",
+  "oldSlug": "pulsar",
+  "name": "Pulsar",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "pulsar > features",
+      "tagline": "sports · intermediate glider",
+      "description": [
+        "Pulsar new innovations have been utilized to make a glider with outstanding control, handling and performance without compromising security and safety for the advancing pilot.",
+        "Truly amazing flights are possible with this sports interemediate glider, giving newer and advancing intermediate pilots a glider with superb performance matched with incredibly responsive handling. This combination makes the Pulsar a beautiful glider to learn and master the art of soaring, and especially thermalling, with security and control all the while."
+      ],
+      "characteristics": [
+        "The profile thickness, cell width, and chord line of the Pulsar are unique throughout the span, starting at the center of the wing and graduating to the wing tips with varying sizes and lengths to optimize performance. Parasitic drag has been reduced to a minimum with internal V-Ribs of varying size, allowing for economical placement of the suspension lines.",
+        "The result is more speed while at the same time maintaining the structural integrity and stability in turbulence you desire in a sports intermediate glider. Stall speed is found at 21-22 km/hr, making the range of speed +14 km/hr.",
+        "Utilizing cutting edge computer software, and thoughtful construction devoid of external stitching, the result is an aerodynamically clean wing."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.10",
+              "25.85",
+              "27.6",
+              "30.15"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.27",
+              "22.8",
+              "24.3",
+              "26.6"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.12",
+              "11.52",
+              "11.9",
+              "12.44"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.22",
+              "9.55",
+              "9.86",
+              "10.31"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.13",
+              "5.13",
+              "5.13",
+              "5.13"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.70",
+              "2.82",
+              "2.91",
+              "3.04"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.61",
+              "0.63",
+              "0.65",
+              "0.68"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.71",
+              "6.94",
+              "7.17",
+              "7.49"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "7.2",
+              "7.47",
+              "7.68",
+              "8.3"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-90",
+              "85-105",
+              "100-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "standard",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified Standard in AFNOR and DHV 1-2 GH with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "30",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "red-blue",
+        "orange-red",
+        "purple-gold",
+        "blue-orange"
+      ],
+      "reviews": [
+        {
+          "id": "03",
+          "title": "Gleitschirm magazine, April 2004",
+          "image": "/images/products/pulsar/reviews/gs_04_cover_icon.jpg",
+          "excerpt": "«The smoother and slightly subtler-feeling of this wing makes it easier to find the lift in weak conditions…» «This lively Spaniard is best-suited to more experienced hands, which can fly it to its full potential in thermic conditions and for XC flying. Fans of more dynamic and responsive wings will find in the Pulsar a great partner for freestyle and games because, for the Pulsar, fun-flying takes the first place.»",
+          "body": "![](/images/products/pulsar/reviews/gs_04_cover.jpg)\n\n![](/images/products/topics/reviews/logo_gs.gif)**Review of Windtech Pulsar**\n**by Norbert Aprissnig**\n**Review courtesy of [Gleitschirm Magazine](http://www.gleitschirm-magazin.com/)**\n*Translated from German by Verena Burns.* The Spanish producer Windtech pulled-off something of a coup in the DHV 1-2 category with their highly acclaimed Serak. Gleitschirm tested it’s successor, the Pulsar.\n\nTo beat a successful model is a particularly difficult task for any manufacturer. In the case of a successor for the Serak, the objectives for Windtech constructor Alvaro Valdes were clearly set, but hard to realize: Keep the advantages of the Serak, increase the performance and eliminate any down sides. The Serak’s all-round harmonic performance, manoeuvrability and handling was very much appreciated by pilots, so it’s difficult to find many downsides. Perhaps I would like a little more roll stability, and there is some potential to improve it’s climb-rate in weak thermals. Some pilots found it a little more difficult to get maximum height gains in the weakest conditions because of the high trim-speed and the tendency of the Serak to bank-up high.\n\nThe Windtech Pulsar is available in 4 sizes. DHV 1-2 for the models 25, 27, 30. The small 23 got AFNOR Standard. The old DHV criteria was still in use at the time the Pulsar was tested. This is important if you compare it with other DHV 1-2’s as the Nova Syntax, Swing Mistral 3, Airwave Sport 2 or Gradient Golden. The pendulum stability of these gliders was tested using the new DHV criteria which effects the dynamics after collapses, and possibly also the banking. We tested a Pulsar size 27.\n\n**Construction and Finish**\n\n![](/images/products/pulsar/reviews/gs_04_1.jpg)\n\n*Risers and lines are tidily sewn, the Pulsar strikes with high quality material like AustriAlpin metal pulleys and magnetic brake-handle clips*\n\nThe general shape looks quite similar to the Serak. Chief Designer at Windtech, Alvaro Valdes increased the Aspect Ratio very little to 5.13. The wing is made of 52 cells and different diagonal rib systems are used inside it to achieve a homogeneous wing. “To use the diagonal-rib systems effectively you have to adapt it exactly to the different parts of the glider” says Valdes. It requires more effort on the sewing but helps improve the glider’s performance. In general the seams on the Pulsar are of high quality and very cleanly made, line connections tightly sewn-in, tidy and hemmed edges show a high-quality finish. All internal seams are turned tidily inside (i.e. top and bottom surfaces) inclusive of the Design changes - which must take some skill with the new ‘zigzag’ Windtech design. The Kevlar lines of different diameters are also cleanly-sewn. Windtech used Dyneema material only on the lower brake-lines. The risers are also very tidy and feature AustriAlpin metal pulleys and magnetic brake handle clips. The lines are fixed with plastic karabiner clips and round of the impression of high quality. We measured accelerator line travel of 35cms - the highest in this category. Depending on your harness you might well need another step on your speedbar.\n\n**Launch Characteristics**\nLaunching the Pulsar leaves nothing to ask for. The wing rises easily and fills with air evenly above the pilot. I could not find any tendency to either overshoot or hang-back. Reverse launching in strong conditions I would advise to pull the A-riser up fairly quickly. Avoid corrections during the first phase of the launch which make it difficult to control. Once the wing is above the pilot the control is simple and easy and great fun to ground handle.\n\n**Flight Characteristics**\n\n![](/images/products/pulsar/reviews/gs_04_2.jpg)\n\nI still remembered the performance and feel of the Serak and therefore was particularly looking forward to flying it’s successor. My first impressions (and they’re usually best) were: a subtler-feeling wing, easier brake pressure, very good handling (like the Serak) but it felt slightly different and it’s trimmed a touch slower (confirmed by measurements later). I did not want to just go on memory, so I flew a Serak 27 again, only to confirm my first impressions on the Pulsar.\n\nThe smoother and slightly subtler-feeling of this wing makes it easier to find the lift in weak conditions. The Pulsar turns nice and flat in weak lift, using weight shift and brake input. Losing out on performance, due to banking too high, is not likely and that is also helped by the slower trim speed. The Serak sported a sensational 38km/h, whereas the Pulsar sits more within it’s category at 37km/h. Amazing what a difference 1km/h makes in the world of thermic flying!\n\nIn strong thermic conditions the Pulsar is right-there in its element. The pilot’s heart beats faster when the Vario starts to beep and the Pulsar takes you up in tight turns. Although the wing is more subtle-feeling, it stays willingly in the thermal. The brakes give excellent feedback. This intermediate from Windtech is a lot of fun, even just soaring in dynamic lift, making small or bigger wingovers and experiencing the great potential of this wing. Because the wing is slightly less pressurized, it is more likely to have a wingtip collapse in turbulence, but generally the wing is very stable and gives a lot of feedback to an actively flying pilot.\n\n**Constructor:** Alvaro Valdes\n\n**Duty notes:** Construct a new DHV 1-2 maintaining the outstanding virtues of the Serak, increase the performance and eliminate any down sides\n\n**Means and methods:** Test and use of changes profiles. Maintaining of Aspect Ratio and proportions as these proved superb on the Serak)\n\nWith pilot-induced asymmetric collapses, the Pulsar is very well behaved and opens after a maximum 180 degrees turn. In big collapses (+60%) the wing is keen to pitch forward but still opens after maximum 180 degrees, and the turn speed slows without pilot input. The Pulsar is easily kept on course with some brake input. Constructor Valdes hasn’t just worked towards “safely through an asymmetric” but started even before: “the Serak was highly praised for it’s active safety, but in the Pulsar I have achieved a quality of not collapsing much at all!”\n\nFlying straight I noticed less roll and truer course. Especially in extremely turbulent air, and long valley crossings, the Serak needed a lot of correction. The Pulsar behaves much more like a new generation XC glider. The speed-system is also easy to use and the Pulsar is stable at accelerated speeds. An XC pilot can therefore use the whole speed range and fly with “half bar” for longer periods if required.\n\n**Descent Manoeuvres**\n\n![](/images/products/pulsar/reviews/gs_04_4.jpg)\n\n  **Spiral Dive:** Split A-risers make it an easy manoeuvre to do, but relatively limited because only a small area of the wingtip folds in. The descent rate can be increased by pulling more line. The glider recovers on it’s own, with a little delay.\n\n**B-Stall:** This manoeuvre is hard work on the Pulsar. Once you overcome the high pressure into a B-stall the wing is stable and shows no tendency to full stall or anything else which could be dangerous. Descent rates are around 6,5 m/s, which is quite low. The glider recovers quickly and easily, and has no tendency to deep stall.\n\n**Big Ears:** An experienced pilot will have no problems with this manoeuvre, as the Pulsar’s high dynamics allow the pilot to easily and quickly enter a spiral dive with a high descent rate. Recovery is not difficult but, like with all dynamic gliders, ‘active’ recovery of the spiral dive is advisable.\n\n**Suitability**\n\n![](/images/products/pulsar/reviews/gs_04_3.jpg)\n\nThe Pulsar is a worthy successor to the proven Serak. Some improvements on interesting points have been achieved, maintaining the excellent performance and quality laid down by the Serak before it. Because of its high dynamics, the Pulsar is at the top of the DHV 1-2 rating. This lively Spaniard is best-suited to more experienced hands, which can fly it to its full potential in thermic conditions and for XC flying. Fans of more dynamic and responsive wings will find in the Pulsar a great partner for freestyle and games because, for the Pulsar, fun-flying takes the first place.\n\n**Specification**\n\n### size\n\n### 23\n\n### 25\n\n### 27\n\n### 30\n\ncells\n\n52\n\n52\n\n52\n\n52\n\nweight range (kg)\n\n60-80\n\n70-90\n\n85-105\n\n100-125\n\nspan (m)\n\n11.12\n\n11.52\n\n11.9\n\n12.44\n\nprojected span (m)\n\n9.22\n\n9.55\n\n9.86\n\n10.31\n\narea (m2)\n\n24.10\n\n25.85\n\n27.6\n\n30.15\n\nprojected area (m2)\n\n21.27\n\n22.8\n\n24.3\n\n26.6\n\naspect ratio\n\n5.13\n\n5.13\n\n5.13\n\n5.13\n\ncanopy weight (kg)\n\n7.2\n\n7.47\n\n7.68\n\n8.3\n\nline length (m)\n\n6.71\n\n6.94\n\n7.17\n\n7.49\n\nAFNOR certification\n\nstandard\n\nDHV certification\n\n1-2\n\n1-2\n\n1-2\n\n### Min. Speed:\n\n### Trim speed:\n\n### Max. speed:\n\n### Min. sink:\n\n22 km/h\n\n37 km/h\n\n50 km/h\n\n-\n\n### Material:\n\n### Lines:\n\nPorcher Marine Skytex\n\nKevlar and Dyneema\n\n**Test conditions**\nI tested the Pulsar 27 in Autumn/Winter 2003/4. Full on thermic flying in Castellucio, and Meduno, in Italy, as well as winter flying in Austria, allowed a range of different test conditions. I made 12 test flights (9 hours) all together and used a Pilots Right Stuff harness.\n\n**Test protocol**\n\nBrauniger IQ Basis II,\nGPS at 700m MSL\n\n### V min\n\n22 km/h\n\n### V trim\n\n37 km/h\n\n### V max\n\n52 km/h\n\n### Testpilot\n\n97 kgs\n\n### Area load\n\n3.62 kg/sqm"
+        },
+        {
+          "id": "02",
+          "title": "Cross Country magazine, February 2004",
+          "image": "/images/products/pulsar/reviews/xcmag_04_cover_icon.jpg",
+          "excerpt": "«By using their proprietary design software and clever construction to avoid external stitching Windtech have produced an aerodynamically clean wing…» «The Pulsar's directness during ground-handling is a precursor of its airborne characteristics: direct, solid, and very responsive…» «The Pulsar is a wing for the discerning pilot who will appreciate its fine-tuned abilities. It is suitable as a step-up glider, not an entry-level wing…»",
+          "body": "![](/images/products/pulsar/reviews/xcmag_04_cover.jpg)\n\n![](/images/products/topics/reviews/logo_cc.gif)\n\n**Review of Windtech Pulsar** **from [xcmag.com](http://www.xcmag.com)**\n**The Brief**\nWindtech has recently sprung to the foreground with a spate of headline-grabbing records made on their latest wings. Factory pilot Josh Cohn recently broke the declared goal world record with a flight of 307 km on his DHV 2 Quarx and also flew a declared goal flight of 177 miles on the Nitro competition wing.\n\nThis is the lineage of the new Pulsar, and before it, of the Serak, which Windtech's Matt Taggart described in 2001 as \"a DHV 1-2 with the performance of the Quarx or Bagheera\". The Serak indeed turned out to be a hugely successful wing, and has long been regarded as one of the higher performers in this class. But the time has come for a change.\n\n![](/images/products/pulsar/reviews/xcmag_04_1.jpg)\n\nWindtech designer and co-owner, Alvaro Valdes, thus had a hard act to follow with the Pulsar, especially if he was to attain what Matt reckoned was about to become the focus of designers world-wide - optimising the wing for glide and stability at speed. Alvaro says the Pulsar is based on the experience he's gained from all his previous models: parasitic drag has been reduced to a minimum, with internal V-ribs of varying size allowing for economical placement of the suspension lines. The result is more speed while the wing maintains its structural integrity and stability in turbulence - perfect for a DHV 1-2 glider. \"The technical details and specifications are similar to the earlier gliders but optimised in progressive stages at all levels,\" he says. My first flight was enough to convince me that the Pulsar has indeed been \"cleaned up\": it showed both good speed and good glide at speed.\n\n**Construction**\nThe Pulsar comes in an attractive 3-colour livery and is made from lightweight and crinkly Nylon - specifically, Porcher Marine Skytex (45 g/m2). It sports 1.1 and 1.7 mm Kevlar lines and nice, thick, chunky risers at the harness end. In a word, the construction is faultless, with beautifully regular stitching throughout. Alvaro says the profile thickness, cell width and chord line of the Pulsar are unique throughout the span, starting at the centre of the wing and graduating to the wing tips with varying sizes and lengths. By using their proprietary design software and clever construction to avoid external stitching Windtech have produced an aerodynamically clean wing. All this fits into an attractive bag of a somewhat unusual design: the top section is a separate bag that folds over the body of the bag. Note that you're unlikely to fit your harness and glider into the bag unless you pack the harness upside down.\n\n**Launching**\nIn gentle conditions, the lightweight Skytex fabric makes for ridiculously easy launches. Forward launches are a breeze: simply leaning forward and using your weight is enough to bring the glider overhead. It doesn't hang back just short of top dead centre in lighter conditions either, which makes it easy to launch under paramotor power as well. Like the Ozone Vibe, the wing tends to be rather over-enthusiastic in strong conditions and shoots up quite fast, but a quick check on the brakes will stop it dead overhead. Still, in \"normal\" flying conditions of 10-15km/h winds, the Pulsar is perfectly predictable. So much so that I managed an effortless reverse pull-up with no hands on the risers, and the brakes clipped in - just by leaning back. Even in this configuration, and without it being checked overhead, the Pulsar stopped above me by itself, allowing me to turn and run down the hill while reaching up to unclip the brakes. This is on par with the beautiful launch characteristics I experienced on the new Firebird Grid. Ground-handling is very direct. The wing responds well to input and quickly corrects itself assisted by a little bit of sideways footwork.\n\n**Performance and Handling**\n\n![](/images/products/pulsar/reviews/xcmag_04_2.jpg)\n\nThe Pulsar's directness during ground-handling is a precursor of its airborne characteristics: direct, solid, and very responsive. Initially I was convinced I was flying a higher-rated wing than a DHV1-2, such was the feedback but almost 20 flights later in sometimes dubious conditions, I had yet to experience a single collapse. The Pulsar stalls at 21-22km/h, cruises at around 36km/h and musters a top speed of around 48km/h. I must confess, that at this speed, I ran out of leg length and still had 2cm speedbar travel left, which would account for Windtech's claim of 50km and a speed range of +14 km/h when you hit the go fast button.\n\nGo fast it certainly does. I tested it on trim against the very quick ProDesign Effect I and an Ozone Octane and watched both recede in the rear view mirror. On full bar, it even smoked a DHV2 on glide at speed. Alvaro says the Pulsar gets its speed from a combination of the internal construction and reduced total line length. It is rock-solid on both half and full bar. Glide at speed is not shabby either - a long glide out from Cape Town's Lions Head in coastal air gave me a mean sink rate of 2m/s at 48km/h.\n\nThis wing just loves to turn, brake response is instant, but, as is often the case with intermediates, height loss in steep turns can be substantial, especially in light conditions. The Pulsar digs in and dives on co mmand - so much so that being heavy-handed on the brakes will quickly make you catch your breath. Spirals are the same - i mmediate and deep. That's why the wing is not aimed at the entry-level pilot. In light conditions, going gently on both brakes and using some subtle weight-shifting did result in a respectable sink rate in turns. You just have to be delicate and keep a little brake on the outside as well.\n\nThermalling is where the Pulsar really comes into its own - that beautiful turning ability allows you to lock into the core so hard it sometimes feels like you're spinning backwards. It shows little or no tendency to flatten off, or get rolled out of the core by strong lift. Because of its sensitivity, you feel every little nuance of the thermal. Initially this was quite disconcerting (for a DHV1/2) and felt rather like my FreeX Oxygen. However, concern soon turned into joyous abandon once I realised the Pulsar could remain absolutely rock-solid throughout the steeper turns and exits from thermals. During wing-overs, I noticed the same rigidity across the span of the wing. The glider failed to unload even during steep wingovers. This imparts a wonderful feeling of safety, especially so in turbulent air. Alvaro says this is a product of several different factors: \"The profile and the shape of the planform enable a better relationship between angle of incidence, aerodynamics and distribution of the pilot's weight, and therefore it does not fold.\"\n\n![](/images/products/pulsar/reviews/xcmag_04_3.jpg)\n\nI played a little game of chicken with the Pulsar to test its resistance to sy mmetric collapses. Allowing the wing to surge forward from point of stall without checking its dive brought it seemingly close to front tucking. Every time, the Pulsar stayed nice and solid. I tried ignoring the surge to see if it would tuck, but must admit I repeatedly chickened out before the glider did and hit the brakes to damp the surge. The reaction again was i mmediate. Asy mmetrics are simply a joke. Pull the A-riser and the wing barely folds. Pull harder and ... the wing barely folds. Put on a bit of speed bar, jerk hard and ... hardly a crease. All very reassuring. It's extremely hard to deflate the leading edge, and when you do succeed, the wing turns very little. Hats off to Windtech for high-end stability.\n\nComparing it to other wings in this class I've flown recently, it feels more responsive than the Gin Oasis, but has a similar stability, while in lightness in handling it compares with the Vibe. On top speed it compares favourably with the Airwave Sport, and glide at speed probably exceeds the expectations of its class.\n\nAlthough the Pulsar is not intended as a paramotor wing, a final flight before dispatching it back to Spain confirmed it to be ideally suited to the task with easy launching in light conditions, no discernible roll or yaw under climb, and heaps of speed. Windtech in fact have used the Pulsar as the platform to develop their dedicated paramotor wing, the Kinetik. They say that the Pulsar is suitable for motor flight too if you can live without the special trimmers used on the Kinetik.\n\n**Summary**\n\nThrow the Pulsar into a couple of energetic wingovers and you'll quickly throttle back on your brake input with a new respect for its enthusiasm. Rather like the Ozone Octane in this respect, it needs to be \"under-steered\" and demands a sensitive pilot. In fact, I would hazard a guess that it will make an extremely good acro wing, but Alvaro assures me he has even more agile wings in his current arsenal.\n\nThe Pulsar is a wing for the discerning pilot who will appreciate its fine-tuned abilities. It is suitable as a step-up glider, not an entry-level wing, and will make an ideal double-up motor and free-flying wing. And, should you ever enter a competition on it, you can forget using the wing as an excuse for a poor result.\n\n**Technical details**\n\n### size\n\n### 23\n\n### 25\n\n### 27\n\n### 30\n\narea (m2)\n\n24.10\n\n25.85\n\n27.6\n\n30.15\n\nprojected area (m2)\n\n21.27\n\n22.8\n\n24.3\n\n26.6\n\nspan (m)\n\n11.12\n\n11.52\n\n11.9\n\n12.44\n\nprojected span (m)\n\n9.22\n\n9.55\n\n9.86\n\n10.31\n\naspect ratio\n\n5.13\n\n5.13\n\n5.13\n\n5.13\n\nprojected aspect ratio\n\n4\n\n4\n\n4\n\n4\n\nmax chord (m)\n\n2.70\n\n2.82\n\n2.91\n\n3.04\n\nmin chord (m)\n\n0.61\n\n0.63\n\n0.65\n\n0.68\n\nnº cells\n\n52\n\n52\n\n52\n\n52\n\nline length (m)\n\n6.71\n\n6.94\n\n7.17\n\n7.49\n\ncanopy weight (kg)\n\n7.2\n\n7.47\n\n7.68\n\n8.3\n\nall-up weight (kg)\n\n60-80\n\n70-90\n\n85-105\n\n100-125\n\nmin-max speed\\* (km/h)\n\n22-50\n\n22-50\n\n22-50\n\n22-50\n\nmax speed trim\\* (km/h)\n\n37\n\n37\n\n37\n\n37\n\nAFNOR certification\n\nstandard\n\nDHV certification\n\n1-2\n\n1-2\n\n1-2\n\n\\* speeds taken with pilot in middle of the weight range and normal lines at sea level."
+        },
+        {
+          "id": "01",
+          "title": "Skywings magazine, October 2003",
+          "image": "/images/products/pulsar/reviews/sw_03_cover_icon.jpg",
+          "excerpt": "«A very high standard of finish... amongst the best. Workmanship is top-notch…» «This is a great wing for anyone from Club Pilot upwards…» «It is very easy to ground handle and fly, and gives great enjoyment because the ease with which it flies doesn't have a handling or agility penalty…» «very light and easy to handle on the ground…» «an easy and even inflation…» «Excellent all-rounder with very easy thermalling and accomplished handling…»",
+          "body": "![](/images/products/pulsar/reviews/sw_03_cover.jpg)\n\n![](/images/products/topics/reviews/logo_sw.gif)\n\n**Flight Test - Windtech Pulsar\nby Steve Uzochukwu** The Windtech Pulsar is a new entrant into the DHV 1-2 market that accounts, amongst fierce competition, for most of the gliders sold in Europe. The Pulsar is a replacement Windtech's the popular Serak, and is also the basis for the tandem Bantoo and the Kinetik, a paramotor-specific wing with special features such as trimmers designed specifically for motorised flight. Information on the complete Windtech range is at www.windtech.co.uk.\n\nThe glider is supplied with a rucksack, speed system complete with Bru mmel hooks, repair patches, manual, compression strap and an inner bag. The rucksack is the same unique design that comes with other gliders in the Windtech range, with no difficulty in getting a harness with a 17cm Bump'Air into it, complete with glider and helmet. The bag is easy to adjust for comfort on long walk-ups and is aesthetically pleasing too. Compression straps help minimise size for greater ease of carrying or the squash into the car boot, and take strain off the zips if need be.\n\nUnfolding the glider reveals **a very distinctive, striking or even funky design.** I really like it, but a small minority may think it's too strong for their tastes. It's another variation on the 'W' for Windtech with two W's forming a birdlike design. This part of the design is in white, contrasting with the two colours used for the front and rear of the sail. Unusually, the design is identical on top and the bottom surfaces. The sail is made from Porcher Marine Skytex 9092, 45 g/m2. The risers are Polyamide 20 mm and the lines are 1.1/1.7 mm Kevlar. The cell entries are reinforced with 180 gr. Dacron and the trailing edge has a polyester reinforcing tape along its full length.\n\nThe glider supplied for the test was the largest size (100 - 125kg all-up) of four which cover the range from 60 - 125kg. All-up flying weight for the test was 108kg.\n\n![](/images/products/pulsar/reviews/sw_03_3.jpg)\n\nThe leading edge cell entries have a classic shape - Windtech have not seen the need for either closed cells or different shaping for a glider at this level. Further examination shows a very high standard of finish. It looks as if Windtech have found some improvement on this aspect of their gliders, which was already amongst the best in class. The speed system allows for easy adjustment at the Bru mmel hook end, and is a two stage item for easy operation. The accelerated speed range of the Pulsar is large and the speed system travel is quite long. To use the full speed range of the glider you will need to set up the speed system carefully, bearing in mind that some older harnesses may have pulleys placed in such a way as to cause artificial limits.\n\nInflating the glider shows an easy and even inflation. The manual quotes 8kg glider weight (this weight actually includes the complete package: risers, maillons, lines, inner bag and rucksack. Many other manufacturers quote just the weight of the glider, lines and risers, and some quote the very misleading figure of just the glider without the lines or risers - CB) for the large size but the glider doesn't behave like a heavy one as far as ease of inflation goes, and is very light and easy to handle on the ground. I used the inner A's for both forward and reverse launches in the absence of any reason not to in the manual. Ground handling is very good and an improvement over the Serak.\n\nA light to medium pull-up is needed on a reverse launch, with some braking as the glider arrives overhead. The only way to spoil things is to pull too hard. Releasing the brakes smoothly as you start to run makes for an easy take-off, with any excess speed available to convert to height once airborne.\n\nThe glider is very agile in the air, with the chest strap set to 38cm (all sizes) as per the clear instructions in the manual. I thought this might affect feedback or agility, but was proved wrong. All the right signals come down the risers and even opening up the chest strap to 42cm did not adversely affect handling, but the pilots this glider is targeted at should stay with the placarded chest strap setting. The glider turns quickly into any lift on a whim but also will turn very flatly and efficiently, which is sometimes an Achilles' heel for the more agile gliders. In fact, despite the superb agility of this glider it does not have any preference for bank angle, remaining where set by the pilot and instantly responding to either roll in or roll out co mmands on the brakes. It seems to go best with co-ordinating weight shift, but will turn quickly and efficiently on brakes alone. This behaviour seems to be part of the very good climb rate the Pulsar can offer, which offers the pilot the ability to concentrate on thermalling and centring in lift without having to control the glider constantly in pitch or sort out tip tucks.\n\n![](/images/products/pulsar/reviews/sw_03_2.jpg)\n\nThe speed bar is light in action, and the Pulsar is very stable when it is used. Using it gave a top speed of 49 - 50km/h. Trim speed averaged 38km/h, varying between 37 and 39 despite the fact that I was flying at 108kg, 4.5kg below the middle of the weight range where Windtech quote trim and top speeds. It seems they have been slightly conservative in their figures. The Pulsar behaves exceptionally well in the first half of the bar travel and this encourages its use especially for that return to the site after the thermal gives out over the back. It's also very stable in pitch on the bar. It did not require correction, or leave the overhead position in turbulence.\n\nBig ears are made simpler by the split A-risers; they require a firm pull to get in as the glider is very resistant to collapses of any sort. Even in the lower half of the weight range they come out without any pilot intervention and there is no instability or oscillation when they are in. The same applies when the speed bar is used. B-line stall is very physical in terms of initiation - a strong pull is needed - and has to be maintained to get the glider in to this descent mode. Once in, the stall is easy to maintain. To exit, simply release the last 10cm of B-riser and the glider snaps out of it very sharply with no need for pilot intervention, but with all gliders the pilot should be prepared to damp the dive if necessary.\n\nI executed a number of spiral dives on the Pulsar. Entry from trim speed takes about one 360, then the glider picks up speed quickly, getting into high descent mode without much delay if the brake position is maintained. I found that a much more controllable spiral results if you reduce the brake applied by about a third after the glider has done 180 degrees in the spiral. Releasing the brake smoothly all the way whilst in the spiral results in a slowing down of the spiral first, then an exit without drama.\n\n40 - 50% asy mmetrics come out at roughly a quarter of a turn if provoked and need some effort (to initiate - CB), as the inflation pressure of the glider resists quite strongly against the pull in. Despite su mmer flying in Annecy in some strong conditions I did not experience any deflations and therefore can report the canopy is rock steady. One flight in turbulent conditions with mixing layers did produce rustling and unloading of the canopy, but at all times it remained inflated and gave good indications as to what it was doing, and thus the necessary actions to avoid trouble were taken.\n\nSaving the best until last brings us onto the thermalling behaviour of the Pulsar. In anything from the weak conditions in the UK, needing 15 minutes or more to gain 2,000ft, to the 5 - 6m/s thermals in the Alps, the Pulsar was in its element. **It's an outstanding glider to thermal and it has a great climb rate.** It requires no special techniques to optimise the climb. Flat, really banked-up and all shades in between are well within its repertoire. The Pulsar always signals which way to turn for the thermal and makes thermal mapping and choice of bank angle very intuitive. Brake pressure builds up nicely as you pull the brakes, but is never high enough to be tiring on long climbs. I find it ideal for me but it is matter of taste.\n\n![](/images/products/pulsar/reviews/sw_03_1.jpg)\n\nThe speed bar is light in action, and the Pulsar is very stable when it is used. Using it gave a top speed of 49 - 50km/h. **This is a great wing for anyone from Club Pilot upwards.** It is very easy to ground handle and fly, and gives great enjoyment because the ease with which it flies doesn't have a handling or agility penalty. **For the more experienced pilot this results in totally stress-free flying,** even in the strongest of conditions. The glider is supplied with a very comprehensive manual covering all aspects of flying and caring for it. **Workmanship is top-notch,** and the only very minor gripes I can raise are the heaviness of the B line stall and the fact that the inner bag for the glider is a very tight fit (Windtech have taken note of this criticism and now all inner bags are much bigger! - CB). The bag size has been changed for the better on later gliders in the production run. Windtech tell me the B-line stall issue is due to their reluctance to compromise the excellent flying characteristics of the glider, and its well-executed speed system, for the sake of an easier B-line stall. In comparison to its predecessor the Serak, the Pulsar is more stable in pitch, better refined in the turn and easier to ground handle. For those of you not familiar with the Serak, the Pulsar is a fantastic introduction to the Windtech range and does them great credit as paraglider manufacturers.\n\n### Pros:\n\nExcellent all-rounder with very easy thermalling and accomplished handling. Solid and very reassuring.\n\n### Cons:\n\nPhysical B line stall.\n\n**Importer's comment**\nWhen I asked Windtech co-owner, double Spanish Champion Gabriel Canada, why they were replacing the hugely popular Serak, acclaimed by pilots and praised by magazine reviews worldwide, he told me: \"The Pulsar is even better, with significant improvements and refinements in many areas - we simply had to bring it out!\"\n\nConceived by Windtech designer Alvaro Valdez using Windtech's own in-house design software, the Pulsar incorporates technology from the Quarx 2, Syncro and experimental prototypes, refined by chief test pilot Jose Ramon Saiz (2001 Spanish Champion and six-time Spanish national team member) and his team. It offers an astonishing combination of precise, responsive handling, excellent feedback, superb performance and sublime thermalling capabilities, with a high level of confidence-inspiring stability even in strong turbulent conditions. I think pilots will agree that it was well worth the upgrade!\n\n*Carlo Borsattino, Windtech and Wave's UK*"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "pulsar > introducción",
+      "tagline": "deportivo · intermedio",
+      "description": [
+        "Pulsar es un nuevo concepto de vela para iniciarse y progresar en el vuelo libre, desarrollado por el equipo Windtech.",
+        "Con una homologación de DHV 1-2, puede iniciar en los grandes vuelos a una amplia gama de pilotos, principiantes e intermedios, con unas prestaciones inusuales, especialmente en maniobrabilidad y giro.",
+        "En Windtech pensamos que el control y la precisión son la base de la seguridad. El resultado es un trabajo bien hecho, sus materiales son de primera calidad y construido bajo estrictos controles."
+      ],
+      "characteristics": [
+        "El Pulsar ha recibido la herencia de nuestras experiencias. La vela tiene evolución constante de perfil, espesor, ancho de cajón, torsión aerodinámica y estructura desde el centro hasta los estabilos.",
+        "El suspentaje esta perfectamente equilibrado, reduciendo al máximo la resistencia parásita, sin llegar a comprometer en ningún momento la resistencia estructural o su estabilidad ante la turbulencia. Junto a una baja velocidad de perdida 21-22 Km/h., hemos conseguido un acelerador que incrementa la velocidad en 14 Km/h.",
+        "Un patronaje diseñado informáticamente, consigue un ala limpia, sin costuras exteriores, aerodinámicamente perfecta."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24.10",
+              "25.85",
+              "27.6",
+              "30.15"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21.27",
+              "22.8",
+              "24.3",
+              "26.6"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11.12",
+              "11.52",
+              "11.9",
+              "12.44"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.22",
+              "9.55",
+              "9.86",
+              "10.31"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.13",
+              "5.13",
+              "5.13",
+              "5.13"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.70",
+              "2.82",
+              "2.91",
+              "3.04"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.61",
+              "0.63",
+              "0.65",
+              "0.68"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6.71",
+              "6.94",
+              "7.17",
+              "7.49"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "7.2",
+              "7.47",
+              "7.68",
+              "8.3"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-90",
+              "85-105",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "standard",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado Standard en AFNOR y DHV 1-2 GH con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "27",
+        "30",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "red-blue",
+        "orange-red",
+        "purple-gold",
+        "blue-orange"
+      ],
+      "reviews": [
+        {
+          "id": "03",
+          "title": "Gleitschirm magazine, April 2004",
+          "image": "/images/products/pulsar/reviews/gs_04_cover_icon.jpg",
+          "excerpt": "«The smoother and slightly subtler-feeling of this wing makes it easier to find the lift in weak conditions…» «This lively Spaniard is best-suited to more experienced hands, which can fly it to its full potential in thermic conditions and for XC flying. Fans of more dynamic and responsive wings will find in the Pulsar a great partner for freestyle and games because, for the Pulsar, fun-flying takes the first place.»",
+          "body": "![](/images/products/pulsar/reviews/gs_04_cover.jpg)\n\n![](/images/products/topics/reviews/logo_gs.gif)**Review of Windtech Pulsar**\n**by Norbert Aprissnig**\n**Review courtesy of [Gleitschirm Magazine](http://www.gleitschirm-magazin.com/)**\n*Translated from German by Verena Burns.* The Spanish producer Windtech pulled-off something of a coup in the DHV 1-2 category with their highly acclaimed Serak. Gleitschirm tested it’s successor, the Pulsar.\n\nTo beat a successful model is a particularly difficult task for any manufacturer. In the case of a successor for the Serak, the objectives for Windtech constructor Alvaro Valdes were clearly set, but hard to realize: Keep the advantages of the Serak, increase the performance and eliminate any down sides. The Serak’s all-round harmonic performance, manoeuvrability and handling was very much appreciated by pilots, so it’s difficult to find many downsides. Perhaps I would like a little more roll stability, and there is some potential to improve it’s climb-rate in weak thermals. Some pilots found it a little more difficult to get maximum height gains in the weakest conditions because of the high trim-speed and the tendency of the Serak to bank-up high.\n\nThe Windtech Pulsar is available in 4 sizes. DHV 1-2 for the models 25, 27, 30. The small 23 got AFNOR Standard. The old DHV criteria was still in use at the time the Pulsar was tested. This is important if you compare it with other DHV 1-2’s as the Nova Syntax, Swing Mistral 3, Airwave Sport 2 or Gradient Golden. The pendulum stability of these gliders was tested using the new DHV criteria which effects the dynamics after collapses, and possibly also the banking. We tested a Pulsar size 27.\n\n**Construction and Finish**\n\n![](/images/products/pulsar/reviews/gs_04_1.jpg)\n\n*Risers and lines are tidily sewn, the Pulsar strikes with high quality material like AustriAlpin metal pulleys and magnetic brake-handle clips*\n\nThe general shape looks quite similar to the Serak. Chief Designer at Windtech, Alvaro Valdes increased the Aspect Ratio very little to 5.13. The wing is made of 52 cells and different diagonal rib systems are used inside it to achieve a homogeneous wing. “To use the diagonal-rib systems effectively you have to adapt it exactly to the different parts of the glider” says Valdes. It requires more effort on the sewing but helps improve the glider’s performance. In general the seams on the Pulsar are of high quality and very cleanly made, line connections tightly sewn-in, tidy and hemmed edges show a high-quality finish. All internal seams are turned tidily inside (i.e. top and bottom surfaces) inclusive of the Design changes - which must take some skill with the new ‘zigzag’ Windtech design. The Kevlar lines of different diameters are also cleanly-sewn. Windtech used Dyneema material only on the lower brake-lines. The risers are also very tidy and feature AustriAlpin metal pulleys and magnetic brake handle clips. The lines are fixed with plastic karabiner clips and round of the impression of high quality. We measured accelerator line travel of 35cms - the highest in this category. Depending on your harness you might well need another step on your speedbar.\n\n**Launch Characteristics**\nLaunching the Pulsar leaves nothing to ask for. The wing rises easily and fills with air evenly above the pilot. I could not find any tendency to either overshoot or hang-back. Reverse launching in strong conditions I would advise to pull the A-riser up fairly quickly. Avoid corrections during the first phase of the launch which make it difficult to control. Once the wing is above the pilot the control is simple and easy and great fun to ground handle.\n\n**Flight Characteristics**\n\n![](/images/products/pulsar/reviews/gs_04_2.jpg)\n\nI still remembered the performance and feel of the Serak and therefore was particularly looking forward to flying it’s successor. My first impressions (and they’re usually best) were: a subtler-feeling wing, easier brake pressure, very good handling (like the Serak) but it felt slightly different and it’s trimmed a touch slower (confirmed by measurements later). I did not want to just go on memory, so I flew a Serak 27 again, only to confirm my first impressions on the Pulsar.\n\nThe smoother and slightly subtler-feeling of this wing makes it easier to find the lift in weak conditions. The Pulsar turns nice and flat in weak lift, using weight shift and brake input. Losing out on performance, due to banking too high, is not likely and that is also helped by the slower trim speed. The Serak sported a sensational 38km/h, whereas the Pulsar sits more within it’s category at 37km/h. Amazing what a difference 1km/h makes in the world of thermic flying!\n\nIn strong thermic conditions the Pulsar is right-there in its element. The pilot’s heart beats faster when the Vario starts to beep and the Pulsar takes you up in tight turns. Although the wing is more subtle-feeling, it stays willingly in the thermal. The brakes give excellent feedback. This intermediate from Windtech is a lot of fun, even just soaring in dynamic lift, making small or bigger wingovers and experiencing the great potential of this wing. Because the wing is slightly less pressurized, it is more likely to have a wingtip collapse in turbulence, but generally the wing is very stable and gives a lot of feedback to an actively flying pilot.\n\n**Constructor:** Alvaro Valdes\n\n**Duty notes:** Construct a new DHV 1-2 maintaining the outstanding virtues of the Serak, increase the performance and eliminate any down sides\n\n**Means and methods:** Test and use of changes profiles. Maintaining of Aspect Ratio and proportions as these proved superb on the Serak)\n\nWith pilot-induced asymmetric collapses, the Pulsar is very well behaved and opens after a maximum 180 degrees turn. In big collapses (+60%) the wing is keen to pitch forward but still opens after maximum 180 degrees, and the turn speed slows without pilot input. The Pulsar is easily kept on course with some brake input. Constructor Valdes hasn’t just worked towards “safely through an asymmetric” but started even before: “the Serak was highly praised for it’s active safety, but in the Pulsar I have achieved a quality of not collapsing much at all!”\n\nFlying straight I noticed less roll and truer course. Especially in extremely turbulent air, and long valley crossings, the Serak needed a lot of correction. The Pulsar behaves much more like a new generation XC glider. The speed-system is also easy to use and the Pulsar is stable at accelerated speeds. An XC pilot can therefore use the whole speed range and fly with “half bar” for longer periods if required.\n\n**Descent Manoeuvres**\n\n![](/images/products/pulsar/reviews/gs_04_4.jpg)\n\n  **Spiral Dive:** Split A-risers make it an easy manoeuvre to do, but relatively limited because only a small area of the wingtip folds in. The descent rate can be increased by pulling more line. The glider recovers on it’s own, with a little delay.\n\n**B-Stall:** This manoeuvre is hard work on the Pulsar. Once you overcome the high pressure into a B-stall the wing is stable and shows no tendency to full stall or anything else which could be dangerous. Descent rates are around 6,5 m/s, which is quite low. The glider recovers quickly and easily, and has no tendency to deep stall.\n\n**Big Ears:** An experienced pilot will have no problems with this manoeuvre, as the Pulsar’s high dynamics allow the pilot to easily and quickly enter a spiral dive with a high descent rate. Recovery is not difficult but, like with all dynamic gliders, ‘active’ recovery of the spiral dive is advisable.\n\n**Suitability**\n\n![](/images/products/pulsar/reviews/gs_04_3.jpg)\n\nThe Pulsar is a worthy successor to the proven Serak. Some improvements on interesting points have been achieved, maintaining the excellent performance and quality laid down by the Serak before it. Because of its high dynamics, the Pulsar is at the top of the DHV 1-2 rating. This lively Spaniard is best-suited to more experienced hands, which can fly it to its full potential in thermic conditions and for XC flying. Fans of more dynamic and responsive wings will find in the Pulsar a great partner for freestyle and games because, for the Pulsar, fun-flying takes the first place.\n\n**Specification**\n\n### size\n\n### 23\n\n### 25\n\n### 27\n\n### 30\n\ncells\n\n52\n\n52\n\n52\n\n52\n\nweight range (kg)\n\n60-80\n\n70-90\n\n85-105\n\n100-125\n\nspan (m)\n\n11.12\n\n11.52\n\n11.9\n\n12.44\n\nprojected span (m)\n\n9.22\n\n9.55\n\n9.86\n\n10.31\n\narea (m2)\n\n24.10\n\n25.85\n\n27.6\n\n30.15\n\nprojected area (m2)\n\n21.27\n\n22.8\n\n24.3\n\n26.6\n\naspect ratio\n\n5.13\n\n5.13\n\n5.13\n\n5.13\n\ncanopy weight (kg)\n\n7.2\n\n7.47\n\n7.68\n\n8.3\n\nline length (m)\n\n6.71\n\n6.94\n\n7.17\n\n7.49\n\nAFNOR certification\n\nstandard\n\nDHV certification\n\n1-2\n\n1-2\n\n1-2\n\n### Min. Speed:\n\n### Trim speed:\n\n### Max. speed:\n\n### Min. sink:\n\n22 km/h\n\n37 km/h\n\n50 km/h\n\n-\n\n### Material:\n\n### Lines:\n\nPorcher Marine Skytex\n\nKevlar and Dyneema\n\n**Test conditions**\nI tested the Pulsar 27 in Autumn/Winter 2003/4. Full on thermic flying in Castellucio, and Meduno, in Italy, as well as winter flying in Austria, allowed a range of different test conditions. I made 12 test flights (9 hours) all together and used a Pilots Right Stuff harness.\n\n**Test protocol**\n\nBrauniger IQ Basis II,\nGPS at 700m MSL\n\n### V min\n\n22 km/h\n\n### V trim\n\n37 km/h\n\n### V max\n\n52 km/h\n\n### Testpilot\n\n97 kgs\n\n### Area load\n\n3.62 kg/sqm"
+        },
+        {
+          "id": "02",
+          "title": "Cross Country magazine, February 2004",
+          "image": "/images/products/pulsar/reviews/xcmag_04_cover_icon.jpg",
+          "excerpt": "«By using their proprietary design software and clever construction to avoid external stitching Windtech have produced an aerodynamically clean wing…» «The Pulsar's directness during ground-handling is a precursor of its airborne características: direct, solid, and very responsive…» «The Pulsar is a wing for the discerning pilot who will appreciate its fine-tuned abilities. It is suitable as a step-up glider, not an entry-level wing…»",
+          "body": "![](/images/products/pulsar/reviews/xcmag_04_cover.jpg)\n\n![](/images/products/topics/reviews/logo_cc.gif)\n\n**Review of Windtech Pulsar** **from [xcmag.com](http://www.xcmag.com)**\n**The Brief**\nWindtech has recently sprung to the foreground with a spate of headline-grabbing records made on their latest wings. Factory pilot Josh Cohn recently broke the declared goal world record with a flight of 307 km on his DHV 2 Quarx and also flew a declared goal flight of 177 miles on the Nitro competition wing.\n\nThis is the lineage of the new Pulsar, and before it, of the Serak, which Windtech's Matt Taggart described in 2001 as \"a DHV 1-2 with the performance of the Quarx or Bagheera\". The Serak indeed turned out to be a hugely successful wing, and has long been regarded as one of the higher performers in this class. But the time has come for a change.\n\n![](/images/products/pulsar/reviews/xcmag_04_1.jpg)\n\nWindtech designer and co-owner, Alvaro Valdes, thus had a hard act to follow with the Pulsar, especially if he was to attain what Matt reckoned was about to become the focus of designers world-wide - optimising the wing for glide and stability at speed. Alvaro says the Pulsar is based on the experience he's gained from all his previous models: parasitic drag has been reduced to a minimum, with internal V-ribs of varying size allowing for economical placement of the suspension lines. The result is more speed while the wing maintains its structural integrity and stability in turbulence - perfect for a DHV 1-2 glider. \"The technical details and specifications are similar to the earlier gliders but optimised in progressive stages at all levels,\" he says. My first flight was enough to convince me that the Pulsar has indeed been \"cleaned up\": it showed both good speed and good glide at speed.\n\n**Construction**\nThe Pulsar comes in an attractive 3-colour livery and is made from lightweight and crinkly Nylon - specifically, Porcher Marine Skytex (45 g/m2). It sports 1.1 and 1.7 mm Kevlar lines and nice, thick, chunky risers at the harness end. In a word, the construction is faultless, with beautifully regular stitching throughout. Alvaro says the profile thickness, cell width and chord line of the Pulsar are unique throughout the span, starting at the centre of the wing and graduating to the wing tips with varying sizes and lengths. By using their proprietary design software and clever construction to avoid external stitching Windtech have produced an aerodynamically clean wing. All this fits into an attractive bag of a somewhat unusual design: the top section is a separate bag that folds over the body of the bag. Note that you're unlikely to fit your harness and glider into the bag unless you pack the harness upside down.\n\n**Launching**\nIn gentle conditions, the lightweight Skytex fabric makes for ridiculously easy launches. Forward launches are a breeze: simply leaning forward and using your weight is enough to bring the glider overhead. It doesn't hang back just short of top dead centre in lighter conditions either, which makes it easy to launch under paramotor power as well. Like the Ozone Vibe, the wing tends to be rather over-enthusiastic in strong conditions and shoots up quite fast, but a quick check on the brakes will stop it dead overhead. Still, in \"normal\" flying conditions of 10-15km/h winds, the Pulsar is perfectly predictable. So much so that I managed an effortless reverse pull-up with no hands on the risers, and the brakes clipped in - just by leaning back. Even in this configuration, and without it being checked overhead, the Pulsar stopped above me by itself, allowing me to turn and run down the hill while reaching up to unclip the brakes. This is on par with the beautiful launch características I experienced on the new Firebird Grid. Ground-handling is very direct. The wing responds well to input and quickly corrects itself assisted by a little bit of sideways footwork.\n\n**Performance and Handling**\n\n![](/images/products/pulsar/reviews/xcmag_04_2.jpg)\n\nThe Pulsar's directness during ground-handling is a precursor of its airborne características: direct, solid, and very responsive. Initially I was convinced I was flying a higher-rated wing than a DHV1-2, such was the feedback but almost 20 flights later in sometimes dubious conditions, I had yet to experience a single collapse. The Pulsar stalls at 21-22km/h, cruises at around 36km/h and musters a top speed of around 48km/h. I must confess, that at this speed, I ran out of leg length and still had 2cm speedbar travel left, which would account for Windtech's claim of 50km and a speed range of +14 km/h when you hit the go fast button.\n\nGo fast it certainly does. I tested it on trim against the very quick ProDesign Effect I and an Ozone Octane and watched both recede in the rear view mirror. On full bar, it even smoked a DHV2 on glide at speed. Alvaro says the Pulsar gets its speed from a combination of the internal construction and reduced total line length. It is rock-solid on both half and full bar. Glide at speed is not shabby either - a long glide out from Cape Town's Lions Head in coastal air gave me a mean sink rate of 2m/s at 48km/h.\n\nThis wing just loves to turn, brake response is instant, but, as is often the case with intermediates, height loss in steep turns can be substantial, especially in light conditions. The Pulsar digs in and dives on co mmand - so much so that being heavy-handed on the brakes will quickly make you catch your breath. Spirals are the same - i mmediate and deep. That's why the wing is not aimed at the entry-level pilot. In light conditions, going gently on both brakes and using some subtle weight-shifting did result in a respectable sink rate in turns. You just have to be delicate and keep a little brake on the outside as well.\n\nThermalling is where the Pulsar really comes into its own - that beautiful turning ability allows you to lock into the core so hard it sometimes feels like you're spinning backwards. It shows little or no tendency to flatten off, or get rolled out of the core by strong lift. Because of its sensitivity, you feel every little nuance of the thermal. Initially this was quite disconcerting (for a DHV1/2) and felt rather like my FreeX Oxygen. However, concern soon turned into joyous abandon once I realised the Pulsar could remain absolutely rock-solid throughout the steeper turns and exits from thermals. During wing-overs, I noticed the same rigidity across the span of the wing. The glider failed to unload even during steep wingovers. This imparts a wonderful feeling of safety, especially so in turbulent air. Alvaro says this is a product of several different factors: \"The profile and the shape of the perfil enable a better relationship between angle of incidence, aerodynamics and distribution of the pilot's weight, and therefore it does not fold.\"\n\n![](/images/products/pulsar/reviews/xcmag_04_3.jpg)\n\nI played a little game of chicken with the Pulsar to test its resistance to sy mmetric collapses. Allowing the wing to surge forward from point of stall without checking its dive brought it seemingly close to front tucking. Every time, the Pulsar stayed nice and solid. I tried ignoring the surge to see if it would tuck, but must admit I repeatedly chickened out before the glider did and hit the brakes to damp the surge. The reaction again was i mmediate. Asy mmetrics are simply a joke. Pull the A-riser and the wing barely folds. Pull harder and ... the wing barely folds. Put on a bit of speed bar, jerk hard and ... hardly a crease. All very reassuring. It's extremely hard to deflate the leading edge, and when you do succeed, the wing turns very little. Hats off to Windtech for high-end stability.\n\nComparing it to other wings in this class I've flown recently, it feels more responsive than the Gin Oasis, but has a similar stability, while in lightness in handling it compares with the Vibe. On top speed it compares favourably with the Airwave Sport, and glide at speed probably exceeds the expectations of its class.\n\nAlthough the Pulsar is not intended as a paramotor wing, a final flight before dispatching it back to Spain confirmed it to be ideally suited to the task with easy launching in light conditions, no discernible roll or yaw under climb, and heaps of speed. Windtech in fact have used the Pulsar as the platform to develop their dedicated paramotor wing, the Kinetik. They say that the Pulsar is suitable for motor flight too if you can live without the special trimmers used on the Kinetik.\n\n**Summary**\n\nThrow the Pulsar into a couple of energetic wingovers and you'll quickly throttle back on your brake input with a new respect for its enthusiasm. Rather like the Ozone Octane in this respect, it needs to be \"under-steered\" and demands a sensitive pilot. In fact, I would hazard a guess that it will make an extremely good acro wing, but Alvaro assures me he has even more agile wings in his current arsenal.\n\nThe Pulsar is a wing for the discerning pilot who will appreciate its fine-tuned abilities. It is suitable as a step-up glider, not an entry-level wing, and will make an ideal double-up motor and free-flying wing. And, should you ever enter a competition on it, you can forget using the wing as an excuse for a poor result.\n\n**Technical details**\n\n### size\n\n### 23\n\n### 25\n\n### 27\n\n### 30\n\narea (m2)\n\n24.10\n\n25.85\n\n27.6\n\n30.15\n\nprojected area (m2)\n\n21.27\n\n22.8\n\n24.3\n\n26.6\n\nspan (m)\n\n11.12\n\n11.52\n\n11.9\n\n12.44\n\nprojected span (m)\n\n9.22\n\n9.55\n\n9.86\n\n10.31\n\naspect ratio\n\n5.13\n\n5.13\n\n5.13\n\n5.13\n\nprojected aspect ratio\n\n4\n\n4\n\n4\n\n4\n\nmax chord (m)\n\n2.70\n\n2.82\n\n2.91\n\n3.04\n\nmin chord (m)\n\n0.61\n\n0.63\n\n0.65\n\n0.68\n\nnº cells\n\n52\n\n52\n\n52\n\n52\n\nline length (m)\n\n6.71\n\n6.94\n\n7.17\n\n7.49\n\ncanopy weight (kg)\n\n7.2\n\n7.47\n\n7.68\n\n8.3\n\nall-up weight (kg)\n\n60-80\n\n70-90\n\n85-105\n\n100-125\n\nmin-max speed\\* (km/h)\n\n22-50\n\n22-50\n\n22-50\n\n22-50\n\nmax speed trim\\* (km/h)\n\n37\n\n37\n\n37\n\n37\n\nAFNOR certification\n\nstandard\n\nDHV certification\n\n1-2\n\n1-2\n\n1-2\n\n\\* speeds taken with pilot in middle of the weight range and normal lines at sea level."
+        },
+        {
+          "id": "01",
+          "title": "Skywings magazine, October 2003",
+          "image": "/images/products/pulsar/reviews/sw_03_cover_icon.jpg",
+          "excerpt": "«A very high standard of finish... amongst the best. Workmanship is top-notch…» «This is a great wing for anyone from Club Pilot upwards…» «It is very easy to ground handle and fly, and gives great enjoyment because the ease with which it flies doesn't have a handling or agility penalty…» «very light and easy to handle on the ground…» «an easy and even inflation…» «Excellent all-rounder with very easy thermalling and accomplished handling…»",
+          "body": "![](/images/products/pulsar/reviews/sw_03_cover.jpg)\n\n![](/images/products/topics/reviews/logo_sw.gif)\n\n**Flight Test - Windtech Pulsar\nby Steve Uzochukwu** The Windtech Pulsar is a new entrant into the DHV 1-2 market that accounts, amongst fierce competition, for most of the gliders sold in Europe. The Pulsar is a replacement Windtech's the popular Serak, and is also the basis for the tandem Bantoo and the Kinetik, a paramotor-specific wing with special introducción such as trimmers designed specifically for motorised flight. Information on the complete Windtech range is at www.windtech.co.uk.\n\nThe glider is supplied with a rucksack, speed system complete with Bru mmel hooks, repair patches, manual, compression strap and an inner bag. The rucksack is the same unique design that comes with other gliders in the Windtech range, with no difficulty in getting a harness with a 17cm Bump'Air into it, complete with glider and helmet. The bag is easy to adjust for comfort on long walk-ups and is aesthetically pleasing too. Compression straps help minimise size for greater ease of carrying or the squash into the car boot, and take strain off the zips if need be.\n\nUnfolding the glider reveals **a very distinctive, striking or even funky design.** I really like it, but a small minority may think it's too strong for their tastes. It's another variation on the 'W' for Windtech with two W's forming a birdlike design. This part of the design is in white, contrasting with the two colours used for the front and rear of the sail. Unusually, the design is identical on top and the bottom surfaces. The sail is made from Porcher Marine Skytex 9092, 45 g/m2. The risers are Polyamide 20 mm and the lines are 1.1/1.7 mm Kevlar. The cell entries are reinforced with 180 gr. Dacron and the trailing edge has a polyester reinforcing tape along its full length.\n\nThe glider supplied for the test was the largest size (100 - 125kg all-up) of four which cover the range from 60 - 125kg. All-up flying weight for the test was 108kg.\n\n![](/images/products/pulsar/reviews/sw_03_3.jpg)\n\nThe leading edge cell entries have a classic shape - Windtech have not seen the need for either closed cells or different shaping for a glider at this level. Further examination shows a very high standard of finish. It looks as if Windtech have found some improvement on this aspect of their gliders, which was already amongst the best in class. The speed system allows for easy adjustment at the Bru mmel hook end, and is a two stage item for easy operation. The accelerated speed range of the Pulsar is large and the speed system travel is quite long. To use the full speed range of the glider you will need to set up the speed system carefully, bearing in mind that some older harnesses may have pulleys placed in such a way as to cause artificial limits.\n\nInflating the glider shows an easy and even inflation. The manual quotes 8kg glider weight (this weight actually includes the complete package: risers, maillons, lines, inner bag and rucksack. Many other manufacturers quote just the weight of the glider, lines and risers, and some quote the very misleading figure of just the glider without the lines or risers - CB) for the large size but the glider doesn't behave like a heavy one as far as ease of inflation goes, and is very light and easy to handle on the ground. I used the inner A's for both forward and reverse launches in the absence of any reason not to in the manual. Ground handling is very good and an improvement over the Serak.\n\nA light to medium pull-up is needed on a reverse launch, with some braking as the glider arrives overhead. The only way to spoil things is to pull too hard. Releasing the brakes smoothly as you start to run makes for an easy take-off, with any excess speed available to convert to height once airborne.\n\nThe glider is very agile in the air, with the chest strap set to 38cm (all sizes) as per the clear instructions in the manual. I thought this might affect feedback or agility, but was proved wrong. All the right signals come down the risers and even opening up the chest strap to 42cm did not adversely affect handling, but the pilots this glider is targeted at should stay with the placarded chest strap setting. The glider turns quickly into any lift on a whim but also will turn very flatly and efficiently, which is sometimes an Achilles' heel for the more agile gliders. In fact, despite the superb agility of this glider it does not have any preference for bank angle, remaining where set by the pilot and instantly responding to either roll in or roll out co mmands on the brakes. It seems to go best with co-ordinating weight shift, but will turn quickly and efficiently on brakes alone. This behaviour seems to be part of the very good climb rate the Pulsar can offer, which offers the pilot the ability to concentrate on thermalling and centring in lift without having to control the glider constantly in pitch or sort out tip tucks.\n\n![](/images/products/pulsar/reviews/sw_03_2.jpg)\n\nThe speed bar is light in action, and the Pulsar is very stable when it is used. Using it gave a top speed of 49 - 50km/h. Trim speed averaged 38km/h, varying between 37 and 39 despite the fact that I was flying at 108kg, 4.5kg below the middle of the weight range where Windtech quote trim and top speeds. It seems they have been slightly conservative in their figures. The Pulsar behaves exceptionally well in the first half of the bar travel and this encourages its use especially for that return to the site after the thermal gives out over the back. It's also very stable in pitch on the bar. It did not require correction, or leave the overhead position in turbulence.\n\nBig ears are made simpler by the split A-risers; they require a firm pull to get in as the glider is very resistant to collapses of any sort. Even in the lower half of the weight range they come out without any pilot intervention and there is no instability or oscillation when they are in. The same applies when the speed bar is used. B-line stall is very physical in terms of initiation - a strong pull is needed - and has to be maintained to get the glider in to this descent mode. Once in, the stall is easy to maintain. To exit, simply release the last 10cm of B-riser and the glider snaps out of it very sharply with no need for pilot intervention, but with all gliders the pilot should be prepared to damp the dive if necessary.\n\nI executed a number of spiral dives on the Pulsar. Entry from trim speed takes about one 360, then the glider picks up speed quickly, getting into high descent mode without much delay if the brake position is maintained. I found that a much more controllable spiral results if you reduce the brake applied by about a third after the glider has done 180 degrees in the spiral. Releasing the brake smoothly all the way whilst in the spiral results in a slowing down of the spiral first, then an exit without drama.\n\n40 - 50% asy mmetrics come out at roughly a quarter of a turn if provoked and need some effort (to initiate - CB), as the inflation pressure of the glider resists quite strongly against the pull in. Despite su mmer flying in Annecy in some strong conditions I did not experience any deflations and therefore can report the canopy is rock steady. One flight in turbulent conditions with mixing layers did produce rustling and unloading of the canopy, but at all times it remained inflated and gave good indications as to what it was doing, and thus the necessary actions to avoid trouble were taken.\n\nSaving the best until last brings us onto the thermalling behaviour of the Pulsar. In anything from the weak conditions in the UK, needing 15 minutes or more to gain 2,000ft, to the 5 - 6m/s thermals in the Alps, the Pulsar was in its element. **It's an outstanding glider to thermal and it has a great climb rate.** It requires no special techniques to optimise the climb. Flat, really banked-up and all shades in between are well within its repertoire. The Pulsar always signals which way to turn for the thermal and makes thermal mapping and choice of bank angle very intuitive. Brake pressure builds up nicely as you pull the brakes, but is never high enough to be tiring on long climbs. I find it ideal for me but it is matter of taste.\n\n![](/images/products/pulsar/reviews/sw_03_1.jpg)\n\nThe speed bar is light in action, and the Pulsar is very stable when it is used. Using it gave a top speed of 49 - 50km/h. **This is a great wing for anyone from Club Pilot upwards.** It is very easy to ground handle and fly, and gives great enjoyment because the ease with which it flies doesn't have a handling or agility penalty. **For the more experienced pilot this results in totally stress-free flying,** even in the strongest of conditions. The glider is supplied with a very comprehensive manual covering all aspects of flying and caring for it. **Workmanship is top-notch,** and the only very minor gripes I can raise are the heaviness of the B line stall and the fact that the inner bag for the glider is a very tight fit (Windtech have taken note of this criticism and now all inner bags are much bigger! - CB). The bag size has been changed for the better on later gliders in the production run. Windtech tell me the B-line stall issue is due to their reluctance to compromise the excellent flying características of the glider, and its well-executed speed system, for the sake of an easier B-line stall. In comparison to its predecessor the Serak, the Pulsar is more stable in pitch, better refined in the turn and easier to ground handle. For those of you not familiar with the Serak, the Pulsar is a fantastic introduction to the Windtech range and does them great credit as paraglider manufacturers.\n\n### Pros:\n\nExcellent all-rounder with very easy thermalling and accomplished handling. Solid and very reassuring.\n\n### Cons:\n\nPhysical B line stall.\n\n**Importer's comment**\nWhen I asked Windtech co-owner, double Spanish Champion Gabriel Canada, why they were replacing the hugely popular Serak, acclaimed by pilots and praised by magazine pruebas worldwide, he told me: \"The Pulsar is even better, with significant improvements and refinements in many areas - we simply had to bring it out!\"\n\nConceived by Windtech designer Alvaro Valdez using Windtech's own in-house design software, the Pulsar incorporates technology from the Quarx 2, Syncro and experimental prototypes, refined by chief test pilot Jose Ramon Saiz (2001 Spanish Champion and six-time Spanish national team member) and his team. It offers an astonishing combination of precise, responsive handling, excellent feedback, superb performance and sublime thermalling capabilities, with a high level of confidence-inspiring stability even in strong turbulent conditions. I think pilots will agree that it was well worth the upgrade!\n\n*Carlo Borsattino, Windtech and Wave's UK*"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "pulsar > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "Les nombreuses innovations mises en œuvre font de la Pulsar une aile exceptionnellement conviviale et performante. Aucun compromis n’a été fait au confort de vol et à la sécurité. La Pulsar est destinée à tous les pilotes qui souhaitent progresser l’esprit tranquille.",
+        "Il est possible de réaliser des vols réellement ahurissants avec la Pulsar. Elle offre, tant aux pilotes en progression qu’aux pilotes intermédiaires, de superbes performances associées à une incroyable précision de pilotage. De cette combinaison est née une aile idéale pour maîtriser l’art du soaring et du thermique avec plaisir et sécurité."
+      ],
+      "characteristics": [
+        "Afin d’optimiser le rendement du profil, la taille des cellules ainsi que la corde varient tout au long de l’envergure. Les traînés parasites ont été réduites au minimum grâce à un cloisonnage diagonal évolutif qui autorise une réduction du nombre de points d’ancrage des suspentes.",
+        "Il en résulte une vitesse accrue et, dans le même temps, un meilleur maintient du profil. Le tout permet d’obtenir la stabilité en turbulence que l’on est en droit d’attendre d’une aile de cette catégorie. La vitesse de décrochage est de 21-22 km/h, soit une plage de vitesse exploitable aux commandes de 14 km/h.",
+        "Enfin, grâce à notre logiciel de découpe, et en raison de l’absence de coutures extérieures, le profil est aérodynamiquement parfait."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,10",
+              "25,85",
+              "27,6",
+              "30,15"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,27",
+              "22,8",
+              "24,3",
+              "26,6"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,12",
+              "11,52",
+              "11,9",
+              "12,44"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,22",
+              "9,55",
+              "9,86",
+              "10,31"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,13",
+              "5,13",
+              "5,13",
+              "5,13"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,70",
+              "2,82",
+              "2,91",
+              "3,04"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,61",
+              "0,63",
+              "0,65",
+              "0,68"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,71",
+              "6,94",
+              "7,17",
+              "7,49"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "7,2",
+              "7,47",
+              "7,68",
+              "8,3"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-90",
+              "85-105",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "standard",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée AFNOR Standard et DHV 1-2 GH avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23",
+        "25",
+        "27",
+        "30",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "red-blue",
+        "orange-red",
+        "purple-gold",
+        "blue-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/pulsar/01.jpg",
+      "/images/products/pulsar/02.jpg",
+      "/images/products/pulsar/03.jpg"
+    ],
+    "planform": "/images/products/pulsar/planform.gif",
+    "colours": [
+      "/images/products/pulsar/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0018_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0018_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0018_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0049_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0049_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0049_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0047_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0047_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0047_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0019_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0019_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0019_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0011_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0011_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0011_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0017_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0017_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0017_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0026_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0026_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0026_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0050_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0050_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0050_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0005_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0005_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0005_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0042_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0042_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0042_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0038_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0038_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0038_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0013_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0013_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0013_hr.jpg"
+      },
+      {
+        "lr": "/images/products/pulsar/gallery/pulsar_pict0048_lr.jpg",
+        "mr": "/images/products/pulsar/gallery/pulsar_pict0048_mr.jpg",
+        "hr": "/images/products/pulsar/gallery/pulsar_pict0048_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/pulsar/manual.jpg",
+      "pdf": "/images/products/pulsar/windtech_pulsar_mn-en.pdf",
+      "file": "windtech_pulsar_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/pulsar/brochure.jpg",
+      "pdf": "/images/products/pulsar/windtech_pulsar_en.pdf",
+      "file": "windtech_pulsar_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

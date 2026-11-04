@@ -1,0 +1,24 @@
+{
+  "id": "2022-03",
+  "year": 2022,
+  "n": 3,
+  "date": "2022-02-22",
+  "icon": "/images/news/2022/03-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New Windtech T-shirt 2022",
+      "excerpt": "We just received our new 2022 T-shirt with our Flyman logo printed in front and back. This is a premium quality T-shirt…",
+      "body": "We just received our new 2022 T-shirt with our Flyman logo printed in front and back. This is a premium quality T-shirt based on a heavy 180 g cotton fabric that will wear amazingly well in the long term.\n\n*Four sizes available (S, M, L, XL) and made in our corporative blue colour.*\n\n![](/images/news/2022/03.jpg)"
+    },
+    "es": {
+      "title": "Nuevo diseño de camiseta 2022",
+      "excerpt": "Acabamos de recibir nuestras camisetas del 2022 con el logo del “Flyman” impreso delante y detrás.…",
+      "body": "Acabamos de recibir nuestras camisetas del 2022 con el logo del “Flyman” impreso delante y detrás. Son de calidad “Premium” ya que están fabricadas en un tejido de algodón de 180 gramos para que duren eternamente.\n\n*Hay cuatro tallas disponibles (S, M, L y XL) en el color azul de la marca.*\n\n![](/images/news/2022/03.jpg)"
+    },
+    "fr": {
+      "title": "Nouveau design de t-shirt 2022",
+      "excerpt": "Nous venons de recevoir nos T-shirts 2022 avec le logo « Flyman » imprimé à l'avant et à l'arrière…",
+      "body": "Nous venons de recevoir nos T-shirts 2022 avec le logo « Flyman » imprimé à l'avant et à l'arrière. Ils sont de qualité \"Premium\" puisqu'ils sont faits d'un tissu en coton de 180 grammes pour qu'ils durent éternellement.\n\n*Quatre tailles sont disponibles (S, M, L et XL) dans le coloris bleu de la marque.*\n\n![](/images/news/2022/03.jpg)"
+    }
+  }
+}

@@ -1,0 +1,864 @@
+{
+  "slug": "rally",
+  "oldSlug": "rally",
+  "name": "Rally",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "rally > features",
+      "tagline": "paramotor wing · intermediate",
+      "description": [
+        "The Rally is a paramotor wing accessible to the general public. New entry pilots and experienced pilots will immediately like the comfortable flight of the Rally and appreciate its amazingly easy take-off and landing characteristics, superb stability and excellent cruising speed as well. These qualities are the trademarks of the Rally and have forged its exceptional reputation among world pilots.",
+        "The Rally is the ultimate \"easy to fly\" paramotor wings. Whether on the ground or in the air, the Rally is easy to ride. Its handling is simple and safe, which will be appreciated by a demanding pilot looking for a stable paramotor wing with a wide range of speed, resistant to wing collapse and which responds immediately to controls. With this wing you will enjoy the pleasure of flying like never before.",
+        "The Rally, like all Windtech wings, has been designed with ease of launch in mind. Our R&D team paid special attention to the performance of the Rally during the take-off phase. You will feel like a \"Pro\", with no inconveniences during inflation and take-off, and thanks to its characteristics, you will go airborne immediately after inflation, which only requires a slight tug on the A risers. The glider remains above the pilot, without any tendency to shoot forward or backward.",
+        "The new profile used in the Rally results in exceptional penetration and great stability in flight. The crossed rods in the leading edge form a shark nose that offers excellent stability across the entire weight range and the entire speed range also. The glider has damped roll, but offers good sink rate and agility in turns, without the wing going shooting forward or falling back. During long flights, the moderate brake pressure allows for pleasant turns while the hardness of the brake handles increases towards the end of its travel, providing a reserve of safety. Landing flare is smoothly defined with a good degree of lift restoration on final braking before touching ground, even in zero wind conditions.",
+        "The Rally is another high-quality product from Windtech. Its elliptical planform has 44 cells and a moderate aspect ratio of 5.1. We have paid great attention to manufacturing with very elaborated risers with a multitude of details. The Rally comes equipped as standard with slim, ergonomic and semi-rigid brake grips, which include swivels and each of the grips, with two neodymium magnets, which make it easier to fix the handles to the D risers during the flight."
+      ],
+      "characteristics": [
+        "The Rally is specially reinforced in seams and lines for paramotor flight, but it is possible to enjoy free flight without the need to replace the risers.",
+        "Total line consumption is minimal to improve drag and speed without compromising safety.",
+        "Three risers and crossed nylon rods on the leading edge to improve inflation and internal pressure in accelerated flight.",
+        "The brake is not very physical due to special work on its geometry setup.",
+        "A new profile allows you to improve the sink rate during turns even at top speed.",
+        "The throttle and trimmer can be used at the same time in order to offer a high cruising speed."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.32",
+              "26.92",
+              "28.40",
+              "30.20"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.96",
+              "23.28",
+              "24.60",
+              "26.20"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.58",
+              "11.88",
+              "12.19",
+              "12.55"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.60",
+              "9.85",
+              "10.12",
+              "10.51"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.10",
+              "5.10",
+              "5.10",
+              "5.10"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.00",
+              "4.00",
+              "4.00",
+              "4.00"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.84",
+              "2.91",
+              "2.98",
+              "3.08"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.25",
+              "7.28",
+              "7.46",
+              "7.68"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.6",
+              "5.8",
+              "6.0",
+              "6.2"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "45-65",
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-110",
+              "75-120",
+              "85-130",
+              "105-150"
+            ]
+          },
+          {
+            "label": "AUW with trike",
+            "unit": "kg",
+            "values": [
+              "65-120",
+              "75-130",
+              "85-140",
+              "105-160"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 40 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "paramotor wing · intermediate",
+      "blurb": "Ease and performance with the most popular and accessible powered paraglider in our range."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "rally > introducción",
+      "tagline": "vela de paramotor · intermedia",
+      "description": [
+        "La Rally es una vela de paramotor accesible al gran público. Tanto a pilotos nuevos como a pilotos experimentados les gustará de inmediato el vuelo confortable de la Rally y apreciarán su increíble y fácil despegue, así como sus características de aterrizaje, esa soberbia estabilidad y la excelente velocidad de crucero que tiene. Esas cualidades son las más destacables de la Rally y han forjado su excepcional reputación entre las velas de paramotor.",
+        "La Rally es lo último en alas de paramotor de “pilotaje fácil”. Tanto en el suelo como en el aire, la Rally es fácil de llevar. Su manejo resulta sencillo y seguro, lo cual apreciará un piloto exigente que busque una vela de paramotor estable y con un amplio rango de velocidades, resistente a las plegadas del ala y que responda de forma inmediata a los mandos. Con esta vela disfrutará del placer del vuelo como nunca.",
+        "La Rally, como todas las velas de Windtech, ha sido diseñada pensando en la facilidad de despegue. Nuestro equipo de I+D puso especial atención al rendimiento de la Rally durante la fase de despegue. Te sentirás como un “Pro”, sin inconvenientes en el inflado y despegue y gracias a sus características, te irás al aire inmediatamente tras el inflado que apenas requiere un pequeño tirón a las bandas As. La vela se mantiene por encima del piloto, sin tendencia alguna a adelantar o retroceder.",
+        "El nuevo perfil usado en el Rally tiene como resultado una penetración excepcional y gran estabilidad en vuelo. Las varillas cruzadas en el borde de ataque forman un morro de tiburón que ofrece una estabilidad excelente en toda la horquilla de pesos y a lo largo de todo el rango de velocidades. La vela tiene un alabeo amortiguado, pero ofrece buena tasa de caída y agilidad en los giros, sin que la Rally vaya a adelantarse o quedarse atrás. Durante los vuelos largos, la presión moderada del freno, permite giros placenteros mientras la dureza del mando se incrementa hacia el final de su recorrido, proporcionando una reserva de seguridad. El “flare” del aterrizaje se define plácidamente con un buen grado de restitución de la sustentación en el frenado final antes del aterrizaje incluso en condiciones de viento cero.",
+        "La Rally es otro producto de gran calidad de Windtech. Su planta elíptica tiene 44 celdas y un alargamiento moderado de 5,1. Hemos puesto gran atención a la fabricación con unas bandas muy elaboradas con multitud de detalles. La Rally viene equipada de serie con unos puños de freno finos, ergonómicos y semi-rígidos, que incluyen quita-vueltas y cada uno de los puños, con dos imanes de neodimio, los cuales hacen más fácil fijar los puños a las bandas D durante el vuelo."
+      ],
+      "characteristics": [
+        "La Rally está especialmente reforzada en costuras y líneas para el vuelo de paramotor, pero es posible disfrutar del vuelo libre sin necesidad de sustituir las bandas.",
+        "El consumo total de líneas es mínimo para mejorar la fineza y la velocidad sin comprometer la seguridad.",
+        "Tres bandas y varillas de nilón cruzadas en el borde de ataque para mejorar el inflado y la presión interna en vuelo acelerado.",
+        "El freno es poco físico debido a un trabajo especial en la geometría del mismo.",
+        "Un nuevo perfil permite mejorar la tasa de caída para aprovechar las ascendencias y subir a lo más alto incluso en condiciones marginales.",
+        "El acelerador y el trimer se pueden usar a la vez para poder ofrecer una alta velocidad de crucero."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25,32",
+              "26,92",
+              "28,40",
+              "30,20"
+            ]
+          },
+          {
+            "label": "superficie proyectada",
+            "unit": "m2",
+            "values": [
+              "21,96",
+              "23,28",
+              "24,60",
+              "26,20"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,58",
+              "11,88",
+              "12,19",
+              "12,55"
+            ]
+          },
+          {
+            "label": "envergadura proyectada",
+            "unit": "m",
+            "values": [
+              "9,60",
+              "9,85",
+              "10,12",
+              "10,51"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,10",
+              "5,10",
+              "5,10",
+              "5,10"
+            ]
+          },
+          {
+            "label": "alargamiento proyectada",
+            "unit": "",
+            "values": [
+              "4,00",
+              "4,00",
+              "4,00",
+              "4,00"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,84",
+              "2,91",
+              "2,98",
+              "3,08"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,25",
+              "7,28",
+              "7,46",
+              "7,68"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,6",
+              "5,8",
+              "6,0",
+              "6,2"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "45-65",
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-110",
+              "75-120",
+              "85-130",
+              "105-150"
+            ]
+          },
+          {
+            "label": "peso en vuelo con trike",
+            "unit": "kg",
+            "values": [
+              "65-120",
+              "75-130",
+              "85-140",
+              "105-160"
+            ]
+          },
+          {
+            "label": "velocidad mín-max*",
+            "unit": "",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "velocidad frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 40 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "vela de paramotor · intermedia",
+      "blurb": "Facilidad y rendimiento con el parapente de motor más popular y accesible de nuestra gama."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "rally > introduction",
+      "tagline": "voile de paramoteur · intermédiaire",
+      "description": [
+        "La Rally est une voile paramoteur grand public. Les pilotes aussi bien débutants qu’expérimentés apprécieront immédiatement son confort en vol, sa facilité dans les phases de décollage et atterrissage, sa stabilité et son excellente vitesse de croisière. Ces qualités sont la marque de fabrique de la Rally et ont contribué à sa réputation dans le milieu des voiles paramoteurs.",
+        "La Rally est le nec plus ultra des ailes de paramoteur \"faciles à piloter\". Que ce soit au sol ou dans les airs, le Rally est remarquable de facilité. Son maniement est simple et sûr, ce qui sera apprécié par un pilote exigeant à la recherche d'une aile de paramoteur stable avec une large plage de vitesses, résistante à la fermeture et qui répond immédiatement aux commandes. Avec cette aile vous apprécierez le plaisir de voler sans compromis.",
+        "La Rally, comme toutes les ailes paramoteur Windtech, a été conçue dans un souci de facilité au décollage. Notre équipe R&D a porté une attention particulière à cette phase si importante en paramoteur. Vous vous sentirez immédiatement comme un \"Pro\", sans difficultés lors du gonflage et du décollage. Grâce à ses caractéristiques, vous décollerez immédiatement après le gonflage, avec une légère action sur les élévateurs A. La voile se positionne au-dessus du pilote, sans aucune tendance à avancer ou à reculer.",
+        "Le nouveau profil utilisé sur la Rally se traduit par une pénétration exceptionnelle et une grande stabilité en vol. Les joncs croisés du bord d'attaque forment un \"shark nose\" qui offre une excellente stabilité sur toute la fourchette du PTV et sur toute la plage de vitesse. Le roulis est singulièrement amorti, favorisant un bon taux de chute et une bonne agilité dans les virages rendant la Rally particulièrement agréable dans cette configuration. Lors de longs vols, la pression aux freins modérée permet des virages agréables tandis que la dureté de la commande augmente vers la fin de sa course, offrant une réserve de sécurité. L'arrondi à l'atterrissage se fait tout en douceur avec une bonne restitution d’énergie, très efficace même dans des conditions de vent nul.",
+        "La Rally est un produit de haute qualité de Windtech. Sa forme elliptique à 44 cellules et d’un allongement modéré de 5,1 est un gage de facilité/sécurité. Nous avons porté une grande attention à la fabrication, avec des élévateurs très élaborés comptant une multitude de petits détails. Poignées de freins semi rigides et ergonomiques, trims simples et faciles à actionner pour plus de confort en vol."
+      ],
+      "characteristics": [
+        "La Rally est spécialement renforcée au niveau des coutures et du suspentage pour le vol paramoteur, mais son utilisation en libre est tout à fait possible sans avoir à remplacer les élévateurs.",
+        "Réduction optimale du suspentage pour améliorer la finesse et la vitesse sans compromettre la sécurité.",
+        "Élévateurs trois branches et \"shark nose\" en bord d'attaque pour faciliter le gonflage et la pression interne en vol accéléré.",
+        "L’effort aux freins est peu physique du fait d'un travail particulier sur sa géométrie.",
+        "Un nouveau profil améliorant le taux de chute pour faciliter l’exploitation des ascendances et économiser le groupe moto propulseur.",
+        "La manette des gaz et le système de trims peuvent être utilisés en même temps afin d'offrir une vitesse de croisière élevée."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,32",
+              "26,92",
+              "28,40",
+              "30,20"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,96",
+              "23,28",
+              "24,60",
+              "26,20"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "11,58",
+              "11,88",
+              "12,19",
+              "12,55"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "9,60",
+              "9,85",
+              "10,12",
+              "10,51"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,10",
+              "5,10",
+              "5,10",
+              "5,10"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,00",
+              "4,00",
+              "4,00",
+              "4,00"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,84",
+              "2,91",
+              "2,98",
+              "3,08"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,25",
+              "7,28",
+              "7,46",
+              "7,68"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,6",
+              "5,8",
+              "6,0",
+              "6,2"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "45-65",
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-110",
+              "75-120",
+              "85-130",
+              "105-150"
+            ]
+          },
+          {
+            "label": "PTV avec tirke",
+            "unit": "kg",
+            "values": [
+              "65-120",
+              "75-130",
+              "85-140",
+              "105-160"
+            ]
+          },
+          {
+            "label": "vitesse max-min*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "vitesse max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 40 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "voile de paramoteur · avancé",
+      "blurb": "Aile paramoteur avancée avec profil reflex conçue pour des performances optimales et des pilotes expérimentés."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/rally/01.jpg",
+      "/images/products/rally/02.jpg",
+      "/images/products/rally/03.jpg"
+    ],
+    "planform": "/images/products/rally/planform.gif",
+    "colours": [
+      "/images/products/rally/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/rally/gallery/rally-blue-01_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-blue-01_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-blue-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-blue-02_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-blue-02_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-blue-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-blue-03_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-blue-03_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-blue-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-red-01_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-red-01_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-red-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-red-02_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-red-02_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-red-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-red-03_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-red-03_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-red-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-orange-01_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-orange-01_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-orange-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-orange-02_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-orange-02_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-orange-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-orange-03_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-orange-03_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-orange-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-lime-01_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-lime-01_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-lime-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-lime-02_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-lime-02_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-lime-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/rally/gallery/rally-lime-03_lr.jpg",
+        "mr": "/images/products/rally/gallery/rally-lime-03_mr.jpg",
+        "hr": "/images/products/rally/gallery/rally-lime-03_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/rally/manual.jpg",
+      "pdf": "/images/products/rally/windtech_rally_mn.pdf",
+      "file": "windtech_rally_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/kinetik-3.jpg"
+  },
+  "status": "current",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 8
+}

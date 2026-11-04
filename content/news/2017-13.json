@@ -1,0 +1,24 @@
+{
+  "id": "2017-13",
+  "year": 2017,
+  "n": 13,
+  "date": "2017-11-27",
+  "icon": "/images/news/2017/13-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New video testing the Bali-2",
+      "excerpt": "Check out this video from the independent online magazine ojovolador.com, testing the Bali-2 in thermals…",
+      "body": "Check out this video from the independent online magazine [ojovolador.com](http://www.ojovolador.com), testing the [Bali-2](/en/products/bali-2/) in thermals…\n\n{{youtube:BOG-2CTSRgQ}}\n\n*The journalist D.Crespo talks about a easy B that you can pilot in all kind of conditions and stay safe below it.*"
+    },
+    "es": {
+      "title": "Nuevo vídeo probando la Bali-2",
+      "excerpt": "Os presentamos este vídeo, editado por la revista independiente ojovolador.com, probando la Bali-2 en térmica…",
+      "body": "Os presentamos este vídeo, editado por la revista independiente [ojovolador.com](http://www.ojovolador.com), probando la [Bali-2](/es/products/bali-2/) en térmica…\n\n{{youtube:BOG-2CTSRgQ}}\n\n*El periodista D. Crespo habla de lo fácil que resulta esta B que puedes pilotar en todo tipo de condiciones y estar con una buena seguridad debajo de ella.*"
+    },
+    "fr": {
+      "title": "Nouveau test vidéo de la Bali-2",
+      "excerpt": "Regardez cette vidéo éditée par le magazine indépendant online ojovolador.com testant le Bali-2 en thermique…",
+      "body": "Regardez cette vidéo éditée par le magazine indépendant online [ojovolador.com](http://www.ojovolador.com) testant le [Bali-2](/fr/products/bali-2/) en thermique…\n\n{{youtube:BOG-2CTSRgQ}}\n\n*La journaliste D. Crespo parle de la facilité avec laquelle ce B peut être pilote dans toutes sortes de conditions et avec une bonne sécurité.*"
+    }
+  }
+}

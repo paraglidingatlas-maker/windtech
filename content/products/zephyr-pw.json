@@ -1,0 +1,829 @@
+{
+  "slug": "zephyr-pw",
+  "oldSlug": "zephyr_pw",
+  "name": "Zephyr PW",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr pw > features",
+      "tagline": "paramotor wing · intermediate",
+      "description": [
+        "Zephyr has been an amazing wing in the intermediate class since the beginning. It has proven itself as very solid, stable and fun wing for recreational pilots. With ultimate ease of launch, simple ground-handling characteristics and uncompromising passive safety the new version of the Zephyr Paramotor Wing is the best choice for your paramotor adventures. The superior speed of this wing is well known and now you can have an ultra fast glider with the safety of a basic intermediate wing certified EN B.",
+        "Not only the zephyr pw excels for its trim speed but the direct handling still remains forgiving for intermediate pilots. High stability in pitch and roll and the absorption of the torch movement makes this wing your perfect companion for the long flights of your paramotor career."
+      ],
+      "characteristics": [
+        "a high vault to improve safety at full speed and better thermal capacities and high A/R (5.4) to achieve superior glide.",
+        "new line set up with 2 cascades and noticeable low line consumption to reduce drag and achieve a flatter polar at maximum speed.",
+        "special motor risers to improve comfort during flight equipped with trim tabs to adjust trim speed and reduce torch effect.",
+        "new brake geometry to improve handling and reduce brake physical effort.",
+        "new airfoils lead to higher resistance to collapses and better balance overall while improving comfort and usability.",
+        "only 3 thin risers with kevlar inner reinforcement and light weight.",
+        "ultra smooth and friendly to use speed system with a light pressure speed bar."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.67",
+              "26.45",
+              "28.40",
+              "30.60"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.63",
+              "23.19",
+              "24.90",
+              "26.83"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.55",
+              "11.96",
+              "12.39",
+              "12.86"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.40",
+              "9.73",
+              "10.08",
+              "10.47"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.4",
+              "5.4",
+              "5.4",
+              "5.4"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.08",
+              "4.08",
+              "4.08",
+              "4.08"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "265",
+              "279",
+              "291",
+              "302"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.66",
+              "2.75",
+              "2.85",
+              "2.96"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.50",
+              "0.51",
+              "0.53",
+              "0.55"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.67",
+              "6.93",
+              "7.19",
+              "7.46"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.5",
+              "5.9",
+              "6.2",
+              "6.4"
+            ]
+          },
+          {
+            "label": "all-up weight official",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "75-130",
+              "90-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-54",
+              "22-54",
+              "22-54",
+              "22-54"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B / Paramotor",
+              "B / Paramotor",
+              "B / Paramotor",
+              "B / Paramotor"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Dynema/Kevlar 0.8/1.1/1.7/2.1 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Certified EN B and Paramotor (in all sizes) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Five Standard Colours:",
+      "colourNames": [
+        "yellow",
+        "white",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr pw > introducción",
+      "tagline": "vela paramotor · intermedia",
+      "description": [
+        "La zephyr se trata una vela intermedia fantástica desde su lanzamiento. A lo largo de todo este tiempo se ha mostrado muy estable, sólida y divertida para cualquier piloto intermedio. El inflado es realmente sencillo y es muy fácil controlar la vela en el suelo. Además su seguridad pasiva es incomparable lo que la convierte en la mejor opción para disfrutar de la aventura del vuelo motorizado. La velocidad alta de este parapente es de sobra conocida y ahora puedes disfrutar de un parapente ultra rápido con la seguridad de una vela de iniciación homologada EN B.",
+        "La zephyr pw sobresale por su alta velocidad a frenos libres y también por su mando directo que sigue siendo largo y perdona errores. Sin duda este parapente es ideal para cualquier vuelo ambicioso con el motor ya que es muy estabel en cabeceo y absorbe los movimientos del par motor con facilidad."
+      ],
+      "characteristics": [
+        "bóveda pronunciada para mejorar la seguridad a alta velocidad y el vuelo en térmica y un elevado alargamiento (5,4) para conseguir un planeo superior.",
+        "nueva disposición del suspentaje en 2 pisos con muy poco consumo de metros con lo que se minimiza la resistencia y se aplana la polar a velocidades altas.",
+        "bandas de paramotor especiales para mejorar el confort y equipadas con trims para ajustar y reducir el par motor y la velocidad de crucero.",
+        "nueva geometría del freno para mejorar el giro y reducir el esfuerzo físico del mismo.",
+        "perfil nuevo que mejora la resistencia a plegadas a la vez que mejora el confort de uso.",
+        "solo 3 bandas con refuerzo de kevlar interno y mínimo peso.",
+        "acelerador muy progresivo y sencillo de usar con muy poco esfuerzo."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24,67",
+              "26,45",
+              "28,40",
+              "30,60"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,63",
+              "23,19",
+              "24,90",
+              "26,83"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,55",
+              "11,96",
+              "12,39",
+              "12,86"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,40",
+              "9,73",
+              "10,08",
+              "10,47"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,4",
+              "5,4",
+              "5,4",
+              "5,4"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,08",
+              "4,08",
+              "4,08",
+              "4,08"
+            ]
+          },
+          {
+            "label": "consumo de líneas",
+            "unit": "m",
+            "values": [
+              "265",
+              "279",
+              "291",
+              "302"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,66",
+              "2,75",
+              "2,85",
+              "2,96"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,50",
+              "0,51",
+              "0,53",
+              "0,55"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,67",
+              "6,93",
+              "7,19",
+              "7,46"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,9",
+              "6,2",
+              "6,4"
+            ]
+          },
+          {
+            "label": "peso en vuelo oficial",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "75-130",
+              "90-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-54",
+              "22-54",
+              "22-54",
+              "22-54"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B / Paramotor",
+              "B / Paramotor",
+              "B / Paramotor",
+              "B / Paramotor"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Dynema/Kevlar 0,8/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologado EN B y Paramotor (en todas las tallas) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cinco Colores de Serie:",
+      "colourNames": [
+        "yellow",
+        "white",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "zephyr pw > introduction",
+      "tagline": "voile de paramoteur · intermédiaire",
+      "description": [
+        "La zephyr pw a été une voile intermédiaire reconnue dés sa sortie. Avec le recul, ses qualités de facilité, solidité et performance pour sa catégorie ont fait le régal des pilotes. Le gonflage est un modèle du genre en terme de légèreté et de facilité de contrôle dans cette phase. De plus, sa sécurité passive incomparable en fait une alternative incontournable pour profiter du vol motorisé avec une voile homologuée EN B.",
+        "La zephyr pw se caractérise par sa vitesse élevée bras hauts et son comportement dynamique qui pardonne les erreurs de pilotage.",
+        "Sans aucun doute c’est une voile idéale pour pilote ambitieux à la recherche d’une voile rapide et stable qui veut s’ouvrir de larges horizons dans la pratique du paramoteur."
+      ],
+      "characteristics": [
+        "Voûte prononcée pour améliorer la sécurité à haute vitesse, la stabilité en vol thermique.",
+        "Allongement élevé (5,4) pour un plané optimal.",
+        "Nouvelle disposition du suspentage en 2 étages pour réduire la traînée et améliorer le plané aux vitesses élevées.",
+        "Elévateurs spécifiques pour compenser le couple moteur et optimiser le vol de croisière.",
+        "Nouvelle géométrie du système de freins pour améliorer le virage et diminuer l’effort aux commandes.",
+        "Nouveau profil développé pour améliorer la résistance aux fermetures et le confort d’utilisation.",
+        "Conception 3 lignes avec renforts en kevlar et gain de poids.",
+        "Accélérateur progressif et facile d’utilisation."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,67",
+              "26,45",
+              "28,40",
+              "30,60"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,63",
+              "23,19",
+              "24,90",
+              "26,83"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,55",
+              "11,96",
+              "12,39",
+              "12,86"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,40",
+              "9,73",
+              "10,08",
+              "10,47"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,4",
+              "5,4",
+              "5,4",
+              "5,4"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,08",
+              "4,08",
+              "4,08",
+              "4,08"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "265",
+              "279",
+              "291",
+              "302"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,66",
+              "2,75",
+              "2,85",
+              "2,96"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,50",
+              "0,51",
+              "0,53",
+              "0,55"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "54",
+              "54",
+              "54",
+              "54"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,67",
+              "6,93",
+              "7,19",
+              "7,46"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,5",
+              "5,9",
+              "6,2",
+              "6,4"
+            ]
+          },
+          {
+            "label": "PTV oficial",
+            "unit": "kg",
+            "values": [
+              "60-120",
+              "75-130",
+              "90-145",
+              "100-165"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-54",
+              "22-54",
+              "22-54",
+              "22-54"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40",
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B / Paramotor",
+              "B / Paramotor",
+              "B / Paramotor",
+              "B / Paramotor"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44-40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Dynema/Kevlar 0,8/1,1/1,7/2,1 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida/Kevlar 11 mm"
+        }
+      ],
+      "certification": "Homologuée EN B et Paramotor (XS-S-M-L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Cinq Standard Couleurs :",
+      "colourNames": [
+        "yellow",
+        "white",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/zephyr_pw/01.jpg",
+      "/images/products/zephyr_pw/02.jpg",
+      "/images/products/zephyr_pw/03.jpg"
+    ],
+    "planform": "/images/products/zephyr_pw/planform.gif",
+    "colours": [
+      "/images/products/zephyr_pw/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6572_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6572_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6572_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6562_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6562_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6562_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6564_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6564_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6564_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6586_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6586_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6586_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6582_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6582_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6582_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6587_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6587_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6587_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6604_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6604_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6604_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6663_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6663_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6663_hr.jpg"
+      },
+      {
+        "lr": "/images/products/zephyr_pw/gallery/zephyr_pw_6660_lr.jpg",
+        "mr": "/images/products/zephyr_pw/gallery/zephyr_pw_6660_mr.jpg",
+        "hr": "/images/products/zephyr_pw/gallery/zephyr_pw_6660_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/zephyr_pw/manual.jpg",
+      "pdf": null,
+      "file": "windtech_zephyr_pw_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 999
+}

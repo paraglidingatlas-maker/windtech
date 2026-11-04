@@ -1,0 +1,825 @@
+{
+  "slug": "bali-2",
+  "oldSlug": "bali-2",
+  "name": "Bali-2",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bali-2 > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "The Bali-2 is the best paraglider we have ever designed in 25 years of company history. This is a new intermediate wing for all recreational pilots, very easy to use and with the best performances in its class. A new profile equipped with a shark nose make the wing better than its predecessor in all aspects.",
+        "The Bali-1 had a great reputation and was already a king in its class but now safety at high speed is where Bali-2 excels. The new wing glides more and is faster, moreover it has a great behavior in turbulent air. We have also improved handling and now turns with the Bali-2 are tighter and more accurate making possible to go up in any thermal, even in broken ones. This is a wing you feel comfortable since the first minute and you can achieve any XC flight you ever dreamt of.",
+        "With better glide and speed the new Bali-2 outperforms any wing in this category. We have chosen an innovative profile and a optimum line plan with few lines so we accomplished a minimum induced and parasite drag. We have also work on the sink rate making a floater wing with lots of speed at the same time. Brake pressure is light and the wing reacts quickly to any brake input. Brake travel is quite long and is very forgiving when braking too much.",
+        "It has a low aspect ratio, only 5.66 so is clearly in the middle of EN-B certified wings. Bali-2 is a very accessible wing but competes in performances with the big brothers, this is wings certified EN-C. Many times, you will find out that the speed and glide angle when flying at full speed into the wing or in turbulent conditions has no concurrent."
+      ],
+      "characteristics": [
+        "Shark Nose on the leading edge making possible more pressure in turbulent air and a great glide ratio at full speed. Leading edge opening are smaller and placed differently improving performance and low speed flying. Wing is very collapse resistant.",
+        "New profile and new arch. The vault is flatter in the middle and has a more balanced and constant arch toward the wing tips for a slightly increased aspect ratio. This feature improves stability and pitch control. Launching is easier now and the pilot feels the wing closer at all moments.",
+        "The Bali-2 is lighter than its predecessor making inflation better and a great response when tucking. Rods on the C lines are gone. This makes packing simpler and neater. Maintenance is easier now when packing away the glider.",
+        "C riser for piloting at high speed. The back riser is equipped with special handles to control the wing, transmitting the turbulent first and acting well in advance to prevent collapses. This also makes a better glider when flying under a cloud street or when doing dolphin flying",
+        "Miniribs in trailing edge improving turns at low speed and sink rate during turbulent and weak thermal flying.",
+        "Optimized construction in all details such as leading edge cross rods battens, socket Velcro for debris/sand cleaning, puffy handles equipped with swivels or thin sheathed lines that reduce parasite drag to a minimum and improve material fatigue over the long term and are more resistant to abrasion.",
+        "Efficient and smooth 2-phase speed system. Thanks to its unique profile the Bali-2 can be very efficiently accelerated with little effort. In addition, the Bali-2 has a variable ratio speed system. This means that the speed bar travel and pressure can be changed to suit the pilot’s anatomy: smooth, 3:1 ratio when the legs are bent, and efficient, more direct 2:1 with outstretched legs. Very easy to choose the best glide ratio depending on the air mass."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.4",
+              "26.7",
+              "28.1",
+              "30.6"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.10",
+              "22.80",
+              "24.25",
+              "26.15"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.88",
+              "12.35",
+              "12.71",
+              "13.22"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "9.43",
+              "9.79",
+              "10.11",
+              "10.60"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.66",
+              "5.66",
+              "5.66",
+              "5.66"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.2",
+              "4.2",
+              "4.2",
+              "4.2"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.57",
+              "2.68",
+              "2.76",
+              "2.87"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.97",
+              "7.27",
+              "7.48",
+              "7.77"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "219",
+              "229",
+              "237",
+              "245"
+            ]
+          },
+          {
+            "label": "*canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.2",
+              "5.4",
+              "5.7",
+              "5.9"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "upper & lower surface",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "supported ribs",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "unsupported and diagonal ribs",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "main lines",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "mid and upper lines",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "risers",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Certified EN B in sizes XS, S, M and L with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "orange-red",
+        "lime-blue",
+        "purple-orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Summer 2017",
+          "image": "/images/products/bali-2/reviews/pvl_102_cover_icon.jpg",
+          "excerpt": "His name does justice to this wing, bold as a Hindu demon, Bali God usurped the sky and endeavored to please all desires. And Vishnu impressed, he allowed him to visit us once a year ever after rising from hell. The sky of Bali 2 are its performances and the harmony of its handling and reactions. Easy for a B*, with a amazing performance for an intermediate B…",
+          "body": "![](/images/products/bali-2/reviews/pvl_102_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Bali-2»**\nHis name does justice to this wing, bold as a Hindu demon, Bali God usurped the sky and endeavored to please all desires. And Vishnu impressed, he allowed him to visit us once a year ever after rising from hell.\n\nThe sky of Bali 2 are its performances and the harmony of its handling and reactions. Easy for a B\\*, with a amazing performance for an intermediate B. It displays all the tricks and technology of the current days: shark nose, crossed rods, mini-ribs back, double 3D pattern and very low drag on the line plan. A 3 riser hybrid wing with a modern accelerator (that does not penalize at all the performances) and makes you want to use it with its great stability and glide.\n\n![](/images/products/bali-2/reviews/pvl_102_01.jpg)\n\nThe brake is precise and homogeneous, it is neither too nervous nor too lazy, it turns well, it banks and it shoots what you ask for it, it behaves well in a dynamic slope as well as in thermal, because it is agile and goes up in a great way thanks to a larger size. The profile is thin and the trapezoidal opening catch the flow well at any regimen. Very few lines, the bottom floor is in Dyneema with sheath and top floor is in aramida unsheathed. Only two lines per side in the front riser (each range of different colors for better preparation). It is allowed to pilot with the Ces riser and the brake handle has a ball to take it with precision and to be able to carry the control a little long (something necessary to allow the good work of the accelerator).\n\nIt is the best Windtech wing that I have flown in the about 25 years of this Asturian and international brand. It enjoys the best performance-easeness ratio of all its models. Congratulations to Álvaro Valdés, Gabriel Cañada and the entire Windtech family. If the first Bali was dominant in the Club class, Bali 2 expands its range of users with more performance and balance.\n\n**Bali, King of the Sky**\n\n![](/images/products/bali-2/reviews/pvl_102_02.jpg)\n\nBali was forged an enviable reputation at the hands of Borja Rodríguez and Gabriel Cañada in the last Spain National Championship for their performance and results, to the point of hearing \"that the sail should be rigged\" by how it performs. However his new Bali-2 even glides more than first version.\n\nAnd it is easier also, more homogeneous and solid, super-all in thermal and turbulence. It maintains a good twist, which lets it buckle, bite and turn comfortable with any radio or bank.\n\nThe inflation is a little technical, because it has only 2 lines in the A front riser on each side, when it goes up without wind, the stabilo (ears) tend to stay hanging, which is favorable when there is more wind to smooth the loading and reduce the traction, but it demands a little more time to fully inflate the canopy when taking off, as the center inflate ahead of the wing tips.\n\n![](/images/products/bali-2/reviews/pvl_102_03.jpg)\n\nIts design offers all the technology of the moment: a new profile with shark's nose, in which the mouth has a gap of only 2 cm. Usually it is 4 cm in the other models. That leaves the profile clean and efficient. In addition, the accelerator goes up in the back more than normal, which changes the profile and it gains stability. If there is something in which the Bali2 excels is in its glide in accelerated flight. It even glides more than when flying it hands up and maintains a very high glide all the time up to its maximum speed (50 km/h).\n\nThe canopy has double 3D ballooning on the leading edge top surface, it has mini-ribs at the trailing edge, the hook up points are well separated and the brake ones also, the result is the paraglider with less meters consumption of lines of the whole category. This also results in its good glide ratio and minimum sink rate.\n\nIt combines sheated lines with unsheathed lines and minimize the number of lines that go down to the risers. Although in the Bali-2 has little more meters of lines, which makes it more homogeneous and solid.\n\nMade of Skytex fabric and lines in Dyneema and Aramida, it has good materials and bottom lines are sheated (which is welcome in our take-offs).\n\nThey have removed the rear rods (to lighten and simplify the packing).\n\nThe trapezoidal mouths are of generous size and the stabilo has a new cut and twist. Inside the diagonals and ribs form a structure that feels rigid.\n\n**In flight**\nSurprising, on the one hand it is easy to fly, it does not differ much from what you can expect from an intermediate B wing, but you can feel right away note the high performance point they have wanted to achieve. With a lot of brake input, in turn or straight flight, you feel some bending or movement of the planform with respect to the pilot on the vertical axis (wink). Needs little brake for normal piloting. It responds early to rolling and does not shoot forward too much. Its profile is very narrow if we compare it with the old profiles (less than 16% of thickness compared to 17.5% that had the Fenix).\n\nIts spiral stability does not accelerate the spin but does not kill it too, so it is easy to keep rolling and turning in steady bank angle. At the most it will be necessary to release a bit of the outer brake to close the turn or you can release a little bit both brakes at the same time to avoid slowing down the turn. It is very easy to fly for its performances and does not require a lot of attention in spite of having a accurate and precise handling but it is not as demanding as a B+ and it doesn’t move as much. This wing is not in the top of the category for piloting skills.\n\n![](/images/products/bali-2/reviews/pvl_102_04.jpg)\n\n*Elliptical shape with aligned and stretched straight wingtips (with a rod tip). Large mouths, sawtooth. 5 ribbons transverse load.*\n\nIt invites to fly hands up because its great glide and does not oscillate at all. And if you like to push the pedal you will glider even more.\n\nIt is possible to pilot with the back risers, in the test unit it carried a small handle that will be replaced in the serial one by a ball or another piece in the risers. It also carries another ball in the brake handle to shorten the extra centimeters of the brake travel (necessary for proper speed system operation).\n\nThere will be a light version Balilai 2, which will weigh between 3.5 and 4.5 kg (according to size), is about 1.5 kg less than Bali-2.\n\nIts four sizes have narrow and overlapping weight range, so it will be easy to find one that fits your load preferences well. We have tested the large size 5 kg below the maximum weight and it is perfect, it climbs well in thermal and being a model with the surfaces of a little big in the planform, it allows to slow the flight and provides an excellent performance when soaring a slope and thermal flying.\n\nIf we have something to criticize are the big ears, because having only 2 lines, they are big, noisy and move a lot. They do slow down the wing and open alone very quickly, but do not compromise the piloting or change direction.\n\nBali-2 has it all the points to be a great success for Windtech.\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *Inflated, light, only 2 cords in the A's*\n\n• •\n\nInitiation of the turn : *progressive, non-aggressive*\n\n• • •\n\nTurn reversal : *gradual, homogeneous*\n\n• • •\n\nTurns in very slow flight : *medium physical, easy*\n\n• • •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *long brake, hardens*\n\n• • •\n\nNormal flight : *stable, muffled*\n\n• • •\n\nAccelerated flight : *maintains the best glide*\n\n• • •\n\nPitch : *climbing a bit, positive moment*\n\n• • •\n\nRoll : *easy banking, staying well*\n\n• • •\n\nTurns : *balanced, comfortable, without correction*\n\n• • •\n\nStall : *control very down, predictable*\n\n• • •\n\nTension : *solid, somewhat flexible in yawing*\n\n• •\n\n**Performance (Bali-2)**\n\nWing loading\n\n115 kg (3,75 kg/m2)\n\nMinimum speed\n\n24 Km/h\n\nSink rate 50% brake: 1,15 m/s\n\n34 Km/h\n\nMaximum glide speed\n\n39 Km/h\n\nMaximum speed (100% accelerator)\n\n50 Km/h\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bali-2 > introducción",
+      "tagline": "deportiva · intermedia",
+      "description": [
+        "La Bali-2 es sin duda el mejor parapente que hemos deseado en estos 25 años. Es una vela intermedia para la gran mayoría de pilotos, muy fácil de usar pero con las mejores prestaciones en la categoría de velas intermedias homologadas EN-B.",
+        "Un nuevo perfil equipado con morro de tiburón mejora en todos los aspectos a su antecesora, la famosa y apreciada Bali, aumentado la seguridad sobre todo a velocidades altas. La nueva Bali-2 corre más, planea más y aguanta mucho más en condiciones turbulentas. Además, la maniobrabilidad ha mejorado mucho, siendo más preciso y con giros más cerrados lo que le permite ascender en cualquier térmica, por muy rotas que sean. Sin duda un parapente con el que te sientes bien desde el primer momento y que te permitirá alcanzar los mayores retos en los vuelos de distancia.",
+        "Con más planeo y velocidad la Bali-2 supera claramente a las otras velas de este nivel gracias a lo acertado de su nuevo perfil y lo optimizado que está el suspentaje que reduce enormemente la resistencia parásita La tasa de caída es algo que también hemos trabajado al máximo para conseguir un parapente flotón a la vez que rápido. Los frenos son ligeros y la vela responde inmediatamente a cualquier acción sobre el freno que es a la vez largo y perdona claramente cualquier sobremando.",
+        "Con un alargamiento moderado de 5.66 se mantiene en el medio de la clase de velas homologadas EN-B. Así todo se trata de una vela que, a la vez que accesible, compite sin ningún problema con sus hermanas mayores homologadas EN-C y en muchos casos su velocidad y planeo cuando va acelerada a tope no tiene rival a poco que volemos en condiciones turbulentas o contra el viento.",
+        "Un parapente que hay que probar en tu distribuidor Windtech más cercano."
+      ],
+      "characteristics": [
+        "Morro de tiburón en el borde de ataque que permite una mayor cohesión en turbulencias y un gran planeo a altas velocidades. Las aberturas del borde de ataque se han reducido y se ha optimizado su posición. Esto aumenta las prestaciones, pero también mejora el vuelo a velocidades lentas y la presión general del parapente que hace que sea muy resistente a las plegadas.",
+        "Nuevo perfil y nueva bóveda. La bóveda se aplana y es más progresiva en los extremos para mejorar el alargamiento proyectado y la estabilidad y control de alabeo. Los despegues son aún más sencillos y transmite un mejor control al piloto en todo momento.",
+        "La nueva Bali-2 es más ligera que la anterior contribuyendo a un mejor inflado a una respuesta mejor en las plegadas. Se han eliminado los sables de las C’es haciendo más sencillo el mantenimiento y el plegado por cajones.",
+        "Pilotaje con las C’es a alta velocidad. Unos mandos en las bandas traseras permiten pilotar con estas bandas, anticipándose a la turbulencia y mejorando prestaciones en vuelos bajo calles de nubes y delfineando entre térmicas.",
+        "Mini costillas en el borde de fuga para mejorar la precisión en el giro a baja velocidad y la tasa de caída en situaciones de térmica débil o rota.",
+        "Construcción optimizada con Rigid Foil cruzado en el borde de ataque; velcros de vaciado de suciedad en el estabilo; puños de freno acolchados y con quita vueltas y líneas finas abajo con funda que permiten reducir la resistencia parásita a la mínima expresión, mejoran la durabilidad y son más resistentes a la abrasión y el desgaste.",
+        "Acelerador eficiente en dos fases. Gracias a un perfil especial la Bali-2 puede ser acelerada de manera eficaz con poco esfuerzo. Además, la Bali-2 tiene un acelerador con variado. Esto es que la presión y recorrido del acelerador cambia para adaptarse a la anatomía del piloto: suave, con una relación de 3:1 cuando las piernas están dobladas y una relación 2:1 eficaz y más directa con las piernas extendidas. Es muy fácil escoger el mejor planeo según la masa de aire."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24,4",
+              "26,7",
+              "28,1",
+              "30,6"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,10",
+              "22,80",
+              "24,25",
+              "26,15"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,35",
+              "12,71",
+              "13,22"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "9,43",
+              "9,79",
+              "10,11",
+              "10,60"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,66",
+              "5,66",
+              "5,66",
+              "5,66"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consumo líneas",
+            "unit": "m",
+            "values": [
+              "219",
+              "229",
+              "237",
+              "245"
+            ]
+          },
+          {
+            "label": "*peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,2",
+              "5,4",
+              "5,7",
+              "5,9"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extradós & intradós",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "costillas con anclaje",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "costillas sin anclaje y diagonales",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "lineas principales",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "lineas medias y superiores",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "bandas",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas XS, S, M y L) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "orange-red",
+        "lime-blue",
+        "purple-orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, verano 2017",
+          "image": "/images/products/bali-2/reviews/pvl_102_cover_icon.jpg",
+          "excerpt": "Su nombre le hace justicia, audaz como un demonio hindú, Bali usurpó el cielo y se empeñó en complacer todos los deseos. Y Visnú impresionado, le concedió visitarnos una vez al año desde entonces subiendo de los infiernos. El Cielo de la Bali 2 son sus prestaciones y la armonía de su manejo y reacciones. Fáciles para una B alta, con un rendimiento alto para una B media…",
+          "body": "![](/images/products/bali-2/reviews/pvl_102_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Bali-2»**\nSu nombre le hace justicia, audaz como un demonio hindú, Bali usurpó el cielo y se empeñó en complacer todos los deseos. Y Visnú impresionado, le concedió visitarnos una vez al año desde entonces subiendo de los infiernos.\n\nEl Cielo de la Bali 2 son sus prestaciones y la armonía de su manejo y reacciones. Fáciles para una B alta, con un rendimiento alto para una B media. Despliega todo el arnsenal de trucos y tecnología del momento: morro de tiburón, varillas cruzadas, mini-costillas atrás, patronaje 3D doble y muy poco suspentaje. Una 3 bandas híbrida con un acelerador actual (que no penaliza casi el rendimiento) e invita a pisarlo por su gran estabilidad y planeo.\n\n![](/images/products/bali-2/reviews/pvl_102_01.jpg)\n\nEl freno es preciso y homogéneo, no resulta nerviosa ni perezosa, gira bien, inclina y abate lo que le pidas, se defiente bien en la ladera y térmica, porque es ágil y sube estupendo, gracias a unas tallas generosas. El perfil es delgado y las bocas trapezoidales atrapan bien el flujo a cualquier régimen. Muy pocos cordinos, abajo de Dyneema con funda y arriba en aramida sin funda. Solo dos líneas por lado en la banda delantera (cada rango de distintos colores para una mejor preparación). Se deja pilotar con las Ces y el puño de freno tiene una bola para tomarlo con precisión y poder llevar el mando un poco largo (algo necesario para permitir el buen trabajo del acelerador).\n\nEs la mejor vela de Windtech que he volado en los cerca de 25 años de esta marca asturiana e internacional. Goza de la mejor relación rendimiento-facilidad de todos su modelos. Felicidades para Álvaro Valdés, Gabriel Cañada y toda la familia Windtech. Si la primera Bali fue intratable en la clase Club, la Bali 2 amplía su abanico de usuarios con más rendimiento y equilibrio.\n\n**Bali «Rey del Cielo»**\n\n![](/images/products/bali-2/reviews/pvl_102_02.jpg)\n\nLa Bali se forjó una reputación envidiable a manos de Borja Rodríguez y Gabriel Cañada en el último Campeonato de España por sus prestaciones y resultados, hasta el punto de escuchar “que la vela debía estar trucada” por como rendía. Pues esta nueva Bali2 aun planea más que la uno.\n\nY resulta más fácil también, más homogénea y sólida, sobretodo en térmica y turbulencia. Mantiene un buen giro, que deja alabear, morder y girar cómoda con cualquier radio o banqueo.\n\nEl inflado es un poco técnico, porque al tener solo 2 cordinos en la banda delantera A a cada lado, cuando sube sin viento, las puntas (las orejas) tienden a quedarse colgando, lo que resulta favorable cuando hay más viento para suavizar la toma de carga y reducir la tracción, pero pide un poco más de carrera para conformarla del todo si salimos sin viento, ya que el centro se arma pronto.\n\n![](/images/products/bali-2/reviews/pvl_102_03.jpg)\n\nSus diseño ofrece toda la tecnología del momento: nuevo perfil con morro de tiburón, en el que el escalón de las bocas solo baja 2 cm, frente a los 4 cm habituales de otros modelos. Eso deja el perfil limpio y eficiente. Además, el acelerador sube un poco de atrás, lo que modifica el perfil y gana estabilidad. Si hay algo en lo que la Bali2 destaque sobremanera es en su planeo en vuelo acelerado. Incluso planea más que llevándola a frenos libres y mantiene un planeo muy alto hasta su velocidad máxima (de 50 km/h).\n\nLa vela tiene doble costura de patronaje 3D en el extradós delantero, lleva mini-costillas en el borde de salida, los anclajes del suspentaje van bien separados y los del freno también, para dar como resultado una de las velas con menos metros de suspentaje de toda la categoría. Eso también redunda en su buen planeo y tasa de caída mínima.\n\nCombina suspentaje con funda y sin funda y reduce al mínimo posible el número de líneas que bajan hacia las bandas. Aunque en este modelo, han aumentado un poco la cohesión añadiendo unos metros más, lo que la hace más homogénea.\n\nFabricada en tejido Skytex y cordinos en Dyneema y aramida, tiene buenos materiales y cordinos con funda abajo (lo que se agradece en nuestros despegues).\n\nLe han quitado las varillas traseras (para aligerarla y simplificar el plegado).\n\nLas bocas trapezoidales, de tamaño generoso y el estabilo con un nuevo corte y torsión. Por dentro las diagonales y transversales forman una estructura que se siente sólida.\n\n**En vuelo**\nSorprendente, por un lado es fácil de volar, no difiere mucho de lo que puedes esperar de una B media, pero se nota el punto de alto rendimiento que han querido darle. Con mucho freno, en giro o vuelo recto, empieza a percibirse algo de flexión o movimiento de la planta respecto al piloto, en el eje vertical (guiñada). Necesita poco mando para el pilotaje normal, responde pronto al alabeo y no abate demasiado. Su perfil es muy estrecho si lo comparamos con los perfiles antiguos (menos de un 16% de espesor frente al 17,5% que tenía la Fenix).\n\nSu estabilidad espiral no acelera el giro pero tampoco lo neutraliza demasiado, así que resulta fácil mantener el alabeo y el viraje en térmica estable. A lo sumo habrá que subir el mando exterior para dejarla morder más, o subir un poco ambos mandos para que no se ralentize demasiado a la salida del giro. Su pilotaje es fácil para sus prestaciones, no pide mucha atención y aunque resulta fino y preciso, no exige ni se mueve como una B alta, ni va al límite de la categoría.\n\n![](/images/products/bali-2/reviews/pvl_102_04.jpg)\n\n*Forma elíptica con estabilos rectos alineados y tensos (con una varilla en la punta). Bocas grandes, en diente de sierra. 5 cintas de carga transversales.*\n\nInvita a llevarla a frenos libres porque planea bien y oscila poco, y si te gusta acelerar, todavía vas a planear más si cabe.\n\nSe puede pilotar con las bandas traseras, en la vela probada llevaba una pequeña asa que será sustituida en la serie por una bolita u otra pieza en la banda. También lleva otra bolita en el puño del freno para poder acortar el recorrido muerto del mando (necesario para el buen funcionamiento del acelerador).\n\nExistirá una versión ligera Balilai 2, que pesará entre 3,5 y 4,5 kg (según talla), es alrededor de 1,5 kg menos que la Bali 2.\n\nSus cuatro tallas tienen los rangos de pesos estrechos y solapados, por lo que será fácil encontrar una que encaje bien con tus preferencias de carga. Hemos probado la talla grande 5 kg por debajo del peso máximo y va perfecta, sube bien en térmica y al ser un modelo con las superficies de planta un poco grandes, permite ralentizar el vuelo y brinda un rendimiento excelente en ladera y térmica.\n\nSi algo tenemos que criticar son las orejas, porque al tener solo 2 cordinos, salen grandes, ruidosas y se agitan (no se están quietas), bajan la velocidad y abren casi solas de forma rápida, pero no comprometen el pilotaje ni la trayectoria.\n\nLa Bali 2 lo tiene todo para ser un gran éxito para Windtech\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado, *ligero, sólo 2 cordinos en las A's*\n\n• •\n\nInicio de viraje, *progresivo, no agresivo*\n\n• • •\n\nInversión de giro, *gradual, homogénea*\n\n• • •\n\nGiro muy lento, *medianamente físico, fácil*\n\n• • •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento, *freno largo, endurece*\n\n• • •\n\nVuelo normal, *estable, amortiguado*\n\n• • •\n\nVuelo rápido, *mantiene el mejor planeo*\n\n• • •\n\nCabeceo, *trepa un poco, momento positivo*\n\n• • •\n\nAlabeo, *banqueo fácil, se mantiene bien*\n\n• • •\n\nGiro, *equilibrado, cómodo, sin corrección*\n\n• • •\n\nPérdida, *el mando muy abajo, previsible*\n\n• • •\n\nTensión, *sólida, algo flexible en guiñada*\n\n• •\n\n**Prestaciones (Bali-2)**\n\nVelocidades de Carga\n\n115 kg (3,75 kg/m2)\n\nMínima\n\n24 Km/h\n\nTasa de caída mínima 50% freno: 1,15 m/s\n\n34 Km/h\n\nVelocidad de máxima de planeo\n\n39 Km/h\n\nMáxima: 100% acelerador\n\n50 Km/h\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bali-2 > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "La Bali-2 est sans aucun doute le meilleur parapente que nous ayons développé au cours de ces 25 années. C'est une voile intermédiaire destinée à la grande majorité des pilotes, d'une grande facilité de prise en main avec des prestations au plus haut niveau de la catégorie.",
+        "Un nouveau profil combiné avec un Shark Nose améliore tous les domaines, déjà appréciés, de la fameuse Bali première génération, avec en particulier une augmentation de la sécurité à haute vitesse. La nouvelle Bali-2 est plus homogène, a plus de rendement dans toute la plage de vitesse et plus de stabilité en turbulence. De plus, le virage déjà très bon, a été encore amélioré en permettant une exploitation maximale des ascendances même les plus désordonnées. Sans aucun doute un parapente qui s'apprécie dès les premiers vols et ouvre la voie aux meilleurs vols de distance.",
+        "L'augmentation du plané et de la vitesse la positionne clairement dans le haut de la catégorie en termes de performances. Le rendement du nouveau profil et l'optimisation du suspentage améliorent la résistance induite et parasite. Le taux de chute a été aussi particulièrement travaillé afin d'offrir une aptitude à flotter dans la masse d'air en conditions hétérogènes. La réponse aux freins est légère et immédiate avec un retour d'informations qui permet d'éviter les erreurs de pilotage.",
+        "Avec un allongement modéré de 5.66 la Bali 2 se situe dans le milieu de la classe EN B. Cependant, du fait de ses performances tant en vitesse, qu'en plané accéléré, elle peut se frotter sans complexe à ses consœurs de l'homologation supérieure (EN C) ; avec plus de sérénité en conditions turbulentes ou contre le vent.",
+        "A essayer chez votre revendeur Windtech le plus proche."
+      ],
+      "characteristics": [
+        "Shark Nose en bord d'attaque pour une meilleure cohésion en turbulence et un meilleur plané accéléré. Les ouvertures en bord d'attaque ont été réduites et leur position optimisée. Cela se traduit par une augmentation des prestations en améliorant le comportement à basse vitesse, mais aussi à haute vitesse par une meilleure pression générale du parapente afin d'offrir plus de résistance aux fermetures.",
+        "Nouveau profil et nouvelle voûte. La voûte est plus aplatie et plus progressive vers les extrémités pour améliorer l'allongement projeté, la stabilité et le contrôle en tangage. La phase de décollage est plus facile avec un meilleur retour d'informations au pilote durant la prise en charge.",
+        "La nouvelle Bali 2 est plus légère que la version antérieure, contribuant ainsi à un meilleur gonflage et une meilleure réponse aux fermetures. Les joncs au niveau des C ont été supprimés rendant ainsi le pliage plus facile.",
+        "Pilotage aux C a haute vitesse. Des poignées sur les C permettent un pilotage direct afin d'anticiper les mouvements de la voile en turbulence, en particulier pour optimiser le rendement accéléré lors des transitions.",
+        "Mini nervures en bord de fuite pour améliorer la précision en virage, en particulier à basse vitesse, mais aussi optimiser le taux de chute en conditions marginales.",
+        "Construction optimisée dans les plus petits détails. Joncs croisés en bord d'attaque, ouvertures de vidage sur les stabilo, poignées de freins confort, élévateurs avec poulies accélérateur intégrées et poignées C dédiées, induction spéciale sur les suspentes gainées pour un meilleur rendement dans le temps et résistance à l'abrasion.",
+        "Accélérateur efficace en deux phases. Grace à un profil unique, la Bali-2 peut être accélérée de manière efficace avec peu d'effort. En outre, le Bali-2 a un accélérateur évolutif. En fonction du débattement de l'accélérateur, la pression varie tout au long de sa course : doux sur le premier tiers quand les jambes sont justes fléchies, puis plus présent et progressif à partir du deuxième tiers jusqu'à l'extension complète des jambes. Ceci, afin de rendre l'utilisation de l'accélérateur plus facile et intuitif dans l'exploitation de la masse d'air."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,4",
+              "26,7",
+              "28,1",
+              "30,6"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,10",
+              "22,80",
+              "24,25",
+              "26,15"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,35",
+              "12,71",
+              "13,22"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,43",
+              "9,79",
+              "10,11",
+              "10,60"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,66",
+              "5,66",
+              "5,66",
+              "5,66"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "corde max.",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consommation en ligne",
+            "unit": "m",
+            "values": [
+              "219",
+              "229",
+              "237",
+              "245"
+            ]
+          },
+          {
+            "label": "*poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,2",
+              "5,4",
+              "5,7",
+              "5,9"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extrados & intrados",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "profils principaux",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "profils secondaires",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "suspentes supérieures et moyennes",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Homologuée EN B (XS, S, M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "orange-red",
+        "lime-blue",
+        "purple-orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/bali-2/01.jpg",
+      "/images/products/bali-2/02.jpg",
+      "/images/products/bali-2/03.jpg"
+    ],
+    "planform": "/images/products/bali-2/planform.gif",
+    "colours": [
+      "/images/products/bali-2/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040376_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040376_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040376_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_181910_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_181910_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_181910_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040371_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040371_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040371_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040394_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040394_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040394_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040367_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040367_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040367_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040389_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040389_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040389_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_4206_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_4206_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_4206_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_4201_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_4201_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_4201_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_4204_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_4204_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_4204_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040479_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040479_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040479_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040457_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040457_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040457_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040460_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040460_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040460_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040487_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040487_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040487_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040501_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040501_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040501_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040499_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040499_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040499_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040497_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040497_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040497_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040529_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040529_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040529_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali-2/gallery/bali-2_1040507_lr.jpg",
+        "mr": "/images/products/bali-2/gallery/bali-2_1040507_mr.jpg",
+        "hr": "/images/products/bali-2/gallery/bali-2_1040507_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "WtG2QEyhbVk",
+      "BOG-2CTSRgQ"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/bali-2/manual.jpg",
+      "pdf": "/images/products/bali-2/windtech-bali-2_manual.pdf",
+      "file": "windtech-bali-2_manual.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

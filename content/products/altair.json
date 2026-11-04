@@ -1,0 +1,865 @@
+{
+  "slug": "altair",
+  "oldSlug": "altair",
+  "name": "Altair",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "altair > features",
+      "tagline": "beginner · entry level",
+      "description": [
+        "Altair is a solid paraglider. It is certified A class. It guarantees the highest safety standards among recreational and beginners paragliders.",
+        "The new airfoil enables a great handling in thermal flying and it’s very forgiving making very difficult to stall the wing or to find any negative tendency when using all the brake travel.",
+        "Take off is extremely easy thanks to the battens of the leading edge -Rigid Foil System- and has no tendency to shoot forward making possible to ground control easily the canopy in different conditions.",
+        "All this makes the Altair as the first choice to enter in the paragliding world and progress very fast without any stress or concern about the safety."
+      ],
+      "characteristics": [
+        "Paraglider equipped with 3 risers and a special baby A riser for big ears and a soft and progressive speed system.",
+        "V ribs profiles to reduce line consumption and increase performances at high speed.",
+        "Rigid Foil System placed in the leading edge. Nylon wires battens make the canopy lighter and improve drastically the inflation and the canopy internal pressure.",
+        "Closed vault improves wing shape and handling. The wing has an immediate response pitch changes when turning.",
+        "A class certified"
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.61",
+              "28.46",
+              "30.50",
+              "32.62"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "23.80",
+              "25.46",
+              "27.28",
+              "29.17"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.40",
+              "11.80",
+              "12.22",
+              "12.63"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9.86",
+              "10.21",
+              "10.55"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.89",
+              "4.89",
+              "4.89",
+              "4.89"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.82",
+              "3.82",
+              "3.82",
+              "3.82"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.91",
+              "3.01",
+              "3.12",
+              "3.23"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.82",
+              "7.06",
+              "7.33",
+              "7.62"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.55",
+              "5.7",
+              "5.9",
+              "6.1"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "all-up weight motor",
+            "unit": "kg",
+            "values": [
+              "60-115",
+              "75-135",
+              "90-145",
+              "105-165"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "A/DGAC",
+              "A/DGAC",
+              "A/DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7/1.8 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN A (sizes S, M, L) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "beginner · entry level",
+      "blurb": "The first choice to enter in the paragliding world and progress very fast without any stress or concern about the safety."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "altair > introducción",
+      "tagline": "iniciación · nivel básico",
+      "description": [
+        "Altair es nuestro nuevo parapente de escuela y para pilotos nuevos.",
+        "Es un parapente de hinchado y despegue fácil (aún sin viento) debido a la incorporación de un Rigid foil con sables en el borde de ataque, un giro eficaz y amplio recorrido de frenos que impide errores de sobremando. Su vuelo es muy amortiguado, aun en aire turbulento.",
+        "Con el se puede aprender y progresar en todas las modalidades del vuelo, desde la ladera a la térmica, pues su diseño esta concebido para volar con la máxima seguridad en todo tipo de situaciones.",
+        "Homologado en clase A, garantiza el mayor nivel de seguridad entre los parapentes de iniciación e intermedios.",
+        "Todo esto hace que el Altair sea la mejor opción como vela de iniciación para introducirse en el mundo del parapente y progresar de manera rápida y segura."
+      ],
+      "characteristics": [
+        "Planta, bóveda y perfil concebidas para darle la máxima presión y estabilidad.",
+        "Tres bandas con separador para las orejas y acelerado desmultiplicado de facil utilización.",
+        "Diagonales entre las costillas para reducir el número de líneas y aumentar las prestaciones.",
+        "Rigid Foil System en el borde de ataque: sables de nylon que permiten mejorar el inflado, aligerar la vela y definir mejor su perfil.",
+        "Sistema de fruncido en los anclajes de los frenos: deja un borde de fuga muy limpio y permite mas eficacia del freno y menos líneas.",
+        "Acelerador con el recorrido limitado a una velocidad segura.",
+        "Homologado nivel A E.N"
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25,61",
+              "28,46",
+              "30,50",
+              "32,62"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "23,80",
+              "25,46",
+              "27,28",
+              "29,17"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,40",
+              "11,80",
+              "12,22",
+              "12,63"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9,86",
+              "10,21",
+              "10,55"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,89",
+              "4,89",
+              "4,89",
+              "4,89"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,82",
+              "3,82",
+              "3,82",
+              "3,82"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "3,01",
+              "3,12",
+              "3,23"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,82",
+              "7,06",
+              "7,33",
+              "7,62"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,55",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "peso en vuelo - motor",
+            "unit": "kg",
+            "values": [
+              "60-115",
+              "75-135",
+              "90-145",
+              "105-165"
+            ]
+          },
+          {
+            "label": "vel. mín-max*",
+            "unit": "",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "A/DGAC",
+              "A/DGAC",
+              "A/DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7/1,8 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologado EN A (tallas S, M y L) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "iniciación · nivel básico",
+      "blurb": "La mejor opción como vela de iniciación para introducirse en el mundo del parapente y progresar de manera rápida y segura…"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "altair > introduction",
+      "tagline": "débutant · niveau d'entrée",
+      "description": [
+        "Altair est notre nouvelle voile d’apprentissage et de progression.",
+        "C’est une voile qui se caractérise par un gonflage et un décollage facile (même sans vent) grâce à la présence de joncs rigides en bord d’attaque, un virage progressif et efficace, un débattement aux freins qui évite toute sortie intempestive du domaine de vol et un niveau d’amortissement élevé, même en aérologie turbulente.",
+        "Le programme de cette voile permet d’apprendre et de progresser dans tous les domaines de vol, de la pente école au vol de pente et thermique; grâce à une conception sans concession pour une sécurité maximale en tout types de conditions attesté par son homologation EN A.",
+        "Toutes ces qualités font de l’Altair une aile d’initiation et de progression incontournable dans ce segment."
+      ],
+      "characteristics": [
+        "Conception de la forme et du profil pour un maximum de pression et de stabilité.",
+        "Elévateurs 3 branches avec séparation dédiée pour les oreilles, accélérateur démultiplié pour une utilisation facile.",
+        "Diagonales inter caissons pour diminuer les points d’encrage des suspentes et augmenter les prestations.",
+        "Rigid Foil System en bord d’attaque : joncs plastiques qui permettent un meilleur gonflage, alléger la voile et donner une meilleure définition du profil.",
+        "Anneaux tenseurs sur les freins afin d’offrir une plus grande efficacité avec moins de lignes et une définition parfaite du bord de fuite",
+        "Accélérateur avec une course limitée pour une vitesse max accessible en toute sécurité.",
+        "Homologation EN A"
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,61",
+              "28,46",
+              "30,50",
+              "32,62"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "23,80",
+              "25,46",
+              "27,28",
+              "29,17"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,40",
+              "11,80",
+              "12,22",
+              "12,63"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9.53",
+              "9,86",
+              "10,21",
+              "10,55"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,89",
+              "4,89",
+              "4,89",
+              "4,89"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,82",
+              "3,82",
+              "3,82",
+              "3,82"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "3,01",
+              "3,12",
+              "3,23"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,82",
+              "7,06",
+              "7,33",
+              "7,62"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,55",
+              "5,7",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "43-63",
+              "58-83",
+              "73-93",
+              "88-113"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "PTV - moteur",
+            "unit": "kg",
+            "values": [
+              "60-115",
+              "75-135",
+              "90-145",
+              "105-165"
+            ]
+          },
+          {
+            "label": "v. max-min*",
+            "unit": "km/h",
+            "values": [
+              "20-48",
+              "20-48",
+              "20-48",
+              "20-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "A/DGAC",
+              "A/DGAC",
+              "A/DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7/1,8 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN A (tailes S,M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "débutant · niveau d'entrée",
+      "blurb": "Notre voile d’apprentissage et de progression. Une aile d’initiation et de progression incontournable dans ce segment…"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/altair/01.jpg",
+      "/images/products/altair/02.jpg",
+      "/images/products/altair/03.jpg"
+    ],
+    "planform": "/images/products/altair/planform.gif",
+    "colours": [
+      "/images/products/altair/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/altair/gallery/altair_8871_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_8871_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_8871_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_8872_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_8872_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_8872_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_9252_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_9252_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_9252_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_9075_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_9075_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_9075_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_9273_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_9273_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_9273_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_9260_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_9260_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_9260_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_8975_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_8975_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_8975_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_9008_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_9008_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_9008_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_9011_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_9011_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_9011_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_8970_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_8970_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_8970_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_8929_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_8929_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_8929_hr.jpg"
+      },
+      {
+        "lr": "/images/products/altair/gallery/altair_8903_lr.jpg",
+        "mr": "/images/products/altair/gallery/altair_8903_mr.jpg",
+        "hr": "/images/products/altair/gallery/altair_8903_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "yanQe8cTKH8"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/bios/manual.jpg",
+      "pdf": null,
+      "file": "windtech_altair_mn.pdf",
+      "available": false
+    },
+    "card": "/images/products/index/altair.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 0
+}

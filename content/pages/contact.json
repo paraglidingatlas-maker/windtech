@@ -1,0 +1,78 @@
+{
+  "key": "contact",
+  "i18n": {
+    "en": {
+      "formFields": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "comments",
+          "type": "textarea"
+        }
+      ],
+      "title": "about us > contact us",
+      "body": "Head Office · R&D · Factory\n**Windtech Paragliders**\n\n![](/images/about/map_spain_site.gif)\n\n**webdesign: [ivanalonso.com](http://www.ivanalonso.com)**\n\nFrancisco Rodríguez, 7\n33201 GIJÓN - Asturias\nSpain, PO Box 269 33200\n\ntel: +34 985 357 696\n\nemail: [info@windtech.es](mailto:info@windtech.es)\nweb: www.windtech.es"
+    },
+    "es": {
+      "formFields": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "comments",
+          "type": "textarea"
+        }
+      ],
+      "title": "la empresa > contacto",
+      "body": "Oficina Central · I+D · Fábrica\n**Windtech Parapentes**\n\n![](/images/about/map_spain_site.gif)\n\n**webdesign: [ivanalonso.com](http://www.ivanalonso.com)**\n\nFrancisco Rodríguez, 7\n33201 GIJÓN - Asturias\nEspaña, PO Box 269 33200\n\ntel: +34 985 357 696\n\nemail: [info@windtech.es](mailto:info@windtech.es)\nweb: www.windtech.es"
+    },
+    "fr": {
+      "formFields": [
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "comments",
+          "type": "textarea"
+        }
+      ],
+      "title": "qui sommes-nous? > contactez-nous",
+      "body": "Bureaux · R&C · Usine\n**Windtech Parapentes**\n\n![](/images/about/map_spain_site.gif)\n\n**webdesign: [ivanalonso.com](http://www.ivanalonso.com)**\n\nFrancisco Rodríguez, 7\n33201 GIJÓN - Asturias\nEspagne, PO Box 269 33200\n\ntel : +34 985 357 696\n\nemail : [info@windtech.es](mailto:info@windtech.es)\nweb : www.windtech.es"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/about/01.jpg",
+      "/images/about/02.jpg",
+      "/images/about/03.jpg"
+    ]
+  }
+}

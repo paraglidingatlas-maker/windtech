@@ -1,0 +1,24 @@
+{
+  "id": "2008-02",
+  "year": 2008,
+  "n": 2,
+  "date": "2008-01-30",
+  "icon": "/images/news/2008/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New brand image in all Windtech 2008 gliders",
+      "excerpt": "Starting in January 2008 all Windtech paragliders will have a new decoration in the bottom surface…",
+      "body": "[![](/images/news/2008/02-1.jpg)](/en/products/loop/)![](/images/news/2008/02-2.jpg)\n\n*If you wish to have your glider tuned with this sticky fabric flyman you only have to simple [e-mail us](mailto:info@windtech.es) and we will inform you how you can get one.*"
+    },
+    "es": {
+      "title": "«Flyman» en todas las velas 2008",
+      "excerpt": "A partir de enero del 2008 los parapentes Windtech vendrán decorados con un vistoso «Flyman» de 150 cm…",
+      "body": "![](/images/news/2008/02-1.jpg)![](/images/news/2008/02-2.jpg)\n\n*Si quieres tunear tu parapente con un flyman adhesivo no tienes más que enviarnos un [e-mail](mailto:info@windtech.es) para saber como conseguirlo.*"
+    },
+    "fr": {
+      "title": "«Flyman» dans tout Windtech 2008 gamme",
+      "excerpt": "A partir de janvier 2008 tous les parapentes Windtech auront un nouveau design sur l’intrados…",
+      "body": "![](/images/news/2008/02-1.jpg)![](/images/news/2008/02-2.jpg)\n\nNous voulons que nos voiles soient facilement identifiables depuis le sol et que chacun puisse reconnaître windtech à travers son logo."
+    }
+  }
+}

@@ -1,0 +1,795 @@
+{
+  "slug": "serak",
+  "oldSlug": "serak",
+  "name": "Serak",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "serak > features",
+      "tagline": "sports · intermediate wing",
+      "description": [
+        "The Serak is an intermediate glider with unbelievable performance for a DHV 1-2 wing. The glider is inspired by the design technology of our high performance gliders and offers beautiful handling especially for thermalling.",
+        "This wing maintains glide throughout the whole speed range and has a higher top speed without compromising safety thanks to a new redesigned riser system that keeps the profile of the wing perfect at all times.",
+        "It's phenomenal performance has been achieved with a totally new profile and plan-form, and the use of our unique and complex diagonal rib system, which means fewer lines and therefore less drag."
+      ],
+      "characteristics": [
+        "Special profile and cell's width decreasing along the span.",
+        "3 different V-ribs according to the cell width and the profile thickness.",
+        "No secondary cells in top surface. This makes for a cleaner top surface.",
+        "Line economy: Optimum design means that the Serak only needs 22 attachment points per riser and 2 floors (cascaids) of lines reducing parasite drag and giving the Serak an extra performance boost.",
+        "Speed system limited to a truly safe top speed."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "23.90",
+              "25.81",
+              "27.55",
+              "30.80"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.20",
+              "22.73",
+              "24.26",
+              "26.50"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.03",
+              "11.42",
+              "11.80",
+              "12.33"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.15",
+              "9.47",
+              "9.78",
+              "10.22"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.05",
+              "5.05",
+              "5.05",
+              "5.05"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.95",
+              "3.95",
+              "3.95",
+              "3.95"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.70",
+              "2.82",
+              "2.91",
+              "3.04"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.61",
+              "0.63",
+              "0.65",
+              "0.68"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.71",
+              "6.94",
+              "7.17",
+              "7.49"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-90",
+              "85-105",
+              "100-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "This glider is certified DHV 1-2 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "30",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Six Standard Colours:",
+      "colourNames": [
+        "red",
+        "green",
+        "blue",
+        "blue-gold",
+        "purple",
+        "purple-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "serak > introducción",
+      "tagline": "deportiva · intermedia",
+      "description": [
+        "El Serak es una vela intermedia que te permitirá desarrollar todas las facetas del vuelo con unas prestaciones excelentes para un ala homologada DHV 1-2.",
+        "Inspirada en nuestras velas más avanzadas, te ofrece un giro en térmica espectacular y una velocidad máxima muy elevada gracias a un innovador diseño de acelerador que mantiene un excelente planeo en todo el rango de velocidades sin perder un ápice su seguridad.",
+        "Estas elevadas prestaciones se consiguen mediante un nuevo perfil y planta, así como, al uso de un sistema eficaz de diagonales que reduce notablemente el suspentaje y por lo tanto la resistencia en vuelo."
+      ],
+      "characteristics": [
+        "Nuevo perfil, y ancho de celdas variable en función de la envergadura.",
+        "Diagonales en A,B,C,D de 3 tipos diferentes, dependiendo del espesor del perfil y del ancho de la celda.",
+        "Extradós sin intercajones. Así se consigue una mejor aproximación a la «superficie perfecta» de la curva del mismo.",
+        "Economía de suspentaje, sólo necesita 22 puntos de anclaje por banda y se ramifica sólo en 2 pisos, reduciendo la resistencia parásita y mejorando las prestaciones.",
+        "Acelerador con el recorrido limitado a una velocidad «segura»."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "23.90",
+              "25.81",
+              "27.55",
+              "30.80"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21.20",
+              "22.73",
+              "24.26",
+              "26.50"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11.03",
+              "11.42",
+              "11.80",
+              "12.33"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.15",
+              "9.47",
+              "9.78",
+              "10.22"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.05",
+              "5.05",
+              "5.05",
+              "5.05"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3.95",
+              "3.95",
+              "3.95",
+              "3.95"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.70",
+              "2.82",
+              "2.91",
+              "3.04"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.61",
+              "0.63",
+              "0.65",
+              "0.68"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6.71",
+              "6.94",
+              "7.17",
+              "7.49"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-90",
+              "85-105",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada DHV 1-2 con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "27",
+        "30",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Seis Colores de Serie:",
+      "colourNames": [
+        "red",
+        "green",
+        "blue",
+        "blue-gold",
+        "purple",
+        "purple-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "serak > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "La Serak est une aile intermédiaire DHV 1-2 aux performances incroyables pour ce niveau d'homologation.",
+        "Inspiré de notre modèle performance, la Serak et offre un pilotage particulièrement agréable en thermique. En outre, sa vitesse est élevée sans compromettre la sécurité grâce à des élévateurs redessinés qui maintiennent un profil parfait en toutes circonstances.",
+        "Ce compromis exceptionnel entre performances, sécurité et plaisir de pilotage est le fruit d'un profil spécifique et d'un système exclusif de cloisons en diagonale. Ces innovations permettent de réduire le nombre de suspentes et donc la traînée induite : le rendement de l'aile est ainsi fortement accru."
+      ],
+      "characteristics": [
+        "> La serak utilise un profil exclusif, la taille des caissons diminuant au long de l'envergure.",
+        "3 types de cloisons en v sont répartis en fonction de la taille des caissons et de l'épaisseur du profil.",
+        "Absence de caissons intermédiaires sur l'extrados pour un état de surface parfait.",
+        "Suspentage optimisé : 22 points d'ancrage par élévateur et 2 étages de suspentes seulement : la traînée induite est fortement réduite et les performances accrues.",
+        "Système d'accélérateur bridé pour une utilisation intégrale en toutes conditions."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "30"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "23,90",
+              "25,81",
+              "27,55",
+              "30,80"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,20",
+              "22,73",
+              "24,26",
+              "26,50"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,03",
+              "11,42",
+              "11,80",
+              "12,33"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,15",
+              "9,47",
+              "9,78",
+              "10,22"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,05",
+              "5,05",
+              "5,05",
+              "5,05"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,95",
+              "3,95",
+              "3,95",
+              "3,95"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,70",
+              "2,82",
+              "2,91",
+              "3,04"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,61",
+              "0,63",
+              "0,65",
+              "0,68"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "52",
+              "52",
+              "52",
+              "52"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,71",
+              "6,94",
+              "7,17",
+              "7,49"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "70-90",
+              "85-105",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-50",
+              "22-50",
+              "22-50",
+              "22-50"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "37",
+              "37",
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "",
+              "1-2",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée DHV 1-2 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23",
+        "25",
+        "27",
+        "30",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Six Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "green",
+        "blue",
+        "blue-gold",
+        "purple",
+        "purple-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/serak/01.jpg",
+      "/images/products/serak/02.jpg",
+      "/images/products/serak/03.jpg"
+    ],
+    "planform": "/images/products/serak/planform.gif",
+    "colours": [
+      "/images/products/serak/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/serak/gallery/serak_top01_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_top01_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_top01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_top-3_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_top-3_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_top-3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_top-2_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_top-2_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_top-2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak-p_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak-p_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak-p_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_front-3_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_front-3_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_front-3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_front-1_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_front-1_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_front-1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_duo-2_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_duo-2_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_duo-2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_red-4_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_red-4_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_red-4_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_red-2_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_red-2_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_red-2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_red-1_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_red-1_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_red-1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_red-3_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_red-3_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_red-3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/serak/gallery/serak_duo_lr.jpg",
+        "mr": "/images/products/serak/gallery/serak_duo_mr.jpg",
+        "hr": "/images/products/serak/gallery/serak_duo_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/serak/manual.jpg",
+      "pdf": "/images/products/serak/windtech_serak_mn-en.pdf",
+      "file": "windtech_serak_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/serak/brochure.jpg",
+      "pdf": "/images/products/serak/windtech_serak_en.pdf",
+      "file": "windtech_serak_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

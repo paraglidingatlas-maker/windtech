@@ -1,0 +1,24 @@
+{
+  "id": "2012-08",
+  "year": 2012,
+  "n": 8,
+  "date": "2012-03-20",
+  "icon": "/images/news/2012/08-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windtech Flight Deck",
+      "excerpt": "Our latest accessory item for the X-country and competition pilot to carry maps, instruments and ballast…",
+      "body": "![](/images/news/2012/08-1.jpg)\n\n![](/images/news/2012/08-2.jpg)"
+    },
+    "es": {
+      "title": "Windtech Flight Deck",
+      "excerpt": "Nuestro último accesorio para el piloto de cross y competición para llevar los instrumentos, mapas y lastre…",
+      "body": "![](/images/news/2012/08-1.jpg)\n\n![](/images/news/2012/08-2.jpg)"
+    },
+    "fr": {
+      "title": "Windtech Flight Deck",
+      "excerpt": "Notre dernier accessoire à l’attention des pilotes de cross-country et compétition pour le transport des instruments…",
+      "body": "![](/images/news/2012/08-1.jpg)\n\n![](/images/news/2012/08-2.jpg)"
+    }
+  }
+}

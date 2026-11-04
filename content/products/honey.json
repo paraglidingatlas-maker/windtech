@@ -1,0 +1,819 @@
+{
+  "slug": "honey",
+  "oldSlug": "honey",
+  "name": "Honey",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "honey > features",
+      "tagline": "beginner · intermediate",
+      "description": [
+        "Honey is our new intermediate glider for recreational pilots looking for the perfect all around wing for all kind of conditions. The Honey is ideal for advance training courses and the first ambitious cross country flights with a high durability, great accessibility and uncompromising safety combined with the best glide and sink rate in the market.",
+        "Inflation and ground handling are quite simple and the battens in the leading edge help to prepare the glider for launch and maximize performance during accelerated flight. The Honey is very stable in all axes and the long brake travel prevents any stall tendency. Handling excels due to the original brake geometry and with the help of an amazing sink rate the Honey will always be on top of the thermal ready for a long glide to the next one.",
+        "The Honey is the pinnacle of the intermediate wings safety wise and the accelerator system is usable all the way without compromising stability.",
+        "Only the latest, best materials have been used in the Honey construction to prolong and hundreds of hours of flight are achievable without any noticeable wear. Also a unique, extremely tight quality control system in the Windtech factory ensures a perfect product every time with the best manufacturing finish and detail throughout."
+      ],
+      "characteristics": [
+        "Honey is the first intermediate paraglider model rated EN A in all sizes with such a high glide angle.",
+        "Line consumption has been brought down to minimum to maximize glide and speed without compromising safety.",
+        "Three risers and nylon wires in the leading edge (battens) to improve launch and the internal pressure in accelerated flight.",
+        "Special brake geometry to improve maneuverability and make the brakes less physical.",
+        "Great sink rate for an intermediate wing due to the new profile evolving along the span climbing effortlessly even in very light lift.",
+        "Short and effective speed system usable even when flying in turbulent air."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "27.92",
+              "29.40",
+              "31.20"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "24.28",
+              "25.60",
+              "27.20"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.88",
+              "12.19",
+              "12.55"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.05",
+              "5.05",
+              "5.05"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.00",
+              "4.00",
+              "4.00"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.91",
+              "2.98",
+              "3.08"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.28",
+              "7.46",
+              "7.68"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "285",
+              "293",
+              "302"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.6",
+              "5.8",
+              "6"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "85-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 40 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Certified EN A (sizes S, M, L) with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "S",
+        "M",
+        "L",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, October 2011",
+          "image": "/images/products/honey/reviews/pvl_80_cover_icon.jpg",
+          "excerpt": "«This is a entry wing with good performances, bringing out a good speed and a good handling as the best characteristics. Normally this behavior is only found in the B class wings but the passive safety of this model is so high that has come out with A notes in all maneuvers.» «…the Honey is dynamic and fun. Due to the low A/R, the extra canopy pressure and the accurate brake (nor hard, nor soft) it makes the Honey a real toy in the hand of a beginner or a recreational pilot searching for a intermediate (rated \"A\") wing»…",
+          "body": "![](/images/products/honey/reviews/pvl_80_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Honey»\n\n*A sweet Class \"A\" glider***\nThis is a entry wing with some great characteristics such as excellent handling, a high trim speed and also a good top speed with the accelerator system . All this achievement accomplished with a surprisingly EN \"A\" certification. Windtech joins the current trend of implementing nylon wires in the leading edge and a line set-up with three risers (tough in this case there is a top pyramid of C and D rows due to the central root width) and the A/R is around 5.\n\nThey have achieved a light glider in the rucksack and also during take off. It has also more rigidity in all the speed range and has a perfect planform in the leading and trailing edge with a perfect brake geometry arrangement.\n\nThe fact that Alain Zoller, director of the Air Turquoise lab test, has approved the Honey in \"A\" class must be clarified: This is a entry wing with good performances, bringing out a good speed and a good handling as the best characteristics. Normally this behavior is only found in the B class wings but the passive safety of this model is so high that has come out with A notes in all maneuvers.\n\nYou should not get confused, this is not a school glider as the Impulse, nor the aspect ratio is as high as in the Zenith Evolution (high end B class wing).\n\n![](/images/products/honey/reviews/pvl_80_01.jpg)There are changes in the design compared with previous models. Hybrid with 3 risers and a C-D pyramid cascade due to the three meters of central chord.\n\nVery long nylon wires in all profile noses. They have no reinforcements but a flexible nylon socket for the wire. This is equipped with the smart idea of small side opening to replace the wire. This is the only manufacturer with such a level of details.\n\nThe line set up has two floors in the central part and three toward the stabilos. All lines are sheathed and there is an attachment every 2 cells. This structure makes possible to connect the V-ribs in a solid way. There are also horizontal loading tapes to improve the transversal canopy pressure and very visible in flight making the wing bullet proof in all conditions.\n\n**How this wing is?**\n![](/images/products/honey/reviews/pvl_80_02.jpg)The opening in the cells are big and draw a trapezoidal shape making a saw form in the intrados but in the last four external cells. Here the openings are rectangular and much smaller. The stabilo comes in in a round shape and it’s equipped with a cascade of lines in all cells that make a very clean tip even during sharp turns. The trailing edge attachment points are placed every cell and a half so this makes also a great brake flap definition during turns.\n\nThe fact that the brake has such a good finishing no doubt contributes to the great handling. However we think that the lines of the brake should have different colors than the A lines.\n\nRisers are classic and wide, equipped with plastic mounts in the maillons. The A risers are split for big ears purposes and the accelerator has a double pulley short but efficient with a thick Dyneema rope. It goes up to 50 k/h and maintains this speeds in spite of turbulences. There are only some loss of pressure in the central cells in some cases but they don't get deformed.\n\n**In Flght**\n![](/images/products/honey/reviews/pvl_80_03.jpg)The inflation is easy and the pastic battens help a lot with a quick and light pre-inflation. It goes up smoothly and fast because the high trim speed.\n\nWhen you try to ground control the canopy with not much brake input you may get an asymmetrical inflation but very easy to correct. You have to run fast even with light wing due to the high trim speed of 40 km/h when it’s laoded at the high part of the weight range.\n\nThe response to the brake input is quick to all demands, and it is very agile in rolls and turns. It gains momentun with a franc and direct pitch so piloting the Honey is dynamic and fun. Due to the low A/R, the extra canopy pressure and the accurate brake (nor hard, nor soft) it makes the Honey a real toy in the hand of a beginner or a recreational pilot searching for a intermediate (rated \"A\") wing.\n\nSince the handling is so good and you want to climb in any lift you have to compensate the turn with the external brake. Then the roll is much less but the radius of the turn is smaller.\n\nBig ears are easy to pull but very hard to keep and when opening they do it automatically and very quickly. B stall is no problem and it is easy to do thanks to the long free riser. 360s spiral goes in fast when pulling hard the inside brake and using a lot of weight shift.\n\n![](/images/products/honey/reviews/pvl_80_04.jpg)When you make an asymmetrical collapse you see the result of the nylon wires at the leading edge making the reinflation instantaneous and maintaining the cells open.\n\nThis reinflation is more symmetrical than asymmetrical and the stabilo comes out smoothly, not with a bang. It is solid and has no turn tendency.\n\nThe full stall is by the manual; comes gradually in and it is easy to control.\n\nThe Honey’s owner is not far from the canopy making the piloting direct, quick and agile. When you think in the beginner pilot on a Honey then the felling is an invitation to pilot and control it. It does not block the turns and you can feel the movements in the harness.\n\nIf I have something to criticize it has to be this compared with some heavy in the brakes wings that are not so agile and have a slow angle of attack.\n\nThe instructors using this wing with students in Castejon recommend not to fly it in the high part of the weight range so they fly a bit more slowly.\n\nSome thin risers will make the look more modern and light and a cigar bag will help to keep a long life in the nylon wires.\n\n**Álvaro, Honey's designer makes some comments:**\n“The fist idea was to make a basic intermediate wing between the Impulse (A rated) and the Zephyr (A-B). There is a share in the market of pilots coming out of the school and searching for a more advanced wing than the one used during the training course but they can not still jump on board of a Zephyr.\n\n![](/images/products/honey/reviews/pvl_80_06.jpg)The planform (5.05) is higher than the Impulse but less than the Zephyr and the trailing edge is straight.\n\nThere are 44 cells equipped with nylon wires so it is very easy to inflate even without wing.\n\nThere a new combination in V-ribs and profiles looking to save weight and the best definition of top surface and also reducing the total line length consumption. All this is done with a different profile to all our other models and it is equipped wiht only three risers.\n\n![](/images/products/honey/reviews/pvl_80_05.jpg)We tested many torsions and vaults making many prototypes and it was a big job of testing and improving the previous model.\n\nNormally we don't make so many prototypes but at the end the result is better than expected since it is an all round wing very well balanced and this is not only my opinion but the opinion of all the instructors that tested this wing so far.\n\nWe pass it in A class in spite of aiming an A-B certification but by being all A proves that the job was really well done.”\n\n*Álvaro Valdés.*\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *ligth smooth*\n\n• • •\n\nTurn entry : *efective, good handling*\n\n• • •\n\nTurn reversal : *quick response*\n\n• • •\n\nSlow turn : *easy to pilot, gets harder*\n\n• • •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *perfect*\n\n• • •\n\nNormal flight : *sensitive to side roll*\n\n• • •\n\nAccelerated flight : *short and efficient bar*\n\n• • •\n\nPitch : *excellent*\n\n• • •\n\nRoll : *direct and stable with energy*\n\n• • •\n\nHandling : *best characteristic*\n\n• • •\n\nStall : *no worries*\n\n• • •\n\nTensión : *good, central part transmits*\n\n• •\n\n**Performance**\n\nWing loading\n\n110 kg (3.74 kg/m2)\n\nMin speed\n\n21 Km/h\n\nSpeed 50% brake\n\n32 Km/h\n\nTrim speed\n\n40 Km/h\n\nMax speed (100% accelerator)\n\n50 Km/h\n\nMin sink rate\n\n1.15 to 32 km/h\n\nBest glide\n\nnot measured\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés\n**Production** Gijón (Spain) and Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "honey > introducción",
+      "tagline": "iniciación · intermedia",
+      "description": [
+        "La Honey es nuestra nueva vela intermedia para aquellos pilotos no experimentados que desean un ala para todo tipo de condiciones. La Honey es ideal para evolucionar en los cursos de alto rendimiento y en los primeros vuelos largos de cross-country ya que además de ser muy accesible y tener un nivel de seguridad incomparable tiene un gran rendimiento sin parangón entre las demás intermedias.",
+        "El inflado y control de campana es sencillo ya que las varillas del borde de ataque ayudan a colocar y prepara el ala en el despegue además de mejorar el vuelo acelerado. La Honey es muy estable en todos les ejes y su largo recorrido de frenos ayuda a prevenir meterlo en pérdida en caso de sobremando. El giro es sobresaliente gracias a una especial geometría en el freno y gracias a una gran tasa de caída este parapente siempre está en lo más alto de la térmica listo para saltar a la siguiente gracias a su buen planeo.",
+        "El Honey es la referencia de las velas intermedias modernas y su su acelerador es utilizable a tope sin comprometer la seguridad.",
+        "Solo los mejores materiales son usados y su vida útil sobrepasa los cientos de horas sin que apenas se note desgaste. También un control de calidad único en la fábrica de Windtech asegura un producto perfecto con las mejores terminaciones y nivel de detalles."
+      ],
+      "characteristics": [
+        "La Honey es la primera intermedia con una elevado planeo homologada EN A.",
+        "El consumo total de líneas es mínimo para mejorar la fineza y la velocidad sin comprometer la seguridad.",
+        "Tres bandas y varillas de nilón en el borde de ataque para mejorar el inflado y la presión interna en vuelo acelerado.",
+        "Un freno con geometría única para conseguir un buen giro y freno poco físico.",
+        "Un nuevo perfil permite mejorar la tasa de caída para aprovechar las ascendencias y subir a lo más alto incluso en condiciones marginales.",
+        "Un acelerador corto y efectivo utilizable cien por cien en meteorología turbulenta."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "27,92",
+              "29,40",
+              "31,20"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "24,28",
+              "25,60",
+              "27,20"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,19",
+              "12,55"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,05",
+              "5,05",
+              "5,05"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,00",
+              "4,00",
+              "4,00"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "2,98",
+              "3,08"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,28",
+              "7,46",
+              "7,68"
+            ]
+          },
+          {
+            "label": "consumo de líneas",
+            "unit": "m",
+            "values": [
+              "285",
+              "293",
+              "302"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,6",
+              "5,8",
+              "6"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "85-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "vel. mín-max*",
+            "unit": "",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 40 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologado EN A (tallas S, M y L) con los frenos de serie.",
+      "techHeadings": [
+        "talla",
+        "S",
+        "M",
+        "L",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Octubre 2011",
+          "image": "/images/products/honey/reviews/pvl_80_cover_icon.jpg",
+          "excerpt": "«Un ala para debutantes que reune cualidades como un giro excelente, elevada velocidad a frenos libres y acelerada, todo con una homologación sorprendente (categoría EN A).» «Responde deprisa a cualquier petición sobre los frenos, alabea y gira con agilidad, acelerando, con un cabeceo franco y directo, por lo que el pilotaje resulta divertido y dinámico. Su bajo alargamiento, la gran cohesión de la vela y un freno preciso (ni blando ni duro), hacen de la Honey un juguete para cualquier debutante (o veterano, pero que quiera un ala “intermedia A”)…»",
+          "body": "![](/images/products/honey/reviews/pvl_80_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Honey»\n\n*Miel Clase \"A\"***\nUn ala para debutantes que reune cualidades como un giro excelente, elevada velocidad a frenos libres y acelerada, todo con una homologación sorprendente (categoría EN A).\nWindtech su suma a la tendencia actual para todas las categorías, de ponerle varillas en el borde de ataque y suspentaje a tres bandas (aunque en este caso los rangos C y D convergen en la cascada superior), debido a su ancha zona central y un contenido alargamiento de 5.\n\nEl que Alain Zoller, de la homologación Air Turquoise les haya dado clasificación EN “A” a esta vela, requiere una aclaración:\n\nEs un ala para debutantes con buenas prestaciones, principalmente en velocidad y giro. Habitualmente esas características suelen producir velas de nivel “B”, pero la seguridad pasiva de este modelo es tan alta, que han logrado la “A” en todo.\n\nEso no debe confundir, porque no es de escuela, para eso tienen la Impulse, ni alargada como la Zenith Evolution (nivel B alto).\n\n![](/images/products/honey/reviews/pvl_80_01.jpg)El diseño cambia bastante respecto a modelos anteriores. Híbrida de 3 bandas (con C y D que convergen en la banda trasera). Lógico si pensamos en sus tres metros de cuerda central.\n\nLargas varillas en el borde de ataque de todas las costillas, sin ningún refuerzo salvo una funda de nylon flexible para la propia varilla, con la astucia de ir abierta en el lateral de un extremo para facilitar la sustitución o enderezar alguna varilla si se deforma. Es el único fabricante al que hemos visto hasta ahora este detalle.\n\nEl suspentaje se organiza en 2 pisos en el centro y 3 en la cascada exterior, todo con funda y anclajes cada 2 cajones, lo que permite que se toquen las diagonales unas a otras en una estructura interna muy sólida. También lleva cintas de carga horizontales internas que ayudan a encajar las tensiones transversales. En vuelo la sensación que da la vela es de gran rigidez en todo momento.\n\n**¿Cómo es?**\n![](/images/products/honey/reviews/pvl_80_02.jpg)Las bocas de cajón son grandes y trapezoidales, dibujando “dientes de sierra” a lo largo del intradós, salvo en los 4 cajones exteriores, donde la boca es más estrecha y rectangular.\n\nEl estabilo va truncado pero con bordes redondeados y una cascada final de freno que va a todos los cajones y deja una forma limpia y perfecta en la punta durante los giros.\n\nEl borde de salida, lleva los anclajes de freno separados cada cajón y medio, por lo que también queda bien definido el resto del borde de fuga al girar.\n\nUn freno tan trabajado debe contribuir a su excelente mando. Pero estaría bien que las líneas del freno fueran de un color diferente al suspentaje delantero.\n\nLas bandas son clásicas y anchas, con piezas de plástico en los maillones. A dividida y acelerador de doble polea, corto pero eficaz, con un cordón grueso de Dyneema. Alcanza 50 km/h y los mantiene casi imperturbable por la turbulencia, salvo alguna sensación puntual de pérdida de tensión en los cajones centrales, que no llegan ni a deformarse.\n\n**En vuelo**\n![](/images/products/honey/reviews/pvl_80_03.jpg)El inflado es simple y las varillas contribuyen a un pre-inflado ligero y rápido. Sube con suavidad y al tener un calado rápido, si te quedas en el despegue, de frente controlando la vela con poco freno, es fácil que un lado caiga y no cuesta nada recuperarla. Incluso con viento, toca correr un poco para despegar. Su velocidad a frenos libres es elevada (40 km/h al peso máximo).\n\nResponde deprisa a cualquier petición sobre los frenos, alabea y gira con agilidad, acelerando, con un cabeceo franco y directo, por lo que el pilotaje resulta divertido y dinámico. Su bajo alargamiento, la gran cohesión de la vela y un freno preciso (ni blando ni duro), hacen de la Honey un juguete para cualquier debutante (o veterano, pero que quiera un ala “intermedia A”).\n\nSu elevada agilidad recomiendan templar los giros con mando exterior, si queremos aprovechar cualquier ascendencia, entonces el alabeo se modera, pero el giro alcanza un radio menor.\n\nLas orejas son fáciles pero duras de mantener, siempre quiere abrirlas y recuperan enseguida de forma automática. Las B son practicables y fáciles de agarrar por el largo tramo de banda libre, y la barrena entra enseguida que se fuerce el giro sin tocar el mando exterior y se ayude con el cuerpo.\n\n![](/images/products/honey/reviews/pvl_80_04.jpg)Provocando una plegada asimétrica, puede verse como las varillas contribuyen a mantener abiertas las bocas y acelerar el reinflado, el cual es más frontal que lateral y no va acompañado de ningún latigazo del estabilo. Sana y poca tendencia a girar.\n\nLa pérdida es “de libro”: gradual, avisa y muy controlable. Vas cerca de la vela, el pilotaje es ágil, rápido y directo. Si pensamos en un debutante podemos decir que el ala invita a pilotar, no bloquea los giros y libera la silla resultando sensible al movimiento del piloto en la tabla.\n\nSi hay algo que criticar pues también sería eso mismo, si lo comparamos con velas más parsimoniosas, que neutralizan cualquier alabeo excesivo o priman con un calado más elevado y lento, la tasa de caída.\n\nInstructores que la han usado con alumnos en Castejón en cursos de térmica y perfeccionamiento (como Basilio Silva y David Díez), aconsejan no llevarla muy cargada en térmica y reducir así esa velocidad.\n\nUnas bandas estrechas habrían dado un toque más moderno y ligero y una bolsa larga, ayudará a cuidar las varillas.\n\n**Álvaro, diseñador de la Honey nos cuenta detalles sobre el diseño:**\n“La idea era hacer una vela intermedia entre la Impulse (nivel A) de 37 cajones y la Zephyr (A-B) de 54, para un segmento de pilotos que salen de escuela y quieren un parapente más avanzado que con el que hicieron el cursillo, pero que no tienen nivel aún para ir a una Zephyr.\n\n![](/images/products/honey/reviews/pvl_80_06.jpg)Así que la planta (5,05) es más alargada que la Impulse pero menos que la Zephyr y el borde de fuga es más recto. Son 44 cajones, y lleva varillas en vez de refuerzos en el borde de ataque, por lo que es más fácil de hinchar, sobre todo sin viento.\n\nLa combinación de anclajes y diagonales es nueva y se hizo así buscando un equilibrio entre la máxima definición de la forma del ala, su peso y el menor número de líneas posible.\n\nLos anclajes están distribuidos en 4 zonas: A-B-C-D, pero la C-D se unifica en el piso de abajo, con lo que al final tiene solo 3 bandas, si descontamos la A dividida de las orejas.\n\nLa boveda es diferente a las demás y este perfil nuevo (no es el mismo del Impulse ni del Zephyr) nos ha dado un buen resultado en vuelo, maniobrabilidad y en la homologación (A).\n\n![](/images/products/honey/reviews/pvl_80_05.jpg)Torsiones: Se probaron muchas bovedas, calajes y torsiones, hasta dar con lo más adecuado para el vuelo y las maniobras con este perfil, pues hemos tenido que hacer varios prototipos (normalmente hacemos menos).\n\nCreo que la combinación final es muy buena, dando un parapente muy equilibrado, y no es solo mi opinión personal, porque nos lo han dicho todos lo que lo han probado.\nLas dos tallas homologadas dieron A. Para el tipo de segmento al que lo enfoqué, me servía con que pasara con A-B, pero bueno, todo A es mejor.- Eso es que lo hicimos todo mejor que lo que creíamos.”\n\n*Álvaro Valdés.*\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado : *ligero, muy fácil de controlar*\n\n• • •\n\nInicio de viraje : *inmediato buen banqueo*\n\n• • •\n\nInversión de giro : *dinámica, rápida*\n\n• • •\n\nGiro muy lento : *pilotable, endurece poco*\n\n• • •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento : *practicable, lo aguanta bien*\n\n• • •\n\nVuelo normal : *más sensible en alabeo*\n\n• • •\n\nVuelo rápido : *acelerador corto y eficaz*\n\n• • •\n\nCabeceo : *muy sano*\n\n• • •\n\nAlabeo : *directo y sólido, con energía*\n\n• • •\n\nGiro : *su mejor cualidad con la velocidad*\n\n• • •\n\nPérdida : *fuera de toda preocupación*\n\n• • •\n\nTensión : *bien cohesionada, el centro avisa*\n\n• •\n\n**Prestaciones**\n\nVelocidades de Carga\n\n110 kg (3,74 kg/m2)\n\nMínima\n\n21 Km/h\n\nTasa de caída mínima 50% freno\n\n32 Km/h\n\nMáximo planeo (frenos libres)\n\n40 Km/h\n\nMáxima: 100% acelerador\n\n50 Km/h\n\nTasa de caída mínima\n\n1,15 a 32 km/h\n\nPlaneo Máximo\n\nSin medir en el ensayo\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés\n**Producción** Gijón (España) y Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "honey > introduction",
+      "tagline": "débutant · intermédiaire",
+      "description": [
+        "La Honey est notre nouvelle voile intermédiaire pour les pilotes intermédiaires et débutants qui veulent une aile pour tous types de conditions. La Honey est idéale pour le perfectionnement et les premiers vols de distance grâce à un niveau de sécurité incomparable associé à un rendement au plus haut niveau de la catégorie.",
+        "La préparation, le gonflage et le contrôle de la voile au décollage sont particulièrement facile grâce aux joncs de bord d’attaque qui améliorent aussi le comportement en vol accéléré. La HONEY est particulièrement stable dans tout le domaine de vol et le débattement aux freins prévient toute amorce de décrochage. Le virage est particulièrement efficace grâce à sa géométrie particulière qui procure un excellent taux de montée pour exploiter le thermique et les transitions sont facilitées par son plané.",
+        "La Honey se positionne comme une référence dans les ailes intermédiaires modernes et son accélérateur est totalement utilisable sans compromis pour la sécurité. Les meilleurs matériaux sont utilisés pour sa conception afin de procurer la meilleure durée de vie. De plus un contrôle qualité unique est développé par l’usine Windtech afin de s’assurer de la conformité du produit dans les moindres détails."
+      ],
+      "characteristics": [
+        "La Honey est la première voile homologuée EN A avec un tel plané.",
+        "La longueur totale du supentage a été réduite au minimum pour favoriser la finesse et la vitesse sans compromis sur la sécurité.",
+        "Trois élévateurs et joncs en bord d’attaque pour faciliter le gonflage et la pression interne en vol accéléré.",
+        "Un cône de frein avec une géométrie unique pour un virage facile et sans effort.",
+        "Un nouveau profil pour améliorer le taux de chute et exploiter au mieux les ascendances.",
+        "Un accélérateur court et efficace utilisable à 100% en aérologie turbulente."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "27,92",
+              "29,40",
+              "31,20"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "24,28",
+              "25,60",
+              "27,20"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,19",
+              "12,55"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,05",
+              "5,05",
+              "5,05"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,00",
+              "4,00",
+              "4,00"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,91",
+              "2,98",
+              "3,08"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,28",
+              "7,46",
+              "7,68"
+            ]
+          },
+          {
+            "label": "longueur totale suspentages",
+            "unit": "m",
+            "values": [
+              "285",
+              "293",
+              "302"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "44",
+              "44",
+              "44"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,6",
+              "5,8",
+              "6"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "55-75",
+              "65-90",
+              "80-105"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "85-110",
+              "100-125"
+            ]
+          },
+          {
+            "label": "v. max-min*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "38",
+              "38",
+              "38"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "A",
+              "A",
+              "A"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 40 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Homologuée EN A (tailes S,M et L) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "S",
+        "M",
+        "L",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/honey/01.jpg",
+      "/images/products/honey/02.jpg",
+      "/images/products/honey/03.jpg"
+    ],
+    "planform": "/images/products/honey/planform.gif",
+    "colours": [
+      "/images/products/honey/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010528_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010528_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010528_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_blue_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_blue_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_blue_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010505_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010505_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010505_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_7394_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_7394_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_7394_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_7175_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_7175_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_7175_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_7179_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_7179_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_7179_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_7366_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_7366_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_7366_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010530_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010530_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010530_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_7297_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_7297_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_7297_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010523_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010523_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010523_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010529_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010529_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010529_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010527_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010527_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010527_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_6998_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_6998_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_6998_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_red2_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_red2_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_red2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_6999_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_6999_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_6999_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010533_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010533_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010533_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_7337_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_7337_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_7337_hr.jpg"
+      },
+      {
+        "lr": "/images/products/honey/gallery/honey_p1010543_lr.jpg",
+        "mr": "/images/products/honey/gallery/honey_p1010543_mr.jpg",
+        "hr": "/images/products/honey/gallery/honey_p1010543_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/honey/manual.jpg",
+      "pdf": null,
+      "file": "windtech_honey_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

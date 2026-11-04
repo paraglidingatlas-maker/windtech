@@ -1,0 +1,24 @@
+{
+  "id": "2017-07",
+  "year": 2017,
+  "n": 7,
+  "date": "2017-06-09",
+  "icon": "/images/news/2017/07-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Loop-2: latest videos",
+      "excerpt": "Check out the latest videos we have pusblished with the Loop-2 at the South of Spain…",
+      "body": "Check out the latest videos we have pusblished with the [Loop-2](/en/products/loop-2/) at the South of Spain. We must thank Seven Eleven Pablo Andre Power for such a nice shooting and his great skills under this amazing wing, a top reference in modern acro…\n\n{{youtube:hvus7Tum7vw}}\n\n{{youtube:JZheo2rsfA0}}"
+    },
+    "es": {
+      "title": "Loop-2: últimos vídeos",
+      "excerpt": "Te presentamos los últimos vídeos que hemos publicado de la Loop-2 en el sur de España…",
+      "body": "Mira los últimos vídeos que hemos publicado de la [Loop-2](/es/products/loop-2/) en el sur de España. Gracias a Seven Eleven Pablo Andreu Power por las bonitas imágenes y su dominio de la [Loop-2](/es/products/loop-2/). Una referencia al mas alto nivel en el mundo de la acrobacia moderna…\n\n{{youtube:hvus7Tum7vw}}\n\n{{youtube:JZheo2rsfA0}}"
+    },
+    "fr": {
+      "title": "Loop-2 : dernières vidéos",
+      "excerpt": "Regardez la dernières vidéos que nous avons mis en ligne de la Loop-2 dans le sud de l'Espagne…",
+      "body": "Regardez la dernières vidéos que nous avons mis en ligne de la [Loop-2](/fr/products/loop-2/) dans le sud de l'Espagne. Merci à Seven Eleven and Pablo Andreu Power pour les belles images et la maîtrise de la [Loop-2](/fr/products/loop-2/), une sacrée référence dans le monde de l'acrobatie moderne…\n\n{{youtube:hvus7Tum7vw}}\n\n{{youtube:JZheo2rsfA0}}"
+    }
+  }
+}

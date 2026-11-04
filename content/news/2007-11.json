@@ -1,0 +1,24 @@
+{
+  "id": "2007-11",
+  "year": 2007,
+  "n": 11,
+  "date": "2007-10-15",
+  "icon": "/images/news/2007/11-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Combat SC & Evo - Information on-line.",
+      "excerpt": "You can now check out all the Combat SC and Evo information on the Windtech website…",
+      "body": "[![](/images/news/2007/11-1.jpg)](/en/products/combat/)[![](/images/news/2007/11-2.jpg)](/en/products/evo/)\n\n[Combat SC product information](/en/products/combat/)\n\n[Evo product information](/en/products/evo/)"
+    },
+    "es": {
+      "title": "Combat SC y Evo - Información on-line",
+      "excerpt": "Ya podéis consultar toda la información del Combat SC y del Evo en nuestra página web…",
+      "body": "[![](/images/news/2007/11-1.jpg)](/es/products/combat/)[![](/images/news/2007/11-2.jpg)](/es/products/evo/)\n\n[información del Combat SC](/es/products/combat/)\n\n[información del Evo](/es/products/evo/)"
+    },
+    "fr": {
+      "title": "Combat SC et Evo - Information en ligne.",
+      "excerpt": "Toutes les informations sur la Combat SC et la EVo sont désormais disponibles en ligne…",
+      "body": "[![](/images/news/2007/11-1.jpg)](/fr/products/combat/)[![](/images/news/2007/11-2.jpg)](/fr/products/evo/)\n\n[Combat SC produit information](/fr/products/combat/)\n\n[Evo produit information](/fr/products/evo/)"
+    }
+  }
+}

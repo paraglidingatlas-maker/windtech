@@ -1,0 +1,2775 @@
+{
+  "/images/products/altair/gallery/altair_9008_hr.jpg": {
+    "width": 3456,
+    "height": 2304,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_9008_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_9008_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_9008_hr-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/products/altair/gallery/altair_9008_hr-2400.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-blue-04_hr.jpg": {
+    "width": 960,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-04_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-red-02_hr.jpg": {
+    "width": 1600,
+    "height": 1064,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-red-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-red-02_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/rally/gallery/rally-red-02_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_cube/gallery/windsos_cube_01_hr.jpg": {
+    "width": 1440,
+    "height": 1080,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_01_hr-960.webp"
+      },
+      {
+        "w": 1440,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_01_hr-1440.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_orange_02_hr.jpg": {
+    "width": 4958,
+    "height": 3305,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_02_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_02_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_8871_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_8871_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_8871_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_8871_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_8872_hr.jpg": {
+    "width": 3456,
+    "height": 2304,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_8872_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_8872_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_8872_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_9252_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_9252_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_9252_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_9252_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_9075_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_9075_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_9075_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_9075_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_9273_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_9273_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_9273_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_9273_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_9260_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_9260_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_9260_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_9260_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_8975_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_8975_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_8975_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_8975_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_9011_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_9011_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_9011_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_9011_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_8970_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_8970_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_8970_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_8970_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_8929_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_8929_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_8929_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_8929_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/altair/gallery/altair_8903_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/altair/gallery/altair_8903_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/altair/gallery/altair_8903_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/altair/gallery/altair_8903_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_lime_01_hr.jpg": {
+    "width": 3048,
+    "height": 2838,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_lime_02_hr.jpg": {
+    "width": 5184,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_02_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_02_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_lime_03_hr.jpg": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_03_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_lime_04_hr.jpg": {
+    "width": 5184,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_04_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_04_hr-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_04_hr-2400.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_lime_05_hr.jpg": {
+    "width": 4973,
+    "height": 3315,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_05_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_05_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_lime_06_hr.jpg": {
+    "width": 5090,
+    "height": 3393,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_06_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_lime_06_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_orange_01_hr.jpg": {
+    "width": 2958,
+    "height": 3624,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_orange_03_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_03_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_orange_04_hr.jpg": {
+    "width": 3360,
+    "height": 5040,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_04_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_04_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_orange_05_hr.jpg": {
+    "width": 5092,
+    "height": 3395,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_05_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_05_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_orange_06_hr.jpg": {
+    "width": 3277,
+    "height": 4916,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_06_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_orange_06_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_blue_01_hr.jpg": {
+    "width": 4000,
+    "height": 3000,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_blue_02_hr.jpg": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_02_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_02_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_blue_03_hr.jpg": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_03_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_blue_04_hr.jpg": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_04_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_04_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_blue_05_hr.jpg": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_05_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_05_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/bios/gallery/windtech_bios_blue_06_hr.jpg": {
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_06_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/bios/gallery/windtech_bios_blue_06_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-sangria-01_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-sangria-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-sangria-01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/dune/gallery/dune-sangria-01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-sangria-02_hr.jpg": {
+    "width": 1200,
+    "height": 2200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-sangria-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-sangria-02_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/dune/gallery/dune-sangria-02_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-sangria-03_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-sangria-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-sangria-03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/dune/gallery/dune-sangria-03_hr-1600.webp"
+      },
+      {
+        "w": 2200,
+        "src": "/img/products/dune/gallery/dune-sangria-03_hr-2200.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-white-01_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-white-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-white-01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/dune/gallery/dune-white-01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-white-02_hr.jpg": {
+    "width": 1200,
+    "height": 2200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-white-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-white-02_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/dune/gallery/dune-white-02_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-white-03_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-white-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-white-03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/dune/gallery/dune-white-03_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-petrol-01_hr.jpg": {
+    "width": 1200,
+    "height": 2200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-petrol-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-petrol-01_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/dune/gallery/dune-petrol-01_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-petrol-02_hr.jpg": {
+    "width": 1200,
+    "height": 2200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-petrol-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-petrol-02_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/dune/gallery/dune-petrol-02_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/dune/gallery/dune-petrol-03_hr.jpg": {
+    "width": 1200,
+    "height": 2200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/dune/gallery/dune-petrol-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/dune/gallery/dune-petrol-03_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/dune/gallery/dune-petrol-03_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_orange_1_hr.jpg": {
+    "width": 1500,
+    "height": 2048,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_1_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_1_hr-960.webp"
+      },
+      {
+        "w": 1500,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_1_hr-1500.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_orange_2_hr.jpg": {
+    "width": 2250,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_2_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_2_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_2_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_orange_3_hr.jpg": {
+    "width": 1500,
+    "height": 2048,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_3_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_3_hr-960.webp"
+      },
+      {
+        "w": 1500,
+        "src": "/img/products/eos/gallery/windtech_eos_orange_3_hr-1500.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_green_1_hr.jpg": {
+    "width": 2048,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_green_1_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_green_1_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_green_1_hr-1600.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/img/products/eos/gallery/windtech_eos_green_1_hr-2048.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_green_2_hr.jpg": {
+    "width": 1500,
+    "height": 2048,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_green_2_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_green_2_hr-960.webp"
+      },
+      {
+        "w": 1500,
+        "src": "/img/products/eos/gallery/windtech_eos_green_2_hr-1500.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_green_3_hr.jpg": {
+    "width": 2048,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_green_3_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_green_3_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_green_3_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_ligth_blue_1_hr.jpg": {
+    "width": 2048,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_1_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_1_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_1_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_ligth_blue_2_hr.jpg": {
+    "width": 1500,
+    "height": 2048,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_2_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_2_hr-960.webp"
+      },
+      {
+        "w": 1500,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_2_hr-1500.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_ligth_blue_3_hr.jpg": {
+    "width": 2048,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_3_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_3_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_ligth_blue_3_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_lime_1_hr.jpg": {
+    "width": 2048,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_1_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_1_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_1_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_lime_2_hr.jpg": {
+    "width": 1500,
+    "height": 2048,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_2_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_2_hr-960.webp"
+      },
+      {
+        "w": 1500,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_2_hr-1500.webp"
+      }
+    ]
+  },
+  "/images/products/eos/gallery/windtech_eos_lime_3_hr.jpg": {
+    "width": 2048,
+    "height": 1500,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_3_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_3_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/eos/gallery/windtech_eos_lime_3_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-blue-01_hr.jpg": {
+    "width": 960,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-01_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-blue-02_hr.jpg": {
+    "width": 720,
+    "height": 960,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-02_hr-480.webp"
+      },
+      {
+        "w": 720,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-02_hr-720.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-blue-03_hr.jpg": {
+    "width": 960,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-03_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-blue-05_hr.jpg": {
+    "width": 1366,
+    "height": 1368,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-05_hr-960.webp"
+      },
+      {
+        "w": 1366,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-05_hr-1366.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-blue-06_hr.jpg": {
+    "width": 960,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-blue-06_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-orange-01_hr.jpg": {
+    "width": 960,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-orange-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-orange-01_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-orange-02_hr.jpg": {
+    "width": 960,
+    "height": 718,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-orange-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-orange-02_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-orange-03_hr.jpg": {
+    "width": 960,
+    "height": 718,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-orange-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-orange-03_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-red-01_hr.jpg": {
+    "width": 960,
+    "height": 718,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-red-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-red-01_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-red-02_hr.jpg": {
+    "width": 1413,
+    "height": 2015,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-red-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-red-02_hr-960.webp"
+      },
+      {
+        "w": 1413,
+        "src": "/img/products/honey-3/gallery/honey-3-red-02_hr-1413.webp"
+      }
+    ]
+  },
+  "/images/products/honey-3/gallery/honey-3-red-03_hr.jpg": {
+    "width": 960,
+    "height": 718,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/honey-3/gallery/honey-3-red-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/honey-3/gallery/honey-3-red-03_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1863_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1863_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1863_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1863_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_xago_hr.jpg": {
+    "width": 3424,
+    "height": 2552,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_xago_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_xago_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_xago_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_salinas_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_salinas_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_salinas_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_salinas_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1901_hr.jpg": {
+    "width": 5184,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1901_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1901_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1901_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1851_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1851_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1851_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1851_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1902_hr.jpg": {
+    "width": 5184,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1902_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1902_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1902_hr-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/products/hydro/gallery/hydro_1902_hr-2400.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1846_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1846_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1846_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1846_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1842_hr.jpg": {
+    "width": 3408,
+    "height": 2208,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1842_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1842_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1842_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1848_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1848_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1848_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1848_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1766_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1766_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1766_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1766_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1825_hr.jpg": {
+    "width": 3456,
+    "height": 2047,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1825_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1825_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1825_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/hydro/gallery/hydro_1784_hr.jpg": {
+    "width": 3456,
+    "height": 5184,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/hydro/gallery/hydro_1784_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/hydro/gallery/hydro_1784_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/hydro/gallery/hydro_1784_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-orange-01_hr.jpg": {
+    "width": 900,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-01_hr-480.webp"
+      },
+      {
+        "w": 900,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-01_hr-900.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-orange-02_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-02_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-02_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-orange-03_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-03_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-03_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-lime-01_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-01_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-01_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-lime-02_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-02_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-02_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-lime-03_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-03_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-lime-03_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-orange-04_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-04_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-04_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-orange-05_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-05_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-05_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/kinetik-3/gallery/kinetik-3-orange-06_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-06_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/kinetik-3/gallery/kinetik-3-orange-06_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/loop-2/gallery/loop2_dsc_0016_hr.jpg": {
+    "width": 6016,
+    "height": 4000,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/loop-2/gallery/loop2_dsc_0016_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/loop-2/gallery/loop2_dsc_0016_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/loop-2/gallery/loop2_dsc_0016_hr-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/products/loop-2/gallery/loop2_dsc_0016_hr-2400.webp"
+      }
+    ]
+  },
+  "/images/products/loop-2/gallery/loop2_el_yelmo_2_hr.jpg": {
+    "width": 1424,
+    "height": 729,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/loop-2/gallery/loop2_el_yelmo_2_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/loop-2/gallery/loop2_el_yelmo_2_hr-960.webp"
+      },
+      {
+        "w": 1424,
+        "src": "/img/products/loop-2/gallery/loop2_el_yelmo_2_hr-1424.webp"
+      }
+    ]
+  },
+  "/images/products/loop-2/gallery/loop2_el_yelmo_1_hr.jpg": {
+    "width": 960,
+    "height": 641,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/loop-2/gallery/loop2_el_yelmo_1_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/loop-2/gallery/loop2_el_yelmo_1_hr-960.webp"
+      }
+    ]
+  },
+  "/images/products/loop-2/gallery/loop2_img_8879_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/loop-2/gallery/loop2_img_8879_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/loop-2/gallery/loop2_img_8879_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/loop-2/gallery/loop2_img_8879_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/loop-2/gallery/loop2_img_8878_hr.jpg": {
+    "width": 2304,
+    "height": 3456,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/loop-2/gallery/loop2_img_8878_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/loop-2/gallery/loop2_img_8878_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/loop-2/gallery/loop2_img_8878_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/loop-2/gallery/loop2_p1040338_hr.jpg": {
+    "width": 2880,
+    "height": 4320,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/loop-2/gallery/loop2_p1040338_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/loop-2/gallery/loop2_p1040338_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/loop-2/gallery/loop2_p1040338_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/mad_max-2/gallery/mad_max-2-orange-01_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-01_hr-1600.webp"
+      },
+      {
+        "w": 2200,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-01_hr-2200.webp"
+      }
+    ]
+  },
+  "/images/products/mad_max-2/gallery/mad_max-2-orange-02_hr.jpg": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-02_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-02_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/mad_max-2/gallery/mad_max-2-orange-03_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-orange-03_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/mad_max-2/gallery/mad_max-2-lime-01_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/mad_max-2/gallery/mad_max-2-lime-02_hr.jpg": {
+    "width": 1200,
+    "height": 2200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-02_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-02_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/mad_max-2/gallery/mad_max-2-lime-03_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-03_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/mad_max-2/gallery/mad_max-2-lime-03_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-blue-01_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-blue-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-blue-01_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-blue-01_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-blue-02_hr.jpg": {
+    "width": 2200,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-blue-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-blue-02_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/rally/gallery/rally-blue-02_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-blue-03_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-blue-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-blue-03_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-blue-03_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-red-01_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-red-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-red-01_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-red-01_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-red-03_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-red-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-red-03_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-red-03_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-orange-01_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-orange-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-orange-01_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-orange-01_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-orange-02_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-orange-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-orange-02_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-orange-02_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-orange-03_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-orange-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-orange-03_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-orange-03_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-lime-01_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-lime-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-lime-01_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-lime-01_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-lime-02_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-lime-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-lime-02_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-lime-02_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/rally/gallery/rally-lime-03_hr.jpg": {
+    "width": 1064,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/rally/gallery/rally-lime-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/rally/gallery/rally-lime-03_hr-960.webp"
+      },
+      {
+        "w": 1064,
+        "src": "/img/products/rally/gallery/rally-lime-03_hr-1064.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-blue-01_hr.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-01_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-01_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-blue-02_hr.jpg": {
+    "width": 1600,
+    "height": 1064,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-02_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-02_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-blue-03_hr.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-03_hr-960.webp"
+      },
+      {
+        "w": 1200,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-03_hr-1200.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-blue-04_hr.jpg": {
+    "width": 1475,
+    "height": 1106,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-04_hr-960.webp"
+      },
+      {
+        "w": 1475,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-04_hr-1475.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-blue-05_hr.jpg": {
+    "width": 1600,
+    "height": 1046,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-05_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-05_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-blue-06_hr.jpg": {
+    "width": 1475,
+    "height": 1106,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-06_hr-960.webp"
+      },
+      {
+        "w": 1475,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-blue-06_hr-1475.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-red-01_hr.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-01_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-01_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-red-02_hr.jpg": {
+    "width": 1090,
+    "height": 1475,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-02_hr-960.webp"
+      },
+      {
+        "w": 1090,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-02_hr-1090.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-red-03_hr.jpg": {
+    "width": 1475,
+    "height": 983,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-03_hr-960.webp"
+      },
+      {
+        "w": 1475,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-03_hr-1475.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-red-04_hr.jpg": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-04_hr-960.webp"
+      },
+      {
+        "w": 1440,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-04_hr-1440.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-red-05_hr.jpg": {
+    "width": 1106,
+    "height": 1475,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-05_hr-960.webp"
+      },
+      {
+        "w": 1106,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-05_hr-1106.webp"
+      }
+    ]
+  },
+  "/images/products/ru-bi-3/gallery/ru-bi-3-red-06_hr.jpg": {
+    "width": 1475,
+    "height": 1106,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-06_hr-960.webp"
+      },
+      {
+        "w": 1475,
+        "src": "/img/products/ru-bi-3/gallery/ru-bi-3-red-06_hr-1475.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_cube/gallery/windsos_cube_packed_hr.jpg": {
+    "width": 1044,
+    "height": 784,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_packed_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_packed_hr-960.webp"
+      },
+      {
+        "w": 1044,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_packed_hr-1044.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_cube/gallery/windsos_cube_02_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_02_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_02_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_cube/gallery/windsos_cube_descend_hr.jpg": {
+    "width": 1919,
+    "height": 1080,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_descend_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_descend_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_descend_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_cube/gallery/windsos_cube_03_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_03_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_03_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_cube/gallery/windsos_cube_04_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_04_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_cube/gallery/windsos_cube_04_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_drive/gallery/windsos_drive_packed_hr.jpg": {
+    "width": 1268,
+    "height": 952,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_packed_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_packed_hr-960.webp"
+      },
+      {
+        "w": 1268,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_packed_hr-1268.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_drive/gallery/windsos_drive_01_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_01_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_01_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_01_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_drive/gallery/windsos_drive_02_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_02_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_02_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_02_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_drive/gallery/windsos_drive_descend_hr.jpg": {
+    "width": 2058,
+    "height": 1108,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_descend_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_descend_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_descend_hr-1600.webp"
+      },
+      {
+        "w": 2058,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_descend_hr-2058.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_drive/gallery/windsos_drive_03_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_03_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_03_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_drive/gallery/windsos_drive_04_hr.jpg": {
+    "width": 1080,
+    "height": 1440,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_04_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_04_hr-960.webp"
+      },
+      {
+        "w": 1080,
+        "src": "/img/products/windsos_drive/gallery/windsos_drive_04_hr-1080.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_ultralite/gallery/windsos_ul_6539_hr.jpg": {
+    "width": 1152,
+    "height": 1728,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_6539_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_6539_hr-960.webp"
+      },
+      {
+        "w": 1152,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_6539_hr-1152.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_hr.jpg": {
+    "width": 2289,
+    "height": 1717,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_GOPR0089_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_ultralite/gallery/windsos_ul_P1000140_hr.jpg": {
+    "width": 1872,
+    "height": 2496,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000140_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000140_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000140_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_ultralite/gallery/windsos_ul_P1000136_hr.jpg": {
+    "width": 1717,
+    "height": 2289,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000136_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000136_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000136_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr.jpg": {
+    "width": 2289,
+    "height": 1717,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr-1600.webp"
+      },
+      {
+        "w": 2289,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000138_hr-2289.webp"
+      }
+    ]
+  },
+  "/images/products/windsos_ultralite/gallery/windsos_ul_P1000139_hr.jpg": {
+    "width": 1717,
+    "height": 2289,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000139_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000139_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos_ultralite/gallery/windsos_ul_P1000139_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos/gallery/windsos-03_hr.jpg": {
+    "width": 1441,
+    "height": 1081,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos/gallery/windsos-03_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos/gallery/windsos-03_hr-960.webp"
+      },
+      {
+        "w": 1441,
+        "src": "/img/products/windsos/gallery/windsos-03_hr-1441.webp"
+      }
+    ]
+  },
+  "/images/products/windsos/gallery/windsos-06_hr.jpg": {
+    "width": 1920,
+    "height": 2560,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos/gallery/windsos-06_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos/gallery/windsos-06_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos/gallery/windsos-06_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos/gallery/windsos-09_hr.jpg": {
+    "width": 1920,
+    "height": 2560,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos/gallery/windsos-09_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos/gallery/windsos-09_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos/gallery/windsos-09_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos/gallery/windsos-08_hr.jpg": {
+    "width": 2560,
+    "height": 1920,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos/gallery/windsos-08_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos/gallery/windsos-08_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos/gallery/windsos-08_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/products/windsos/gallery/windsos-05_hr.jpg": {
+    "width": 2560,
+    "height": 1920,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos/gallery/windsos-05_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos/gallery/windsos-05_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos/gallery/windsos-05_hr-1600.webp"
+      },
+      {
+        "w": 2400,
+        "src": "/img/products/windsos/gallery/windsos-05_hr-2400.webp"
+      }
+    ]
+  },
+  "/images/products/windsos/gallery/windsos-07_hr.jpg": {
+    "width": 2560,
+    "height": 1920,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/img/products/windsos/gallery/windsos-07_hr-480.webp"
+      },
+      {
+        "w": 960,
+        "src": "/img/products/windsos/gallery/windsos-07_hr-960.webp"
+      },
+      {
+        "w": 1600,
+        "src": "/img/products/windsos/gallery/windsos-07_hr-1600.webp"
+      }
+    ]
+  },
+  "/images/news/2025/07.gif": {
+    "width": 440,
+    "height": 330,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2025/07-440.webp"
+      }
+    ]
+  },
+  "/images/news/2025/06-1.jpg": {
+    "width": 440,
+    "height": 587,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2025/06-1-440.webp"
+      }
+    ]
+  },
+  "/images/news/2025/05.jpg": {
+    "width": 440,
+    "height": 330,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2025/05-440.webp"
+      }
+    ]
+  },
+  "/images/news/2025/04-1.jpg": {
+    "width": 440,
+    "height": 680,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2025/04-1-440.webp"
+      }
+    ]
+  },
+  "/images/news/2025/03.jpg": {
+    "width": 440,
+    "height": 220,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2025/03-440.webp"
+      }
+    ]
+  },
+  "/images/news/2025/02.jpg": {
+    "width": 440,
+    "height": 283,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2025/02-440.webp"
+      }
+    ]
+  },
+  "/images/news/2025/01-icon.jpg": {
+    "width": 68,
+    "height": 50,
+    "variants": [
+      {
+        "w": 68,
+        "src": "/img/news/2025/01-icon-68.webp"
+      }
+    ]
+  },
+  "/images/news/2024/07.gif": {
+    "width": 440,
+    "height": 330,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2024/07-440.webp"
+      }
+    ]
+  },
+  "/images/news/2024/06.jpg": {
+    "width": 440,
+    "height": 680,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2024/06-440.webp"
+      }
+    ]
+  },
+  "/images/news/2024/05.jpg": {
+    "width": 440,
+    "height": 625,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2024/05-440.webp"
+      }
+    ]
+  },
+  "/images/news/2024/04-1.jpg": {
+    "width": 440,
+    "height": 680,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2024/04-1-440.webp"
+      }
+    ]
+  },
+  "/images/news/2024/03.jpg": {
+    "width": 440,
+    "height": 230,
+    "variants": [
+      {
+        "w": 440,
+        "src": "/img/news/2024/03-440.webp"
+      }
+    ]
+  },
+  "yt:yanQe8cTKH8": {
+    "src": "/img/yt/yanQe8cTKH8.webp"
+  },
+  "yt:f7egiD4YAF8": {
+    "src": "/img/yt/f7egiD4YAF8.webp"
+  },
+  "yt:EIvNcsxSoNk": {
+    "src": "/img/yt/EIvNcsxSoNk.webp"
+  },
+  "yt:Z8dw1-sZ2do": {
+    "src": "/img/yt/Z8dw1-sZ2do.webp"
+  },
+  "yt:ttTL7OjNyOA": {
+    "src": "/img/yt/ttTL7OjNyOA.webp"
+  },
+  "yt:ob_nCRd2z9o": {
+    "src": "/img/yt/ob_nCRd2z9o.webp"
+  },
+  "yt:xb8UoVaLm24": {
+    "src": "/img/yt/xb8UoVaLm24.webp"
+  },
+  "yt:ZxG5U4YNZ90": {
+    "src": "/img/yt/ZxG5U4YNZ90.webp"
+  },
+  "yt:5ofIrKmYz8I": {
+    "src": "/img/yt/5ofIrKmYz8I.webp"
+  },
+  "yt:ZltISDJyGSM": {
+    "src": "/img/yt/ZltISDJyGSM.webp"
+  },
+  "yt:Vo-df5j3OXw": {
+    "src": "/img/yt/Vo-df5j3OXw.webp"
+  },
+  "yt:9D69OV0OWOA": {
+    "src": "/img/yt/9D69OV0OWOA.webp"
+  },
+  "yt:0dwrNDkvmdo": {
+    "src": "/img/yt/0dwrNDkvmdo.webp"
+  },
+  "yt:JwZlVbH8Q2A": {
+    "src": "/img/yt/JwZlVbH8Q2A.webp"
+  },
+  "yt:R5xl0vtvgk8": {
+    "src": "/img/yt/R5xl0vtvgk8.webp"
+  },
+  "yt:GeA7whO5hqs": {
+    "src": "/img/yt/GeA7whO5hqs.webp"
+  },
+  "yt:UFRlh5msHa8": {
+    "src": "/img/yt/UFRlh5msHa8.webp"
+  },
+  "yt:KcxfXW6es1U": {
+    "src": "/img/yt/KcxfXW6es1U.webp"
+  },
+  "yt:XKpc-LT5MA0": {
+    "src": "/img/yt/XKpc-LT5MA0.webp"
+  },
+  "yt:YO8C0tVduxI": {
+    "src": "/img/yt/YO8C0tVduxI.webp"
+  },
+  "yt:1k5Ha80goJI": {
+    "src": "/img/yt/1k5Ha80goJI.webp"
+  },
+  "yt:dC3Zb5RDXy8": {
+    "src": "/img/yt/dC3Zb5RDXy8.webp"
+  },
+  "yt:A83oiQnRL80": {
+    "src": "/img/yt/A83oiQnRL80.webp"
+  }
+}

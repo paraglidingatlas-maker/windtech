@@ -1,0 +1,24 @@
+{
+  "id": "2004-04",
+  "year": 2004,
+  "n": 4,
+  "date": "2004-04-25",
+  "icon": "/images/news/2004/04-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "2 Windtech's in top 5 of Snowdon Open 2004.",
+      "excerpt": "Windtech came 2nd & 4th at Snowdon Paragliding Open 2004, also the first round of the 2004 British Paragliding Cup series.",
+      "body": "![](/images/news/2004/04-2.jpg)![](/images/news/2004/04-1.jpg)"
+    },
+    "es": {
+      "title": "2 Windtech, top 5 en el Snowdon Open 2004, UK",
+      "excerpt": "Windtech ganó el 2º y 4º en el Snowdon Paragliding Open 2004, primera ronda del 2004 British Paragliding Cup series.",
+      "body": "![](/images/news/2004/04-2.jpg)![](/images/news/2004/04-1.jpg)"
+    },
+    "fr": {
+      "title": "2 Windtech's in top 5 of Snowdon Open 2004.",
+      "excerpt": "",
+      "body": "![](/images/news/2004/04-2.jpg)![](/images/news/2004/04-1.jpg)"
+    }
+  }
+}

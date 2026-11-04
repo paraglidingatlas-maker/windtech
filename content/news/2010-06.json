@@ -1,0 +1,24 @@
+{
+  "id": "2010-06",
+  "year": 2010,
+  "n": 6,
+  "date": "2010-08-09",
+  "icon": "/images/news/2010/06-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Zenith certification test video",
+      "excerpt": "Now you can check the amazing behavior of the Zenith during the certification process…",
+      "body": "Now you can check the amazing behavior of the [Zenith](/en/products/zenith-evolution/) during the certification process in our [YouTube channel](http://youtube.com/windtechwings)."
+    },
+    "es": {
+      "title": "Vídeo del test de homologación del Zenith",
+      "excerpt": "Ahora ya puedes ver el fantástico comportamiento del Zenith en las pruebas de la homologación…",
+      "body": "Ahora ya puedes ver el fantástico comportamiento del [Zenith](/es/products/zenith-evolution/) en las pruebas de la homologación en nuestro [canal YouTube](http://youtube.com/windtechwings)"
+    },
+    "fr": {
+      "title": "Vidéo de l'homologation de la Zenith",
+      "excerpt": "Maintenant vous pouvez voir le comportement fantastique de la Zenith dans le procès d'homologation…",
+      "body": "Maintenant vous pouvez voir le comportement fantastique de la [Zenith](/fr/products/zenith-evolution/) dans le procès d'homolagation dans notre [chaîne sur YouTube](http://youtube.com/windtechwings)"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2020-04",
+  "year": 2020,
+  "n": 4,
+  "date": "2020-03-04",
+  "icon": "/images/news/2020/04-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windtech most recent videos",
+      "excerpt": "Check out the Windtech YouTube Channel to watch some nice and interesting videos with our latest gliders…",
+      "body": "Check out the [Windtech YouTube Channel](https://www.youtube.com/channel/UCORO2Qs8M4EgbrnksZSFYWQ) to watch some nice and interesting videos with our latest gliders…\n\n### Ru-Bi-2\n\n{{youtube:bEu_IifMZX4}}\n\n{{youtube:8bAAeQgeL-w}}\n\n**> [Ru-Bi-2 product info](/en/products/ru-bi-2/)**\n\n### Loop-2\n\n{{youtube:bIT76X6gZaA}}\n\n{{youtube:HKOD3LGY_K0}}\n\n**> [Loop-2 product info](/en/products/loop-2/)**\n\n### Honey-2\n\n{{youtube:ebplQiPSw9U}}\n\n**> [Honey-2 product info](/en/products/honey-2/)**\n\n### Duster\n\n{{youtube:E5gHRb8ZIZk}}\n\n{{youtube:tmOcnY2A7AA}}\n\n**> [Duster product info](/en/products/duster/)**"
+    },
+    "es": {
+      "title": "Vídeos Windtech más recientes",
+      "excerpt": "Mira en el Canal YouTube Windtech para ver algunos vídeos interesantes de nuestras últimos parapentes…",
+      "body": "Mira en el [Canal YouTube Windtech](https://www.youtube.com/channel/UCORO2Qs8M4EgbrnksZSFYWQ) para ver algunos vídeos interesantes de nuestras últimos parapentes…\n\n### Ru-Bi-2\n\n{{youtube:bEu_IifMZX4}}\n\n{{youtube:8bAAeQgeL-w}}\n\n**> [información de la Ru-Bi-2](/es/products/ru-bi-2/)**\n\n### Loop-2\n\n{{youtube:bIT76X6gZaA}}\n\n{{youtube:HKOD3LGY_K0}}\n\n**> [información de la Loop-2](/es/products/loop-2/)**\n\n### Honey-2\n\n{{youtube:ebplQiPSw9U}}\n\n**> [información de la Honey-2](/es/products/honey-2/)**\n\n### Duster\n\n{{youtube:E5gHRb8ZIZk}}\n\n{{youtube:tmOcnY2A7AA}}\n\n**> [información de la Duster](/es/products/duster/)**"
+    },
+    "fr": {
+      "title": "Vidéos Windtech les plus récentes",
+      "excerpt": "Visitez la Chaîne YouTube Windtech pour voir des vidéos intéressantes de nos derniers parapentes…",
+      "body": "Visitez la [Chaîne YouTube Windtech](https://www.youtube.com/channel/UCORO2Qs8M4EgbrnksZSFYWQ) pour voir des vidéos intéressantes de nos derniers parapentes…\n\n### Ru-Bi-2\n\n{{youtube:bEu_IifMZX4}}\n\n{{youtube:8bAAeQgeL-w}}\n\n**> [Ru-Bi-2 produit information](/fr/products/ru-bi-2/)**\n\n### Loop-2\n\n{{youtube:bIT76X6gZaA}}\n\n{{youtube:HKOD3LGY_K0}}\n\n**> [Loop-2 produit information](/fr/products/loop-2/)**\n\n### Honey-2\n\n{{youtube:ebplQiPSw9U}}\n\n**> [Honey-2 produit information](/fr/products/honey-2/)**\n\n### Duster\n\n{{youtube:E5gHRb8ZIZk}}\n\n{{youtube:tmOcnY2A7AA}}\n\n**> [Duster produit information](/fr/products/duster/)**"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2012-19",
+  "year": 2012,
+  "n": 19,
+  "date": "2012-12-10",
+  "icon": "/images/news/2012/19-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Kinetik Full Reflex online info and videos",
+      "excerpt": "You can now check out the Kinetik Full Reflex information on the Windtech website. Read all about…",
+      "body": ""
+    },
+    "es": {
+      "title": "Kinetik Full Reflex información online y vídeos",
+      "excerpt": "P¡Ya puedes ver la información del Kinetik Full Reflex en nuestra web con todas las características…",
+      "body": ""
+    },
+    "fr": {
+      "title": "Kinetik Full Reflex info et vidéos en ligne",
+      "excerpt": "Maintenant, vous pouvez obtenir des informations à Kinetik Full Reflex sur notre site…",
+      "body": ""
+    }
+  }
+}

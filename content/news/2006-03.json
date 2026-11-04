@@ -1,0 +1,24 @@
+{
+  "id": "2006-03",
+  "year": 2006,
+  "n": 3,
+  "date": "2006-01-23",
+  "icon": "/images/news/2006/03-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Jérome Maupoint: photo shoot in Morocco.",
+      "excerpt": "Paraglider pilot and professional photographer Jérome Maupoint, has just completed an exclusive photo shoot…",
+      "body": "![](/images/news/2006/03-1.jpg)![](/images/news/2006/03-2.jpg)"
+    },
+    "es": {
+      "title": "Jérome Maupoint, sesión fotos en Marruecos.",
+      "excerpt": "El fotógrafo y piloto Jérome Maupoint, uno de los mejores profesionales del sector, a realizado para Windtech…",
+      "body": "![](/images/news/2006/03-1.jpg)![](/images/news/2006/03-2.jpg)"
+    },
+    "fr": {
+      "title": "Jérome Maupoint, session photos au Maroc.",
+      "excerpt": "",
+      "body": "![](/images/news/2006/03-1.jpg)![](/images/news/2006/03-2.jpg)"
+    }
+  }
+}

@@ -1,0 +1,769 @@
+{
+  "slug": "tuareg",
+  "oldSlug": "tuareg",
+  "name": "Tuareg",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tuareg > features",
+      "tagline": "tandem · the professional's choice",
+      "description": [
+        "Tuareg is a modern tandem glider designed for the professional tandem pilot requiring a wing with good performance and very easy launch and landing. It is equipped with trimmers very easy to operate and has passed the EN certification with a B rating.",
+        "This tandem wing is a complete new project and has been tested in all kind of conditions and a wide variety of sites. A perfect biplace wing has been brought into the market and satisfy the most demanding tandem pilot in the world.",
+        "With a perfect inflation it launches in no wind and has not a special tendency to surpass the pilot when the wind picks up and it is very easy to control and ground handling before taking off. The new nylon wires in the leading edge not only save weight but this feature make very easy to prepare the wing for take off and the canopy goes up effortlessly. The good sink rate helps to be airborne with only a few steps. The SBS is applied to these wires making the wing more durable and adding extra pressure to the leading edge.",
+        "When flying this glider the most important aspect is the handling and its excellent maneuverability, smooth and yet light, very light, -it does not feel like a tandem wing. Finally it has remarkable energy retention for consistently soft, and secure landings.",
+        "The Tuareg is a must in technology and design and it is the perfect tool to discover the pleasure of flying."
+      ],
+      "characteristics": [
+        "New EN certification for sizes 39 and 43.",
+        "Very light construction; it saves a lot of weight with the new V.rib system and keeping the shape in all the speed range.",
+        "Very clean top and bottom surface, wrinkles free, to maximize performance.",
+        "SBS batten system to improve take off characteristic. This feature also guarantees long durability during the years to come.",
+        "Light brake to avoid pilot's fatigue even when flying in small and bumpy thermal's cores."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "39",
+          "43"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "39.11",
+              "43.07"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "34.40",
+              "37.90"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "14.28",
+              "15.03"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "11.88",
+              "12.47"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.36",
+              "5.36"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.1",
+              "4.1"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.36",
+              "3.52"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.42",
+              "0.45"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "8.86",
+              "9.30"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "8.50",
+              "8.90"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "125-220",
+              "140-240"
+            ]
+          },
+          {
+            "label": "all-up weight motor",
+            "unit": "kg",
+            "values": [
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "25-52",
+              "25-52"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 40 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7/2.4 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "This glider is certified EN (sizes 39-43) with the standard production trimmers closed.",
+      "techHeadings": [
+        "size",
+        "39",
+        "43",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, December 2011",
+          "image": "/images/products/tuareg/reviews/pvl_81_cover_icon.jpg",
+          "excerpt": "«This is the replacement for the Bantoo and the Cargo. The sizes are reduced from 3 to 2 and goes on a diet and weight is 2.2 k less with many of the current innovations…» «Compared to the Cargo this wing has better inflation, a great handling and better glide and speed.» «We wanted a lighter tandem wing, with a better inflation than the others and above all a good handling with light brake input…»",
+          "body": "![](/images/products/tuareg/reviews/pvl_81_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Tuareg»\n\n*Super BI***\nThis is the replacement for the Bantoo and the Cargo. The sizes are reduced from 3 to 2 and goes on a diet and weight is 2.2 k less with many of the current innovations. It has a new profile and nylon wires in the leading edge, a high vault closed toward the wing tips and a trim system to accelerate the wing. The planform is very elliptic with a cells's wind range form 33 to 26 cm. The openings are big and slightly trapezoidal and ribs are reinforced with wires in the leading edge and no other classical reinforcement is used (mylar dacron or trilam). the wires are set in all the ribs and measure 80 cm (the bigger in the center). In case there is a damage on any of them is very easy to replace them without removing any stitching. They are made of plastic and are bended in a spiral way so they can not tear the top surface.\n\nThe line set up has two floors and the top one goes to every 2 cells and leaving the other 2 cells without attachment points.\n\n![](/images/products/tuareg/reviews/pvl_81_01.jpg)The diagonal ribs are unique trapezoidal pieces starting at the attachment point and following the load angle of the lines and finishing in the center of the profile.\n\nThe riser length is 43 cm (A risers is split in a baby A' for big ears maneuvers) The rear risers has a trim system to accelerate the wing\n\nThe wing designer, Alvaro Valdés explains the goals and the design of this new tandem and also the first flight impression are given by Basilio Silva (Spanish champion, instructor and professional tandem pilot).\n\nCompared to the Cargo this wing has better inflation, a great handling and better glide and speed.\n\nWindtech is also a well known brand for paramotor pilots and trike pilots so this wing it is very well reinforced and has a big surface. A must for the trike high load which isnormally required.\n\n**How this wing is?**\n![](/images/products/tuareg/reviews/pvl_81_02.jpg)We wanted a lighter tandem wing, with a better inflation than the others and above all a good handling with light brake input.\n\nThe aspect ratio is higher (5.2 Cargo, 5,36 Tuareg) the trailing edge is straight and in the leading edge we replaced the dacron reinforcements for wires, therefore we save weight and the inflation behavior is excellent, specially without wind.\n\nThe vault height is the same but less flat and the arch is bigger although the projected aspect ratio doesn't change.\n\nThere is a new profile less thick but the same center of pressure and different lines toward the end to improve the handling. Therefore the opening positions is different and the location and shape of the V-ribs (they are bigger to get a better top surface definition). We have also draw a different geometry in the attachment points, V-ribs and lines to reduce the overall weight.\n\nThe Cargo had 184 V-ribs, the Tuareg 88 only and the line setup in 3 floors reduce the line consumption in more than 100 meters.\n\nSo we have achieved what we wanted. Weight is much less (<9k.).\n\nThe Tuareg Tandem wing does launch better, has a better glide and handling is great and less physical.\n\n*Text by Alvaro Valdes -designer-*\n**In Flght**\n![](/images/products/tuareg/reviews/pvl_81_03.jpg)The wing inflation is easy and very light although in a high altitude take off as Castejón (2200 m) it seems as it takes a little time to find lift. The trims system is only to fly faster since the normal position is trims closed, therefore all the trim travel is to speed up the wing. When the trims are open the wing flies fast and is very stable.\n\nAll the finishing and quality on this product is high -a standard in any Windtech wing. They are quite solid and efficient. The line diameter are quite thick and I have to mention that motor flyers using this wing with a trike will like this plus of resistance in the lines.\n\nOne of the improvements that Alvaro commented are the nylon wires in the profiles. They go around the leading edge and make a curve in a spiral way to reinforce the rib. These battens help the leading edge to maintain the shape inflated and launching is easier now. They save a lot of weight compared with the old dacron reinforcements used before.\n\nThe first 15-20 cm of brake travel -once you are airborne- is light and you can do gentle turns and light wing-overs. However to make a sharp and quick turn more brake travel is necessary and this becomes now physical. The brake input is getting harder and harder as we use more brake travel. This is quite good to prevent stalling the glider in case we make a mistake and over react.\n\nThis wing is quite stable in the pitch control and Dutch roll. It always tryes to stabilize by itself and goes back to the normal position above our head. Therefore to maintain the turn we have to insist with the brakes but it turns really well and the handling excels so you can land the Tuareg in a small landing field or you can fly thermals and do soaring close to the slope since the handling is quite precise. When the wing goes in a thermal it bites the colum and stays in it since the pitch angles are quite flexible and it always transmits safety and the pilot does feel this is a non demanding wing.\n\n![](/images/products/tuareg/reviews/pvl_81_04.jpg)\n\n*New profile with more arched shape, and diagonal lines geometry lighter and simplified. The glider weighs 2 pounds less than the previous tandem.*\n\nSince the risers are short the big ears are handy. They are big and they exit by themselves without any input. A tool to lock the big ears is missing. It has not the B system riser as the previous tandem (Bantoo and Cargo) This system used to work really well and it enabled to make B-stall with a tandem wing. Something impossible to do without such a system due to the high load of a biplace.\n\nThe landing with the Tuareg needs a decisive input in the brakes to stop the wing since the stall point is quite far and the brake travel very long. A good wrap around the hands of the brake line is helpful to slow down progressively the wing and you need a long glide in the final straight line to have a smooth landing and use all the energy of the final approach. At least this is the feeling I have when landing at 1000 m above sea level.\n\n*Basilio Silva's note.*\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *trims locked, very smooth*\n\n• • •\n\nTurn entry : *first part light*\n\n• • •\n\nTurn reversal : *quick response*\n\n• • •\n\nSlow turn : *it gets physical*\n\n• •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *stall point far away*\n\n• •\n\nNormal flight : *confort, stable*\n\n• • •\n\nFast flight : *with trims open effective*\n\n• • •\n\nPitch : *stable and absorging*\n\n• • •\n\nRoll : *stable and absorging*\n\n• •\n\nHandling : *correct, easy to control*\n\n• • •\n\nStall : *amost impossible*\n\n• • •\n\nTension : *correct and solid*\n\n• • •\n\n**Performance**\n\nWing loading\n\n110 kg (3.74 kg/m2)\n\nMin speed\n\n24 Km/h\n\nSpeed 50% brake\n\n36 Km/h\n\nTrim speed\n\n44 Km/h\n\nMax speed (100% accelerator)\n\n48 Km/h\n\nMin sink rate\n\n1.2 to 36 km/h\n\nBest glide\n\nNot measured\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés\n**Production** Gijón (Spain) and Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tuareg > introducción",
+      "tagline": "biplaza · la elección del profesional",
+      "description": [
+        "El Tuareg es un tandem moderno diseñado para el piloto de biplazas profesional que necesita un ala con buenas prestaciones y un inflado y aterrizaje sencillo y cómodo. Está equipado con unos trimers sencillos de operar y ha pasado la homologación EN en categoría B.",
+        "Este tandem es un proyecto completamente nuevo y ha sido probado en todo tipo de condiciones y de sitios de vuelo. Hemos traído al mercado un gran biplaza que satisfará a los pilotos más exigente en cualquier parte del mundo.",
+        "Posee un inflado perfecto en condiciones de viento cero y con viento fuerte no tiene una tendencia especial a adelantar al piloto y es fácil pararlo y hacer campa antes de despegar para hacer un último chequeo de seguridad. Las varillas del borde de ataque no solo ahorran peso sino que ayudan enormemente a preparar la vela en el despegue y a que suba sin esfuerzo. Además su buena tasa de caída nos permite despegar en pocos pasos. Las varillas con el sistema SBS no sólo permiten que la vela envejezca mejor sino que añaden más presión al borde de ataque.",
+        "En vuelo lo que más destaca es su giro: suave, preciso y sin esfuerzo. Parece que volamos una vela monoplaza. Durante el aterrizaje acumula bien la energía para conseguir aterrizajes precisos y suaves.",
+        "El Tuareg es un gran diseño que usa la última tecnología y materiales y es el mejor instrumento para descubrir el placer de volar."
+      ],
+      "characteristics": [
+        "Nueva homologación EN en las dos tallas.",
+        "Una construcción muy ligera con unas costillas diagonales optimizadas para mantener la forma en todo el régimen de velocidades.",
+        "Extradós perfecto, sin arrugas, para conseguir las mejores prestaciones.",
+        "Varillas SBS para mejorar el inflado y garantizar la durabilidad del parapente durante muchos años.",
+        "Freno suave y preciso que evita la fatiga del piloto incluso centrando térmicas rotas y marginales."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "39",
+          "43"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "39,11",
+              "43,07"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "34,40",
+              "37,90"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "14,28",
+              "15,03"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,47"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,36",
+              "5,36"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,1",
+              "4,1"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3,36",
+              "3,52"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,42",
+              "0,45"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "8,86",
+              "9,30"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "8,50",
+              "8,90"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "125-220",
+              "140-240"
+            ]
+          },
+          {
+            "label": "peso en vuelo - motor",
+            "unit": "kg",
+            "values": [
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "25-52",
+              "25-52"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 40 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN (tallas 39-43) con los trimmers de serie.",
+      "techHeadings": [
+        "size",
+        "39",
+        "43",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Diciembre 2011",
+          "image": "/images/products/tuareg/reviews/pvl_81_cover_icon.jpg",
+          "excerpt": "«Sucesor del Bantoo y Cargo, pasa de 3 a 2 tallas, pierde 2,2 kg de peso por el camino y aprovecha las innovaciones del momento (varillas en el borde de ataque, nuevo perfil, bóveda en arco y un trimmer rápido).» «Añadimos que respecto al Cargo, mejora el inflado, mando, velocidad y planeo.» «Queríamos un biplaza más ligero, que hinchara aún mejor, que volara más y sobretodo girara más con menos esfuerzo…»",
+          "body": "![](/images/products/tuareg/reviews/pvl_81_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Tuareg»\n\n*Super BI***\nSucesor del Bantoo y Cargo, pasa de 3 a 2 tallas, pierde 2,2 kg de peso por el camino y aprovecha las innovaciones del momento (varillas en el borde de ataque, nuevo perfil, bóveda en arco y un trimmer rápido). Su forma elíptica con los cajones anchos (entre 33 y 26 cm), bocas grandes levemente trapezoidales y costillas reforzadas con varillas en el borde de ataque, sin ningún otro elemento clásico que de rigidez como trilam, dacron o mylar. Las varillas miden 80 cm (la mayor del centro) y van en todas las costillas. Si alguna se daña es muy fácil sustituirlas sin descoser nada, son de plástico, con muescas que ayudan a preformarlas y se curvan iniciando una espiral en los extremos para no dañar el extradós.\n\nEl suspentaje termina en una ramificación a 2 líneas en el piso superior, con anclajes en cada par de costillas, dejando luego dos cajones sin anclajes.\n\n![](/images/products/tuareg/reviews/pvl_81_01.jpg)Las diagonales son trapecios parciales que salen hacia fuera de cada uno de ese par de anclajes, dando continuidad al ángulo de trabajo de las líneas y terminando a mitad de la costilla. Sus 5 bandas miden 43 cm (la A va dividida para hacer orejas) y la trasera lleva montado un trimmer que sirve solo para acelerar. Su propio diseñador, Álvaro Valdés nos explica los objetivos y el concepto de este nuevo biplaza y Basilio Silva, Campeón de España, instructor y piloto biplaza profesional nos da sus impresiones en vuelo.\n\nAñadimos que respecto al Cargo, mejora el inflado, mando, velocidad y planeo.\n\nWindtech también es una marca apreciada en el sector del paramotor y su biplaza una elección habitual para los triciclos, por lo que está bien reforzada y su gran superficie soporta fuertes cargas.\n\n**¿Cómo es?**\n![](/images/products/tuareg/reviews/pvl_81_02.jpg)Queríamos un biplaza más ligero, que hinchara aún mejor, que volara más y sobretodo girara más con menos esfuerzo.\n\nLa planta es más alargada (de 5,2 el Cargo a 5,36 el Tuareg), con el borde de fuga un poco más recto y en el borde de ataque sustituimos los refuerzos de dacron por varillas, lo que es menos pesado y mejora el hinchado, sobretodo sin viento.\n\nLa bóveda similar en altura, pero no en definición, esta es menos plana, con más arco y cerrada, aunque la envergadura proyectada no se ve penalizada.\n\nEl perfil es nuevo, con menos espesor, mismo centro de presiones, pero diferentes curvaturas con el objeto de mejorar el giro.\n\nPor consiguiente la posición de las bocas es diferente, así como la ubicación y forma de las diagonales -estas son más grandes para definir mejor el extradós- y hemos hecho una geometría diferente de “diagonales-anclajes-líneas”, para disminuir el peso.\n\nEn el Cargo hay 184 diagonales y en el Tuareg 88 y el suspentaje en 3 pisos ahorra más de 100 m de cuerdas.\n\nCreo que obtuvimos exactamente lo que queríamos. Pesa mucho menos (< 9 kg), aunque la versión que habéis probado no es la final, pues tiene costillas en Skytex Hard de 42 gr y cordinos Edelrid 6843, cuando la definitiva es con Hard 38 gr y cordinos A7343, que son tanto o más resistentes, pero con menos diámetro y peso.\n\nEl Tuareg despega mejor, vuela más y gira con menos esfuerzo.\n\n*Texto del diseñador: Álvaro Valdés*\n**En vuelo**\n![](/images/products/tuareg/reviews/pvl_81_03.jpg)Inflado fácil y ligero, aunque despegando en Liri (Castejón), a 2.200 m, la puesta en carga de la sustentación parece que llega un poco tarde. Los trims solo sirven para volar más deprisa, ya que la posición de vuelo normal lleva el trim abajo, así que todo el recorrido es para acelerar. Suelto va rápido y estable.\n\nLa construcción y acabados son los habitales de Windtech, sobrios y robustos. Llama la atención, el buen diámetro de las cuerdas. Windtech tiene muy buena acogida en el paramotor y su biplaza para los triciclos.\n\nDe las mejoras citadas por Álvaro, destacan las varillas en las costillas, las cuales son más largas en el intradós y dan la vuelta al borde de ataque para terminar dibujando una marcada curva en sus extremos, escondiéndose así en la costilla. Las varillas contribuyen a mantener el perfil formado, mejoran el pre-inflado y bajan peso a la vela, al ahorrar los gruesos refuerzos de antaño.\n\nEn vuelo, el primer tramo del freno (15-20 cm) es blando y permite leves alabeos y giros muy suaves. Pero cuando le pides un giro agresivo o rotundo, hay que bajar más los mandos y se vuelven más físicos. Su dureza se incrementa pronto y resulta disuasiva para seguir bajando hasta la pérdida. Será casi imposible que lo metáis en pérdida sin querer.\n\nLa vela es bien estable en cabeceo y también está muy amortiguada en alabeo, tratando de estabilizarse y devolver la posición inclinada a la vertical, por lo que para mantener el giro banqueado, habrá que ir devolviéndolo al giro, cada vez que se manifieste su estabilidad pendular de alabeo. Pero gira bien, es maniobrable y permite hacer una aproximación precisa en un espacio reducido o girar térmica y seguir una ladera con un buen control y precisión de pilotaje. Tiene una mordida correcta en térmica, porque el cabeceo permite ciertos grados de libertad y se muestra muy segura en vuelo, con un pilotaje fácil y nada exigente.\n\n![](/images/products/tuareg/reviews/pvl_81_04.jpg)\n\n*Nuevo perfil, bóveda más arqueada, geometría de suspentaje y diagonales más ligera y simplificada. La vela pesa 2 kg menos que el anterior biplaza.*\n\nComo las bandas no son muy cortas, las orejas quedan un poco altas, son grandes y abren solas al soltarlas. Se echa de menos algún dispositivo que sujete las orejas, como ya ofrecen otros biplazas. Tampoco han colocado el sistema para hacer bandas B, que era opcional en los biplazas anteriores (Wantoo y Cargo). Funcionaba bien y permitía hacer bandas B con un biplaza, normalmente imposible por la enorme carga aerodinámica de las bandas B.\n\nA la hora de aterrizar, sin viento y por el mismo motivo que citamos al hablar de lo lejos que quedaba la pérdida, puede comprobarse que al frenar a fondo para detener la restitución, queda algo de velocidad residual. El redondeo se alarga porque el ala entra deprisa al subir los mandos y necesita una paralela al suelo larga que consuma la energía mientras baja la velocidad. Toca dar una vuelta al freno para forzar un final más lento (hablamos de las sensaciones de una toma sin viento a 1.000 m de altitud).\n\n*Información de Basilio Silva.*\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado : *cazando el trim a tope, tranquilo*\n\n• • •\n\nInicio de viraje : *primer tramo blando*\n\n• • •\n\nInversión de giro : *manejable*\n\n• • •\n\nGiro muy lento : *endurece mucho*\n\n• •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento : *disuasivo y pérdida lejana*\n\n• •\n\nVuelo normal : *cómodo y estable*\n\n• • •\n\nVuelo rápido : *efectivo con el trim suelto*\n\n• • •\n\nCabeceo : *estable y amortiguado*\n\n• • •\n\nAlabeo : *muy estable, trata de enderezarlo*\n\n• •\n\nGiro, correcto : *ontrol fácil*\n\n• • •\n\nPérdida : *no llegará sin querer, muy abajo*\n\n• • •\n\nTensión : *correcta y sólida*\n\n• • •\n\n**Prestaciones**\n\nVelocidades de Carga\n\n110 kg (3,74 kg/m2)\n\nMínima\n\n24 Km/h\n\nTasa de caída mínima 50% freno\n\n36 Km/h\n\nMáximo planeo (frenos libres)\n\n44 Km/h\n\nMáxima: 100% acelerador\n\n48 Km/h\n\nTasa de caída mínima\n\n1,2 a 36 km/h\n\nPlaneo Máximo\n\nNo ha sido medido\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés\n**Producción** Gijón (España) y Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tuareg > introduction",
+      "tagline": "le biplace des professionnels",
+      "description": [
+        "Le Tuareg est un biplace moderne conçu pour répondre aux attentes des pilotes professionnels qui recherchent une aile avec de bonnes prestations; tout particulièrement dans les phases de décollage et d'atterrissage. Il est équipé de trims faciles à utiliser et a passé l'homologation EN B.",
+        "Ce biplace est le fruit d'un projet totalement nouveau, il a été testé dans tous types de sites et de conditions. Nous avons mis sur le marché un appareil qui saura satisfaire les pilotes les plus exigeants.",
+        "Le gonflage est particulièrement facile et contrôlable aussi bien par vent nul que par brise soutenue, pour assurer cette phase en toute sécurité. Les joncs en bord d'attaque permettent non seulement d'économiser du poids, mais facilitent la préparation de l'aile au décollage et le gonflage. Le très bon taux de chute favorise une prise en charge rapide. Les joncs plastiques avec le système SBS augmentent la rigidité du bord d'attaque et préservent sa longévité.",
+        "En vol, ce qui le caractérise, c'est son virage précis sans effort. L'impression donnée est celle d'une aile solo. La restitution de vitesse permet un atterrissage doux et facile.",
+        "La conception innovante du Tuareg combiné à l'utilisation des dernières technologies et matériaux en font un outil idéal pour la découverte du plaisir de voler."
+      ],
+      "characteristics": [
+        "Nouvelle homologation EN en deux tailles.",
+        "Une construction légère et solide avec des cloisons diagonales optimisées pour un maintient parfait du profil.",
+        "Un extrados parfait, sans plis pour offrir les meilleures prestations.",
+        "Joncs plastiques système SBS pour faciliter le gonflage et garantir un meilleur vieillissement de la voile.",
+        "Une action aux freins précise et légère pour favoriser l'exploitation des ascendances sans fatigue pour le pilote."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "39",
+          "43"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "39,11",
+              "43,07"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "34,40",
+              "37,90"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "14,28",
+              "15,03"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "11,88",
+              "12,47"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,36",
+              "5,36"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,1",
+              "4,1"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,36",
+              "3,52"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,42",
+              "0,45"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "8,86",
+              "9,30"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "8,50",
+              "8,90"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "125-220",
+              "140-240"
+            ]
+          },
+          {
+            "label": "PTV - moteur",
+            "unit": "kg",
+            "values": [
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "25-52",
+              "25-52"
+            ]
+          },
+          {
+            "label": "EN homologation",
+            "unit": "",
+            "values": [
+              "B",
+              "B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level,",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 40 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée EN (tailes 39-43) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "size",
+        "39",
+        "43",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/tuareg/01.jpg",
+      "/images/products/tuareg/02.jpg",
+      "/images/products/tuareg/03.jpg"
+    ],
+    "planform": "/images/products/tuareg/planform.gif",
+    "colours": [
+      "/images/products/tuareg/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p9230015_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p9230015_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p9230015_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p9230047_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p9230047_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p9230047_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p9230021_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p9230021_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p9230021_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_6721_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_6721_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_6721_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_gopr0335_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_gopr0335_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_gopr0335_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p1010023_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p1010023_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p1010023_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_dscn2895_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_dscn2895_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_dscn2895_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_dscn2874_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_dscn2874_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_dscn2874_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_dscn2879_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_dscn2879_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_dscn2879_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p9230063_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p9230063_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p9230063_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p9230014_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p9230014_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p9230014_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p9230008_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p9230008_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p9230008_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p1010003_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p1010003_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p1010003_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p1010002_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p1010002_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p1010002_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_p1010008_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_p1010008_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_p1010008_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_dscn2882_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_dscn2882_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_dscn2882_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_dscn2940_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_dscn2940_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_dscn2940_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tuareg/gallery/tuareg_dscn2907_lr.jpg",
+        "mr": "/images/products/tuareg/gallery/tuareg_dscn2907_mr.jpg",
+        "hr": "/images/products/tuareg/gallery/tuareg_dscn2907_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/tuareg/manual.jpg",
+      "pdf": "/images/products/tuareg/windtech-tuareg_mn-en.pdf",
+      "file": "windtech-tuareg_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "tandem",
+  "order": 999
+}

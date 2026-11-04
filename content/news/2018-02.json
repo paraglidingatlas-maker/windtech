@@ -1,0 +1,24 @@
+{
+  "id": "2018-02",
+  "year": 2018,
+  "n": 2,
+  "date": "2018-04-27",
+  "icon": "/images/news/2018/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Introducing the new Bios",
+      "excerpt": "Bios is our new ENB low from Windtech. 5.3 aspect ratio 49 cells and a canopy weight of less than 5kg in all sizes…",
+      "body": "[Bios](/en/products/bios/) is our new ENB low from Windtech.\n\n5.3 aspect ratio 49 cells and a canopy weight of less than 5kg in all sizes. Glide ratio is similar to B+ wings since line consumption is very optimised. Only at speed you will find differences with higher wings.\n\n![](/images/news/2018/02.jpg)\n\n*cWe are working in certification and in May we will start deliveries worldwide.*"
+    },
+    "es": {
+      "title": "Presentamos la nueva Bios",
+      "excerpt": "Bios es la nueva B baja de Windtech. Con un alargamiento de 5.3 y un peso de menos de 5 kg en todas las tallas…",
+      "body": "[Bios](/es/products/bios/) es la nueva B baja de Windtech.\n\nCon un alargamiento de 5.3 y un peso de menos de 5 kg en todas las tallas tiene un planeo similar a las B altas ya que tiene muy pocas líneas y están muy optimizadas. Solo con el acelerador notarás diferencias con las bes altas.\n\n![](/images/news/2018/02.jpg)\n\n*La vela está en fase de homologación y en el mes de mayo empezaremos a distribuirlas por todo el mundo.*"
+    },
+    "fr": {
+      "title": "Présentation du nouveau Bios",
+      "excerpt": "Bios est la nouvelle voile EN B facile développée par Windtech. Avec un allongement de 5,3 et un poids inférieur à 5 kg…",
+      "body": "[Bios](/fr/products/bios/) est la nouvelle voile EN B facile développée par Windtech.\n\nAvec un allongement de 5,3 et un poids inférieur à 5 kg dans toutes les tailles, elle offre un rendement équivalent aux B perfos grâce à la diminution et l'optimisation du suspentage. La différence avec les B perfos apparaît uniquement lors de l'usage de l'accélérateur.\n\n![](/images/news/2018/02.jpg)\n\n*Actuellement en cours d'homologation, la mise sur le marché sera effective en mai.*"
+    }
+  }
+}

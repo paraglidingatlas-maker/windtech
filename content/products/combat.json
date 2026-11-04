@@ -1,0 +1,703 @@
+{
+  "slug": "combat",
+  "oldSlug": "combat",
+  "name": "Combat",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "combat SC > features",
+      "tagline": "hi tec · competition serial class",
+      "description": [
+        "Combat SC (Serial Class) is our new high performance glider for experienced pilots demanding the best performance for XC and competition at any level without sacrificing the safety. The new airfoil used in the Combat ensures you an amazing high stability flying at high speed and rough air.",
+        "The Combat has the feel of a DHV 2 with Ferrari performance. In spite of a high aspect ratio of 6,4 this new wing has retained the conform and great handling of our intermediate gliders and the use of the S.A.S. (double leading edge) makes this glider rock proof when flying at high speed leaving behind most of the ultimate competition prototypes. One thing if for sure, this glider looks incredible."
+      ],
+      "characteristics": [
+        "The S.A.S. system of the leading edge has been much improved, dividing the special floating reinforcements with a profile form and the cell openings with a kind of 'second skin' over the upper and lower surfaces, so there are neither creases nor any external stitching.",
+        "The end result is a wing which handles extremely well, and that not only remains totally solid when accelerated, without any of the usual creases, but that you can stay accelerated with at times when competitors on other wings have to release their speed systems because of their gliders becoming too unstable.",
+        "The line layout has been optimised to drastically reduce the total length of lines, greatly reducing total drag.",
+        "Innovative design to achieve the most current performance possible with the highest safety of a certified glider."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "22.51",
+              "24.51"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "19.90",
+              "21.93"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "12.05",
+              "12.55"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "10.06",
+              "10.56"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "6.43",
+              "6.43"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "5.10",
+              "5.10"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.37",
+              "2.46"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "81",
+              "81"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.64",
+              "7.91"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "95-113"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "23-66",
+              "23-66"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "certification EN",
+            "unit": "",
+            "values": [
+              "D",
+              "D"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "upper surface",
+          "value": "9092 E85A"
+        },
+        {
+          "label": "lower surface",
+          "value": "9017 E85A"
+        },
+        {
+          "label": "ribs",
+          "value": "9017 E29A"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón Polyant 180-210-310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Unsheated Kevlar 0.6/1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyester 11 mm"
+        }
+      ],
+      "certification": "Certified EN class D with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "white",
+        "blue",
+        "red"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, June 2008",
+          "image": "/images/products/combat/reviews/pvl_72_cover_icon.jpg",
+          "excerpt": "It is designed to have the best possible peformances in the Serial Class category without giving up the easy and accesible handling of an intermediate wing. It has thin risers and a powerful speed system. The easy inflation and the stability and handling of this wing is amazing, it does belong to the intermediate class but performances and speed are in level of the best performance wings. It it amazing its ability for climbing…",
+          "body": "![](/images/products/combat/reviews/pvl_72_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Combat SC»**\nIt is designed to have the best possible peformances in the Serial Class category without giving up the easy and accesible handling of an intermediate wing. It's quite allongated with unsheated lines and the leading edge is equipped with secondary reinforcements sewn in a double fabric socket. It is built in a long wear and strong fabric (tough a Lite version is an option). It has thin risers and a powerful speed system. You can not confuse with the Combat of pure competition which is much more allongated with 3 sets of lines on the bottom floor and 4 in the top floor. This one is faster but more demanding altought the leading edge without the SAS system makes it very ligth during inflation.\n\nThe Combat SC is certified in D class because the brake travel, otherwise it will be C (competing with the sport category and the Class 2).\n\n![](/images/products/combat/reviews/pvl_72_01.jpg)\n\nUnder the name \"Combat\" there are 3 different wings for the spanish brand Windtech. The first one was the 2006 competition wing that this year it has been replaced for another one with a higher A/R, a high vault and more performances. However the Combat SC appears in the middle of these two. It is not a version of the first or last competition model but a glider specifically designed for the Serial Class searching the handling and the safety of a class 2 wing. You may think this is a non realistic goal but in this case it has been accomplished.\n\nThe easy inflation and the stability and handling of this wing is amazing, it does belong to the intermediate class but performances and speed are in level of the best performance wings.\n\n![](/images/products/combat/reviews/pvl_72_02.jpg)\n\nThere are only two sizes, both are a little small and the vault is quite flat. It has 4 thin risers and an elliptic plan-form with a high aspect ratio and the wing tips almost simetric. This glider has floating reinforcements in the intercells leading edge and this is the most distinctive aspect of this wing. The are named SAS and are sewn in a double layer pocket of fabric in the top and bottom surface giving more tension and definition to the front of the profile. It has diagonal trapezes and the line set up is in 3 floors of unsheathed aramide and dyneema. Thin risers with a kevlar core, the maillons are covered with termo plastic and there is a plastic ring to maintain and guide the lines in its place. The speed system is a double pulley with a dyneema rope. The soft brake handle has not swivel and has a magnetic connection.\n\nIt is manufactured in Skytex 44 gr/m2. It offers durability and long weariness but adds a little more weight in the rucksack. Windtech is thinking to offer a light version in thin fabric and dynema rope risers as an option. This one will be two kg lighter for the same performances.\n\nThe openings so reinforced show a leading edge preinflated which make the preparation and the launch easy, although it may fold itself and you then have to wait for a blow of wind to launch.\n\n![](/images/products/combat/reviews/pvl_72_03.jpg)\n\nThere is no problem to control the wing when ground handling. Since this is a fast glider you must really run to take off and when there is wind you have to apply some brake to stop the wing to overshoot you.\n\nAirborne you note the high trim speed (more than 40 km/h), the direct and fast handling making the control precise, comfortable and not exigent. the wingtips torsion are a little negative and some times they loose tension when load is removed when you apply weight shift in turns. This is why ears come in easily and flatter when they are big.\n\nOnce it is fully accelerated is very compact an the tips have lot of preassure and maintains a good glide to the limit. The leading edge fabric in between the main profiles comes in a little and does not show signs of tucking. Speed and handling are the strongest points. The external brake is easy to dose to increase the turn speed and the banking angle. You have to conserve a high speed when turning but you can also brake a lot the wing for slow turns but the banking angle is then blocked. The brake travel is not long and the stall is inside the travel and it becomes heavier before the stall point but not so much.\n\nIt is quite easy to do big ears, they come in easily. Once they are in the speed goes up and they come out pumping with the brakes. B stall is a little hard the first centimeters, asfter that is quite light. Exit is clean with a little surge forward and an gradual recovery of the speed.\n\nIt it amazing its ability for climbing, in spite of being so small, the speed at trim and fully accelerated and the glide angle. All these performances are among the best in its class but its reactions are good and it is not as exigent as a domestic competition model. This is the best performance-safety ratio in all the Windtech gliders we have ever tested, and it refines the qualities of Tecno (the class 2)\n\n*The competition version (FR) increases the A/R by 10'% (same projected aspect ratio). It has 3 risers that branch off into 4 in the C line top floor. The leading edge is lighter (no S.A.S reinforcements) it glide more and it is faster (44-65 km/h) and the sink rate is improved. The brake travel is short and technical and it is more demanding. It inflates easy -is light- is quite stable with the speed system, it surges forward little and performance-wise is amazing.\n\nWith this wing Suby Lutolf and Juan Cedrón achieved great results in the Spanish championship.*\n\n![](/images/products/combat/reviews/pvl_72_04.jpg)\n\n### Technical Specification\n\nMarks out of 3\n\nInflation : *light you fell the A/R*\n\n• • •\n\nInitiation of the turn : *efective, good handling*\n\n• • •\n\nTurn reversal : *quick answer*\n\n• • •\n\nTurns in very slow flight : *blocking the slow turn*\n\n• •\n\n### Handling\n\nMarks out of 3\n\nSlow flight : *not nervous*\n\n• • •\n\nNormal flight : *confort, perfect*\n\n• • •\n\nAccelerated flight : *stable fast, acceleration*\n\n• • •\n\nPitch : *turning fast, you have to brake*\n\n• •\n\nRoll : *confort, stable*\n\n• • •\n\nTurns : *agile*\n\n• • •\n\nStall : *in the brake trable*\n\n• •\n\nTension : *stabilo may loose tension*\n\n• •\n\n**Performance (Combat SC/FR)**\n\nWing loading\n\n113 kg (SC 4.61 / FR 4.30 kg/m2)\n\nMin speed\n\n23 / 25 Km/h\n\nSpeed 50% brake\n\n34 / 38 Km/h\n\nTrim speed\n\n41 / 44 Km/h\n\nMax speed (100% accelerator)\n\n60 / 65 Km/h\n\nMin sink rate\n\n1.1 m/s a 34 / 1.05 a 38 km/h\n\nBest glide\n\n9.5 to 41 km/h / 10.5 to 44 km/h\n\n*\\*Measures at 1000m QNH and 28ºC (Skywatch Pro and Compeo)*\n\n**Manufacturer** Windtech (Gijón, Spain) **Designer** Álvaro Valdés\n**Production** Gijón (Spain) and Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "combat SC > introducción",
+      "tagline": "alta tecnología · competición clase serial",
+      "description": [
+        "Combat SC (de Clase Serial) es nuestra nuevo parapente de alto rendimiento para los pilotos que exigen las mejores prestaciones para el Cross y la competición a cualquier nivel sin sacrificar la seguridad. El nuevo perfil que usamos en el Combat permite una extraordinaria alta estabilidad volando a máxima velocidad y en aire turbulento.",
+        "El Combat transmite las sensaciones de una intermedia DHV 2 con las prestaciones de un Ferrari. A pesar de tener un alargamiento de 6,4 hemos mantenido en el Combat el confort y las maniobrabilidad de nuestras velas intermedias y la utilización del S.A.S. (doble borde de ataque) en este parapente lo convierte en un ala a prueba de bombas volando acelerada. Con el Combat es fácil dejar atrás a las prototipos de competición más punteros."
+      ],
+      "characteristics": [
+        "El sistema de doble borde de ataque (S.A.S.) ha sido muy mejorado. Los refuerzos flotantes con forma de pefil que ayudan a conformar las aberturas del cajón están anclados en una doble piel tanto en el extradós como el intradós con los que no aparecen arrugas ni costuras.",
+        "El resultado es un parapente con una maniobrabilidad excepcional. Es muy compacta a alta velocidad sin que salgan arrugas y además se puede mantener pisado el acelerador cuando los demás deben soltarlo ya que sus parapentes se vuelven inestables.",
+        "El mapa de suspentaje ha sido drasticamente optimizado para reducir el número total de líneas, reduciendo a la vez el total de resistencia parásita.",
+        "Un diseño innovador para conseguir las mejores prestaciones posibles con el nivel de seguridad más alto de una vela homologada."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "22,51",
+              "24,51"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "19,90",
+              "21,93"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "12,05",
+              "12,55"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "10,06",
+              "10,56"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "6,43",
+              "6,43"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "5,10",
+              "5,10"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,37",
+              "2,46"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "81",
+              "81"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7,64",
+              "7,91"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "95-113"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "23-66",
+              "23-66"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "D",
+              "D"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "extradós",
+          "value": "9092 E85A"
+        },
+        {
+          "label": "intradós",
+          "value": "9017 E85A"
+        },
+        {
+          "label": "costillas",
+          "value": "9017 E29A"
+        },
+        {
+          "label": "refuerzo costillas",
+          "value": "Dacrón Polyant 180-210-310 g/m2"
+        },
+        {
+          "label": "refuerzo borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Unsheated Kevlar 0,6/1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyester 11 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN clase D con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "white",
+        "blue",
+        "red"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Parapente Vuelo Libre, Junio 2008",
+          "image": "/images/products/combat/reviews/pvl_72_cover_icon.jpg",
+          "excerpt": "Creada para dar las mejores prestaciones posibles en la categoría Serial, sin perder el mando fácil y cómodo de una intermedia. Su facilidad de inflado, la agilidad del giro y estabilidad, son propias de una intermedia. Pero su velocidad y prestaciones, la sitúan muy por encima, al nivel de las mejores perfo. Entre sus prestaciones, destacar lo bien que sube, a pesar de ser pequeña, lo que corre a manos libres y con acelerador y su planeo, al nivel de las mejores en clase Serial…",
+          "body": "![](/images/products/combat/reviews/pvl_72_cover.jpg)\n\n![](/images/products/topics/reviews/logo_p_vl.gif)\n\n**Windtech «Combat SC»**\nCreada para dar las mejores prestaciones posibles en la categoría Serial, sin perder el mando fácil y cómodo de una intermedia. Bastante alargada, con cuerdas finas sin funda, borde de ataque reforzado con intercostillas y bolsillos de doble tela. Construida en tejido grueso y duradero (aunque habrá una versión ligera). Bandas finas y acelerador potente. No confundirla con la Combat de competición pura, mucho más alargada, con 3 rangos de líneas en los pisos inferiores y 4 en el superior, más rápida y exigente, pero con el borde de ataque sin los refuerzos SAS, lo que la hace muy ligera en el inflado.\n\nLa Combat SC tiene homologación EN D por el recorrido del freno algo corto, si no sería C (y competiría en categoría Sport con las de nivel 2).\n\n![](/images/products/combat/reviews/pvl_72_01.jpg)\n\nEl nombre “Combat” identifica 3 alas diferentes de la marca asturiana Windtech. La 1ª fue la vela de competición de 2006, que ha sido relevada este año por otra más alargada, con una bóveda pronunciada y más prestaciones. Pero en medio, salió la Combat SC, que no es ni una versión de la primera Combat de competición ni de la última, sino un ala nueva, diseñada específicamente para la categoría serial, pero buscando una facilidad y mando, más cercano al de las velas de nivel 2. Algo que puede parecer una utopía, pero que en este caso se cumple.\n\nSu facilidad de inflado, la agilidad del giro y estabilidad, son propias de una intermedia. Pero su velocidad y prestaciones, la sitúan muy por encima, al nivel de las mejores perfo.\n\n![](/images/products/combat/reviews/pvl_72_02.jpg)\n\nSólo existen 2 tallas, ambas un poco pequeñas, sin demasiada bóveda. Tiene 4 bandas finas, una forma elíptica, bastante alargada y con las puntas casi simétricas. El rasgo más diferenciado de esta vela son sus refuerzos flotantes de intercajón en el borde de ataque (bautizados SAS), apoyados en un bolsillo de doble tela, tanto en el intradós como en el extradós de las bocas. Dan rigidez y definición al perfil delantero. Trapecios diagonales y suspentaje a 3 pisos en aramida y dyneema (todo sin funda). Bandas finas con alma de aramida, los maillones cubiertos por plástico termorretráctil y una junta tórica para guiar la posición de las cuerdas. Cordón de Dyneema en el acelerador (de doble polea). El puño de freno (flexible) no lleva emerillón y el cierre es de imán.\n\nConstruida toda en tejido Skytex grueso de 44 grs/m2. Ofrece durabilidad, a cambio de un mayor peso en la mochila, aunque Windtech piensa ofrecer una versión ligera en tejido fino y bandas en cordón de dyneema como opción, que baja dos kilos en la báscula y mantiene sus prestaciones intactas.\n\nLas bocas de cajón tan reforzadas, crean un borde de ataque preformado, que facilita la preparación y preinflado, salvo que sin viento, caigan hacia delante por su propio peso y haya que esperar una racha.\n\n![](/images/products/combat/reviews/pvl_72_03.jpg)\n\nEl control del ala en tierra es fácil. Por su elevada velocidad, sin viento hay que correr bien, y con viento, retenerla un poco.\n\nEn el aire, es notoria su elevada velocidad de vuelo a manos libres (por encima de 40 km/h) y el mando ágil y directo que permite un pilotaje cómodo, preciso y sin mucha exigencia. La torsión de las puntas deja el estabilo un poco picado, por lo que puede destensarse si se descarga demasiado el peso del lado exterior al tumbarse con el cuerpo en los giros. Las orejas entran por ello con facilidad y flamean un poco (son grandes).\n\nEn vuelo acelerado, es compacta, las puntas no muestran debilidad y conserva un buen planeo hasta el límite. La tela del borde de ataque entre las costillas, retrocede y no da señales de querer plegarse. Velocidad y giro son sus mejores cualidades. El freno exterior deja dosificar lo que se acelera en giro y sube o baja la inclinación. Le va conservar una velocidad elevada en el viraje, pero también aguanta freno en giro lento, aunque se bloquee más el alabeo. El recorrido de mando no es largo, la pérdida queda en su tramo útil y la dureza se incrementa, pero no en demasía.\n\nLas orejas son fáciles de plegar, suben la velocidad y salen bombeando. Las B van primero duras y luego entran fácil. La salida es franca, con poca abatida y una aceleración gradual.\n\nEntre sus prestaciones, destacar lo bien que sube, a pesar de ser pequeña, lo que corre a manos libres y con acelerador y su planeo, al nivel de las mejores en clase Serial, pero sin ser un ala con reacciones o la exigencia de un modelo de competición domesticado.\n\nEs el ala con la mejor relación rendimiento/facilidad de uso que hemos probado de Windtech, pues refina las cualidades vistas en la Tempest (nivel 2 anterior).\n\n*La versión de competición (FR) es un 10% más alargada en planta (mismo alargamiento proyectado), tiene 3 bandas, que arriba son 4 al bifurcarse la C en el último piso. Su borde de ataque es más ligero (sin refuerzos SAS). Corre y planea más (44-65 km/h) y cae menos. El freno es más corto y técnico y su pilotaje más exigente. Ligera para inflar, estable con acelerador y en alabeo, abate poco y sus prestaciones son remarcables.\n\nCon ella Suby Lutolf y Juan Cedrón lograron unos resultados excelentes en el Campeonato de España.*\n\n![](/images/products/combat/reviews/pvl_72_04.jpg)\n\n### Ficha Técnica\n\nDe 1 a 3\n\nInflado, *ligero y se nota el alargamiento*\n\n• • •\n\nInicio de viraje, *manejable, efectivo*\n\n• • •\n\nInversión de giro, *responde deprisa*\n\n• • •\n\nGiro muy lento, *se bloquea más el alabeo*\n\n• •\n\n### Estabilidad\n\nDe 1 a 3\n\nVuelo lento, *no se pone más nerviosa*\n\n• • •\n\nVuelo normal, *confort impecable*\n\n• • •\n\nVuelo rápido, *estable y acelera deprisa*\n\n• • •\n\nCabeceo, *en giro rápido hay que retenerlo*\n\n• •\n\nAlabeo, *cómodo, tirando a estable*\n\n• • •\n\nGiro, *va de ágil a estable y enrosca al final*\n\n• • •\n\nPérdida, *queda dentro del rango de freno*\n\n• •\n\nTensión, *el estabilo puede destensarse*\n\n• •\n\n**Prestaciones (Combat SC/FR)**\n\nVelocidades de Carga\n\n113 kg (SC 4,61 / FR 4,30 kg/m2)\n\nMínima\n\n23 / 25 Km/h\n\nTasa de caída mínima 50% freno\n\n34 / 38 Km/h\n\nMáximo planeo (frenos libres)\n\n41 / 44 Km/h\n\nMáxima: 100% acelerador\n\n60 / 65 Km/h\n\nTasa de caída mínima\n\n1,1 m/s a 34 / 1,05 a 38 km/h\n\nPlaneo Máximo\n\n9,5 to 41 km/h / 10,5 to 44 km/h\n\n*\\*Mediciones a 1.000 m QNH y 28°C (Skywatch Pro y Compeo)*\n\n**Fabricante** Windtech (Gijón, Asturias) **Diseñador** Álvaro Valdés\n**Producción** Gijón (España) y Sri Lanka"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "combat SC > introduction",
+      "tagline": "haute technologie · compétition",
+      "description": [
+        "La Combat SC (modèle de série) est notre nouveau parapente. Il possède un haut rendement pour des pilotes qui exigent les meilleures prestations, que ce soit pour le Cross ou la compétition, à n'importe quel niveau sans sacrifier la sûreté. Le nouveau profil que nous utilisons dans la Combat permet une grande et extraordinaire stabilité en volant, y compris à des vitesses maximales et dans une aérologie turbulente.",
+        "La Combat transmet les sensations d'une intermédiaire DHV2 avec les prestations d'une Ferrari. Bien que nous ayons un allongement de 6.4 nous avons maintenu dans la Combat le confort et la liberté de manoeuvre de nos voiles intermédiaires, ainsi que l'utilisation du S.A.S (un double bord d'attaque) qui la transforme en une aile aux épreuves des balles en volant accéléré. Avec la Combat, il est facile de distancer les prototypes de compétition les plus pointus."
+      ],
+      "characteristics": [
+        "Le système du double bord d'attaque (S.A.S.) a été très amélioré. Les renforts flottants avec une forme de profil qui aident à rendre conforme les ouvertures des caissons qui sont ancrés dans une double peau, tant dans l'extradós comme l'intradós sans laisser apparaître les plies ni les coutures.",
+        "Le résultat offre un parapente possédant une liberté de manoeuvre exceptionnelle, très compacte à grande vitesse, ne créant pas de plissures. De plus on peut maintenir l'accélérateur au maximum quand les autres doivent le lâcher puisque leurs parapentes deviennent instables.",
+        "Le plan de suspentage a été radicalement optimisé pour réduire le nombre total de lignes, en réduisant les résistances parasites.",
+        "Un design novateur afin d’obtenir les meilleures prestations possibles avec un haut niveau de sécurité, pour une voile homologuée."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23",
+          "25"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "22,51",
+              "24,51"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "19,90",
+              "21,93"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "12,05",
+              "12,55"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "10,06",
+              "10,56"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "6,43",
+              "6,43"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "5,10",
+              "5,10"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,37",
+              "2,46"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "81",
+              "81"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,64",
+              "7,91"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "75-95",
+              "95-113"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "23-66",
+              "23-66"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "40",
+              "40"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "D",
+              "D"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "upper surface",
+          "value": "9092 E85A"
+        },
+        {
+          "label": "lower surface",
+          "value": "9017 E85A"
+        },
+        {
+          "label": "ribs",
+          "value": "9017 E29A"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón Polyant 180-210-310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Unsheated Kevlar 0,6/1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyester 11 mm"
+        }
+      ],
+      "certification": "Homologuée EN - D avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23",
+        "25",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "white",
+        "blue",
+        "red"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/combat/01.jpg",
+      "/images/products/combat/02.jpg",
+      "/images/products/combat/03.jpg"
+    ],
+    "planform": "/images/products/combat/planform.gif",
+    "colours": [
+      "/images/products/combat/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2907_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2907_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2907_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2902_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2902_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2902_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_3002_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_3002_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_3002_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_4048_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_4048_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_4048_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_4041_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_4041_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_4041_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_3943_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_3943_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_3943_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_3959_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_3959_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_3959_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2939_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2939_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2939_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2974_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2974_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2974_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2928_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2928_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2928_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2972_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2972_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2972_hr.jpg"
+      },
+      {
+        "lr": "/images/products/combat/gallery/combat_sc_2919_lr.jpg",
+        "mr": "/images/products/combat/gallery/combat_sc_2919_mr.jpg",
+        "hr": "/images/products/combat/gallery/combat_sc_2919_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/combat/manual.jpg",
+      "pdf": "/images/products/combat/windtech_combat_lines.pdf",
+      "file": "windtech_combat_lines.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "competition",
+  "order": 999
+}

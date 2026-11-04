@@ -1,0 +1,24 @@
+{
+  "id": "2017-05",
+  "year": 2017,
+  "n": 5,
+  "date": "2017-06-05",
+  "icon": "/images/news/2017/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bali-2: info on-line",
+      "excerpt": "You can check now all the Bali-2 information on the Windtech website. Read all about it's incredible design…",
+      "body": "**> [Bali-2 product info](/en/products/bali-2/)**\n[![](/images/news/2017/05.jpg)](/en/products/bali-2/)"
+    },
+    "es": {
+      "title": "Bali-2: Información online",
+      "excerpt": "Ahora puedes leer toda la información sobre la nueva vela de deportiva Bali-2 en nuestro sitio web…",
+      "body": "**> [información de la Bali-2](/es/products/bali-2/)**\n[![](/images/news/2017/05.jpg)](/es/products/bali-2/)"
+    },
+    "fr": {
+      "title": "Bali-2 : Info en ligne",
+      "excerpt": "Maintenant, vous pouvez obtenir des informations à Bali-2 sur notre site et vous pouvez vérifier les caractéristiques…",
+      "body": "**> [Bali-2 produit information](/fr/products/bali-2/)**\n[![](/images/news/2017/05.jpg)](/fr/products/bali-2/)"
+    }
+  }
+}

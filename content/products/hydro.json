@@ -1,0 +1,635 @@
+{
+  "slug": "hydro",
+  "oldSlug": "hydro",
+  "name": "Hydro",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "hydro > features",
+      "tagline": "speedflying · entry level",
+      "description": [
+        "The Hydro is our new wing for entry the Speedflying world. This is a special wing that allows you not only to go down at amazing speeds any mountain, carving up the slopes doing rolls, swoops and radical turns, but also yo can fly it as any normal paragliders, since the glide ratio is excellent and soaring and thermal flying is a real possibility.",
+        "The Hydro is a very dynamic wing. A combination of speed system and a long trim make possible low angle of attack that elongate the speed range without compromising the stability of the wing. The new profile used in this wing with the addition of a shark nose on the leading edge increases the inner pressure and adds stability absorbing the turbulence without difficulties. The flat and open vault also enables to fly faster and to make more powerful and radical turns and maneuvers.",
+        "We have worked on a new brake system not only to transmit to the pilot any change in the air mass and in the angle of attack but we have also worked on a long travel to enable long flares in landing specially after making a roll or any radical turn.",
+        "In short, the Hydro is a wing to start and discover Speedflying without hassles and be able to fly in strong wind and enjoy changes in height and speed."
+      ],
+      "characteristics": [
+        "Paraglider equipped with 3 risers and a special baby A riser for big ears and a soft and progressive speed system. A trim system fully synchronized with accelerator for maximum speed.",
+        "V ribs profiles to reduce line consumption and increase performances at high speed.",
+        "Rigid Foil System placed in the leading edge with cross rods to enable shark nose ram entries. Nylon wires battens make the canopy lighter and improve drastically the inflation and the canopy internal pressure.",
+        "Open vault improves wing shape and handling. The wing has an immediate response to pitch changes when turning.",
+        "Custom construction. Canopy weight varies from 3 up to 4 K. depending on the materials you choose when ordering the wing."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "14",
+          "17"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "14.87",
+              "17.09"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "13.3",
+              "15.28"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "8.51",
+              "9.12"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "7.14",
+              "7.65"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.86",
+              "4.86"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.8",
+              "3.8"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.18",
+              "2.33"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "5.10",
+              "5.46"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "3.6",
+              "3.9"
+            ]
+          },
+          {
+            "label": "weight in flight",
+            "unit": "kg",
+            "values": [
+              "50-100",
+              "65-115"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "926-1",
+              "926-1"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7/1.8 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "14",
+        "17",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in One Standard Colour:",
+      "colourNames": [
+        "green-lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "speedflying · entry level",
+      "blurb": "Our wing for entry the Speedflying word. Allows you to go down mountains at amazing speeds and much more…"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "hydro > introducción",
+      "tagline": "speedflying · iniciación",
+      "description": [
+        "La Hydro es nuestra nueva vela de iniciación al Speedflying. Una vela especial ya que no solo te permite bajar afeitando las laderas a una velocidad de vértigo haciendo toneles, swoops y giros radicales sino que además podrás volar como un parapente normal con un excelente planeo para su talla con lo puedes seguir haciendo vuelos de térmica y ladera.",
+        "La Hydro es una vela muy dinámica la combinación de acelerador y trim largo permite unos calados muy radicales con bajos ángulos de incidencia que aumentan le rango de velocidades sin poner en perjuicio la estabilidad pues el nuevo perfil equipado con morro de tiburón aumenta mucho la presión interior sin ninguna penalización a la hora de absorber la turbulencia. También influye una bóveda abierta que además de mejorar la estabilidad aumenta la velocidad y potencia en los giros y en las maniobras.",
+        "El freno se ha trabajado mucho no solo para conseguir que transmita al piloto cualquier cambio en la masa de aire y en el calado sino para alargar las restituciones y conseguir unos aterrizajes suaves y precisos cuando se hace la aproximación a máxima velocidad tras haber realizado un tonel o un giro radical.",
+        "En definitiva la Hydro es una vela para iniciarse al Speedflying y poder volar en condiciones de vientos fuertes y disfrutar de los cambios de altura y velocidad."
+      ],
+      "characteristics": [
+        "Tres bandas con separador para las orejas y acelerador desmultiplicado de fácil utilización sincronizado con los trims para obtener máxima velocidad.",
+        "Diagonales entre las costillas para reducir el número de líneas y aumentar las prestaciones.",
+        "Rigid Foil System en el borde de ataque: sables de nylon cruzados que forman una entrada en forma de boca de tiburón, que permiten mejorar el inflado, aligerar la vela y definir mejor su perfil con mas presión interna.",
+        "Bóveda abierta que mejora la tensión y la capacidad de maniobrar. Esta vela tiene una respuesta inmediata a los cambios de incidencia.",
+        "Construcción personalizada. Lo peso de la vela está entres 3 o 4 Kg. dependiendo de los materiales que quieres que usemos."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "14",
+          "17"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "14,87",
+              "17,09"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "13,3",
+              "15,28"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "8,51",
+              "9,12"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "7,14",
+              "7,65"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,86",
+              "4,86"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,18",
+              "2,33"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "5,10",
+              "5,46"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "3,6",
+              "3,9"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "50-100",
+              "65-115"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "926-1",
+              "926-1"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7/1,8 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "14",
+        "17",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Un Color de Serie:",
+      "colourNames": [
+        "green-lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "speedflying · iniciación",
+      "blurb": "Nuestra para empezar con el Speedflying. Te permite bajar afeitando las laderas a una velocidad de vértigo y mucho más…"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "hydro > introduction",
+      "tagline": "speedflying · initiation",
+      "description": [
+        "L'Hydro est notre nouvelle voile d'initiation au Speedflying. Développée afin de permettre la vitesse et l'énergie nécessaire à toutes les figures propres à cette pratique, mais également de voler comme un parapente classique tant en soaring qu'en thermique, avec une excellente finesse malgré sa petite taille.",
+        "L'Hydro est une voile très dynamique, la combinaison de l’accélérateur et des trims permet des calages très radicaux, avec des angles d'incidence faibles qui augmentent la gamme de vitesses, sans compromettre la stabilité, car le nouveau profil équipé d'un «shark nose» augmente considérablement la pression interne à haute vitesse. La définition plus plate et plus ouverte de la voûte, en plus d'améliorer la stabilité, augmente la vitesse et la puissance dans les virages et les manœuvres.",
+        "Le travail sur l'optimisation du système de freins apporte une plus grande précision tant au niveau de l’efficacité du virage que du retour d'information dans l'exécution des manœuvres les plus radicales.",
+        "En bref, l'Hydro est une voile développée pour la pratique du Speedflying, mais qui permet aussi du fait de ses caractéristiques de s'approcher d'une pratique typée parapente."
+      ],
+      "characteristics": [
+        "Elévateurs 3 branches avec séparation dédiée pour les oreilles, accélérateur démultiplié pour une utilisation facile synchronisé avec les trims pour une meilleure exploitation de la plage des vitesses.",
+        "Diagonales inter caissons pour diminuer les points d’ancrage des suspentes et augmenter les performances.",
+        "Rigide Foil System en bord d’attaque : joncs plastiques qui permettent un meilleur gonflage, un allègement de la voile ainsi qu'une meilleure définition du profil. Les joncs nylon croisés forment un bord d'attaque type “shark nose”, qui permet une plus grande facilité au gonflage, un allègement de la voile et une meilleure définition du profil grâce à une pression interne optimale.",
+        "Voûte ouverte qui améliore la tension et l'homogénéité dans l'exécution des manœuvres; avec une réponse immédiate aux changements d'incidence.",
+        "Construction personnalisée. Le poids de la voile est compris entre 3 et 4 Kg. Selon les matériaux que vous souhaitez utiliser."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "14",
+          "17"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "14,87",
+              "17,09"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "13,3",
+              "15,28"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "8,51",
+              "9,12"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "7,14",
+              "7,65"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,86",
+              "4,86"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "corde max.",
+            "unit": "m",
+            "values": [
+              "2,18",
+              "2,33"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "37",
+              "37"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "5,10",
+              "5,46"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "3,6",
+              "3,9"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "50-100",
+              "65-115"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "926-1",
+              "926-1"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 50 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7/1,8 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "14",
+        "17",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Une Standard Couleur :",
+      "colourNames": [
+        "green-lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "speedflying · initiation",
+      "blurb": "Notre voile d'initiation au Speedflying. Développée afin de permettre la vitesse et l'énergie nécessaire à toutes les figures…"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/hydro/01.jpg",
+      "/images/products/hydro/02.jpg",
+      "/images/products/hydro/03.jpg"
+    ],
+    "planform": "/images/products/hydro/planform.gif",
+    "colours": [
+      "/images/products/hydro/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1863_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1863_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1863_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_xago_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_xago_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_xago_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_salinas_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_salinas_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_salinas_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1901_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1901_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1901_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1851_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1851_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1851_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1902_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1902_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1902_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1846_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1846_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1846_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1842_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1842_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1842_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1848_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1848_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1848_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1766_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1766_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1766_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1825_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1825_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1825_hr.jpg"
+      },
+      {
+        "lr": "/images/products/hydro/gallery/hydro_1784_lr.jpg",
+        "mr": "/images/products/hydro/gallery/hydro_1784_mr.jpg",
+        "hr": "/images/products/hydro/gallery/hydro_1784_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "5ofIrKmYz8I"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/dune/manual.jpg",
+      "pdf": null,
+      "file": "windtech_hydro_mn.pdf",
+      "available": false
+    },
+    "card": "/images/products/index/hydro.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "speedflying",
+  "order": 5
+}

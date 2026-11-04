@@ -1,0 +1,24 @@
+{
+  "id": "2013-08",
+  "year": 2013,
+  "n": 8,
+  "date": "2013-05-15",
+  "icon": "/images/news/2013/08-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "WindSos Ultralite Bi",
+      "excerpt": "This is the last added chute to our large line of rescue system. A PDA canopy, light and stable using top materials…",
+      "body": "![](/images/news/2013/09-2.jpg)"
+    },
+    "es": {
+      "title": "WindSos Ultralite Biplaza",
+      "excerpt": "El último paracaídas de Windtech se trata de un paracaídas biplaza PDA, muy estable ligero y con gran calidad…",
+      "body": "![](/images/news/2013/09-2.jpg)"
+    },
+    "fr": {
+      "title": "WindSOS Ultralite Biplace",
+      "excerpt": "Le dernier parachute de secours Windtech Ultralite est un modèle PDA réalisé avec les matériaux les plus…",
+      "body": "![](/images/news/2013/09-2.jpg)"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+---
+import Picture from "./Picture.astro";
+import Icon from "./Icon.astro";
+import { productText, certBadge, sizesOf, classLine, cardOf, focusOf, url, type Product, type Lang } from "../lib/content";
+import { t } from "../i18n/ui";
+
+interface Props { product: Product; lang: Lang; headingLevel?: "h2" | "h3" }
+const { product: p, lang, headingLevel = "h3" } = Astro.props;
+const s = t(lang);
+const text = productText(p, lang);
+const cert = certBadge(p, lang);
+const sizes = sizesOf(p, lang);
+const H = headingLevel;
+---
+<article class="pcard" data-category={p.category}>
+  <a class="pcard__link" href={url.product(lang, p.slug)}>
+    <div class="pcard__media">
+      <Picture src={cardOf(p)} style={`object-position:${focusOf(cardOf(p))}`} alt={`${p.name} in flight`} sizes="(min-width: 1100px) 30vw, (min-width: 640px) 45vw, 92vw" />
+      {cert && <span class="chip chip--cert pcard__cert">{cert}</span>}
+    </div>
+    <div class="pcard__body">
+      <p class="pcard__class">{classLine(text.class)}</p>
+      <H class="pcard__name">{p.name}</H>
+      <p class="pcard__blurb">{text.blurb}</p>
+      <div class="pcard__foot">
+        {sizes.length > 0 && <span class="pcard__sizes"><span class="muted">{s.home.sizes}</span> {sizes.join(" · ")}</span>}
+        <span class="pcard__go" aria-hidden="true"><Icon name="arrow" /></span>
+      </div>
+    </div>
+  </a>
+</article>
+
+<style>
+  .pcard { height: 100%; }
+  .pcard__link {
+    display: flex; flex-direction: column; height: 100%; text-decoration: none; background: var(--surface);
+    border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
+    transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+  }
+  .pcard__link:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(12,26,36,.06), 0 22px 40px -18px rgba(12,26,36,.35); }
+  .pcard__media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--sea-tint); }
+  .pcard__media :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+  .pcard__link:hover .pcard__media :global(img) { transform: scale(1.045); }
+  .pcard__cert { position: absolute; top: 14px; left: 14px; }
+  .pcard__body { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 22px; }
+  .pcard__class { margin: 0 0 6px; font-size: var(--step--1); font-weight: 600; color: var(--signal); font-stretch: var(--wide); letter-spacing: 0.02em; }
+  .pcard__name { font-size: var(--step-2); font-stretch: var(--x-wide); margin-bottom: 10px; }
+  .pcard__blurb { color: var(--ink-2); font-size: 0.95rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .pcard__foot { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 0.86rem; font-weight: 600; font-stretch: var(--wide); }
+  .pcard__go { margin-left: auto; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 999px; background: var(--paper-2); flex: none; transition: background 0.25s var(--ease), color 0.25s var(--ease); }
+  .pcard__go :global(svg) { width: 18px; height: 18px; }
+  .pcard__link:hover .pcard__go { background: var(--signal); color: #fff; }
+</style>

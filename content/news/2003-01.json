@@ -1,0 +1,24 @@
+{
+  "id": "2003-01",
+  "year": 2003,
+  "n": 1,
+  "date": "2003-03-20",
+  "icon": "/images/news/2003/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Josh Cohn master photo provider!!",
+      "excerpt": "Josh Cohn most keen and able paraglider pilot, kitesurf rider and also a good photographer!…",
+      "body": "![](/images/news/2003/01-1.jpg)\n\n![](/images/news/2003/01-2.jpg)\n\n![](/images/news/2003/01-3.jpg)"
+    },
+    "es": {
+      "title": "Josh Cohn master photo provider!!",
+      "excerpt": "Josh Cohn most keen and able paraglider pilot, kitesurf rider and also a good photographer!…",
+      "body": "![](/images/news/2003/01-1.jpg)\n\n![](/images/news/2003/01-2.jpg)\n\n![](/images/news/2003/01-3.jpg)"
+    },
+    "fr": {
+      "title": "Josh Cohn master photo provider!!",
+      "excerpt": "",
+      "body": "![](/images/news/2003/01-1.jpg)\n\n![](/images/news/2003/01-2.jpg)\n\n![](/images/news/2003/01-3.jpg)"
+    }
+  }
+}

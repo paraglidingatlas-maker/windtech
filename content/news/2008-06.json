@@ -1,0 +1,24 @@
+{
+  "id": "2008-06",
+  "year": 2008,
+  "n": 6,
+  "date": "2008-05-19",
+  "icon": "/images/news/2008/06-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Windtech Caps",
+      "excerpt": "Now you can get our latest merchandising product. The new Windtech cap with the flyman logo embroided…",
+      "body": "![](/images/news/2008/06.jpg)"
+    },
+    "es": {
+      "title": "Gorras Windtech",
+      "excerpt": "Por fin ya puedes conseguir nuestro último producto textil. Las gorras de Windech están hechas con la mejor calidad…",
+      "body": "![](/images/news/2008/06.jpg)"
+    },
+    "fr": {
+      "title": "Casquettes Windtech",
+      "excerpt": "Dès à présent vous pouvez vous munir de notre tout dernier produit textile. Les casquettes Windtech…",
+      "body": "![](/images/news/2008/06.jpg)"
+    }
+  }
+}

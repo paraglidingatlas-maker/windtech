@@ -1,0 +1,1010 @@
+{
+  "slug": "kinetik-3",
+  "oldSlug": "kinetik-3",
+  "name": "Kinetik-3",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik-3 > features",
+      "tagline": "paramotor reflex wing · advanced",
+      "description": [
+        "Introducing the Kinetik-3, the latest addition to our range of paragliders. This advanced wing is designed for experienced pilots who want the speed, agility, and performance of our Kinetik series, with improved comfort and ease of use.",
+        "The Kinetik-3 is boosted by a new profile, 20% more cells than previous model, a higher aspect ratio, and low-drag line plan and sheathed bottom lines for a more friendly handling when preparing for launch.",
+        "We offer a new version of the dedicated Kinetik-3 riser system: standard risers, suitable for most pilots, and double handles for more experienced pilots who want to pilot and have fun when flying fast.",
+        "Whether you're flying for expedition or adventure, the Kinetik-3 is an exciting choice. It offers 10% more top speed as our previous Kinetik models, with improved launch and landing characteristics. If you're an advanced pilot looking to upgrade to a dynamic yet efficient wing with a high level of cruise stability, the Kinetik-3 is the perfect fit."
+      ],
+      "characteristics": [
+        "Equipped with specially developed trim riser for increased speed and decreased torque effect.",
+        "It is also manufactured with new Steering system, allowing to control your wing in an accelerated position safely and effectively.",
+        "Highest quality materials used throughout to make the wing very durable.",
+        "Newly added profile with shark nose and modified reflex profiles along the span guarantee stable and secure flight at cruise speed.",
+        "The useful range of speed is from 23 to 76 km/h.",
+        "Certification for paramotoring (DGAC)."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "16",
+          "18",
+          "20",
+          "22",
+          "24",
+          "26"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "16.80",
+              "18.65",
+              "20.12",
+              "22.61",
+              "24.00",
+              "26.70"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "13.00",
+              "15.40",
+              "17.50",
+              "19.76",
+              "21.60",
+              "23.30"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "8.04",
+              "9.04",
+              "10.64",
+              "11.27",
+              "11.79",
+              "12.16"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "7.64",
+              "8.16",
+              "8.68",
+              "9.20",
+              "9.49",
+              "10.00"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.14",
+              "2.25",
+              "2.36",
+              "2.50",
+              "2.61",
+              "2.72"
+            ]
+          },
+          {
+            "label": "min. chord",
+            "unit": "m",
+            "values": [
+              "0.31",
+              "0.39",
+              "0.48",
+              "0.60",
+              "0.61",
+              "0.63"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "59",
+              "59",
+              "59",
+              "59",
+              "59",
+              "59"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "5.60",
+              "6.00",
+              "6.40",
+              "6.68",
+              "7.08",
+              "7.36"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "4.4",
+              "4.7",
+              "4.9",
+              "5.2",
+              "5.6",
+              "6.1"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "50-65",
+              "55-70",
+              "55-75",
+              "55-90",
+              "70-95",
+              "80-110"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "50-100",
+              "55-105",
+              "60-110",
+              "65-120",
+              "80-135",
+              "95-155"
+            ]
+          },
+          {
+            "label": "AUW with trike",
+            "unit": "kg",
+            "values": [
+              "50-120",
+              "55-125",
+              "60-130",
+              "65-140",
+              "80-155",
+              "95-175"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "",
+            "values": [
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "",
+            "values": [
+              "41",
+              "41",
+              "41",
+              "41",
+              "41",
+              "41"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with middle weight range pilot and standard lines at sea level in Km/h",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 37 g/m2 / Bottom surface: 37 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24",
+        "26",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "orange",
+        "lime"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Paramoteur+ 76",
+          "image": "/images/products/kinetik-3/reviews/pm_76_cover_icon.jpg",
+          "excerpt": "«Few Windtech wings can be seen in France, however, the speed and maneuverability of the Kinetik-3 could seduce experienced pilots… The Kinetik-3 is definitely a wing that is easy and enjoyable to angle… The Kinetik-3 cruise speed is high. Everything is fast and lively, you need the level of riding that goes with it to tame it…»",
+          "body": "![](/images/products/kinetik-3/reviews/pm_76_cover.jpg)\n\n![](/images/products/topics/reviews/logo_pm.png)\n\n### WINDTECH KINETIK-3\n\n### *Hat's off!*\n\nFew Windtech wings can be seen in France, however, the speed and maneuverability of the Kinetik-3 could seduce experienced pilots.\n\nThis manufacturer is originally from Spain, from Gijón in Asturias specifically. Its logo \"flyman\", \"flying man\", is recognizable among all. The brand has existed since 1995 and has been interested in paramotoring since its beginning.\n\n![](/images/products/kinetik-3/reviews/pm_76_01.jpg)After a period dedicated to focusing more on free flight paraglider designs, Windtech has renewed its range of paramotor wings in recent years. The Rally is the recreational model par excellence and can be used in initiation and by beginner pilots. This model came to replace the Honey PW. Then there is the Mad Max-2 destined for tandem trike, in the same niche of fast wings as the ITV Piper Tandem. The Ru-Bi-3 is rather a tandem for free flight paragliding and mixed-use paramotor with foot takeoff. And finally, the subject of this article, the Kinetik-3 is more performance-oriented wing. The paragliders are made in Sri Lanka and Windtech also has its own workshop in Spain for the production of small series and to offer an after-sales service.\n\n### Construction\n\n![](/images/products/kinetik-3/reviews/pm_76_04.jpg)All the fabric is Porcher Skytex 40g/m2. The weight of the wing is 4.9kg for 20m2 which is average, it is not a light model but very durable. Nylon rods hold the leading edge. These measure 60cm on the extrados, and another 50cm on the intrados and cross each other at the level of the cell openings. These cells are numbered and there are 59 of them, and the 6 cells at each end are closed.\n\nNear the stabilizers, there is an opening with a velcro that allows any dirt or sand that may have accumulated to be emptied. At the trailing edge, small semiribs help to reduce the brake pressure and make a cleaner surface.\n\nThe lines are fully sheathed at the bottom floor, with diameters of 1.1 and 1.7mm, and are distributed as follows: A4 B4 C3 D2. The top floor has its lines without cover. The colors of the different rows of lines are well contrasted (red, yellow and blue).\n\n![](/images/products/kinetik-3/reviews/pm_76_05.jpg)The elevators are 50cm long. Band A is identified by a red stripe, and B is blue. The stainless steel triangular quick links have a plastic piece inside at the end of the connection between elevators and lines. The base of the risers is marked with colors to differentiate each side, red and green. The accelerator pulleys are original Ronstan very high quality. They are spaced fifteen centimeters apart. The brake travel of the trim system is 12cm and has stitched seams on the webbing that serve as reference points.\n\n*The elevator is clean. The height of the brake pulley is not adjustable. The 2D braking system is fitted as standard, and there is a small TST control handle (action on the feather).*\n\n*In addition to a TST control connected to the feather, the 2D braking system allows you to act more or less in the center or at the ends of the trailing edge.*\n\nA small magnetic handle (TST) acts on the tip to maneuver at high speed. The brake handle is also held with a magnet and is wide with a rigid lower part, making it easy to slide the hand inside, even when wearing winter gloves. There is a brake pulley that comes out of the back riser and it is not possible to change the height of the brakes or the anchoring of the riser. As I have done the test with a motor using low anchors anchoring , this is not necessary, but it should be taken into account depending on the motor you use. Two brake lines are connected to the handle to control different parts of the trailing edge depending on how we use it.\n\n![](/images/products/kinetik-3/reviews/pm_76_03.jpg)*The Kinetik-3 cruise speed is high. Everything is fast and lively, you need the level of riding that goes with it to tame it.*\n\nFor our test, I used the 20m2 Kinetik-3 with a total flight weight of 105kg, which is at the top end of the weight range between 60kg and 110kg. It is available in 5 sizes from 18m2 to 26m2. After listening to feedback from pilots, particularly Spanish ones, during the meeting at Las Candelas in Andalusia earlier this year, the manufacturer will be adding a smaller 16m2 size to the catalogue. At the time of writing, the user manual was not yet available for download, but will be soon.\n\nThere are two colors available for the Kinetik-3, with one dominant in orange and the other in lime or light green, combined with white and gray. Before takeoff, note that it has an aspect ratio of 5.6, which is comparable to the Dudek Nucleon 4 or the Ozone Sirocco 3.\n\nA PERFORMING WING,\nDYNAMIC AND FAST, DESTINED\nFOR EXPERIENCED PILOTS.\n\n### Flight\n\nThe first inflations show that the Kinetik-3 is an agile wing. It inflates easily and rises well to the vertical. Occasionally, it is necessary to use the brakes to stop it from overtaking and to hold it in the vertical.\n\nWith the trimmers closed, the wing is neutral. There is no need to open the trimmers during takeoff as the wing rises very well without them.\n\n![](/images/products/kinetik-3/reviews/pm_76_06.jpg)The takeoff run is a bit longer and faster compared to what is typical for me. Speed and responsiveness are the first identifying features of this wing. Trimmer management is not always easy. The reference tape seams sometimes get caught when passing the metal buckle and need to be done in several steps.\n\nFully closed, it registers a speed of 46 km/h, and an additional 11-12km/h when the trimmers are open. With the accelerator bar fully engaged, it reaches over 70km/h, which is very good. At these speeds, even with the trimmers fully closed, it is necessary to have appropriate engine power. The hands-up speed is high and surprises me since I rarely exceed 45km/h on a comparable size, i.e., 20m2. And this size is the one I use most frequently personally.\n\nThe 2D brake system is a second differential factor. It is not exclusive to the Kinetik-3, but the distribution is not the same as in other wings. The presence of 2D braking does not prevent or cancel out the mini controls of the stabilo or TST. The brake line that passes through the pulley controls the central part of the trailing edge, while the other line, also connected to the brake handle, only acts on the outside of the trailing edge. This line acts on 5 attachment points of the trailing edge, therefore on a larger portion than many other models with this type of system. In addition to the movement of the brakes from top to bottom, it is possible to act from left to right to act in different parts of the trailing edge.\n\n![](/images/products/kinetik-3/reviews/pm_76_07.jpg)When transmitting the movements of the air mass, the wing moves in one piece with good damping of pitching motion. It should be noted that the inner lines of the left and right planes are joined in the center on the upper floor, undoubtedly contributing to this stiffer behavior.\n\nThe landing is a pleasure for those who know how to use the energy of this wing. Speed is not a disadvantage as long as we know how to stop this arrow at the right time. But this is in relation to the required level of piloting. After accelerating and skimming the landing during the final glide, the wing seems to never want to stop.\n\n*The Kinetik-3 is definitely a wing that is easy and enjoyable to angle.*\n\n### Conclusion\n\nI didn't know what to expect when I tried the Kinetik-3, because Windtech isn't very well-known in France. But I am pleasantly surprised by this discovery. It reminds me of the Sky Paragliders Zorro in the use, which also makes me wonder: \"Why don't we see more of it?\". Of course, you need the appropriate level of piloting skills because it is fast and the wing is very reactive. It is aimed at experienced pilots. Based on the technical specifications and the aspect ratio of 5.6, it is similar to a Dudek Nucleon 4, for example, but it would be more fair to compare it to a Driftair so as not to go beyond the range of the Polish brand. Note that Windtech aims to help competitors, therefore to a good listener, a few words are enough.\n\n**Text: Franck Simonnet - Photos: Franck Simonnet and Windtech**"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "paramotor reflex wing · advanced",
+      "blurb": "Advanced paramotor wing with reflex profile designed for optimal performance and experienced pilots."
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik-3 > introducción",
+      "tagline": "vela reflex de paramotor · avanzada",
+      "description": [
+        "Presentamos la Kinetik-3, la última adición a nuestra gama de parapentes. Esta ala avanzada está diseñada para pilotos experimentados que buscan la velocidad, agilidad y rendimiento de nuestra serie Kinetik, con mayor comodidad y facilidad de uso.",
+        "La Kinetik-3 cuenta con un nuevo perfil, 20% más de celdas que el modelo anterior, un mayor alargamiento y una configuración de suspentaje que genera poca resistencia en vuelo y líneas inferiores con funda para un manejo más amigable al preparar la vela en el despegue",
+        "Ofrecemos una nueva versión de bandas en la Kinetik-3. Los pilotos más expertos podrán usar el doble mando para sacarle todo el partido a la Kinetik-3 a velocidad máxima.",
+        "Sea cual sea tu destino de vuelo, la Kinetik-3 es una opción emocionante. Ofrece un 10% más de velocidad máxima que nuestros modelos Kinetik anteriores, con mejoras en el despegue y aterrizaje. Si eres un piloto avanzado que busca actualizar a una ala dinámica y divertida pero eficiente con un alto nivel de estabilidad en crucero, la Kinetik-3 es la opción perfecta."
+      ],
+      "characteristics": [
+        "Equipada con bandas de trim especialmente desarrollado para aumentar la velocidad y disminuir el efecto de torque.",
+        "También está fabricada con un nuevo sistema de freno que permite controlar el ala de manera segura y efectiva en una posición acelerada.",
+        "Se utilizan materiales de la más alta calidad en toda el ala para hacerla muy duradera.",
+        "El perfil recién agregado con morro de tiburón y perfiles reflex modificados a lo largo del radio que garantizan un vuelo estable y seguro a velocidad de crucero.",
+        "El rango útil de velocidades es de 23 a 76 km/h.",
+        "Certificación para paramotor (DGAC)."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "16",
+          "18",
+          "20",
+          "22",
+          "24",
+          "26"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "16,80",
+              "18,65",
+              "20,12",
+              "22,61",
+              "24,00",
+              "26,70"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "13,00",
+              "15,40",
+              "17,50",
+              "19,76",
+              "21,60",
+              "23,30"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "8,04",
+              "9,04",
+              "10,64",
+              "11,27",
+              "11,79",
+              "12,16"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "7,64",
+              "8,16",
+              "8,68",
+              "9,20",
+              "9,49",
+              "10,00"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,14",
+              "2,25",
+              "2,36",
+              "2,50",
+              "2,61",
+              "2,72"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,31",
+              "0,39",
+              "0,48",
+              "0,60",
+              "0,61",
+              "0,63"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "59",
+              "59",
+              "59",
+              "59",
+              "59",
+              "59"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "5,60",
+              "6,00",
+              "6,40",
+              "6,68",
+              "7,08",
+              "7,36"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "4,4",
+              "4,7",
+              "4,9",
+              "5,2",
+              "5,6",
+              "6,1"
+            ]
+          },
+          {
+            "label": "peso del piloto",
+            "unit": "kg",
+            "values": [
+              "50-65",
+              "55-70",
+              "55-75",
+              "55-90",
+              "70-95",
+              "80-110"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "50-100",
+              "55-105",
+              "60-110",
+              "65-120",
+              "80-135",
+              "95-155"
+            ]
+          },
+          {
+            "label": "p. vuelo con trike",
+            "unit": "kg",
+            "values": [
+              "50-120",
+              "55-125",
+              "60-130",
+              "65-140",
+              "80-155",
+              "95-175"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "41",
+              "41",
+              "41",
+              "41",
+              "41",
+              "41"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 37 g/m2 / Superficie Inferior: 37 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24",
+        "26",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "orange",
+        "lime"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Paramoteur+ 76",
+          "image": "/images/products/kinetik-3/reviews/pm_76_cover_icon.jpg",
+          "excerpt": "«Pocas alas de Windtech se pueden ver en Francia, sin embargo, la velocidad y la maniobrabilidad del Kinetik-3 podrían seducir a los pilotos experimentados… La Kinetik-3 es definitivamente una vela que es fácil y agradable de inclinar… La velocidad de crucero del Kinetik-3 es alta. Todo es rápido y animado, necesitas el nivel de pilotaje que lo acompaña para domarlo.»",
+          "body": "![](/images/products/kinetik-3/reviews/pm_76_cover.jpg)\n\n![](/images/products/topics/reviews/logo_pm.png)\n\n### WINDTECH KINETIK-3\n\n### *!Nos quitamos el sobrero, chapeau!*\n\nPocas alas de Windtech se pueden ver en Francia, sin embargo, la velocidad y la maniobrabilidad del Kinetik-3 podrían seducir a los pilotos experimentados.\n\nEste fabricante es originario de España, de Gijón en Asturias en concreto. Su logo “flyman”, “man volador”, es reconocible entre todos. La marca existe desde hace 1995 y se interesó por el paramotor desde sus inicios.\n\n![](/images/products/kinetik-3/reviews/pm_76_01.jpg)Después un período dedicado a centrarse más en el diseño de velas de parapente, Windtech ha renovado su gama de velas paramotor en los últimos años. El Rally es el modelo de ocio por excelencia y puede ser utilizado en iniciación y por pilotos principiantes Este modelo vino a reemplazar al Honey PW. Luego está el Mad Max-2 destinado al trike biplaza, en el mismo nicho de alas rápidas que ITV Piper Tandem. El Ru-Bi-3 es más bien un biplaza para parapente y paramotor de uso mixto con despegue a pie. Y finalmente, tema de este artículo, el Kinetik-3 está más orientado hacia el rendimiento. Los parapentes se fabrican en Sri Lanka y Windtech también dispone de talleres propios en España para la producción de pequeñas series y ofrecer un servicio postventa de proximidad.\n\n### Construcción\n\n![](/images/products/kinetik-3/reviews/pm_76_04.jpg)Todo el tejido es Skytex de 40 g/m2 de Porcher. El peso del ala es de 4,9 kg para 20 m2 está en la media, no es un modelo ligero pero muy duradero. sables de nylon sostienen el borde de ataque. Estos miden sesenta centímetros en el extrados, y otros 50 cm en el intradós y se cruzan al nivel de las aberturas de las celdas. Estos últimos están numerados y son 59, y los 6 de cada extremo son cerrados.\n\nA la altura de los estabilos hay una abertura con velcro permite vaciar cualquier residuo que pueda haberse acumulado. En el borde de salida, pequeñas semicostillas contribuyen a regularizar el estado de la superficie y hacerla más limpia.\n\nLas líneas están totalmente fabricadas con funda en el piso de abajo, con diámetros de 1,1 y 1,7 mm, y se distribuye de la siguiente manera: A4 B4 C3 D2. La parte superior de las líneas es sin funda. los colores de las diferentes filas de líneas están bien contrastadas (rojo, amarillo y azul).\n\n![](/images/products/kinetik-3/reviews/pm_76_05.jpg)Los elevadores miden 50 cm de largo. La banda A se identifica por una franja roja, la de la B es azul. Los maillones rápidos triangulares de inoxidable llevan una pieza dentro de plástico en la terminación la conexión entre elevadores y líneas. La base de las bandas está marcada con colores para diferenciar cada lado, rojo y verde. Las poleas del acelerador son originales de Ronstan y son de calidad. Están espaciadas quince centímetros. La amplitud del recorrido de trim es de 12 centímetros y lleva incorporada costuras en la cinturilla que sirven como puntos de referencia.\n\n*El elevador está limpio. La altura de la polea de freno no es ajustable. El sistema de frenos 2D está equipado de serie y hay una pequeña palanca de control TST (acción en la pluma).*\n\n*Además de un control TST conectado a la pluma, el sistema de frenado 2D le permite actuar más o menos en el centro o en los extremos del borde de fuga.*\n\nUn pequeño mando con imán magnético (TST) actúa sobre la punta para maniobrar a alta velocidad. El mando del freno también se sujeta con imán y es ancho con la parte inferior rígida, con lo que es fácil deslizar la mano dentro del mismo, incluso cuando se usa guantes de invierno. Hay una polea de freno que sale de la banda y no es posible cambiar la altura de los frenos ni del anclaje. Como parte del ensayo en despegue a pie con anclaje en el chasis bajo esto no es necesario, pero ha de tenerse en cuenta según el material que usted utiliza. Dos líneas de freno están conectadas al mando para controlar diferentes partes del borde de salida según como actuemos sobre el mismo.\n\n![](/images/products/kinetik-3/reviews/pm_76_03.jpg)*La velocidad de crucero del Kinetik-3 es alta. Todo es rápido y animado, necesitas el nivel de pilotaje que lo acompaña para domarlo.*\n\nPara nuestra prueba, utilicé el Kinetik-3 de 20 m2 con un peso total en vuelo de 105 kg, o sea en lo más alto de la gama de peso entre 60 y 110 kg. Está disponible en 5 tamaños de 18 a 26 m2. El fabricante tras escuchar a a los comentarios de los pilotos, en particular españoles, durante la reunión de principios de año en Andalucia en Las Candelas, un tamaño menor de 16 m2 será incorporada al catálogo En el momento del cierre, el manual de usuario no estaba aún no está disponible para su descarga pero lo estará en breve.\n\nSe ofrecen dos colores para el Kinetik-3, con un dominante naranja y otro lima o verde claro que combina con blanco y gris. Antes de despegar, tenga en cuenta que tiene un alargamiento de 5.6. Con lo que es comparable al Dudek Nucleon 4 o al Ozone Sirocco 3.\n\nUN ALA DE RENDIMIENTO,\nDINÁMICO Y RÁPIDO, DESTINO\nPARA PILOTOS EXPERIMENTADOS.\n\n### Vuelo\n\nLos primeros inflados muestran que el Kinetik-3 es una vela ágil. No encuentra dificultad para inflarse y sube bien a la vertical. De vez en cuando hay que actuar sobre los frenos para pararla en la vertical y que no nos adelante.\n\nTrimers cerrados, el ala es neutral. No hay necesidad de abrir los trimers en el despegue ya que la vela sube muy bien si necesidad de tocarlos.\n\n![](/images/products/kinetik-3/reviews/pm_76_06.jpg)La carrera de despegue es un poco más larga y más rápida en comparación con lo que es habitual para mí. La velocidad y la capacidad de respuesta son lo primeras marcas de identidad de este ala. El manejo del trim no siempre es lo más fácil. Las costuras de las cintas de referencia se enganchan alguna vez al pasar la hebilla de metal, y hay que hacerlo en varias veces.\n\nCompletamente recogido, registra una velocidad de 46 km/h, y 11-12 km/h adicionales soltando los trimers. Con la barra del acelerador a fondo llega hasta más de 70 km/h lo que está muy bien. A estas velocidades, incluso en configuración de trimers completamente recogidos es necesario que la potencia del motor sea la apropiada. La velocidad manos arriba es alta y me sorprende ya que yo rara vez superó los 45 km/h en un tamaño comparable, es decir, 20 m2. Y este tamaño es el que uso con más frecuencia a título personal.\n\nEl sistema de frenado 2D es un segundo factor diferencial. No es exclusivo del Kinetik-3, pero la distribución no es la misma que en otras alas. La presencia del frenado en 2D no impide ni anula los mini mandos del estabilo o TST. La línea de freno que pasa a través la polea controla la parte central del borde de fuga, mientras que la otra línea también conectada al mando del freno actúa solo en el exterior del borde de fuga. Esta línea actúa en 5 puntos de anclaje del borde de salida por lo tanto en una porción más grande que muchos otros modelos con este tipo de sistema. Además de movimiento de los frenos de arriba hacia abajo, es posible actuar de izquierda a derecha para frenar diferentes partes del borde de fuga.\n\n![](/images/products/kinetik-3/reviews/pm_76_07.jpg)A la hora de transmitir los movimientos de la masa de aire el ala se mueve en una sola pieza con buena amortiguación del movimiento de cabeceo. Cabe señalar que las líneas interiores del plano izquierdo y derecho se unen en el centro en el piso superior, contribuyendo sin duda tiene este comportamiento más rígido.\n\nEl aterrizaje es un placer para los que saben aprovechar la energía de esta ala. La velocidad no es una desventaja siempre sepamos como parar esta flecha en el momento adecuado. Pero esto en relación con el nivel de pilotaje requerido. Después de acelerar y rasear en el planeo final la vela parece parece no querer parar nunca.\n\n*La Kinetik-3 es definitivamente una vela que es fácil y agradable de inclinar.*\n\n### Conclusión\n\nNo sabía qué esperar cuando probé el Kinetik-3, porque Windtech no es muy conocida en Francia. Pero estoy gratamente sorprendido por este descubrimiento. Me recuerda en uso a el Sky Paragliders Zorro que también hace preguntarme: “¿Por qué no vemos más?”. Por supuesto, necesitas el nivel adecuado de pilotaje, porque va rápido y el ala es muy reactiva. Está dirigido a pilotos experimentados. Por la ficha técnica y el alargamiento del 5.6 se acerca a un Dudek Nucleon 4 por ejemplo, pero sería más justo compararlo con un Driftair para no salir de la gama de la marca polaca. Sepa que Windtech busca ayudar a los competidores, así que a buen entendedor, pocas palabras bastan.\n\n**Texto: Franck Simonnet - Fotografías: Franck Simonnet y Windtech**"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paramotor",
+      "class": "vela reflex de paramotor · avanzada",
+      "blurb": "Ala paramotor avanzada con perfil reflex diseñada para óptimas prestaciones y pilotos experimentados."
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "kinetik-3 > introduction",
+      "tagline": "voile paramoteur reflex · avancé",
+      "description": [
+        "Nous présentons la Kinetik-3, la dernière-née de notre gamme de voiles paramoteur. Cette aile performante est conçue pour les pilotes expérimentés recherchant la vitesse, l'agilité et les performances de notre série Kinetik, avec plus de confort et de facilité d'utilisation.",
+        "La Kinetik-3 présente un nouveau profil avec 20% de cellules en plus que le modèle précédent, un allongement plus élevé et une configuration de suspentage réduisant la traînée. Les suspentes de l’étage inférieur sont gainées afin de faciliter la pré-vol et la préparation au décollage.",
+        "Une nouvelle version d’élévateurs est présente sur la Kinetik-3. Les pilotes expérimentés pourront utiliser le système de doubles commandes pour tirer le meilleur parti de la Kinetik-3 à vitesse maximale.",
+        "Quelle que soit votre type de pratique, la Kinetik-3 est un choix excitant. Elle offre 10 % de vitesse de pointe en plus que nos précédents modèles Kinetik, avec plus de facilité et de sécurité au décollage et à l'atterrissage. Si vous êtes un pilote expérimenté cherchant à passer sous une aile dynamique et amusante, mais efficace avec un haut niveau de stabilité en croisière, la Kinetik-3 est le choix parfait."
+      ],
+      "characteristics": [
+        "Élévateurs spécialement développés pour augmenter la vitesse et réduire l'effet de couple.",
+        "Nouveau système de freins dédoublés permettant un parfait contrôle de l’aile en position accélérée.",
+        "Des matériaux de haute qualité utilisés dans l’ensemble de la fabrication de l'aile pour une meilleure tenue dans le temps.",
+        "Le nouveau \"shark nose\" et la modification du profil réflex sur la corde assurent un vol stable et sûr à la vitesse de croisière.",
+        "La plage de vitesse utilisable est de 23 à 76 km/h.",
+        "Certification paramoteur (DGAC)."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "16",
+          "18",
+          "20",
+          "22",
+          "24",
+          "26"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "16,80",
+              "18,65",
+              "20,12",
+              "22,61",
+              "24,00",
+              "26,70"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "13,00",
+              "15,40",
+              "17,50",
+              "19,76",
+              "21,60",
+              "23,30"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "8,04",
+              "9,04",
+              "10,64",
+              "11,27",
+              "11,79",
+              "12,16"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "7,64",
+              "8,16",
+              "8,68",
+              "9,20",
+              "9,49",
+              "10,00"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,14",
+              "2,25",
+              "2,36",
+              "2,50",
+              "2,61",
+              "2,72"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,31",
+              "0,39",
+              "0,48",
+              "0,60",
+              "0,61",
+              "0,63"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "59",
+              "59",
+              "59",
+              "59",
+              "59",
+              "59"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "",
+            "values": [
+              "5,60",
+              "6,00",
+              "6,40",
+              "6,68",
+              "7,08",
+              "7,36"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "4,4",
+              "4,7",
+              "4,9",
+              "5,2",
+              "5,6",
+              "6,1"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "50-65",
+              "55-70",
+              "55-75",
+              "55-90",
+              "70-95",
+              "80-110"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "50-100",
+              "55-105",
+              "60-110",
+              "65-120",
+              "80-135",
+              "95-155"
+            ]
+          },
+          {
+            "label": "PTV avec trike",
+            "unit": "kg",
+            "values": [
+              "50-120",
+              "55-125",
+              "60-130",
+              "65-140",
+              "80-155",
+              "95-175"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "",
+            "values": [
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76",
+              "23-76"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "",
+            "values": [
+              "41",
+              "41",
+              "41",
+              "41",
+              "41",
+              "41"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC",
+              "DGAC"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal (Km/h).",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 37 g/m2 / Surface inférieur : 37 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24",
+        "26",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "orange",
+        "lime"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/kinetik-3/01.jpg",
+      "/images/products/kinetik-3/02.jpg",
+      "/images/products/kinetik-3/03.jpg"
+    ],
+    "planform": "/images/products/kinetik-3/planform.gif",
+    "colours": [
+      "/images/products/kinetik-3/colours.jpg"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-orange-01_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-orange-01_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-orange-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-orange-02_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-orange-02_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-orange-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-orange-03_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-orange-03_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-orange-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-lime-01_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-lime-01_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-lime-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-lime-02_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-lime-02_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-lime-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-lime-03_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-lime-03_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-lime-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-orange-04_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-orange-04_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-orange-04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-orange-05_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-orange-05_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-orange-05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/kinetik-3/gallery/kinetik-3-orange-06_lr.jpg",
+        "mr": "/images/products/kinetik-3/gallery/kinetik-3-orange-06_mr.jpg",
+        "hr": "/images/products/kinetik-3/gallery/kinetik-3-orange-06_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "ZltISDJyGSM",
+      "Vo-df5j3OXw",
+      "9D69OV0OWOA",
+      "0dwrNDkvmdo",
+      "JwZlVbH8Q2A"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/kinetik-3/manual.jpg",
+      "pdf": "/images/products/kinetik-3/windtech_kinetik-3_mn.pdf",
+      "file": "windtech_kinetik-3_mn.pdf",
+      "available": true
+    },
+    "card": "/images/products/index/kinetik-3.jpg"
+  },
+  "status": "current",
+  "category": "paramotor",
+  "discipline": "paramotor",
+  "order": 9
+}

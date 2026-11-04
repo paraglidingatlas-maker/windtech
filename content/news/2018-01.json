@@ -1,0 +1,24 @@
+{
+  "id": "2018-01",
+  "year": 2018,
+  "n": 1,
+  "date": "2018-04-23",
+  "icon": "/images/news/2018/01-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bali-1 and Bali-2 differences",
+      "excerpt": "Check out in this video de main differences between the Bali-1 and the Bali-2. Probably the best ENB wing in market…",
+      "body": "Check out in this video de main differences between the [Bali-1](/en/products/bali/) and the [Bali-2](/en/products/bali-2/).\nProbably the best ENB wing in the current market.\n\n**> [Bali-2 product info](/en/products/bali-2/)**\n\n{{youtube:UJoiLF6L-nw}}"
+    },
+    "es": {
+      "title": "Diferencias entre la Bali-1 y la Bali-2",
+      "excerpt": "Mira las diferencias en este video entre la Bali-1 y la Bali-2. Seguramente el mejor parapente ENB del mercado…",
+      "body": "Mira las diferencias en este video entre la [Bali-1](/es/products/bali/) y la [Bali-2](/es/products/bali-2/).\nSeguramente el mejor parapente ENB del mercado.\n\n**> [información del Bali-2](/es/products/bali-2/)**\n\n{{youtube:UJoiLF6L-nw}}"
+    },
+    "fr": {
+      "title": "Différences entre Bali-1 et Bali-2",
+      "excerpt": "Regardez les différences dans cette vidéo entre Bali-1 et Bali-2. Sûrement le meilleur parapente ENB sur le marché…",
+      "body": "Regardez les différences dans cette vidéo entre [Bali-1](/fr/products/bali/) et [Bali-2](/fr/products/bali-2/).\nSûrement le meilleur parapente ENB sur le marché\n\n**> [Bali-2 produit information](/fr/products/bali-2/)**\n\n{{youtube:UJoiLF6L-nw}}"
+    }
+  }
+}

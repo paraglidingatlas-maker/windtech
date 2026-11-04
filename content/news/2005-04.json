@@ -1,0 +1,24 @@
+{
+  "id": "2005-04",
+  "year": 2005,
+  "n": 4,
+  "date": "2005-05-16",
+  "icon": "/images/news/2005/04-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New Windtech paraglider reviews.",
+      "excerpt": "Now you can read the latest Windtech paraglider flight tests on our website…",
+      "body": "![](/images/news/2005/04.jpg)\n\nNow you can read the latest Windtech paraglider flight tests on our website:\n\n[Tempest > ojovolador.com](/en/products/tempest/#reviews)\n\n[Tempest > Parapente Vuelo Libre mag](/en/products/tempest/#reviews)\n\n[Tempus > Skywings magazine](/en/products/tempus/#reviews)\n\n[Pulsar > Gleitschirm magazine](/en/products/pulsar/#reviews)\n\nMost of these tests are quite new. The [Tempest](/en/products/tempest/) tests were published this spring and there can be no doubt that they speak very highly about this new glider, which sets new standards in the latest generation of intermediate gliders!"
+    },
+    "es": {
+      "title": "Nuevas pruebas de vuelo.",
+      "excerpt": "Ahora podéis leer en nuestra página web nuevas pruebas en vuelo de velas de Windtech…",
+      "body": "![](/images/news/2005/04.jpg)\n\nYa podéis leer en nuestra página web las siguientes pruebas en vuelo de:\n\n[Tempest > ojovolador.com](/es/products/tempest/#reviews)\n\n[Tempest > Parapente Vuelo Libre](/es/products/tempest/#reviews)\n\n[Tempus > Skywings](/es/products/tempus/#reviews) (en inglés)\n\n[Pulsar > Gleitschirm](/es/products/pulsar/#reviews) (inglés o aleman)\n\nLa mayoría de estas pruebas son muy recientes. Las del [Tempest](/es/products/tempest/) son de esta primavera y sin duda hablan muy bien de este parapente que es una referencia entre las velas intermedias de última generación."
+    },
+    "fr": {
+      "title": "Nouveau revues de notre parapentes.",
+      "excerpt": "",
+      "body": "![](/images/news/2005/04.jpg)\n\nNos ailes sont régulièrement essayées par la presse spécialisée. Les articles suivants sont disponibles sur notre web :\n\n[Tempest > ojovolador.com](/fr/products/tempest/#reviews)\n\n[Tempest > Parapente Vuelo Libre](/fr/products/tempest/#reviews)\n\n[Tempus > Skywings](/fr/products/tempus/#reviews) (en Anglais)\n\n[Pulsar > Gleitschirm](/fr/products/pulsar/#reviews) (Anglais et allemand)\n\nLa plupart de ces essais sont très récents. Ceux de la [Tempest](/fr/products/tempest/) datent de ce printemps et la présentent comme une référence de sa catégorie (voiles intermédiaires de dernière génération)."
+    }
+  }
+}

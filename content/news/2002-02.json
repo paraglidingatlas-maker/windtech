@@ -1,0 +1,24 @@
+{
+  "id": "2002-02",
+  "year": 2002,
+  "n": 2,
+  "date": "2002-06-01",
+  "icon": "/images/news/2002/02-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New advanced intermediate, the Quarx II",
+      "excerpt": "The Quarx 2 improves from the Quarx in many ways and has been certified DHV 2 & AFNOR Standard, available in 4 sizes…",
+      "body": "![](/images/news/2002/02-1.jpg)![](/images/news/2002/02-2.jpg)"
+    },
+    "es": {
+      "title": "New advanced intermediate, the Quarx II",
+      "excerpt": "The Quarx 2 improves from the Quarx in many ways and has been certified DHV 2 and AFNOR Standard, available in 4 sizes…",
+      "body": "![](/images/news/2002/02-1.jpg)![](/images/news/2002/02-2.jpg)"
+    },
+    "fr": {
+      "title": "New advanced intermediate, the Quarx II",
+      "excerpt": "",
+      "body": "![](/images/news/2002/02-1.jpg)![](/images/news/2002/02-2.jpg)"
+    }
+  }
+}

@@ -1,0 +1,798 @@
+{
+  "slug": "bali",
+  "oldSlug": "bali",
+  "name": "Bali",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bali > features",
+      "tagline": "sports · intermediate",
+      "description": [
+        "Bali is our new intermediate wing for a large range of recreational pilots looking for a simple an easy to fly paraglider but with the highest performance in the market nowadays. The Bali excels in sink rate and handling making possible to clim in any thermal, even in rough air and with small and discontinued cores. All this combined with a super passive safety makes the Bali the best option for a maximum number of pilots. A lot of work and research has been placed in this new modern design and you will feel very confortable under it since minute one.",
+        "The superior glide and speed creates a new paradigm when flying against the wind and the stability of the new profile -much thinner than in our previous models- is simple amazing. You will be surprised when landing this wing since the Bali wants to stay in the air forever. The brakes are very light and the wing is responding immediately to brake input without any delay and brake travel is very long and very forgiving.",
+        "The unique line set up we have created and the rods of the rigid foil system is saving a lot of lines. With only two bottom lines and a special short cascade in the bottom sail the Bali is probably a record holder for line consumption. Also brake attachment point are 50% less than in our previous model making the total line length to only 220m in the 28 size. No one can match this number at the moment. So with only an aspect ratio of 5.6 (imagine that our previous B glider -the Zenith- had 6.0 AR) you can have the same performances as some top C class wing or some competition paragliders flown not so many years ago.",
+        "Bali is probably the best glider we have ever designed in twenty years and we are very proud of that."
+      ],
+      "characteristics": [
+        "New pilot position under the wing. The A row and the B row are located to the rear, toward the trailing edge. This radical change improves the handling and the glider banks much less with little brake input improving the sink rate in thermals.",
+        "The wing is equipped with a rigid foil “rods\" in the leading edge and also wires in the C lines to make a cleaner and smoother surface improving take off behavior and internal pressure at maximum speed.",
+        "Miniribs on trailing edge improving turns at low speed and ensure improved form drag. The optimised brake gathering system makes pressure light and reduces drag special when flying at speed.",
+        "Optimized construction in all details such as SBS leading edge battens, socket Velcro for debris/sand cleaning, puffy handles equipped with swivels or special coating in competition lines form that reduce parasite drag to a minimum and improve material fatigue over the long term.",
+        "New coating in the fabric from NCV in top and bottom surface guarantees a long life and great weariness and porosity results after many hours of flying.",
+        "Strong lines from Edel-Rid so you don’t have to retrim the paraglider in many hours. All bottom lines are sheathed making possible to take off in rocky places."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.5",
+              "26.6",
+              "28.2",
+              "30.5"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.14",
+              "22.83",
+              "24.2",
+              "26.2"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.8",
+              "12.28",
+              "12.65",
+              "13.15"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "9.42",
+              "9.8",
+              "10.1",
+              "10.5"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.67",
+              "5.67",
+              "5.67",
+              "5.67"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.2",
+              "4.2",
+              "4.2",
+              "4.2"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.57",
+              "2.68",
+              "2.76",
+              "2.87"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.97",
+              "7.27",
+              "7.48",
+              "7.77"
+            ]
+          },
+          {
+            "label": "line consumption",
+            "unit": "m",
+            "values": [
+              "211",
+              "220",
+              "227",
+              "236"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.4",
+              "5.6",
+              "5.9",
+              "6.1"
+            ]
+          },
+          {
+            "label": "pilot weight",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B Pend.",
+              "B",
+              "B",
+              "B Pend."
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "upper & lower surface",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "supported ribs",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "unsupported and diagonal ribs",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "main lines",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "mid and upper lines",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "risers",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Certified EN B in size S and M with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bali > introducción",
+      "tagline": "deportiva · intermedia",
+      "description": [
+        "La Bali es nuestra nueva vela intermedia destinada a un largo número de pilotos que buscan un parapente sencillo per con las máximas prestaciones del momento. La Bali destaca por su tasa de caída y su giro que le permiten explotar cualquier térmica, incluso en aire turbulento y con núcleos rotos e intermitentes. Todo ello combinado con una alta seguridad pasiva hacen del Bali la mejor opción para un gran número de pilotos. Hemos invertido mucho trabajo y energía en este diseño moderno y te sentirás cómodo con el desde el minuto uno.",
+        "Un planeo superior y una alta velocidad crean un nuevo paradigma a la hora de volar contra el viento y la estabilidad del nuevo perfil -más fino que en anteriores diseños- es sorprendente. Te sorprenderá cuando vayas a aterrizar pues la Bali quiere estar en el aire durante mucho tiempo. Los frenos son ligeros y la vela responde de manera inmediata a los mandos sin ningún retraso. El recorrido es largo y perdona errores y sobrenado.",
+        "La disposición del suspentaje y las varillas del rigid foil permiten ahorrar muchos metros de líneas. Con tan solo dos lineas principales abajo y una cascada corta arriba hacen que probablemente sea el parapente en su clase con menos líneas. También hemos reducido los anclajes de los frenos a la mitad respecto a anteriores modelos. Así el metraje de líneas es de 220 m. en la talla 28 algo contra lo que ninguna otra vela puede rivalizar. Tanto es así que a pesar de su alargamiento moderado de 5.6 (el anterior modelo, la Zenith, tenía 6.0) se puede comparar en planeo con las mejores Ces del momento o incluso con velas de competición de hace pocos años.",
+        "Bali es probablemente el mejor parapente que hemos diseñado y estamos muy orgullosos de ello."
+      ],
+      "characteristics": [
+        "Nueva posición del piloto bajo la vela. La línea A y B se ha echado hacia atrás, hacia el borde de salida. Este cambio radical mejora la maniobrabilidad y el parapente banquea menos con una mejor tasa de caída en térmica.",
+        "Equipada con “rigid foil” en el borde de ataque y varillas en las Ces consigue una superficie lisa y perfecta mejorando la presión interna a máxima velocidad.",
+        "Miniribs (semicostillas) en el borde de salida mejora el giro a velocidad lenta y la resistencia parásita del perfil a la vez que reduce la presión del freno y mejora el planeo cuando usamos el acelerador.",
+        "Construcción muy cuidada con detalles como las varillas SBS del borde de ataque, el velero para vaciar la suciedad en el establo, los mandos acolchados y con quitavueltas y las lineas con una enducción especial para mejorar la fatiga la desgaste de las mismas.",
+        "Nueva capa de refuerzo en el tejido del intradós y extrradós que garantiza una larga vida y unos buenos resultados después de muchas horas de vuelo."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24,5",
+              "26,6",
+              "28,2",
+              "30,5"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21,14",
+              "22,83",
+              "24,2",
+              "26,2"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,8",
+              "12,28",
+              "12,65",
+              "13,15"
+            ]
+          },
+          {
+            "label": "envergadura proy.",
+            "unit": "m",
+            "values": [
+              "9,42",
+              "9,8",
+              "10,1",
+              "10,5"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,67",
+              "5,67",
+              "5,67",
+              "5,67"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consumo líneas",
+            "unit": "m",
+            "values": [
+              "211",
+              "220",
+              "227",
+              "236"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,4",
+              "5,6",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "peso piloto",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B Pend.",
+              "B",
+              "B",
+              "B Pend."
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extradós & intradós",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "costillas con anclaje",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "costillas sin anclaje y diagonales",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "lineas principales",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "lineas medias y superiores",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "bandas",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Homologado EN B (en las tallas S y M) con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "bali > introduction",
+      "tagline": "sport · intermédiaire",
+      "description": [
+        "La Bali est notre nouvelle aile intermédiaire destinée à un large panel de pilotes qui recherchent un parapente développé pour le plaisir de voler avec les meilleures prestations du moment. La Bali se démarque par son taux de chute et la qualité de son virage qui permet d’exploiter avec une efficacité incroyable tous les types de thermique, du plus faible au plus fort en air agité. Tout ces éléments remarquables, combinés avec une haute sécurité passive, font de la Bali une option incontournable pour un grand nombre de pilotes.",
+        "Nous avons investis beaucoup de travail et d’énergie dans le développement de cette voile sous laquelle tu te sentiras bien dés la première minute de vol. Une finesse et une vitesse en hausse, créent un nouveau paradigme dans le domaine de vol, en particulier face au vent, avec une stabilité générée par le nouveau profil (plus fin que les modèles antérieurs) tout à fait étonnante. La Bali est une incroyable machine à rester en l’air. L’effort aux freins est léger et la voile répond immédiatement à la mise en virage. Le débattement est cependant suffisamment long et progressif pour éviter les erreurs et le surpilotage.",
+        "La disposition du suspentage et des joncs permet d’économiser le métrage du suspentage. Avec seulement deux lignes basses et une ramification haute courte, la Bali est probablement le parapente de sa catégorie avec le plus faible métrage de suspentes. Nous avons aussi réduit de moitié les points de fixation des freins par rapport à nos modèles antérieurs. La longueur totale du suspentage est de 220 mètres pour la taille 28, un résultat sans équivalent à ce jour sur ce type de voile. Tout cela combiné à un allongement modéré de 5.6 (6.0 pour le modèle antérieur Zenith ) place la Bali dans le peloton de tète des ailes de sa catégorie avec des performances d’ailes de compétition d’il y a quelques années.",
+        "La Bali est probablement un des meilleur parapente de sa catégorie que nous avons développé et nous en sommes très fiers.."
+      ],
+      "characteristics": [
+        "Nouveau positionnement du pilote sous la voile. Recul des lignes A et B vers le bord de fuite. Ce changement radical favorise la maniabilité et diminue les oscillations en tangage tout en améliorant le taux de chute en thermique.",
+        "Rigid Foil en bord d’attaque et joncs jusqu’aux C afin d’obtenir un état de surface lisse et parfait tout en améliorant la pression interne à haute vitesse.",
+        "Miniribs (semi inter-caissons) en bord de fuite pour améliorer le virage à basse vitesse et la résistance parasite du profil en diminuant la pression aux freins et favoriser le plané lors de l‘utilisation de l‘accélérateur.",
+        "Fabrication soignée avec des détails comme le système de joncs SBS en bord d’attaque, velcros de vidange, anneaux de freins céramique, enduction spéciale des suspentes pour améliorer la longévité.",
+        "Nouvelle enduction du tissus NCV en intrados et extrados pour garantir une meilleure tenue dans le temps.",
+        "Suspentes de chez de Edel-Rid ultra résistantes afin de garantir une stabilité du calage dans le temps. Toutes les lignes principales sont gainés afin de garantir une meilleure résistance sur les décollages agressifs (végétation, pierres)."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "24 (XS)",
+          "26 (S)",
+          "28 (M)",
+          "30 (L)"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,5",
+              "26,6",
+              "28,2",
+              "30,5"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,14",
+              "22,83",
+              "24,2",
+              "26,2"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,8",
+              "12,28",
+              "12,65",
+              "13,15"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,42",
+              "9,8",
+              "10,1",
+              "10,5"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,67",
+              "5,67",
+              "5,67",
+              "5,67"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,2",
+              "4,2",
+              "4,2",
+              "4,2"
+            ]
+          },
+          {
+            "label": "corde max.",
+            "unit": "m",
+            "values": [
+              "2,57",
+              "2,68",
+              "2,76",
+              "2,87"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "53",
+              "53",
+              "53",
+              "53"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,97",
+              "7,27",
+              "7,48",
+              "7,77"
+            ]
+          },
+          {
+            "label": "consommation en ligne",
+            "unit": "m",
+            "values": [
+              "211",
+              "220",
+              "227",
+              "236"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "5,4",
+              "5,6",
+              "5,9",
+              "6,1"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "48-68",
+              "63-83",
+              "73-93",
+              "83-103"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "65-85",
+              "80-100",
+              "90-110",
+              "100-120"
+            ]
+          },
+          {
+            "label": "homologation EN",
+            "unit": "",
+            "values": [
+              "B Pend.",
+              "B",
+              "B",
+              "B Pend."
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "extrados & intrados",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "profils principaux",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "profils secondaires",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "suspentes supérieures et moyennes",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "Homologuée EN B (S et M) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "24 (XS)",
+        "26 (S)",
+        "28 (M)",
+        "30 (L)",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "orange"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/bali/01.jpg",
+      "/images/products/bali/02.jpg",
+      "/images/products/bali/03.jpg"
+    ],
+    "planform": "/images/products/bali/planform.gif",
+    "colours": [
+      "/images/products/bali/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/bali/gallery/bali_per6940_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_per6940_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_per6940_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_per6939_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_per6939_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_per6939_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_per6943_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_per6943_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_per6943_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_per6946_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_per6946_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_per6946_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_red_aspefoto_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_red_aspefoto_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_red_aspefoto_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_rojo2_xs_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_rojo2_xs_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_rojo2_xs_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_p1040112_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_p1040112_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_p1040112_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_naranja_xs_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_naranja_xs_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_naranja_xs_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_p1040077_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_p1040077_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_p1040077_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_0275_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_0275_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_0275_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_intrados_aspefoto_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_intrados_aspefoto_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_intrados_aspefoto_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_p1080654_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_p1080654_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_p1080654_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_gam_03_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_gam_03_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_gam_03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_2014121_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_2014121_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_2014121_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_gam_02_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_gam_02_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_gam_02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_8650_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_8650_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_8650_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_8726_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_8726_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_8726_hr.jpg"
+      },
+      {
+        "lr": "/images/products/bali/gallery/bali_azul-2_xs_lr.jpg",
+        "mr": "/images/products/bali/gallery/bali_azul-2_xs_mr.jpg",
+        "hr": "/images/products/bali/gallery/bali_azul-2_xs_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "qHKYpHVOv5c"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/bali/manual.jpg",
+      "pdf": "/images/products/bali/windtech-bali_manual.pdf",
+      "file": "windtech-bali_manual.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

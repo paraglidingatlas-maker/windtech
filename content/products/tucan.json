@@ -1,0 +1,659 @@
+{
+  "slug": "tucan",
+  "oldSlug": "tucan",
+  "name": "Tucan",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tucan > features",
+      "tagline": "top performance · tandem",
+      "description": [
+        "The Tucan is a breakthrough in tandem design with high performance achieved within a DHV 1-2 glider.",
+        "No longer is there a difference between a performance tandem and a co mmercial tandem, with the Tucan you have both worlds in one glider. This performance has been acheived by using our unique diagonal structure which results in a low overall line length, a clean sail cut, a completely new frontal section and planform.",
+        "With its low stall speed, high energy retention take-off and landings are easy as well as forgiving. The Tucan is a pleasure to thermal, with direct, light and precise handling."
+      ],
+      "characteristics": [
+        "Complex internal diagonal structure which results in fewer lines and a clean upper surface.",
+        "The diagonal ribs are made of a lighter fabric and are are placed on A,B,C and D lines.",
+        "No external stitching on top-surface for durability and better finish.",
+        "Span-wise tapes to spread loading.",
+        "B-Line handles with 2:1 pulley, a very important safety feature.",
+        "Trimmers to reduce brake pressure."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "one size"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "43.15"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "37.76"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "14.70"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "12.12"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.01"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.89"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.58"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.90"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "51"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "8.83"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "11.9"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "140-220"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "42"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "v-ribs",
+          "value": "34 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar / A,B 2.2 mm · C,D 1.7 mm · Uppers 1.1 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Mailon Rapide"
+        },
+        {
+          "label": "risers",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "This glider is certified DHV 1-2 with the standard production trimmers.",
+      "techHeadings": [
+        "size",
+        "one size",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Six Standard Colours:",
+      "colourNames": [
+        "red",
+        "green",
+        "blue",
+        "blue-gold",
+        "purple",
+        "purple-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tucan > introducción",
+      "tagline": "biplaza · altas prestaciones",
+      "description": [
+        "El Tucan es un tándem revolucionario con unas prestaciones elevadísimas para una vela DHV 1-2.",
+        "Ya no hay que diferenciar un biplaza comercial de un biplaza de altas prestaciones. Con esta vela tienes lo mejor de ambos mundos en un mismo concepto. Esto se ha conseguido gracias a nuestra única estructura de diagonales que reduce el número de líneas. Además, posee un extradós limpio y una bóveda y planta completamente renovadas",
+        "Su baja velocidad de pérdida y lo fácil que restituye la energía hace que los despegues y aterrizajes sean fáciles y cómodos. El Tucan es un auténtico placer para el vuelo en térmica con un giro preciso y agradable."
+      ],
+      "characteristics": [
+        "Estructura interior compleja con lo que se reduce el número de lineas y se consigue un extradós perfecto.",
+        "Costillas diagonales de tela ligera en las A,B, C y Ds.",
+        "No posee costuras exteriores con lo que envejece mejor y evita los enganchones en el despegue.",
+        "Cintas de carga en toda la envergadura para los esfuerzos",
+        "Bamdas B con desmultiplicador de esfuerzos.",
+        "Trimmers para reducir la resistencia."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "talla única"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "43.15"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "37.76"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "14.70"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "12.12"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.01"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3.89"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3.58"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.90"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "51"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "8.83"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "140-220"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "42"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "34 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar / A,B 2.2 mm · C,D 1.7 mm · Uppers 1.1 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Mailon Rapide"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada DHV 1-2 con los trimmers de serie.",
+      "techHeadings": [
+        "talla",
+        "talla única",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Seis Colores de Serie:",
+      "colourNames": [
+        "red",
+        "green",
+        "blue",
+        "blue-gold",
+        "purple",
+        "purple-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tucan > introduction",
+      "tagline": "haute rendement · biplaza",
+      "description": [
+        "La Tucan est un biplace véritablement révolutionnaire : il possède un niveau de performance particulièrement élevé pour une voile homologuée DHV 1-2.",
+        "En regroupant le meilleur du bi-loisir et du bi-performance, cette voile s’affranchit des frontières entre ces 2 mondes jusque là bien distinct. Ce résultat exceptionnel a été obtenu par une structure unique des intercaissons en diagonale permettant une réduction du nombre des suspentes et maintien du profil unique. La possibilité d’atteindre les basses vitesses combinée à sa facilité de restitution de l’énergie, rend les décollages et les atterrissages très aisés.",
+        "De plus, le Tucan procure un authentique plaisir en vol thermique, en raison de son virage facile et précis sans gros efforts aux commandes."
+      ],
+      "characteristics": [
+        "Structure intérieure complexe, réduisant le nombre de lignes et procurant un extrados parfait.",
+        "Cloisonnage diagonal exclusif en toile légère sur les A, B, C et D.",
+        "Absence de couture extérieure réduisant vieillissement et problèmes d´accrochage au décollage.",
+        "Sangles de charge exclusives sur toute l´envergure, pour une meilleure répartition des masses.",
+        "Poulies sur les élévateurs \"B\" pour les descentes rapides.",
+        "Trims permettant de limiter l´effort aux commandes."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "une taile"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "43,15"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "37,76"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "14,70"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "12,12"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,01"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,89"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,58"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,90"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "51"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "8,83"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "11,9"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "140-220"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "42"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "v-ribs",
+          "value": "34 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar / A,B 2,2 mm · C,D 1,7 mm · Uppers 1,1 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Mailon Rapide"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée DHV 1-2 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "une taile",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Six Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "green",
+        "blue",
+        "blue-gold",
+        "purple",
+        "purple-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/tucan/01.jpg",
+      "/images/products/tucan/02.jpg",
+      "/images/products/tucan/03.jpg"
+    ],
+    "planform": "/images/products/tucan/planform.gif",
+    "colours": [
+      "/images/products/tucan/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/tucan/gallery/tucan_purp2_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_purp2_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_purp2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_purp4_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_purp4_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_purp4_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_purp1_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_purp1_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_purp1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_purp3_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_purp3_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_purp3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_py1_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_py1_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_py1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_py3_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_py3_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_py3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_py2_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_py2_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_py2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_blue1_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_blue1_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_blue1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_purp2t_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_purp2t_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_purp2t_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_blue2_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_blue2_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_blue2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_m1_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_m1_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_m1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tucan/gallery/tucan_p_lr.jpg",
+        "mr": "/images/products/tucan/gallery/tucan_p_mr.jpg",
+        "hr": "/images/products/tucan/gallery/tucan_p_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/tucan/manual.jpg",
+      "pdf": "/images/products/tucan/windtech_tucan_lines.pdf",
+      "file": "windtech_tucan_lines.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/tucan/brochure.jpg",
+      "pdf": "/images/products/tucan/windtech_tucan_en.pdf",
+      "file": "windtech_tucan_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "tandem",
+  "order": 999
+}

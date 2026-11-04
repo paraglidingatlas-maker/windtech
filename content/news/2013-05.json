@@ -1,0 +1,24 @@
+{
+  "id": "2013-05",
+  "year": 2013,
+  "n": 5,
+  "date": "2013-04-08",
+  "icon": "/images/news/2013/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Fenix: information now online!",
+      "excerpt": "After a long delay due to shortage in production and too many unexpected orders for this wing…",
+      "body": "**> [Fenix product info](/en/products/fenix/)**[![](/images/news/2013/05.jpg)](/en/products/fenix/)"
+    },
+    "es": {
+      "title": "Fenix: información on-line!",
+      "excerpt": "Después de un largo tiempo de espera debido a una demanda sorprendentemente alta y a una capacidad…",
+      "body": "**> [información de la Fenix](/es/products/fenix/)**[![](/images/news/2013/05.jpg)](/es/products/fenix/)"
+    },
+    "fr": {
+      "title": "Fenix - Information en ligne",
+      "excerpt": "Après un temps de longue attente en raison d'une demande étonnamment élevée et la capacité de production…",
+      "body": "**> [Fenix produit information](/fr/products/fenix/)**[![](/images/news/2013/05.jpg)](/fr/products/fenix/)"
+    }
+  }
+}

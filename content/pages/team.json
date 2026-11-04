@@ -1,0 +1,24 @@
+{
+  "key": "team",
+  "i18n": {
+    "en": {
+      "title": "about us > the staff",
+      "body": "Windtech are a friendly and professional company and have been making top quality paragliders for {{years_since_1995}} years now.\n\nIn some ways nothing has changed at Windtech since the very first day they started, and their number one consideration has always been you, the pilots!\n\nHead Office: Gijon, Asturias, Spain…\n\n### Gabriel Cañada >\n\n![](/images/about/gabriel.jpg)\n\n*Development & Products Testing*\n\nOne of Windtech's two co-founders, Gabriel was Spanish Paragliding Champion back in 1992 and is still an excellent and extremely keen pilot. As well as his native Spanish, he speaks fluent English, French and Portuguese.\n\n### Alvaro Valdés >\n\n![](/images/about/waldo.jpg)\n\n*Research, Design & Development*\n\nThe other Windtech co-founder, «Waldo» is the nerve centre of Windtech's design genius, and is always working hard on new ideas to improve on every aspect of Windtech's wings. Quality, safety and perfomance are his goals."
+    },
+    "es": {
+      "title": "la empresa > el personal",
+      "body": "Windtech es una empresa que con gran experiencia que lleva fabricando parapentes de alta calidad durante ya {{years_since_1995}} años.\n\nEn muchos aspectos, nada ha cambiado en Windtech desde sus comienzos, y su preocupación más importante siempre habeís sido vosotros, los pilotos.\n\nOficina Central: Gijon, Asturias, España…\n\n### Gabriel Cañada >\n\n![](/images/about/gabriel.jpg)\n\n*Desarrollo y puesta a punto de productos*\n\nEs uno de los dos fundadores de la empresa. Gabriel ganó el campeonato de España del año 1992, hablamos de un piloto de parapentes excelente. Además de su español nativo, habla inglés, francés y portugués.\n\n### Alvaro Valdés >\n\n![](/images/about/waldo.jpg)\n\n*Diseño, investigación y desarrollo*\n\nEs el otro fundador de Windtech. «Waldo» es el creador de las velas Windtech, siempre trabajado duro para mejorar todos y cada uno de los aspectos de las parapentes. Calidad, seguridad y rendimiento son sus objetivos."
+    },
+    "fr": {
+      "title": "qui sommes-nous? > l'equipe",
+      "body": "Windtech, entreprise moderne qui sait conjuguer professionnalisme et bonne humeur, conçoit et fabrique des parapentes de très grande qualité depuis {{years_since_1995}} ans.\n\nOn pourrait dire que, dans un certain sens, rien n'a changé depuis nos débuts : notre préoccupation numéro 1 à toujours été vous, les pilotes!\n\nLocalisation : Gijon, Asturies, Espagne…\n\n### Gabriel Cañada >\n\n![](/images/about/gabriel.jpg)\n\n*Développement et mis au point des produits*\n\nGabriel, l'un des 2 co-fondateur de Windtech, à été champion d'Espagne de parapente en 1992 et reste un excellent pilote. Il parle aussi bien l'anglais, le français et le portugais que l'espagnol… sa langue natale.\n\n### Alvaro Valdés >\n\n![](/images/about/waldo.jpg)\n\n*Recherche, conception et développement*\n\n«Waldo», co-fondateur de Windtech, en est le centre nerveux. Il travaille toujours dur sur de nouvelles idées pour faire évoluer tous les aspects des ailes Windtech. La qualité, la sécurité et la performance sont ses obsessions."
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/about/01.jpg",
+      "/images/about/02.jpg",
+      "/images/about/03.jpg"
+    ]
+  }
+}

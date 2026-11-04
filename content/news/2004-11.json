@@ -1,0 +1,24 @@
+{
+  "id": "2004-11",
+  "year": 2004,
+  "n": 11,
+  "date": "2004-08-05",
+  "icon": "/images/news/2004/11-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Victory in the French Championship.",
+      "excerpt": "Fred Vary just won the French X-country championship after a 202 km. FAI triangle flight and a go and return flight of 245 km…",
+      "body": "![](/images/news/2004/11-1.jpg)![](/images/news/2004/11-2.jpg)"
+    },
+    "es": {
+      "title": "Fred Vary gana el XC francés con una Nitro.",
+      "excerpt": "Fred Vary hace un récord del mundo no oficial y gana el campeonato francés de distancia con su Nitro…",
+      "body": "![](/images/news/2004/11-1.jpg)![](/images/news/2004/11-2.jpg)"
+    },
+    "fr": {
+      "title": "1er place à la coupe fédérale de distance.",
+      "excerpt": "",
+      "body": "![](/images/news/2004/11-1.jpg)![](/images/news/2004/11-2.jpg)"
+    }
+  }
+}

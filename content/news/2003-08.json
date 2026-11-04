@@ -1,0 +1,24 @@
+{
+  "id": "2003-08",
+  "year": 2003,
+  "n": 8,
+  "date": "2003-11-25",
+  "icon": "/images/news/2003/08-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Josh Cohn's new paragliding world record ratified!",
+      "excerpt": "FAI has officially ratified Josh's 'straight distance to a declared Goal' paragliding world record 285.2 km on his Windtech Nitro…",
+      "body": "[Josh's record flown on his Windtech Nitro on the FAI's website](http://records.fai.org/pilot.asp?from=hgpg&id=3764)"
+    },
+    "es": {
+      "title": "Josh Cohn's new paragliding world record ratified!",
+      "excerpt": "FAI has officially ratified Josh's 'straight distance to a declared Goal' paragliding world record 285.2 km on his Windtech Nitro…",
+      "body": "[Josh's record flown on his Windtech Nitro on the FAI's website](http://records.fai.org/pilot.asp?from=hgpg&id=3764)"
+    },
+    "fr": {
+      "title": "Josh Cohn's new paragliding world record ratified!",
+      "excerpt": "",
+      "body": "[Josh's record flown on his Windtech Nitro on the FAI's website](http://records.fai.org/pilot.asp?from=hgpg&id=3764)"
+    }
+  }
+}

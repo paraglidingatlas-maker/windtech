@@ -1,0 +1,24 @@
+{
+  "id": "2003-04",
+  "year": 2003,
+  "n": 4,
+  "date": "2003-04-02",
+  "icon": "/images/news/2003/04-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "new Windtech paramotor wing, the Kinetik.",
+      "excerpt": "Kinetik is a specially designed paramotor wing, adapted from the Pulsar made especially for paramotor use…",
+      "body": "![](/images/news/2003/04-1.jpg)\n\nThe Kinetik is a specially designed paramotor wing, adapted from the Pulsar made especially for paramotor use with special risers and other modifications that make it the perfect wing for both paramotoring and paragliding.\n\n[Kinetik product info](/en/products/kinetik/)"
+    },
+    "es": {
+      "title": "new Windtech paramotor wing, the Kinetik.",
+      "excerpt": "Kinetik is a specially designed paramotor wing, adapted from the Pulsar made especially for paramotor use…",
+      "body": "![](/images/news/2003/04-1.jpg)\n\nThe Kinetik is a specially designed paramotor wing, adapted from the Pulsar made especially for paramotor use with special risers and other modifications that make it the perfect wing for both paramotoring and paragliding.\n\n[Kinetik product info](/es/products/kinetik/)"
+    },
+    "fr": {
+      "title": "new Windtech paramotor wing, the Kinetik.",
+      "excerpt": "",
+      "body": "![](/images/news/2003/04-1.jpg)\n\nThe Kinetik is a specially designed paramotor wing, adapted from the Pulsar made especially for paramotor use with special risers and other modifications that make it the perfect wing for both paramotoring and paragliding.\n\n[Kinetik product info](/fr/products/kinetik/)"
+    }
+  }
+}

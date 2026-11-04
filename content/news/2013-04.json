@@ -1,0 +1,24 @@
+{
+  "id": "2013-04",
+  "year": 2013,
+  "n": 4,
+  "date": "2013-03-08",
+  "icon": "/images/news/2013/04-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Fenix 24 and 29 certified C class",
+      "excerpt": "We finally have the Fenix 24 certification published on-line. It is great news since many competitors…",
+      "body": "*The results and documentation of the certification are available at [para-test.com](http://www.para-test.com/index.php?option=com_content&task=view&id=1216&Itemid=1)*\n\n![](/images/news/2013/04.jpg)"
+    },
+    "es": {
+      "title": "Fenix 24 y 29 homologada en clase C",
+      "excerpt": "Finalmente tenemos la Fenix 24 homologada con los resultados on-line. Se trata de una gran noticia…",
+      "body": "*Los resultados y documentación de la homologación están disponibles en [para-test.com](http://www.para-test.com/index.php?option=com_content&task=view&id=1216&Itemid=1)*\n\n![](/images/news/2013/04.jpg)"
+    },
+    "fr": {
+      "title": "Fenix 24 et 29 certifié classe C",
+      "excerpt": "La Fenix 24 a réussi avec succès les tests d'homologation ENC (résultats disponibles en ligne)…",
+      "body": "Les résultats et la documentation de l'approbation sont disponibles sur *[para-test.com](http://www.para-test.com/index.php?option=com_content&task=view&id=1216&Itemid=1)*\n\n![](/images/news/2013/04.jpg)"
+    }
+  }
+}

@@ -1,0 +1,805 @@
+{
+  "slug": "tempus",
+  "oldSlug": "tempus",
+  "name": "Tempus",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tempus > features",
+      "tagline": "beginner · entry level",
+      "description": [
+        "The Tempus is our wing for new paraglider pilots and schools, certified DHV 1.",
+        "We have made a paraglider with easy inflation characteristics, even in nil wind, beautifully harmonized handling and very good performance. It's stall speed is outside of the range of the brake travel, so the pilot cannot stall the glider by mistake, which gives great peace of mind for new pilots.",
+        "In general, this glider has been thought out and designed so that you can start to fly with a great safety margin and due to it's excellent performance always continue to progress your skills and grow as a pilot, so the Tempus will last you many years."
+      ],
+      "characteristics": [
+        "The majority of this wing's design revolves around making a glider which would comfortably pass the requirements of the new DHV 1 tests, which are now much harder than they were before, whilst still having very good performance and handling.",
+        "The result is a paraglider that, thanks to its new profile and its perfect structural architecture, out-flies it's predecessor, behaves very well in turbulence and in the case of a collapse, barely dives at all."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "31"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "25.54",
+              "27.55",
+              "29.53",
+              "31.57"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "22.97",
+              "24.78",
+              "26.56",
+              "28.4"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "10.85",
+              "11.27",
+              "11.67",
+              "12.06"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.16",
+              "9.85",
+              "10.85",
+              "10.19"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.6",
+              "4.6",
+              "4.6",
+              "4.6"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.65",
+              "3.65",
+              "3.65",
+              "3.65"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.95",
+              "3.08",
+              "3.18",
+              "3.3"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.12",
+              "7.4",
+              "7.66",
+              "7.92"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "pend",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "upper and lower surfaces",
+          "value": "9092 E85A"
+        },
+        {
+          "label": "ribs",
+          "value": "9017 E29A"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón Polyant 180-310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Certified DHV 1 with the standard production speed system in sizes 27, 29 and 31.",
+      "techHeadings": [
+        "size",
+        "25",
+        "27",
+        "29",
+        "31",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "blue-orange",
+        "red-grey",
+        "red-blue",
+        "grey-gold"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Skywings magazine, December 2004",
+          "image": "/images/products/tempus/reviews/sw_04_cover_icon.jpg",
+          "excerpt": "«The Tempus is Windtech's latest offering in the beginner market, intended both for school use and as a first wing for the qualified pilot.» «Alpine launching is fairly effortless, the wing coming up immediately and stopping overhead.» «First impressions of the Tempus are much as expected for a beginner wing – a solid feel and brake pressures to match.The wing communicates what the air is doing but doesn't scare you when it becomes rough…»",
+          "body": "![](/images/products/tempus/reviews/sw_04_cover.jpg)\n\n![](/images/products/topics/reviews/logo_sw.gif)\n\n**Flight Test - Windtech Tempus** **Report by Dave Massie** The Tempus is Windtech's latest offering in the beginner market, intended both for school use and as a first wing for the qualified pilot. Unusually, Windtech have previously had two wings in their range for the beginner; the Coral for school use and the Tonic for the newly-qualified pilot. They have decided that the new Tempus can successfully fill both roles and thus replaces both models.\n\nThe Tempus is available in sizes 25, 27, 29 and 31m2 to accommodate pilots from 60kg - 130kg all-up weight. At the time of writing all but the 25 size had passed DHV1, with the 25 expected to get the same rating. I flew the large Tempus (31) for this review at 115kg all-up, putting me in the lower half of the certificated weight range of 105 - 130kg, with a Sup'Air ProFeel harness.\n\n**Construction**\n\n![](/images/products/tempus/reviews/sw_04_1.jpg)\n\nThe Tempus is made from 45 g/m2 Porcher Marine Skytex 9092 with E85A coating on top and bottom surfaces. Internal ribs are made from the lighter Skytex 9017 with E29A coating. Lines are Kevlar and the brakes Dyneema.All this means that you have modern, durable, UV-resistant materials combined with light weight for easy handling.\n\nThe wing comes with stuff-sack and strap, carry bag, and a speed bar with Brummel hooks. Windtech's bags have come in for some criticism in the past, and the good news is that the Tempus comes with an improved bag. My extra large harness and wing were a rather tight fit, but otherwise the bag was fine and sits well on your back for carrying. Owners of smaller harnesses (most of you out there) should have no problems.\n\nAt the time of the review the manual had not been printed, but I was able to download one from Windtech's website [the printed version now comes with the glider. Ed.].This seems to be well laid out, clear, and with useful information for the beginner pilot, such as speeds to fly, minimum sink and maximum glide settings. I was surprised to see that it says that the harness chest strap should be set to a maximum of 38cm between the karabiners. For my harness this is much too restrictive and I set mine to the more usual 46cm, which seemed fine in practice.\n\nOpening up the wing reveals a very basic construction with smaller cell openings than the Coral and no diagonal ribs. In this respect it looks rather old-fashioned at first. The Windtech brochure stresses its modern cross-section with added reflex at the trailing edges.This should prevent the wing from diving too hard and help it pass the new DHV tests which are now, among other things, even more exacting regarding the dive after a tuck.The glider has the usual four-riser setup, with split A risers for easy big-ears. Brakes are attached to the risers by magnetic poppers.\n\n**Ground handling**\n\n![](/images/products/tempus/reviews/sw_04_2.jpg)\n\nAlpine launching is fairly effortless, the wing coming up immediately and stopping overhead. Having watched many a student struggle with forwardlaunching the old Coral, this is a great improvement.The new wing section presumably helps here. Even if the wing is laid out carelessly it will launch fine. Reverse launching is possible in very light winds, with just a small pull on the A risers, or by merely leaning back in the harness.\n\nI gave the wing to some inexperienced pilots and they found the wing easy to launch and to ground handle. Most appreciated was the ease of holding the wing above their heads at launch.\n\nOnce the wind exceeds about seven or eight mph the wing will launch by itself without any pilot input at all. Simply hold the brakes in the correct hands, walk away from the glider, and that wing section does its work and the glider will come up straight. Even when not directly laid into wind, the wing will come up and fly. Indeed, the issue for beginner pilots will not be the difficulty in launching the wing, but the difficulty in not launching it. Most of my testing took place on windy days, and by far the biggest problem I had was preventing the glider flying when I didn't want it to. After a few attempts at trying to hold it down with the C and D risers, I found the best method was to take two or three feet of D lines in hand, whereupon the wing would stay put quietly.\n\nLanding in a light wind was easy with no requirement to take a wrap. In much stronger conditions you need to pull the wing down with the C and D risers, then grab more D lines to stop it flying again by itself.\n\n**Flying**\n\n![](/images/products/tempus/reviews/sw_04_3.jpg)\n\nFirst impressions of the Tempus are much as expected for a beginner wing – a solid feel and brake pressures to match.The wing communicates what the air is doing but doesn't scare you when it becomes rough.\n\nThe high brake pressure is alleviated somewhat by weight shifting, to which the Tempus responds well. Most pilots on this class of wing are likely to be ridge soaring for most of the time, and with weight shift and about four to six inches of brake the Tempus turns nicely with moderate brake pressure. When flying in thermals the wing needs a firm hand to turn it around, and I initially found the stiff construction of the brake handles uncomfortable after an hour or so of flying. If you fly with a wrap this won't be a problem, of course.\n\nAfter a while I found that the wing turned best by giving the brakes an initial strong pull, and then easing off as the wing comes around. If you don't start with that firm pull you need to add more brake as you come around in order to maintain the turn.\n\nThe Tempus is quite agile for a beginner glider, responding well to weight shift and hard brake. It can be wound up into quite good wingovers by the more experienced pilot, but is forgiving of errors and is not too radical if the inexperienced pilot tries the same trick. Pulling a brake to full arm's length in the air produces a hard turn but no apparent tendency to stall, a good feature for heavy-handed students or those new pilots who over-react in tricky situations.\n\nOpening the chest strap as far as it will go doesn't improve turning; indeed the opposite is true, as a thermal on one side of the wing will just tip you in the opposite direction.The best setting seemed to be around the 46cm I had set previously.\n\nWindtech's own figures show a trim speed of 36km/h; good for its class but slower than some. Maximum speed is said to be 48km/h, very respectable for a DHV 1 wing. Even flat out the wing feels solid in the air. I found that, even light as I was on the Tempus, I was able to keep up with most others on the hill, even whizzing past the odd DHV2 pilot. Lack of speed for penetration against the wind wasn't an issue while flying. Adding ballast for one flight revealed no real difference in handling, so it seems that pilot weight is not critical on this wing and it can happily be flown light.\n\nIn turbulent air the wing feels very safe while still telling you that it's rough up there. The first day I tried the Tempus I ended up being the only person in the air - others had stopped flying because it had become too rough for them.\n\n**Safety**\n\n![](/images/products/tempus/reviews/sw_04_4.jpg)\n\nBig Ears are made easy with the split A risers. The outer risers pull down two of the four lines each, which makes for quite large ears and a good sink rate. This is an improvement on some gliders which never seem to give quite enough increase in sink rate when you really need it. As soon as you let go of the risers the ears pop out quickly by themselves.\n\nI never had the height to do a B-line stall, nor a proper spiral dive. However the DHV test report describes the B-line stall as \"Entry: easy; exit: spontaneous,\" and the spiral dive as \"Entry: easy; spin tendency: slight; exit: spontaneous,\" across the weight range.While flying, you notice that the D risers take no weight at all during normal flight. I'm sure that the wing would fly fine without them. They come into play only with heavy brake applied and, presumably, in a dive where the reflex section does its work to stop the canopy diving too far.\n\nInducing a 70 percent tuck, by pulling an A riser down and counter-steering the glider, produced hardly any turn at all with a quick recovery. No pumping of the brakes was required. Repeating the exercise and not reacting at all to the tuck produced a 45 degree turn and a fast recovery to normal flight. The wing hardly dives at all. Repeating the process with full speed bar was a little more exciting with a 135 degree turn, but still within DHV1 spec. Indeed the Tempus resisted my efforts to induce tucks and had to be forced to do so. In normal flying the wing is reluctant to tuck. I tried flying hands-off in rough air to see if the wing would collapse, with little effect. The worst case I got was a ripple in the undersurface, starting at the tip.\n\n**Specification**\n\n### model\n\n### 25\n\n### 27\n\n### 29\n\n### 31\n\nnº cells\n\n35\n\n35\n\n35\n\n35\n\nspan (projected m)\n\n9.16\n\n9.85\n\n10.85\n\n10.19\n\narea (m2)\n\n25.54\n\n27.55\n\n29.53\n\n31.57\n\naspect ratio\n\n4.6:1\n\n4.6:1\n\n4.6:1\n\n4.6:1\n\nmax chord (m)\n\n2.95\n\n3.08\n\n3.18\n\n3.3\n\nline diameter (mm)\n\n1.1/1.7\n\n1.1/1.7\n\n1.1/1.7\n\n1.1/1.7\n\nall-up weight (kg)\n\n60-80\n\n75-100\n\n90-110\n\n105-130\n\nDHV certification\n\n-\n\n1\n\n1\n\n1\n\nguarantee\n\n2 year materials & manufacturing\n\n**Summary**\nOverall, I found the Tempus a good balance of fun and performance with very good safety. Wing design at this level is always a compromise, and Windtech seem to have got it about right. The wing feels responsive enough that you don't get that DHV1 “mattress” feeling, while having good active and passive safety. Flying light did not cause any problems, nor was lack of speed an issue. Apart from possible problems preventing it from taking off before they're ready, beginners should find it easy to launch and fly.\n\n![](/images/products/topics/reviews/sw_vario_up.jpg)\n\nEasy launch\nAgility\nActive and passive safety\nCarry bag\n\n![](/images/products/topics/reviews/sw_vario_down.jpg)\n\nStiff brake handle construction.\n\n**Importer's comment**\nWe're glad that Dave likes the new Tempus so much, and that he was so impressed by the glider's construction, performance and handling, as well as the new Windtech glider bag and Tempus manual.\n\nAs Dave has noticed, the Tempus is more forgiving than other gliders when it comes to chest strap setting. The DHV have told us informally that they test with a setting of 42-44 cm, although their official documentation says anything between 25-55cm! Windtech's recommendation of 38cm is where they find the glider behaves best from a safety point of view, and pilots are recommended to fly at this setting. Of course pilot preferences may vary! The Tempus doesn't have diagonal ribs, closed cells or any other marketing gimmicks, of which there seems to be a great rash at the moment. The secret of its great inflation, launch, handling and safety characteristics is its perfectly simple design and an incredible new aerofoil section. As for the excellent performance, I think Dave's comments speak for themselves - whizzing past the odd DHV2, even though he was in the lower part of the weight range!\n\nIt's clear that Dave was testing the Tempus hard - flying in conditions that no one else wants to fly in, flying hands-off in rough air, testing on very windy as well as light and nil-wind days. It's a good show for the Tempus that he has managed to find so little to fault - his biggest criticism seems to be that it is too easy to launch!\n\n*Carlo Borsattino, Windtech Paragliders UK*"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tempus > introducción",
+      "tagline": "iniciación · nivel básico",
+      "description": [
+        "El Tempus es nuestro parapente de escuela y para pilotos nuevos, tiene homologación DHV en nivel 1.",
+        "Hemos hecho un parapente de hinchado fácil, aún sin viento, con un giro homogéneo y unas muy buenas prestaciones. Su velocidad de pérdida esta fuera del margen de los frenos, lo que es una garantía de seguridad para los pilotos noveles.",
+        "En general, esta pensado y desarrollado para que comiences a volar con un gran margen de seguridad y que con sus prestaciones puedas progresar en tu pilotaje y te dure muchos años."
+      ],
+      "characteristics": [
+        "Todos su diseño esta en función de obtener un parapentes capaz de pasar holgadamente las nuevas exigencias de la homologación nivel 1, aún mas duras que las anteriores, con unas buenas prestaciones.",
+        "El resultado es un parapente, que gracias a su nuevo perfil y a su perfecta arquitectura estructural, vuela mas que su antecesor, responde muy bien a las turbulencias y que en caso de plegada, apenas hace movimientos de abatida."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "31"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "25.54",
+              "27.55",
+              "29.53",
+              "31.57"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "22.97",
+              "24.78",
+              "26.56",
+              "28.4"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "10.85",
+              "11.27",
+              "11.67",
+              "12.06"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.16",
+              "9.85",
+              "10.85",
+              "10.19"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4.6",
+              "4.6",
+              "4.6",
+              "4.6"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3.65",
+              "3.65",
+              "3.65",
+              "3.65"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.95",
+              "3.08",
+              "3.18",
+              "3.3"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7.12",
+              "7.4",
+              "7.66",
+              "7.92"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "pend",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "intradós y extradós",
+          "value": "9092 E85A"
+        },
+        {
+          "label": "costillas",
+          "value": "9017 E29A"
+        },
+        {
+          "label": "refuerzo costillas",
+          "value": "Dacrón Polyant 180-310 g/m2"
+        },
+        {
+          "label": "refuerzo borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Homologado DHV 1 con los frenos de serie en las talla 27, 29 y 31.",
+      "techHeadings": [
+        "talla",
+        "25",
+        "27",
+        "29",
+        "31",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "blue-orange",
+        "red-grey",
+        "red-blue",
+        "grey-gold"
+      ],
+      "reviews": [
+        {
+          "id": "01",
+          "title": "Skywings magazine, Diciembre 2004",
+          "image": "/images/products/tempus/reviews/sw_04_cover_icon.jpg",
+          "excerpt": "«The Tempus is Windtech's latest offering in the beginner market, intended both for school use and as a first wing for the qualified pilot.» «Alpine launching is fairly effortless, the wing coming up immediately and stopping overhead.» «First impressions of the Tempus are much as expected for a beginner wing – a solid feel and brake pressures to match.The wing communicates what the air is doing but doesn't scare you when it becomes rough…»",
+          "body": "![](/images/products/tempus/reviews/sw_04_cover.jpg)\n\n![](/images/products/topics/reviews/logo_sw.gif)\n\n**Flight Test - Windtech Tempus** **Report by Dave Massie** The Tempus is Windtech's latest offering in the beginner market, intended both for school use and as a first wing for the qualified pilot. Unusually, Windtech have previously had two wings in their range for the beginner; the Coral for school use and the Tonic for the newly-qualified pilot. They have decided that the new Tempus can successfully fill both roles and thus replaces both models.\n\nThe Tempus is available in sizes 25, 27, 29 and 31m2 to accommodate pilots from 60kg - 130kg all-up weight. At the time of writing all but the 25 size had passed DHV1, with the 25 expected to get the same rating. I flew the large Tempus (31) for this review at 115kg all-up, putting me in the lower half of the certificated weight range of 105 - 130kg, with a Sup'Air ProFeel harness.\n\n**Construction**\n\n![](/images/products/tempus/reviews/sw_04_1.jpg)\n\nThe Tempus is made from 45 g/m2 Porcher Marine Skytex 9092 with E85A coating on top and bottom surfaces. Internal ribs are made from the lighter Skytex 9017 with E29A coating. Lines are Kevlar and the brakes Dyneema.All this means that you have modern, durable, UV-resistant materials combined with light weight for easy handling.\n\nThe wing comes with stuff-sack and strap, carry bag, and a speed bar with Brummel hooks. Windtech's bags have come in for some criticism in the past, and the good news is that the Tempus comes with an improved bag. My extra large harness and wing were a rather tight fit, but otherwise the bag was fine and sits well on your back for carrying. Owners of smaller harnesses (most of you out there) should have no problems.\n\nAt the time of the review the manual had not been printed, but I was able to download one from Windtech's website [the printed version now comes with the glider. Ed.].This seems to be well laid out, clear, and with useful information for the beginner pilot, such as speeds to fly, minimum sink and maximum glide settings. I was surprised to see that it says that the harness chest strap should be set to a maximum of 38cm between the karabiners. For my harness this is much too restrictive and I set mine to the more usual 46cm, which seemed fine in practice.\n\nOpening up the wing reveals a very basic construction with smaller cell openings than the Coral and no diagonal ribs. In this respect it looks rather old-fashioned at first. The Windtech brochure stresses its modern cross-section with added reflex at the trailing edges.This should prevent the wing from diving too hard and help it pass the new DHV tests which are now, among other things, even more exacting regarding the dive after a tuck.The glider has the usual four-riser setup, with split A risers for easy big-ears. Brakes are attached to the risers by magnetic poppers.\n\n**Ground handling**\n\n![](/images/products/tempus/reviews/sw_04_2.jpg)\n\nAlpine launching is fairly effortless, the wing coming up immediately and stopping overhead. Having watched many a student struggle with forwardlaunching the old Coral, this is a great improvement.The new wing section presumably helps here. Even if the wing is laid out carelessly it will launch fine. Reverse launching is possible in very light winds, with just a small pull on the A risers, or by merely leaning back in the harness.\n\nI gave the wing to some inexperienced pilots and they found the wing easy to launch and to ground handle. Most appreciated was the ease of holding the wing above their heads at launch.\n\nOnce the wind exceeds about seven or eight mph the wing will launch by itself without any pilot input at all. Simply hold the brakes in the correct hands, walk away from the glider, and that wing section does its work and the glider will come up straight. Even when not directly laid into wind, the wing will come up and fly. Indeed, the issue for beginner pilots will not be the difficulty in launching the wing, but the difficulty in not launching it. Most of my testing took place on windy days, and by far the biggest problem I had was preventing the glider flying when I didn't want it to. After a few attempts at trying to hold it down with the C and D risers, I found the best method was to take two or three feet of D lines in hand, whereupon the wing would stay put quietly.\n\nLanding in a light wind was easy with no requirement to take a wrap. In much stronger conditions you need to pull the wing down with the C and D risers, then grab more D lines to stop it flying again by itself.\n\n**Flying**\n\n![](/images/products/tempus/reviews/sw_04_3.jpg)\n\nFirst impressions of the Tempus are much as expected for a beginner wing – a solid feel and brake pressures to match.The wing communicates what the air is doing but doesn't scare you when it becomes rough.\n\nThe high brake pressure is alleviated somewhat by weight shifting, to which the Tempus responds well. Most pilots on this class of wing are likely to be ridge soaring for most of the time, and with weight shift and about four to six inches of brake the Tempus turns nicely with moderate brake pressure. When flying in thermals the wing needs a firm hand to turn it around, and I initially found the stiff construction of the brake handles uncomfortable after an hour or so of flying. If you fly with a wrap this won't be a problem, of course.\n\nAfter a while I found that the wing turned best by giving the brakes an initial strong pull, and then easing off as the wing comes around. If you don't start with that firm pull you need to add more brake as you come around in order to maintain the turn.\n\nThe Tempus is quite agile for a beginner glider, responding well to weight shift and hard brake. It can be wound up into quite good wingovers by the more experienced pilot, but is forgiving of errors and is not too radical if the inexperienced pilot tries the same trick. Pulling a brake to full arm's length in the air produces a hard turn but no apparent tendency to stall, a good feature for heavy-handed students or those new pilots who over-react in tricky situations.\n\nOpening the chest strap as far as it will go doesn't improve turning; indeed the opposite is true, as a thermal on one side of the wing will just tip you in the opposite direction.The best setting seemed to be around the 46cm I had set previously.\n\nWindtech's own figures show a trim speed of 36km/h; good for its class but slower than some. Maximum speed is said to be 48km/h, very respectable for a DHV 1 wing. Even flat out the wing feels solid in the air. I found that, even light as I was on the Tempus, I was able to keep up with most others on the hill, even whizzing past the odd DHV2 pilot. Lack of speed for penetration against the wind wasn't an issue while flying. Adding ballast for one flight revealed no real difference in handling, so it seems that pilot weight is not critical on this wing and it can happily be flown light.\n\nIn turbulent air the wing feels very safe while still telling you that it's rough up there. The first day I tried the Tempus I ended up being the only person in the air - others had stopped flying because it had become too rough for them.\n\n**Safety**\n\n![](/images/products/tempus/reviews/sw_04_4.jpg)\n\nBig Ears are made easy with the split A risers. The outer risers pull down two of the four lines each, which makes for quite large ears and a good sink rate. This is an improvement on some gliders which never seem to give quite enough increase in sink rate when you really need it. As soon as you let go of the risers the ears pop out quickly by themselves.\n\nI never had the height to do a B-line stall, nor a proper spiral dive. However the DHV test report describes the B-line stall as \"Entry: easy; exit: spontaneous,\" and the spiral dive as \"Entry: easy; spin tendency: slight; exit: spontaneous,\" across the weight range.While flying, you notice that the D risers take no weight at all during normal flight. I'm sure that the wing would fly fine without them. They come into play only with heavy brake applied and, presumably, in a dive where the reflex section does its work to stop the canopy diving too far.\n\nInducing a 70 percent tuck, by pulling an A riser down and counter-steering the glider, produced hardly any turn at all with a quick recovery. No pumping of the brakes was required. Repeating the exercise and not reacting at all to the tuck produced a 45 degree turn and a fast recovery to normal flight. The wing hardly dives at all. Repeating the process with full speed bar was a little more exciting with a 135 degree turn, but still within DHV1 spec. Indeed the Tempus resisted my efforts to induce tucks and had to be forced to do so. In normal flying the wing is reluctant to tuck. I tried flying hands-off in rough air to see if the wing would collapse, with little effect. The worst case I got was a ripple in the undersurface, starting at the tip.\n\n**Specification**\n\n### model\n\n### 25\n\n### 27\n\n### 29\n\n### 31\n\nnº cells\n\n35\n\n35\n\n35\n\n35\n\nspan (projected m)\n\n9.16\n\n9.85\n\n10.85\n\n10.19\n\narea (m2)\n\n25.54\n\n27.55\n\n29.53\n\n31.57\n\naspect ratio\n\n4.6:1\n\n4.6:1\n\n4.6:1\n\n4.6:1\n\nmax chord (m)\n\n2.95\n\n3.08\n\n3.18\n\n3.3\n\nline diameter (mm)\n\n1.1/1.7\n\n1.1/1.7\n\n1.1/1.7\n\n1.1/1.7\n\nall-up weight (kg)\n\n60-80\n\n75-100\n\n90-110\n\n105-130\n\nDHV certification\n\n-\n\n1\n\n1\n\n1\n\nguarantee\n\n2 year materials & manufacturing\n\n**Summary**\nOverall, I found the Tempus a good balance of fun and performance with very good safety. Wing design at this level is always a compromise, and Windtech seem to have got it about right. The wing feels responsive enough that you don't get that DHV1 “mattress” feeling, while having good active and passive safety. Flying light did not cause any problems, nor was lack of speed an issue. Apart from possible problems preventing it from taking off before they're ready, beginners should find it easy to launch and fly.\n\n![](/images/products/topics/reviews/sw_vario_up.jpg)\n\nEasy launch\nAgility\nActive and passive safety\nCarry bag\n\n![](/images/products/topics/reviews/sw_vario_down.jpg)\n\nStiff brake handle construction.\n\n**Importer's comment**\nWe're glad that Dave likes the new Tempus so much, and that he was so impressed by the glider's construction, performance and handling, as well as the new Windtech glider bag and Tempus manual.\n\nAs Dave has noticed, the Tempus is more forgiving than other gliders when it comes to chest strap setting. The DHV have told us informally that they test with a setting of 42-44 cm, although their official documentation says anything between 25-55cm! Windtech's recommendation of 38cm is where they find the glider behaves best from a safety point of view, and pilots are recommended to fly at this setting. Of course pilot preferences may vary! The Tempus doesn't have diagonal ribs, closed cells or any other marketing gimmicks, of which there seems to be a great rash at the moment. The secret of its great inflation, launch, handling and safety characteristics is its perfectly simple design and an incredible new aerofoil section. As for the excellent performance, I think Dave's comments speak for themselves - whizzing past the odd DHV2, even though he was in the lower part of the weight range!\n\nIt's clear that Dave was testing the Tempus hard - flying in conditions that no one else wants to fly in, flying hands-off in rough air, testing on very windy as well as light and nil-wind days. It's a good show for the Tempus that he has managed to find so little to fault - his biggest criticism seems to be that it is too easy to launch!\n\n*Carlo Borsattino, Windtech Paragliders UK*"
+        }
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tempus > introduction",
+      "tagline": "débutant · progression",
+      "description": [
+        "La Tempus est une l’aile destinée aux écoles et aux pilotes qui découvrent de parapente. Elle est homologuée DHV 1.",
+        "La Tempus est une aile incroyablement facile à gonfler, même en l’absence de vent. Le pilotage est particulièrement agréable et les performances présentes. Le décrochage se situe au-delà de la plage d’utilisation commandes, le pilote ne peut donc pas le provoquer par erreur. Ceci procure une grande tranquillité d’esprit aux apprentis parapentistes.",
+        "En raison de sa conception, la Tempus vous permettra non seulement de réaliser vos premiers vols en sécurité, mais également de faire progresser votre technique de pilotage. En effet, grâce à ses très bonnes performances et à son pilotage précis, la Tempus vous accompagnera pendant de longues années faisant de vous un pilote aguerri."
+      ],
+      "characteristics": [
+        "Nous avons cherché à créer une aile qui réussisse avec succès les tout derniers tests d’homologation du DHV 1, bien plus exigeants que les précédents, tout en conservant de très bonnes performances et un pilotage agréable.",
+        "Grâce à un nouveau profil et à une architecture interne parfaite, la Tempus améliore son comportement par rapport aux ailes antérieures. Ses réactions sont très sécurisantes en turbulences. En situation extrême de fermeture, l’aile perd peu d’altitude.ll."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "31"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "25,54",
+              "27,55",
+              "29,53",
+              "31,57"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "22,97",
+              "24,78",
+              "26,56",
+              "28,4"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "10,85",
+              "11,27",
+              "11,67",
+              "12,06"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,16",
+              "9,85",
+              "10,85",
+              "10,19"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,6",
+              "4,6",
+              "4,6",
+              "4,6"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,65",
+              "3,65",
+              "3,65",
+              "3,65"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,95",
+              "3,08",
+              "3,18",
+              "3,3"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,12",
+              "7,4",
+              "7,66",
+              "7,92"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "75-100",
+              "90-110",
+              "105-130"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "pend",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "upper et lower surfaces",
+          "value": "9092 E85A"
+        },
+        {
+          "label": "ribs",
+          "value": "9017 E29A"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón Polyant 180-310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Homologuée DHV 1 avec le système d’accélération d’origine dans les tailes 27, 29 et 31.",
+      "techHeadings": [
+        "taile",
+        "25",
+        "27",
+        "29",
+        "31",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "blue-orange",
+        "red-grey",
+        "red-blue",
+        "grey-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/tempus/01.jpg",
+      "/images/products/tempus/02.jpg",
+      "/images/products/tempus/03.jpg"
+    ],
+    "planform": "/images/products/tempus/planform.gif",
+    "colours": [
+      "/images/products/tempus/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2600_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2600_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2600_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_2wings_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_2wings_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_2wings_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2592_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2592_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2592_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2601_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2601_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2601_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2615_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2615_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2615_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2629_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2629_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2629_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2900_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2900_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2900_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2878_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2878_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2878_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tempus/gallery/tempus_img_2910_lr.jpg",
+        "mr": "/images/products/tempus/gallery/tempus_img_2910_mr.jpg",
+        "hr": "/images/products/tempus/gallery/tempus_img_2910_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/tempus/manual.jpg",
+      "pdf": "/images/products/tempus/windtech_tempus_mn-en.pdf",
+      "file": "windtech_tempus_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/tempus/brochure.jpg",
+      "pdf": "/images/products/tempus/windtech_tempus_en.pdf",
+      "file": "windtech_tempus_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

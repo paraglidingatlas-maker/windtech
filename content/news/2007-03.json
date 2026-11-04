@@ -1,0 +1,24 @@
+{
+  "id": "2007-03",
+  "year": 2007,
+  "n": 3,
+  "date": "2007-01-29",
+  "icon": "/images/news/2007/03-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "New T-Shirts.",
+      "excerpt": "We are releasing a new Windtech T-shirt, emblazoned with the powerful Flyman logo design across its front…",
+      "body": "![](/images/news/2007/03.jpg)\n\nWe are releasing a new Windtech T-shirt, emblazoned with the powerful Flyman logo design across its front.\n\nThe T-shirts are all-black, with the logo outlined in white and they are made using highest quality cotton.\n\nSizes are S, M, L and XL."
+    },
+    "es": {
+      "title": "Nuevas camisetas.",
+      "excerpt": "En el 2007 sacamos un nuevo diseño de camisetas aprovechando la poderosa imagen de Flyman de Windtech…",
+      "body": "![](/images/news/2007/03.jpg)\n\nEn el 2007 sacamos un nuevo diseño de camisetas aprovechando la poderosa imagen de Flyman de Windtech, que ahora va en la parte delantera.\n\nEl logotipo esta trazado en color blanco y las camisetas son todas en color negro de algodón de alta calidad.\n\nTallas S, M, L y XL."
+    },
+    "fr": {
+      "title": "Les nouveaux T-shirts.",
+      "excerpt": "En 2007 Windtech Propose une nouvelle série de T-shirts, profitant de la puissante image du logo «flyman»…",
+      "body": "![](/images/news/2007/03.jpg)\n\nEn 2007 Windtech propose une nouvelle série de T-shirts, profitant de la puissante image du logo «flyman».\n\nCelui-ci sera désormais imprimé dur le devant du T-shirt en couleur blanche.\n\nTous les T-shirts sont en coton haute qualité de couleur noire, dans les tailles S, M, L, et XL."
+    }
+  }
+}

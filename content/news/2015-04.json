@@ -1,0 +1,24 @@
+{
+  "id": "2015-04",
+  "year": 2015,
+  "n": 4,
+  "date": "2015-03-18",
+  "icon": "/images/news/2015/04-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Ru-Bi: The professional tandem choice",
+      "excerpt": "Ru-Bi is the new tandem glider developed by the Windtech design team to respond to the professional tandem pilot…",
+      "body": "![](/images/news/2015/04.jpg)"
+    },
+    "es": {
+      "title": "Ru-Bi: el biplaza de los profesionales",
+      "excerpt": "Nuevo biplaza desarrollado por el equipo de diseño de Windtech para responder a las exigencias de los profesionales…",
+      "body": "![](/images/news/2015/04.jpg)"
+    },
+    "fr": {
+      "title": "Ru-Bi : Le biplace des professionnels",
+      "excerpt": "Le nouveau biplace développé par Windtech afin de répondre en particulier aux exigences des professionnels…",
+      "body": "![](/images/news/2015/04.jpg)"
+    }
+  }
+}

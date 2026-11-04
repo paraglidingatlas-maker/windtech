@@ -1,0 +1,24 @@
+{
+  "id": "2006-05",
+  "year": 2006,
+  "n": 5,
+  "date": "2006-03-06",
+  "icon": "/images/news/2006/05-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Free Quick-Pack Bag with every Kinetik!",
+      "excerpt": "To celebrate the great successes of the Kinetik, we are offering the Kinetik with the usual Windtech backpack PLUS…",
+      "body": "![](/images/news/2006/05-1.jpg)![](/images/news/2006/05-2.jpg)"
+    },
+    "es": {
+      "title": "Kinetik con mochila repollera.",
+      "excerpt": "Para celebrar el éxito del Kinetik ahora entregamos la vela con la una mochila repollera sin cargo ninguno además de…",
+      "body": "![](/images/news/2006/05-1.jpg)![](/images/news/2006/05-2.jpg)"
+    },
+    "fr": {
+      "title": "Le Quick-Pack Bag offert!",
+      "excerpt": "",
+      "body": "![](/images/news/2006/05-1.jpg)![](/images/news/2006/05-2.jpg)"
+    }
+  }
+}

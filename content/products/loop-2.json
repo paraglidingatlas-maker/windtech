@@ -1,0 +1,681 @@
+{
+  "slug": "loop-2",
+  "oldSlug": "loop-2",
+  "name": "Loop-2",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "loop-2 > features",
+      "tagline": "acro · freestyle",
+      "description": [
+        "The Loop-2 is our latest acro glider. It's been designed from zero and depending on the size it can be use for recreational pilots who entry in the acro and for experienced pilots as well. The latest design technology has been used in the Loop-2 manufacturing with the help of some of the best acro pilots in the world.",
+        "The enhanced geometry, the vault height and a special line rigging offers an optimal tension distribution even at negative angles. With all these improvements modern acro manouevers are easily accomplished and forgives pilot input errors when practicing things like: rhythmic sat / infinity / heli2sat / sat2heli / misty / mctwist / misty2heli.",
+        "The connections from one move to the next one are very fluid and thanks to the special Loop-2 geometry twist tendency is minimal when exit, therefore it does offer a great confidence to the beginners acro pilots. There is no doubt that the Loop-2 is able to make the most explosives move you ever dreamt about.",
+        "We have paid a special attention to the wing manufacture. Weight has been reduce at the critical points and the canopy is fully reinforced so it can hold maximum G’s and have a great weariness after several years of use. The new 38gr fabric guarantees an extreme durability. This combined with the webbing tension straps and the multiple reinforcement patches make the Loop-2 indestructible."
+      ],
+      "characteristics": [
+        "A unique profile designed for this paragliders that enables without deformation critical angles of attach and makes the possibility of radican and fast connection between different moves.",
+        "Many inner load webbing and multiple reinforcement patches and strong lines and attachment points to make this wing life span huge even when high load work.",
+        "A sexy and very attractive color design so the expectation can follow easily the different move from far away."
+      ],
+      "package": "package",
+      "extraTables": [
+        {
+          "header": [
+            "",
+            "kg in flight",
+            "17m2",
+            "18m2",
+            "19m2",
+            "",
+            "pilot level"
+          ],
+          "rows": [
+            [
+              "",
+              "70",
+              "4.12",
+              "3.89",
+              "3.68",
+              "",
+              "FreeStyle rookie"
+            ],
+            [
+              "",
+              "75",
+              "4.41",
+              "4.17",
+              "3.95",
+              "",
+              ""
+            ],
+            [
+              "",
+              "80",
+              "4.71",
+              "4.44",
+              "4.21",
+              "",
+              ""
+            ],
+            [
+              "",
+              "85",
+              "5.00",
+              "4.72",
+              "4.47",
+              "",
+              "FreeStyle advanced"
+            ],
+            [
+              "",
+              "90",
+              "5.29",
+              "5.00",
+              "4.74",
+              "",
+              ""
+            ],
+            [
+              "",
+              "95",
+              "5.59",
+              "5.28",
+              "5.00",
+              "",
+              ""
+            ],
+            [
+              "",
+              "100",
+              "5.88",
+              "5.56",
+              "5.26",
+              "",
+              ""
+            ],
+            [
+              "",
+              "105",
+              "6.18",
+              "5.83",
+              "5.53",
+              "",
+              "Acro advanced"
+            ],
+            [
+              "",
+              "110",
+              "6.47",
+              "6.11",
+              "5.79",
+              "",
+              ""
+            ],
+            [
+              "",
+              "115",
+              "6.76",
+              "6.39",
+              "6.05",
+              "",
+              ""
+            ],
+            [
+              "",
+              "120",
+              "",
+              "6.67",
+              "6.32",
+              "",
+              "Acro expert"
+            ],
+            [
+              "",
+              "125",
+              "",
+              "",
+              "6.58",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "specs": null,
+      "construction": [
+        {
+          "label": "upper & lower surface",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "supported ribs",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "unsupported and diagonal ribs",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "main lines",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "mid and upper lines",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "risers",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "17",
+        "18",
+        "19",
+        "wing loading in flight",
+        "kg",
+        "",
+        "17",
+        "18",
+        "19",
+        "pilot level",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in Two Standard Colours:",
+      "colourNames": [
+        "red & blue",
+        "black & yellow"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "acro · freestyle wing",
+      "blurb": "The hottest, most extreme acro wing. Designed to satisfy the demands of even the most radical pilot…"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "loop-2 > introducción",
+      "tagline": "acrobacia · freestyle",
+      "description": [
+        "La Loop-2 es nuestra nueva vela de Acrobacia fruto de nuestra experiencia con las anteriores Loop, años de pruebas, cambios y mejoras.",
+        "Es una vela que, dependiendo de la talla que se elija, es apta tanto los pillos que se quieren iniciar en la Acro como para los experimentados y profesionales.",
+        "Todos los avances en el diseño de parapentes se han aplicado en la concepción de la Loop-2 con la colaboración de algunos de los mejores pilotos acro del momento.",
+        "Su especial geometría, disposición y altura del suspentaje ofrece un reparte de tensiones óptimo incluso en ángulos negativos.",
+        "El mando de freno es directo y suave, algo no visto en velas de acro.",
+        "Se ha prestado una atención especial en la construcción de este ala. Se ha aligerado en los puntos importantes y reforzado al máximo para soportar la mayor cantidad de G’s posibles y poseer así una gran durabilidad con el paso del tiempo. El nuevo tejido de 38 gramos ofrece una solidez extrema y combinado con el reparto de pesos por las cintas de carga y los multiples refuerzos internos, hacen que este ala sea prácticamente indestructible.",
+        "Todo ello permite realizar todas las maniobras de la acrobacia moderna con gran facilidad (a la vez que perdona los errores que el piloto pueda cometer en la realización de las mismas) como son: rhythmic sat / infinity / heli2sat / sat2heli / misty / mctwist / misty2heli. La transición de una maniobra a otra es muy fluida y gracias a su geometría la Loop-2 reduce la tendencia a «enTWISTarte» en las salidas, ofreciendo una gran confianza a los que se inician en estas maniobras. Sin duda, con la Loop-2 serás capaz de realizar las maniobras más radicales que jamás hayas soñado.",
+        "Un piloto empieza en la Acro, no deberá hacer las maniobras más extremas y en su progresión cometerá errores, por lo que deberá mirar su talla en la tabla en la zona de FreeStyle. Necesitará una talla mas grande.",
+        "Costillas reforzadas, multiples cintas de carga, refuerzos especiales en cada anclaje, cintas en bordes de la tela, etc."
+      ],
+      "characteristics": [
+        "Diagonales internas para minimizar la cantidad de suspentaje.",
+        "Bóveda y cono de suspentaje diseñado para tener mas estabilidad en las figuras acrobáticas.",
+        "Equipada con doble “rigió foil” en el borde de ataque y varillas en las Ces.- se consigue una superficie lisa y perfecta mejorando la presión interna en cualquier posición",
+        "Lineas de grosores sobredimensionados, para resistir sobradamente los G's y el paso del tiempo.",
+        "Construcción primando la resistencia:",
+        "Tejido del intradós y extradós y costillas de gran gramaje que garantiza una larga vida y unos buenos resultados después de muchas horas de vuelo.",
+        "Look llamativo, para no pasar desapercibido en vuelo y diferenciarse claramente cuando este volando invertido."
+      ],
+      "package": "package",
+      "extraTables": [
+        {
+          "header": [
+            "",
+            "kg en vuelo",
+            "17 m2",
+            "18 m2",
+            "19 m2",
+            "",
+            "nivel piloto"
+          ],
+          "rows": [
+            [
+              "",
+              "70",
+              "4,12",
+              "3,89",
+              "3,68",
+              "",
+              "FreeStyle iniciación"
+            ],
+            [
+              "",
+              "75",
+              "4,41",
+              "4,17",
+              "3,95",
+              "",
+              ""
+            ],
+            [
+              "",
+              "80",
+              "4,71",
+              "4,44",
+              "4,21",
+              "",
+              ""
+            ],
+            [
+              "",
+              "85",
+              "5,00",
+              "4,72",
+              "4,47",
+              "",
+              "FreeStyle avanzado"
+            ],
+            [
+              "",
+              "90",
+              "5,29",
+              "5,00",
+              "4,74",
+              "",
+              ""
+            ],
+            [
+              "",
+              "95",
+              "5,59",
+              "5,28",
+              "5,00",
+              "",
+              ""
+            ],
+            [
+              "",
+              "100",
+              "5,88",
+              "5,56",
+              "5,26",
+              "",
+              ""
+            ],
+            [
+              "",
+              "105",
+              "6,18",
+              "5,83",
+              "5,53",
+              "",
+              "Acro avanzado"
+            ],
+            [
+              "",
+              "110",
+              "6,47",
+              "6,11",
+              "5,79",
+              "",
+              ""
+            ],
+            [
+              "",
+              "115",
+              "6,76",
+              "6,39",
+              "6,05",
+              "",
+              ""
+            ],
+            [
+              "",
+              "120",
+              "",
+              "6,67",
+              "6,32",
+              "",
+              "Acro experto"
+            ],
+            [
+              "",
+              "125",
+              "",
+              "",
+              "6,58",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "specs": null,
+      "construction": [
+        {
+          "label": "extradós & intradós",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "costillas con anclaje",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "costillas sin anclaje y diagonales",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "lineas principales",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "lineas medias y superiores",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "bandas",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "17",
+        "18",
+        "19",
+        "carga alar en vuelo",
+        "kg",
+        "",
+        "17",
+        "18",
+        "19",
+        "nivel piloto",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en Dos Colores de Serie:",
+      "colourNames": [
+        "red & blue",
+        "black & yellow"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "parapente de acrobacia · freestyle",
+      "blurb": "La última y más extrema vela acrobática del mercado. Diseñada para los pilotos más radicales…"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "loop-2 > introduction",
+      "tagline": "acro · freestyle",
+      "description": [
+        "Loop-2 est la nouvelle voile d'acrobatie de Windtech. Conçue et développée à partir d'une page blanche afin de répondre aux attentes des pratiquants de voltige, du pilote débutant au plus expérimenté dans cette spécialité.",
+        "Les derniers progrès technologiques dans la conception des parapentes ont été appliqués, ainsi que la collaboration lors de la mise au point des tous meilleurs pilotes de voltige du moment.",
+        "La géométrie particulière, la configuration et la hauteur du suspentage favorise une répartition optimale des tensions même aux angles négatifs. Tout cela permet la réalisation de toutes les manœuvres d'acrobaties modernes avec facilité, tout en pardonnant les erreurs que le pilote peut faire dans la réalisation de figures telles que : rhythmic sat / infinity / heli2sat / sat2heli / misty / mctwist / misty2heli.",
+        "Grâce à sa géométrie spécifique la Loop-2 inspire une grande confiance et une grande fluidité dans les passages d'une manœuvre à une autre, tout particulièrement apprécié par ceux qui débutent dans cet exercice. Sans aucun doute, la Loop-2 est capable d'effectuer les figures les plus extrêmes et explosives dont vous vous avez toujours rêvé.",
+        "Une attention toute particulière a été accordée à la construction de cette aile. Allégée dans les parties soumises à peu de contraintes et renforcée par ailleurs afin de résister au maximum de G et offrir ainsi une grande durabilité dans le temps. Le nouveau tissu de 38g combiné avec les sangles de répartition des charges et de multiples renforts internes font que cette aile est pratiquement indestructible."
+      ],
+      "characteristics": [
+        "Profil spécifique développé pour résister aux angles extrêmes sans déformation afin de permettre la réalisation des manœuvres et transitions les plus radicales de l'acrobatie moderne.",
+        "Multiples sangles et points de renfort internes pour la répartition des tensions, points d'ancrages des suspentes renforcés et sur dimensionnés afin de favoriser la durée de vie de ce parapente même avec des charges de travail extrêmes.",
+        "Un design et des couleurs attrayantes pour la visualisation et le suivi des manœuvres par le spectateur"
+      ],
+      "package": "package",
+      "extraTables": [
+        {
+          "header": [
+            "",
+            "Kg en vol",
+            "17 m2",
+            "18 m2",
+            "19 m2",
+            "",
+            "niveau de pilote"
+          ],
+          "rows": [
+            [
+              "",
+              "70",
+              "4,12",
+              "3,89",
+              "3,68",
+              "",
+              "FreeStyle initiation"
+            ],
+            [
+              "",
+              "75",
+              "4,41",
+              "4,17",
+              "3,95",
+              "",
+              ""
+            ],
+            [
+              "",
+              "80",
+              "4,71",
+              "4,44",
+              "4,21",
+              "",
+              ""
+            ],
+            [
+              "",
+              "85",
+              "5,00",
+              "4,72",
+              "4,47",
+              "",
+              "FreeStyle avancé"
+            ],
+            [
+              "",
+              "90",
+              "5,29",
+              "5,00",
+              "4,74",
+              "",
+              ""
+            ],
+            [
+              "",
+              "95",
+              "5,59",
+              "5,28",
+              "5,00",
+              "",
+              ""
+            ],
+            [
+              "",
+              "100",
+              "5,88",
+              "5,56",
+              "5,26",
+              "",
+              ""
+            ],
+            [
+              "",
+              "105",
+              "6,18",
+              "5,83",
+              "5,53",
+              "",
+              "Acro avancé"
+            ],
+            [
+              "",
+              "110",
+              "6,47",
+              "6,11",
+              "5,79",
+              "",
+              ""
+            ],
+            [
+              "",
+              "115",
+              "6,76",
+              "6,39",
+              "6,05",
+              "",
+              ""
+            ],
+            [
+              "",
+              "120",
+              "",
+              "6,67",
+              "6,32",
+              "",
+              "Acro expert"
+            ],
+            [
+              "",
+              "125",
+              "",
+              "",
+              "6,58",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "specs": null,
+      "construction": [
+        {
+          "label": "extrados & intrados",
+          "value": "Skytex 9017 38 gr/m2"
+        },
+        {
+          "label": "profils principaux",
+          "value": "Skytex 9017 Hard 38 gr/m2"
+        },
+        {
+          "label": "profils secondaires",
+          "value": "Skytex 9017 Hard 32 gr/m2"
+        },
+        {
+          "label": "suspentes principaux",
+          "value": "Edelrid 7343"
+        },
+        {
+          "label": "suspentes supérieures et moyennes",
+          "value": "Edelrid 800 U"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Cousin 12mm aramid"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "17",
+        "18",
+        "19",
+        "charge alaire en vol",
+        "Kg",
+        "",
+        "17",
+        "18",
+        "19",
+        "niveau de pilote",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en Deux Standard Couleurs :",
+      "colourNames": [
+        "red & blue",
+        "black & yellow"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "parapente de voltige · freestyle",
+      "blurb": "La plus récente et la plus extrême des voiles de voltige. Dessinée par des pilotes radicaux…"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/loop-2/01.jpg",
+      "/images/products/loop-2/02.jpg",
+      "/images/products/loop-2/03.jpg"
+    ],
+    "planform": "/images/products/loop-2/planform.gif",
+    "colours": [
+      "/images/products/loop-2/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/loop-2/gallery/loop2_dsc_0016_lr.jpg",
+        "mr": "/images/products/loop-2/gallery/loop2_dsc_0016_mr.jpg",
+        "hr": "/images/products/loop-2/gallery/loop2_dsc_0016_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop-2/gallery/loop2_el_yelmo_2_lr.jpg",
+        "mr": "/images/products/loop-2/gallery/loop2_el_yelmo_2_mr.jpg",
+        "hr": "/images/products/loop-2/gallery/loop2_el_yelmo_2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop-2/gallery/loop2_el_yelmo_1_lr.jpg",
+        "mr": "/images/products/loop-2/gallery/loop2_el_yelmo_1_mr.jpg",
+        "hr": "/images/products/loop-2/gallery/loop2_el_yelmo_1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop-2/gallery/loop2_img_8879_lr.jpg",
+        "mr": "/images/products/loop-2/gallery/loop2_img_8879_mr.jpg",
+        "hr": "/images/products/loop-2/gallery/loop2_img_8879_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop-2/gallery/loop2_img_8878_lr.jpg",
+        "mr": "/images/products/loop-2/gallery/loop2_img_8878_mr.jpg",
+        "hr": "/images/products/loop-2/gallery/loop2_img_8878_hr.jpg"
+      },
+      {
+        "lr": "/images/products/loop-2/gallery/loop2_p1040338_lr.jpg",
+        "mr": "/images/products/loop-2/gallery/loop2_p1040338_mr.jpg",
+        "hr": "/images/products/loop-2/gallery/loop2_p1040338_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "R5xl0vtvgk8",
+      "GeA7whO5hqs",
+      "UFRlh5msHa8",
+      "KcxfXW6es1U"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/loop-2/manual.jpg",
+      "pdf": null,
+      "file": "windtech_loop-2_mn.pdf",
+      "available": false
+    },
+    "card": "/images/products/index/loop-2.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "acro",
+  "order": 4
+}

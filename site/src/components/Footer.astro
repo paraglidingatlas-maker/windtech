@@ -1,0 +1,99 @@
+---
+import Logo from "./Logo.astro";
+import Icon from "./Icon.astro";
+import { company, url, LANGS, swapLang, type Lang } from "../lib/content";
+import { t, ui } from "../i18n/ui";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const path = Astro.url.pathname;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <Logo />
+        <p>{s.footer.tagline}</p>
+        <div class="social" aria-label={s.footer.follow}>
+          {Object.entries(company.social).map(([net, href]) => (
+            <a href={href} rel="noopener" target="_blank" aria-label={net}><Icon name={net} /></a>
+          ))}
+        </div>
+      </div>
+
+      <nav class="site-footer__cols" aria-label="Footer">
+        <div>
+          <h2>{s.footer.range}</h2>
+          <ul>
+            <li><a href={url.range(lang, "paragliders")}>{s.nav.paragliders}</a></li>
+            <li><a href={url.range(lang, "paramotor")}>{s.nav.paramotor}</a></li>
+            <li><a href={url.range(lang, "reserves")}>{s.nav.reserves}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{s.footer.company}</h2>
+          <ul>
+            <li><a href={url.about(lang)}>{s.nav.about}</a></li>
+            <li><a href={`/${lang}/about/team/`}>{s.footer.team}</a></li>
+            <li><a href={`/${lang}/about/successes/`}>{s.footer.successes}</a></li>
+            <li><a href={url.news(lang)}>{s.nav.news}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{s.footer.support}</h2>
+          <ul>
+            <li><a href={url.dealers(lang)}>{s.nav.dealers}</a></li>
+            <li><a href={url.contact(lang)}>{s.nav.contact}</a></li>
+            <li><a href={`/${lang}/about/press/`}>{s.footer.press}</a></li>
+          </ul>
+        </div>
+        <address>
+          <h2>Windtech</h2>
+          <p><Icon name="pin" />{company.address}</p>
+          <p><Icon name="phone" /><a href={`tel:${company.phone.replace(/\s/g, "")}`}>{company.phone}</a></p>
+          <p><Icon name="mail" /><a href={`mailto:${company.email}`}>{company.email}</a></p>
+        </address>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© {year} Windtech · {company.legalName} {s.footer.rights}</p>
+      <div class="lang-row">
+        <Icon name="globe" />
+        {LANGS.map((l) => <a href={swapLang(path, l)} hreflang={l} lang={l} aria-current={l === lang ? "true" : undefined}>{ui[l].langName}</a>)}
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--ink); color: var(--on-dark-2); padding-block: 72px 32px; font-size: 0.95rem; }
+  .site-footer a { text-decoration: none; }
+  .site-footer a:hover { color: var(--on-dark); text-decoration: underline; text-underline-offset: 4px; }
+  .site-footer__top { display: grid; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(244, 242, 237, 0.14); }
+  .site-footer__brand { color: var(--on-dark); max-width: 340px; }
+  .site-footer__brand p { color: var(--on-dark-2); margin: 18px 0 22px; }
+  .social { display: flex; gap: 10px; }
+  .social a { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(244, 242, 237, 0.25); color: var(--on-dark); }
+  .social a:hover { background: var(--on-dark); color: var(--ink); text-decoration: none; }
+  .social :global(svg) { width: 20px; height: 20px; }
+  .site-footer__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
+  .site-footer h2 { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-dark); margin-bottom: 14px; font-weight: 700; }
+  .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  address { font-style: normal; grid-column: 1 / -1; }
+  address p { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 8px; }
+  address :global(svg) { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--signal); }
+  .site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px; font-size: 0.85rem; }
+  .site-footer__bottom p { margin: 0; }
+  .lang-row { display: flex; align-items: center; gap: 14px; }
+  .lang-row :global(svg) { width: 16px; height: 16px; }
+  .lang-row a[aria-current="true"] { color: var(--on-dark); font-weight: 650; }
+  @media (min-width: 720px) { .site-footer__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) {
+    .site-footer__top { grid-template-columns: 1fr 2.2fr; }
+    .site-footer__cols { grid-template-columns: repeat(3, minmax(0, 0.8fr)) 1.4fr; }
+    address { grid-column: auto; }
+  }
+</style>

@@ -1,0 +1,24 @@
+{
+  "id": "2006-09",
+  "year": 2006,
+  "n": 9,
+  "date": "2006-06-05",
+  "icon": "/images/news/2006/09-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Tempest review in «Vol Libre» magazine.",
+      "excerpt": "The Tempest has received a seriously in-depth review, for which «Vol Libre» are renowned…",
+      "body": "![](/images/news/2006/09-1.jpg)![](/images/news/2006/09-2.jpg)"
+    },
+    "es": {
+      "title": "Prueba del Tempest en «Vol Libre Magazine».",
+      "excerpt": "La revista francesa Vol libre Magazine a probado el Tempest con la seriedad que les caracteriza…",
+      "body": "![](/images/news/2006/09-1.jpg)![](/images/news/2006/09-2.jpg)"
+    },
+    "fr": {
+      "title": "Tempest publié dans «Vol Libre».",
+      "excerpt": "",
+      "body": "![](/images/news/2006/09-1.jpg)![](/images/news/2006/09-2.jpg)"
+    }
+  }
+}

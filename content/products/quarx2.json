@@ -1,0 +1,879 @@
+{
+  "slug": "quarx2",
+  "oldSlug": "quarx2",
+  "name": "Quarx 2",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "quarx2 > features",
+      "tagline": "advanced · intermediate glider",
+      "description": [
+        "Quarx2 is an advanced intermediate glider for a wide range of pilot’s, from the weekend recreational flyer to the competition pilot.",
+        "The design concepts have been tested and proved in competition. It is the result of applying all our experience in competition prototypes & high tech design work. It has an impressive speed range and sink rate combined with precise handling to catch even the smallest thermals.",
+        "The wing has a low aspect ratio. The performance is a result of high tech design and extensive research whilest not sacrificing your safety."
+      ],
+      "characteristics": [
+        "The planform and aerofoil sections have been specifically designed to achieve a perfect aerodynamic tension so that the glider cuts through turbulence with a high degree of security, even at full speed.",
+        "The width of it's cells reduce across the span, towards the tips. There are three kinds of diagonal ribs at A, B, C, and D, depending on the thickness and width of the cell. No external seams on either top or bottom surface. A system of closed and semi-closed cells.",
+        "A new line layout, with less total line length than the previous Quarx. A new, redesigned and more aerodynamic, stabilo (wing tip).",
+        "There are 168 pieces of material that go in to making each half of the wing."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "22.74",
+              "24.75",
+              "26.85",
+              "28.92"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "20.16",
+              "21.96",
+              "23.81",
+              "25.65"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.18",
+              "11.66",
+              "12.15",
+              "12.60"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.33",
+              "9.74",
+              "10.14",
+              "10.52"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.5",
+              "5.5",
+              "5.5",
+              "5.5"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.32",
+              "4.32",
+              "4.32",
+              "4.32"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.56",
+              "2.67",
+              "2.79",
+              "2.89"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.55",
+              "0.57",
+              "0.60",
+              "0.62"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "67",
+              "67",
+              "67",
+              "67"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "7.13",
+              "7.41",
+              "7.70",
+              "7.95"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-75",
+              "70-90",
+              "85-105",
+              "100-120"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "22-52",
+              "22-52",
+              "22-52",
+              "22-52"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "37.5",
+              "37.5",
+              "37.5",
+              "37.5"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "pend.",
+              "standard",
+              "standard",
+              "pend."
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "pend.",
+              "pend.",
+              "pend.",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified Standard in AFNOR and DHV 2 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "23",
+        "25",
+        "27",
+        "29",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "red",
+        "blue",
+        "gold",
+        "purple"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "quarx2 > introducción",
+      "tagline": "avanzado · intermedio",
+      "description": [
+        "Quarx2 es nuestra vela intermedia-avanzada para una amplia gama de pilotos. Homologada nivel 2 DHV, es lo mejor de nuestra vela mas famosa, el Quarx, con una serie de innovaciones que lo harán nuevamente la vela de referencia en esta categoría.",
+        "Gracias a las mejoras en el perfil, las bocas, los estabilizadores, nuevo sistema de suspentaje y piezas de intradós totalmente independientes, se ha logrado mejorar aún mas su maniobrabilidad y rendimiento, manteniendo su tradicional seguridad.",
+        "Una vela para hacer todo tipo de vuelos siendo puntera muchos años."
+      ],
+      "characteristics": [
+        "Planta y bóveda calculadas para dar una torsión aerodinámica perfecta (atravesarás las turbulencias con la máxima seguridad aún con acelerador).",
+        "La anchura de sus celdas disminuye a lo largo de la envergadura.",
+        "Diagonales en A,B,C,D de 3 tipos diferentes, dependiendo del espesor y el ancho de la celda.",
+        "Intrados y extradós sin costuras exteriores.",
+        "Sistema de bocas cerradas y semicerradas.",
+        "Nuevo sistema de suspentaje con aún menos longitud que el Quarx, estabilizador rediseñado, más aerodinámico."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "22.74",
+              "24.75",
+              "26.85",
+              "28.92"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "20.16",
+              "21.96",
+              "23.81",
+              "25.65"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11.18",
+              "11.66",
+              "12.15",
+              "12.60"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9.33",
+              "9.74",
+              "10.14",
+              "10.52"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5.5",
+              "5.5",
+              "5.5",
+              "5.5"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4.32",
+              "4.32",
+              "4.32",
+              "4.32"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.56",
+              "2.67",
+              "2.79",
+              "2.89"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.55",
+              "0.57",
+              "0.60",
+              "0.62"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "67",
+              "67",
+              "67",
+              "67"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "7.13",
+              "7.41",
+              "7.70",
+              "7.95"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-75",
+              "70-90",
+              "85-105",
+              "100-120"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "22-52",
+              "22-52",
+              "22-52",
+              "22-52"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "37.5",
+              "37.5",
+              "37.5",
+              "37.5"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "pend.",
+              "standard",
+              "standard",
+              "pend."
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "pend.",
+              "pend.",
+              "pend.",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado Standard en AFNOR y DHV 2 con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "23",
+        "25",
+        "27",
+        "29",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "red",
+        "blue",
+        "gold",
+        "purple"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "quarx2 > introduction",
+      "tagline": "avancé · intermédiaire",
+      "description": [
+        "La Quarx 2 et une aile intermédiaire avancée destinée à de nombreux pilotes, du parapentiste de loisir au compétiteur.",
+        "Le profil de cette aile à été longuement testé et éprouvé. Il est le fruit de toute notre expérience en matière de conception parapente. De nombreux prototypes ont été réalisés. La Quarx 2 possède une plage de vitesse impressionnante et un taux de chute réduit ce qui, combiné avec un virage extrêmement précis, permet d’exploiter les plus petits thermiques.",
+        "L’aile possède un faible allongement. Les performances et le niveau de sécurité élevé obtenues résultent d’un profil étudié et de recherches poussées."
+      ],
+      "characteristics": [
+        "Le profil à été spécialement conçu pour parfaire l’aérodynamisme de l’aile. Ainsi la voile traverse les turbulences avec une forte sécurité passive, même accélérée a fond.",
+        "La taille des cellules diminue tout au long de l’envergure, du centre vers les stabilos. 3 types de cloisonnages en diagonal sont disposés en fonction de l’épaisseur et de la largeur de la cellule.",
+        "Aucune couture extérieure, tant en intrados qu’en extrados. Répartition optimisée de cellules fermées et semi-fermées.",
+        "Une nouvelle organisation du cône à permis de réduire la longueur totale des suspentes utilisées par rapport a la Quarx 1. De plus, nous avons développé nouveau stabilo plus aérodynamique.",
+        "336 pièces de tissus sont nécessaires à la fabrication de la Quarx 2."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "23",
+          "25",
+          "27",
+          "29"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "22,74",
+              "24,75",
+              "26,85",
+              "28,92"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "20,16",
+              "21,96",
+              "23,81",
+              "25,65"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,18",
+              "11,66",
+              "12,15",
+              "12,60"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,33",
+              "9,74",
+              "10,14",
+              "10,52"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,5",
+              "5,5",
+              "5,5",
+              "5,5"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,32",
+              "4,32",
+              "4,32",
+              "4,32"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,56",
+              "2,67",
+              "2,79",
+              "2,89"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,55",
+              "0,57",
+              "0,60",
+              "0,62"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "67",
+              "67",
+              "67",
+              "67"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "7,13",
+              "7,41",
+              "7,70",
+              "7,95"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-75",
+              "70-90",
+              "85-105",
+              "100-120"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "22-52",
+              "22-52",
+              "22-52",
+              "22-52"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "37,5",
+              "37,5",
+              "37,5",
+              "37,5"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "pend,",
+              "standard",
+              "standard",
+              "pend,"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "pend,",
+              "pend,",
+              "pend,",
+              "2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée AFNOR Standard et DHV 2 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "23",
+        "25",
+        "27",
+        "29",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "red",
+        "blue",
+        "gold",
+        "purple"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/quarx-2/01.jpg",
+      "/images/products/quarx-2/02.jpg",
+      "/images/products/quarx-2/03.jpg"
+    ],
+    "planform": "/images/products/quarx-2/planform.gif",
+    "colours": [
+      "/images/products/quarx-2/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_0941_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_0941_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_0941_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_0968_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_0968_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_0968_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_0994_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_0994_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_0994_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_0996_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_0996_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_0996_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_1005_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_1005_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_1005_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_1006_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_1006_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_1006_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_1019_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_1019_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_1019_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_img_1042_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_img_1042_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_img_1042_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_extra_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_extra_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_extra_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_red_35_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_red_35_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_red_35_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_32_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_32_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_32_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_31_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_31_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_31_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_33_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_33_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_33_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_c3_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_c3_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_c3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_34_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_34_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_34_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_39_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_39_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_39_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_36_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_36_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_36_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_38_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_38_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_38_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_05_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_05_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_05_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_p02_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_p02_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_p02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_08b_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_08b_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_08b_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_06_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_06_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_06_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_04_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_04_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_04_hr.jpg"
+      },
+      {
+        "lr": "/images/products/quarx-2/gallery/quarx2_c1_lr.jpg",
+        "mr": "/images/products/quarx-2/gallery/quarx2_c1_mr.jpg",
+        "hr": "/images/products/quarx-2/gallery/quarx2_c1_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/quarx-2/manual.jpg",
+      "pdf": "/images/products/quarx-2/windtech_quarx-2_mn-en.pdf",
+      "file": "windtech_quarx-2_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/quarx-2/brochure.jpg",
+      "pdf": "/images/products/quarx-2/windtech_quarx-2_en.pdf",
+      "file": "windtech_quarx-2_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "free-flight",
+  "order": 999
+}

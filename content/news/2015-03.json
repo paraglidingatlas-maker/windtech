@@ -1,0 +1,24 @@
+{
+  "id": "2015-03",
+  "year": 2015,
+  "n": 3,
+  "date": "2015-03-17",
+  "icon": "/images/news/2015/03-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bali: info on-line",
+      "excerpt": "You can check now all the Bali information on the Windtech website. Read all about it's incredible design…",
+      "body": "**> [Bali product info](/en/products/bali/)**\n[![](/images/news/2015/03.jpg)](/en/products/bali/)"
+    },
+    "es": {
+      "title": "Bali: Información online",
+      "excerpt": "Ahora puedes leer toda la información sobre la nueva vela de deportiva Bali en nuestro sitio web…",
+      "body": "**> [información de la Bali](/es/products/bali/)**\n[![](/images/news/2015/03.jpg)](/es/products/bali/)"
+    },
+    "fr": {
+      "title": "Bali : Info en ligne",
+      "excerpt": "Maintenant, vous pouvez obtenir des informations à Bali sur notre site et vous pouvez vérifier les caractéristiques…",
+      "body": "**> [Bali produit information](/fr/products/bali/)**\n[![](/images/news/2015/03.jpg)](/fr/products/bali/)"
+    }
+  }
+}

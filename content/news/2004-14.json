@@ -1,0 +1,24 @@
+{
+  "id": "2004-14",
+  "year": 2004,
+  "n": 14,
+  "date": "2004-12-30",
+  "icon": "/images/news/2004/14-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Tempest: Our new DHV 2.",
+      "excerpt": "The Tempest is our new hot ship for the seasons to come and replaces the Syncro & Quarx 2 after 4 years of great success…",
+      "body": "**Tempest > first picture**\n![](/images/news/2004/14-1.jpg)\n\n**Tempest > planform**\n\n![](/images/news/2004/14-2.gif)\n\n**Tempest 27 > technical data**\n\narea (m2)\n\n27.06\n\nprojected area (m2)\n\n24.26\n\nspan (m)\n\n12.40\n\nprojected span (m)\n\n10.36\n\naspect ratio\n\n5.75\n\nproj. aspect ratio\n\n4.55\n\nmax. chord (m)\n\n2.7\n\nmin. chord (m)\n\n0.67\n\nn. cells\n\n61\n\nline length (m)\n\n7.96\n\ncanopy weight (kg)\n\n7\n\nweight in flight (kg)\n\n85-105\n\nmin. max. speed (km/h)\n\n24-58\n\ntrim speed (km/h)\n\n39\n\nDHV certification\n\n2"
+    },
+    "es": {
+      "title": "Tempest: Nuestra nueva DHV 2.",
+      "excerpt": "La Tempest es la nueva máquina para las próximas temporadas. Sustituye al Quarx y Quarx 2…",
+      "body": "**Tempest > primera foto**\n![](/images/news/2004/14-1.jpg)\n\n**Tempest > perfil**\n\n![](/images/news/2004/14-2.gif)\n\n**Tempest 27 > datos técnicos**\n\nsuperficie (m2)\n\n27,06\n\nsup. proyectada (m2)\n\n24,26\n\nenvergadura (m)\n\n12,40\n\nenv. proyectada (m)\n\n10,36\n\nalargamiento\n\n5,75\n\nalarg. proyectado\n\n4,55\n\ncuerda máxima (m)\n\n2,7\n\ncuerda mínima (m)\n\n0,67\n\nnº de celdas\n\n61\n\naltura suspentaje (m)\n\n7,96\n\npeso de la vela (kg)\n\n7\n\npeso en vuelo (kg)\n\n85-105\n\nvel. min-max (km/h)\n\n24-58\n\nvel. frenos sueltos (km/h)\n\n39\n\ncertificación DHV\n\n2"
+    },
+    "fr": {
+      "title": "La Tempest : Notre nouvelle DHV 2.",
+      "excerpt": "",
+      "body": "**Tempest > première photo**\n![](/images/news/2004/14-1.jpg)\n\n**Tempest > profil**\n\n![](/images/news/2004/14-2.gif)\n\n**Tempest 27 > données techniques**\n\nsurface (m2)\n\n27.06\n\nsurface projetée (m2)\n\n24.26\n\nsenvergure (m)\n\n12.40\n\nenvergure projetée (m)\n\n10.36\n\nallongement\n\n5.75\n\nallongement projeté\n\n4.55\n\ncorde max. (m)\n\n2.7\n\ncorde mini. (m)\n\n0.67\n\nnombre de cellules\n\n61\n\nllongueur du suspentage (m)\n\n7.96\n\npoids de l'aile (kg)\n\n7\n\nPTV (kg)\n\n85-105\n\nvitesse mini. - maxi. (km/h)\n\n24-58\n\nvitesse bras hauts (km/h)\n\n39\n\nhomologation DHV\n\n2"
+    }
+  }
+}

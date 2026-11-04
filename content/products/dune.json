@@ -1,0 +1,797 @@
+{
+  "slug": "dune",
+  "oldSlug": "dune",
+  "name": "Dune",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "dune > features",
+      "tagline": "parakite wing · high performance",
+      "description": [
+        "The Dune is a paraglider that breaks the mold and stands out from the rest. With its exceptional flight capabilities, this model allows pilots to perform dynamic descents, agile swoops, and effortlessly convert kinetic energy into altitude, delivering a unique and exhilarating flying experience.",
+        "The Dune doesn’t just revolutionize slope soaring and hike & fly adventures—it pushes the boundaries of piloting with a new three-dimensional dimension. Its intuitive riser system puts the full potential of speed and maneuverability at your fingertips, ensuring precise control and immediate response with every movement.",
+        "When you fly with the Dune, you’re not just gliding through the sky: you dive into vibrant descents, execute spectacular maneuvers, and skim just inches above the ground with astonishing precision. But this is where the Dune truly shines: thanks to its innovative design and risers, you can seamlessly transform kinetic energy into altitude, setting the stage for your next heart-pounding maneuver.",
+        "Slope soaring will never be the same with the Dune. This paraglider redefines the flying experience, opening a range of three-dimensional possibilities that allow you to explore the terrain and skies in an entirely new way, following the contours of the landscape with unprecedented freedom."
+      ],
+      "characteristics": [
+        "Risers: With just a flick of your fingers, you can unleash the full power of the Dune, from lightning-fast accelerations to controlled glides and precise climbs. It’s a direct connection between pilot and paraglider, giving you the confidence to push the limits of flight with total control and unmatched precision.",
+        "Ideal for Hike & Fly: With smaller sizes weighing around 3 kg, this lightweight 60-cell wing keeps weight to a minimum.",
+        "Nitinol in the leading edge: The addition of titanium in the nose ensures maximum tension throughout the flight and, combined with the reflex profile, makes the Dune a paraglider that is virtually impossible to collapse."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "14",
+          "16",
+          "18",
+          "20",
+          "23"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "14.11",
+              "16.20",
+              "18.15",
+              "20.10",
+              "23.60"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "12.80",
+              "13.00",
+              "15.40",
+              "17.50",
+              "20.50"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "7.60",
+              "8.04",
+              "9.04",
+              "10.64",
+              "11.80"
+            ]
+          },
+          {
+            "label": "projected spam",
+            "unit": "m",
+            "values": [
+              "7.00",
+              "7.64",
+              "8.16",
+              "8.68",
+              "10.10"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6",
+              "5.6"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28",
+              "4.28"
+            ]
+          },
+          {
+            "label": "max. chord",
+            "unit": "m",
+            "values": [
+              "2.08",
+              "2.14",
+              "2.25",
+              "2.36",
+              "2.51"
+            ]
+          },
+          {
+            "label": "min. chord",
+            "unit": "m",
+            "values": [
+              "0.30",
+              "0.31",
+              "0.39",
+              "0.48",
+              "0.55"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "5.10",
+              "5.60",
+              "6.00",
+              "6.40",
+              "6.90"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "3.5",
+              "3.7",
+              "3.9",
+              "4.2",
+              "4.6"
+            ]
+          },
+          {
+            "label": "pilot weight*",
+            "unit": "kg",
+            "values": [
+              "+55",
+              "+55",
+              "+60",
+              "+65",
+              "+65"
+            ]
+          },
+          {
+            "label": "certification",
+            "unit": "",
+            "values": [
+              "load test",
+              "load test",
+              "load test",
+              "load test",
+              "load test"
+            ]
+          },
+          {
+            "label": "* Pilot's weight is indicative; the choice of wing size / depends on the type of flight and the pilot's experience.",
+            "unit": "",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Dominico D20 / Top surface: 32 g/m2 / Bottom surface: 32 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nitinol wires 0,8 mm"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 0.8 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm · Dynema 2 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "size",
+        "14",
+        "16",
+        "18",
+        "20",
+        "23",
+        "construction"
+      ],
+      "coloursIntro": "This glider comes in 3 Standard Colours:",
+      "colourNames": [
+        "white",
+        "sangria",
+        "petrol"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "parakite wing · high performance",
+      "blurb": "For experienced speedflying pilots looking for precision, control and flow. Radical lines, ground proximity, and pure kinetic play…"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "dune > introducción",
+      "tagline": "vela parakite · altas prestaciones",
+      "description": [
+        "La Dune es un parapente que rompe moldes y se distingue del resto. Con sus excepcionales capacidades de vuelo, este modelo permite a los pilotos realizar descensos dinámicos, planeos ágiles y transformar la energía cinética en altura con una facilidad sorprendente, ofreciendo una experiencia de vuelo única y emocionante.",
+        "La Dune no solo revoluciona el vuelo en ladera y las aventuras de hike & fly, sino que amplía los límites del pilotaje con una nueva dimensión tridimensional. Su sistema de bandas intuitivo pone todo el potencial de velocidad y maniobrabilidad al alcance de tus manos, garantizando un control preciso y una respuesta inmediata en cada movimiento.",
+        "Al volar con la Dune, no te limitas a surcar el cielo: te sumerges en descensos vibrantes, realizas maniobras espectaculares y te deslizas a pocos centímetros del suelo con una precisión asombrosa. Gracias a su diseño innovador y sus bandas, puedes reconvertir esa energía cinética en altura, preparándote para la siguiente maniobra y que tu corazón se ponga a mil por hora.",
+        "El vuelo en ladera nunca volverá a ser lo mismo con la Dune. Este parapente redefine la experiencia de vuelo, abriendo un abanico de posibilidades tridimensionales que te permiten explorar el terreno y los cielos de una manera completamente nueva, siguiendo las formas del paisaje con una libertad sin precedentes."
+      ],
+      "characteristics": [
+        "Elevadores: permiten en solo un movimiento de tus dedos liberar toda la potencia de la Dune, desde aceleraciones vertiginosas hasta planeos controlados y ascensos precisos. Es una conexión directa entre el piloto y el parapente, que te da la confianza para desafiar los límites del vuelo con un control total y una precisión inigualable.",
+        "Ideal para el Fly and Hike: con tallas pequeñas alrededor de 3 kg de peso, un peso contendido en una vela de 60 cajones.",
+        "Nitinol en el borde de ataque: El añadido de titanio en el morro permite una máxima tensión en todo momento de vuelo y contribuye con el perfil reflex a que sea un parapente imposible de plegar."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "14",
+          "16",
+          "18",
+          "20",
+          "23"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "14,11",
+              "16,20",
+              "18,15",
+              "20,10",
+              "23,60"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "12,80",
+              "13,00",
+              "15,40",
+              "17,50",
+              "20,50"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "7,60",
+              "8,04",
+              "9,04",
+              "10,64",
+              "11,80"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "7,00",
+              "7,64",
+              "8,16",
+              "8,68",
+              "10,10"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2,08",
+              "2,14",
+              "2,25",
+              "2,36",
+              "2,51"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,30",
+              "0,31",
+              "0,39",
+              "0,48",
+              "0,55"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "5,10",
+              "5,60",
+              "6,00",
+              "6,40",
+              "6,90"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "3,5",
+              "3,7",
+              "3,9",
+              "4,2",
+              "4,6"
+            ]
+          },
+          {
+            "label": "peso del piloto*",
+            "unit": "kg",
+            "values": [
+              "+55",
+              "+55",
+              "+60",
+              "+65",
+              "+65"
+            ]
+          },
+          {
+            "label": "homologación",
+            "unit": "",
+            "values": [
+              "load test",
+              "load test",
+              "load test",
+              "load test",
+              "load test"
+            ]
+          },
+          {
+            "label": "* El peso del piloto es orientativo; la elección de la talla de la vela depende del tipo de vuelo y la experiencia del piloto.",
+            "unit": "",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 37 g/m2 / Superficie Inferior: 37 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "talla",
+        "14",
+        "16",
+        "18",
+        "20",
+        "23",
+        "construcción"
+      ],
+      "coloursIntro": "Este modelo viene en 4 Colores de Serie:",
+      "colourNames": [
+        "white",
+        "sangria",
+        "petrol"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "parapentes",
+      "class": "vela parakite · altas prestaciones",
+      "blurb": "Para pilotos experimentados de speedflying que buscan control, precisión y fluidez. Vuelo al ras y juego cinético puro…"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "videos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "dune > introduction",
+      "tagline": "voile parakite · haute performances",
+      "description": [
+        "La Dune est un parapente qui sort du lot et se distingue par son caractère unique. Grâce à ses capacités de vol exceptionnelles, ce modèle permet aux pilotes d'effectuer des descentes dynamiques, des planeurs agiles et de transformer l'énergie cinétique en altitude avec une facilité déconcertante, offrant une expérience de vol unique et exaltante.",
+        "La Dune ne se contente pas de révolutionner le vol en pente ou les aventures de hike & fly : elle repousse les limites du pilotage en ajoutant une nouvelle dimension tridimensionnelle. Son système de suspentes intuitif met tout le potentiel de vitesse et de maniabilité à portée de main, garantissant un contrôle précis et une réactivité immédiate à chaque mouvement.",
+        "En volant avec la Dune, vous ne vous contentez pas de planer dans les airs : vous plongez dans des descentes vibrantes, réalisez des manœuvres spectaculaires et frôlez le sol avec une précision remarquable. Mais c'est là que la Dune brille véritablement : grâce à son design innovant et à ses suspentes, vous pouvez reconvertir l'énergie cinétique en altitude, prêt pour une nouvelle manœuvre qui fera battre votre cœur à toute vitesse.",
+        "Le vol en pente ne sera plus jamais le même avec la Dune. Ce parapente redéfinit l'expérience de vol, ouvrant un éventail de possibilités tridimensionnelles qui vous permettent d'explorer le terrain et les cieux d'une manière totalement inédite, en suivant les courbes du paysage avec une liberté sans précédent."
+      ],
+      "characteristics": [
+        "Suspentes : D'un simple mouvement des doigts, vous pouvez libérer toute la puissance de la Dune, des accélérations fulgurantes aux planeurs contrôlés et ascensions précises. C'est une connexion directe entre le pilote et le parapente, vous donnant la confiance nécessaire pour repousser les limites du vol avec un contrôle total et une précision inégalée.",
+        "Idéal pour le hike & fly : Avec des petites tailles pesant environ 3 kg, cette aile légère de 60 caissons maintient un poids réduit.",
+        "Nitinol dans le bord d'attaque : L'ajout de titane dans le nez assure une tension maximale tout au long du vol et, combiné au profil reflex, fait de la - Dune un parapente pratiquement impossible à fermer."
+      ],
+      "package": "package",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "14",
+          "16",
+          "18",
+          "20",
+          "23"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "14,11",
+              "16,20",
+              "18,15",
+              "20,10",
+              "23,60"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "12,80",
+              "13,00",
+              "15,40",
+              "17,50",
+              "20,50"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "7,60",
+              "8,04",
+              "9,04",
+              "10,64",
+              "11,80"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "7,00",
+              "7,64",
+              "8,16",
+              "8,68",
+              "10,10"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6",
+              "5,6"
+            ]
+          },
+          {
+            "label": "allongement projetée",
+            "unit": "",
+            "values": [
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28",
+              "4,28"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,08",
+              "2,14",
+              "2,25",
+              "2,36",
+              "2,51"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,30",
+              "0,31",
+              "0,39",
+              "0,48",
+              "0,55"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "5,10",
+              "5,60",
+              "6,00",
+              "6,40",
+              "6,90"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "61",
+              "61",
+              "61",
+              "61",
+              "61"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "3,5",
+              "3,7",
+              "3,9",
+              "4,2",
+              "4,6"
+            ]
+          },
+          {
+            "label": "poids du pilote",
+            "unit": "kg",
+            "values": [
+              "+55",
+              "+55",
+              "+60",
+              "+65",
+              "+65"
+            ]
+          },
+          {
+            "label": "homologation",
+            "unit": "",
+            "values": [
+              "load test",
+              "load test",
+              "load test",
+              "load test",
+              "load test"
+            ]
+          },
+          {
+            "label": "* Le poids du pilote est indicatif ; le choix de la taille de la voile dépend du type de vol et de l'expérience du pilote.",
+            "unit": "",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Dominico D20 / Surface dessus : 32 g/m2 / Surface inférieur : 32 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 40 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nitinol wires 0.8 mm"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 0.8 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm · Dynema 2 mm"
+        }
+      ],
+      "certification": "",
+      "techHeadings": [
+        "taile",
+        "14",
+        "16",
+        "18",
+        "20",
+        "23",
+        "matériaux"
+      ],
+      "coloursIntro": "Cette aile existe en 3 Standard Couleurs :",
+      "colourNames": [
+        "white",
+        "sangria",
+        "petrol"
+      ],
+      "quality": "quality",
+      "warranty": "warranty",
+      "categoryLabel": "paragliders",
+      "class": "voile parakite · haute performances",
+      "blurb": "Pour les pilotes de speedflying expérimentés en quête de précision et de fluidité. Lignes radicales et jeu énergétique pure…"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/dune/01.jpg",
+      "/images/products/dune/02.jpg",
+      "/images/products/dune/03.jpg"
+    ],
+    "planform": "/images/products/dune/planform.gif",
+    "colours": [
+      "/images/products/dune/colours.png"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/dune/gallery/dune-sangria-01_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-sangria-01_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-sangria-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-sangria-02_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-sangria-02_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-sangria-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-sangria-03_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-sangria-03_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-sangria-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-white-01_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-white-01_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-white-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-white-02_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-white-02_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-white-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-white-03_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-white-03_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-white-03_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-petrol-01_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-petrol-01_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-petrol-01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-petrol-02_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-petrol-02_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-petrol-02_hr.jpg"
+      },
+      {
+        "lr": "/images/products/dune/gallery/dune-petrol-03_lr.jpg",
+        "mr": "/images/products/dune/gallery/dune-petrol-03_mr.jpg",
+        "hr": "/images/products/dune/gallery/dune-petrol-03_hr.jpg"
+      }
+    ],
+    "youtube": [
+      "Z8dw1-sZ2do",
+      "ttTL7OjNyOA",
+      "ob_nCRd2z9o",
+      "xb8UoVaLm24"
+    ],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/dune/manual.jpg",
+      "pdf": null,
+      "file": "windtech_dune_mn.pdf",
+      "available": false
+    },
+    "card": "/images/products/index/dune.jpg"
+  },
+  "status": "current",
+  "category": "paragliders",
+  "discipline": "speedflying",
+  "order": 6
+}

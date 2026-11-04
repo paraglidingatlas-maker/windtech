@@ -1,0 +1,24 @@
+{
+  "id": "2015-08",
+  "year": 2015,
+  "n": 8,
+  "date": "2015-07-24",
+  "icon": "/images/news/2015/08-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Ru-Bi & Honey-2: Info online",
+      "excerpt": "With a large number of orders for these two wings, we now publish all Ru-Bi and Honey-2 information…",
+      "body": "[![](/images/news/2015/08-1.jpg)](/en/products/ru-bi/)[![](/images/news/2015/08-2.jpg)](/en/products/honey-2/)\n\n[Ru-Bi info](/en/products/ru-bi/)\n\n[Honey-2 info](/en/products/honey-2/)\n\n*Right now the delivery time is quite short for these new wings,\ness than a week.*"
+    },
+    "es": {
+      "title": "Ru-Bi y Honey-2: Información online",
+      "excerpt": "Con ya un elevado número de pedidos, ponemos a vuestra disposición toda la información del Ru-Bi y de la Honey-2…",
+      "body": "[![](/images/news/2015/08-1.jpg)](/es/products/ru-bi/)[![](/images/news/2015/08-2.jpg)](/es/products/honey-2/)\n\n[información del Ru-Bi](/es/products/ru-bi/)\n\n[información del Honey-2](/es/products/honey-2/)\n\n*Ahora mismo los plazos de entrega de estas dos velas son cortos,\nalrededor de una semana.*"
+    },
+    "fr": {
+      "title": "Ru-Bi et Honey-2 : Informations en ligne",
+      "excerpt": "Vous pouvez maintenant consulter en ligne toutes les informations complets sur le Ru-Bi et la Honey-2…",
+      "body": "[![](/images/news/2015/08-1.jpg)](/fr/products/ru-bi/)[![](/images/news/2015/08-2.jpg)](/fr/products/honey-2/)\n\n[Ru-Bi info](/fr/products/ru-bi/)\n\n[Honey-2 info](/fr/products/honey-2/)\n\n*Les délais de livraison pour les commandes de les deux modèles afin de satisfaire nos clients sont réduits à un délai d'une semaine pour les coloris en stock.*"
+    }
+  }
+}

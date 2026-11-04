@@ -1,0 +1,759 @@
+{
+  "slug": "cargo",
+  "oldSlug": "cargo",
+  "name": "Cargo",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "cargo > features",
+      "tagline": "top performance tandem",
+      "description": [
+        "The Cargo is a revolution in the world of modern tandem paragliders. Designed for the most demanding professional tandem paraglider pilot, it is available in 3 sizes and its remarkable combination of outstanding ease of use, solid construction and great durability is without equal.",
+        "Even in nil wind the Cargo inflates faultlessly and evenly and, due to its exceptional performance, lifts off with only a few steps. With wind it behaves in an exemplary manner, always remaining easy to control. In flight the wing is pitch and roll stable, making it less work to fly. Manoeuvrability is what pilots have come to expect from Windtech’s trademark handling, dynamic and precise - simply the best there is.",
+        "Equipped with the S.A.S, a unique double-leading-edge design invented by Windtech, this not only improves safety and performance at high speeds but also guarantees excellent launch inflations for years to come since the cell openings have less mechanical tension, being therefore less stressed, and the load is better distributed. The floating reinforcements give a better profile definition, improving airflow over the wing; they also create extra, smoother internal pressure inside the wing.",
+        "The Cargo is made of Porcher Marine Skytex 45 Evolution. This is the best choice for a clean, wrinkle free, surface and will ensure it will last for hundreds of hours."
+      ],
+      "characteristics": [
+        "New aerodynamic profile, designed exclusively for the Cargo. It is very pitch stable therefore we guarantee progressive launch inflation and excellent energy conversion for landings.",
+        "The Cargo’s profile is rock-solid, even in turbulence. The brakes are light for a tandem paraglider, even when highly loaded.",
+        "Sink rate is top-notch; as a result we can fly with a high wing loading and choose between the 3 available sizes of Cargo. We have improved all-round performance and glide for thermalling and cross country flights.",
+        "All seams are internal for a clean finish, and high performance.",
+        "The S.A.S. leading edge makes it possible to extend the trim travel without compromising safety, achieving high transition speeds with top glide performance. The Cargo is the fastest tandem paraglider currently on the market. With the trimmers closed the turn radius is reduced and brake pressure gets even lighter, making working thermals not in the least bit physical.",
+        "New EN certification for sizes 39 and 43.",
+        "Version CARGO-LITE made from Skytex 27 giving a total weight of 5 kg; Ideal for the Para-alpinist and high altitude expeditions.",
+        "Paramotor version available for all 3 sizes of Cargo."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "36",
+          "39",
+          "43"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "35.12",
+              "39.13",
+              "43.66"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "33.84",
+              "35.72",
+              "37.61"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "13.53",
+              "14.28",
+              "15.03"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "10.80",
+              "11.40",
+              "12.01"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.2",
+              "5.2",
+              "5.2"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.8",
+              "3.8",
+              "3.8"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.23",
+              "3.41",
+              "3.59"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.40",
+              "0.42",
+              "0.45"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "51",
+              "51",
+              "51"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "8.30",
+              "8.64",
+              "9.05"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "9.9",
+              "10.6",
+              "11.2"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "115-195",
+              "125-215",
+              "140-225"
+            ]
+          },
+          {
+            "label": "all-up weight motor",
+            "unit": "kg",
+            "values": [
+              "115-340",
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "25-52",
+              "25-52",
+              "25-52"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "load tested",
+              "24A-1B",
+              "23A-B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 44 g/m2 / Bottom surface: 40 g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7/2.4 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "This glider is certified EN (sizes 39-43) with the standard production trimmers closed.",
+      "techHeadings": [
+        "size",
+        "36",
+        "39",
+        "43",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "grey"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "cargo > introducción",
+      "tagline": "biplaza · altas prestaciones",
+      "description": [
+        "El Cargo es una revolución en el mundo de los biplazas modernos. Pensado para el profesional más exigente viene en 3 tallas y su facilidad de uso, robusted y durabilidad no tiene comparación en el mercado. Su inflado sin viento es fácil y homogeneo y sus altas prestaciones hacen que salga a volar en dos pasos. Con viento se comporta muy bien subiendo uniformemente, siendo fácil de contolar. Es muy estable en el cabaceo y alabeo y la maniobrabilidad sigue siendo marca de la casa, muy dinámica y precisa, es decir la mejor.",
+        "El S.A.S, es decir el doble borde de ataque único de Windtech no sólo mejora la seguridad y las prestaciones a alta velocidad sino que garantiza que el inflado siga siendo bueno durante años al sufrir menos esfuerzo, hay una menor tensión mecánica en los refuezos de las bocas ya la carga está mas repartido. Los refuerzos flotantes definen mejor el perfil, mejorando el flujo alrededor del mismo y creando una presión más homogenea en el interior.",
+        "El Cargo está hecho en Porcher Marine Skytex 45 Evolution. Es la mejor elección para una superficie limpia y sin arrugas y para una durabilididad de cientos de horas."
+      ],
+      "characteristics": [
+        "Nuevo perfil, desarrollado pensando en este biplaza. Es muy estable en cabeceo con lo que aseguramos un inflado progresivo y una buen aprovechamient de la energía en el aterrizaje. Además hace que sea muy seguro en turbulencia y los frenos son blandos para un biplaza incluso con una alta carga alar.",
+        "La tasa de caída es muy buena con lo que podemos llevar el biplaza muy cargado y escoger entre las 3 tallas existentes. Mejoramos rendimiento y prestaciones para el vuelo en térmica.",
+        "Todas las costuras son interiores, para un óptimo acabado y alto rendimiento.",
+        "EL S.A.S en el borde de ataque permite alargar los trimmers de los elevadores sin penalizar la seguridad y conseguir una alta velocidad de crucero y un gran planeo. Es el más rápido de los biplazas del mercado. Con ellos metidos el radio de giro es reducido, los frenos se ablandan y nos son nada físicos para el vuelo en térmica.",
+        "Nueva homologación EN en la talla 39 y 43.",
+        "Version CARGO-LITE con Skytex 27 gr con un peso de 5 kg para Paralpinistas y grandes expediciones.",
+        "Version paramotor en las tres tallas."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "36",
+          "39",
+          "43"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "35,12",
+              "39,13",
+              "43,66"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "33,84",
+              "35,72",
+              "37,61"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "13,53",
+              "14,28",
+              "15,03"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "10,80",
+              "11,40",
+              "12,01"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,2"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3,23",
+              "3,41",
+              "3,59"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,40",
+              "0,42",
+              "0,45"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "51",
+              "51",
+              "51"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "8,30",
+              "8,64",
+              "9,05"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "9,9",
+              "10,6",
+              "11,2"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "115-195",
+              "125-215",
+              "140-225"
+            ]
+          },
+          {
+            "label": "peso en vuelo - motor",
+            "unit": "kg",
+            "values": [
+              "115-340",
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "25-52",
+              "25-52",
+              "25-52"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "load tested",
+              "24A-1B",
+              "23A-B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 44 g/m2 / Superficie Inferior: 40 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN (tallas 39-43) con los trimmers de serie.",
+      "techHeadings": [
+        "size",
+        "36",
+        "39",
+        "43",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "grey"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "cargo > introduction",
+      "tagline": "biplace plaisir",
+      "description": [
+        "Le Biplace Cargo est une révolution dans le monde des biplaces modernes. Pensé par les professionnels les plus exigeants il est proposé en trois tailles : 36, 39 et 43m2. Sa facilité d’utilisation, sa robustesse et sa durabilité n’ont pas d’égal sur le marché.",
+        "Son gonflage sans vent, facile et homogène, fait qu’on se retrouve en l’air en deux pas!",
+        "Avec du vent fort il se comporte parfaitement bien en montant de manière uniforme avec une abatée douce et facile à contrôler. Le biplace Cargo est très stable en tangage et en roulis. Sa maniabilité hors pair est la marque de fabrique de la maison Windtech : elle est dynamique et précise.",
+        "Le système SAS, c'est-à-dire le double bord d’attaque (unique à Windtech) n’améliore pas seulement la sécurité et les prestations à haute vitesse, mais garanti aussi une durée accrue du bord d’attaque et un gonflage homogène durable. En effet grâce à ce système, les cellules du bord d’attaque ont moins de contraintes mécaniques et leur chargement est mieux réparti. Les renforcements flottants définissent un meilleur profil qui améliore le flux d’air tout en créant une meilleure homogénéisation de la pression intérieure.",
+        "Le biplace Cargo est proposé en Porcher Marine Skytex 45 Evolution. C’est le meilleur choix pour une surface propre, sans déformations parasites et pour une extrême durabilité."
+      ],
+      "characteristics": [
+        "Nouveau profil dessiné exclusivement pour ce biplace. Il est très stable en tangage ce qui garantit une abatée douce au gonflage. Son énergie restituée à l’atterrissage est excellente.",
+        "La solidité du biplace cargo en turbulences est incroyable. Il est très léger à la commande même quand il est très chargé.",
+        "Le taux de chute du cargo est excellent ce qui lui confère en très bon rendement en vol thermique, même très chargé.",
+        "Toutes les coutures sont intérieures pour une meilleure finition et pour optimiser le rendement aèrodynamique.",
+        "Le système SAS sur le bord d’attaque permet d’allonger la taille des trims sans compromettre la sécurité. La vitesse s’en trouve accrue (une des meilleures du marché) avec un plané incroyable. Trimé à fond le rayon de virage est très réduit et les freins deviennent encore plus légers. Travailler le thermique devient d’une facilité déconcertante.",
+        "Nouvelle norme de certification Européenne (EN) en taille 39 et 43.",
+        "Version légère (CARGO LITE), fabriquée en tissus Skytex 27 pour un poids de 5 kg. Idéal pour le paralpinisme et les expéditions d’altitude."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "36",
+          "39",
+          "43"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "35,12",
+              "39,13",
+              "43,66"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "33,84",
+              "35,72",
+              "37,61"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "13,53",
+              "14,28",
+              "15,03"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "10,80",
+              "11,40",
+              "12,01"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,2"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,8",
+              "3,8",
+              "3,8"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,23",
+              "3,41",
+              "3,59"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,40",
+              "0,42",
+              "0,45"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "51",
+              "51",
+              "51"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "8,30",
+              "8,64",
+              "9,05"
+            ]
+          },
+          {
+            "label": "poids de l'aile",
+            "unit": "kg",
+            "values": [
+              "9,9",
+              "10,6",
+              "11,2"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "115-195",
+              "125-215",
+              "140-225"
+            ]
+          },
+          {
+            "label": "PTV - moteur",
+            "unit": "kg",
+            "values": [
+              "115-340",
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "25-52",
+              "25-52",
+              "25-52"
+            ]
+          },
+          {
+            "label": "EN homologation",
+            "unit": "",
+            "values": [
+              "load tested",
+              "24A-1B",
+              "23A-B"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level,",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 44 g/m2 / Surface inférieur : 40 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 45 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée EN (tailes 39-43) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "size",
+        "36",
+        "39",
+        "43",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "grey"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/cargo/01.jpg",
+      "/images/products/cargo/02.jpg",
+      "/images/products/cargo/03.jpg"
+    ],
+    "planform": "/images/products/cargo/planform.gif",
+    "colours": [
+      "/images/products/cargo/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1985_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1985_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1985_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1242_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1242_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1242_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1841_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1841_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1841_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_2009_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_2009_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_2009_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1819_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1819_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1819_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1827_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1827_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1827_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_2010_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_2010_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_2010_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1793_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1793_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1793_hr.jpg"
+      },
+      {
+        "lr": "/images/products/cargo/gallery/cargo_1817_lr.jpg",
+        "mr": "/images/products/cargo/gallery/cargo_1817_mr.jpg",
+        "hr": "/images/products/cargo/gallery/cargo_1817_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/cargo/manual.jpg",
+      "pdf": "/images/products/cargo/windtech_cargo_mn-en.pdf",
+      "file": "windtech_cargo_mn-en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "tandem",
+  "order": 999
+}

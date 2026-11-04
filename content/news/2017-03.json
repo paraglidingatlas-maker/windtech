@@ -1,0 +1,24 @@
+{
+  "id": "2017-03",
+  "year": 2017,
+  "n": 3,
+  "date": "2017-03-17",
+  "icon": "/images/news/2017/03-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bali-2: certification flight test video",
+      "excerpt": "This is short video presentation of our new Bali-2. It contains the full certification flight test…",
+      "body": "This is short video presentation of our new [Bali-2](/en/products/bali-2/). It contains the full certification flight test. You can watch it now…\n\n{{youtube:WtG2QEyhbVk}}\n\n*The response after some radical maneuvers is impeccable despite being the ENB+ with the best glide ratio in the market.*"
+    },
+    "es": {
+      "title": "Bali-2: vuelo de homologación, vídeo",
+      "excerpt": "Este es un corto vídeo de presentación de la nueva Bali-2. Incluye además el test de homologación…",
+      "body": "Este es un corto vídeo de presentación de la nueva [Bali-2](/es/products/bali-2/). Incluye además el test de homologación, que se puede ver completo…\n\n{{youtube:WtG2QEyhbVk}}\n\n*La respuesta después de algunas maniobras radicales es impecable a pesar de ser la ENB+ con el mejor planeo del mercado.*"
+    },
+    "fr": {
+      "title": "Bali-2 : homologation test en vol vidéo",
+      "excerpt": "Voilez une courte vidéo de la nouvelle Bali-2. On peut voir le test d’homologation complet…",
+      "body": "Voilez une courte vidéo de la nouvelle [Bali-2](/fr/products/bali-2/). On peut voir le test d’homologation complet…\n\n{{youtube:WtG2QEyhbVk}}\n\n*La réponse après quelques radical manoeuvres est impeccable tout en étant le ENB+ avec la meilleur finesse du marche.*"
+    }
+  }
+}

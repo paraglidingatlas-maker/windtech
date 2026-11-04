@@ -1,0 +1,24 @@
+{
+  "id": "2014-14",
+  "year": 2014,
+  "n": 14,
+  "date": "2014-12-31",
+  "icon": "/images/news/2014/14-icon.gif",
+  "i18n": {
+    "en": {
+      "title": "Welcome 2015, our 20 anniversary",
+      "excerpt": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year. 20 years flying with you…",
+      "body": "From all the Windtech Team, we'd like to wish your blue skies and a happy New Year. 20 years flying with you…\n\n![](/images/news/2014/14.gif)"
+    },
+    "es": {
+      "title": "Bienvenido 2015, nuestro 20 aniversario",
+      "excerpt": "Todo el equipo de Windtech os deseamos un feliz año con fantásticos días de vuelo. Cumplimos 20 años…",
+      "body": "Todo el equipo de Windtech os deseamos un feliz año con fantásticos días de vuelo.\n\n**Cumplimos 20 años…**\n\n![](/images/news/2014/14.gif)"
+    },
+    "fr": {
+      "title": "Bienvenue 2015, notre 20e anniversaire",
+      "excerpt": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol. 20 années de vol avec voust…",
+      "body": "Toute l'équipe Windtech vous souhaite une bonne année avec des merveilleuses journées de vol. 20 années de vol avec vous…\n\n![](/images/news/2014/14.gif)"
+    }
+  }
+}

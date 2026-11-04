@@ -1,0 +1,824 @@
+{
+  "slug": "ambar",
+  "oldSlug": "ambar",
+  "name": "Ambar",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ambar > features",
+      "tagline": "beginner · entry level",
+      "description": [
+        "The Ambar is an entry level intermediate glider for all newly qualified pilots. It has been designed to fly with maximum safety in all situations.",
+        "It has easy launching and precise handling which makes ground-handling simple. With it's low stall speed and long brake travel, the glider is safe and fun. The full range of the speed system can be used with confidence in all conditions.",
+        "With the Ambar you can enjoy every flight while concentrating on improving your flying skills & experience."
+      ],
+      "characteristics": [
+        "The Ambar has a platform and a frontal section design that gives it maximum stability through the full speed range.",
+        "The diagonal ribs are set at triangular angles to the A, B, C and D lines, resulting in a clean top surface.",
+        "It has no external sewing giving longer wear and better finish as a result.",
+        "It has reduced lines, fewer attachment points and an efficient profile which gives the Ambar a great performance for its category."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.9",
+              "26.8",
+              "28.8",
+              "31.5"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.87",
+              "23.55",
+              "25.29",
+              "27.67"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "10.79",
+              "11.19",
+              "11.60",
+              "12.13"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "8.926",
+              "9.262",
+              "9.596",
+              "10.038"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.67",
+              "4.67",
+              "4.67",
+              "4.67"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.64",
+              "3.64",
+              "3.64",
+              "3.64"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.855",
+              "2.96",
+              "3.07",
+              "3.21"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.65",
+              "0.67",
+              "0.70",
+              "0.73"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.56",
+              "6.80",
+              "7.05",
+              "7.37"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-85",
+              "75-95",
+              "85-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "20-45",
+              "20-45",
+              "20-45",
+              "20-45"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "standard",
+              "standard",
+              "standard",
+              ""
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "",
+              "",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified Standard in AFNOR and DHV 1-2 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "25",
+        "27",
+        "29",
+        "32",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Five Standard Colours:",
+      "colourNames": [
+        "blue",
+        "gold",
+        "white",
+        "red",
+        "purple"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ambar > introducción",
+      "tagline": "iniciación · nivel básico",
+      "description": [
+        "Ambar es una vela inicial-intermedia para nuevos pilotos. Esta concebida para volar con la máxima seguridad en todo tipo de situaciones.",
+        "De despegue fácil, y giro eficaz, es la vela ideal para aprender y progresar en todas las modalidades del vuelo, desde la ladera a la térmica.",
+        "Tiene una velocidad de pérdida muy baja, con un gran recorrido de frenos que perdona los errores.",
+        "Su acelerador moderado te permite acelerar lo suficiente sin sacrificar tu seguridad. Con el Ambar, disfrutarás volando mientras progresas en tu técnica."
+      ],
+      "characteristics": [
+        "Su planta y bóveda están concebidas para darle la máxima estabilidad, difícilmente se pliega, y si lo hace en una gran turbulencia, tiende a la reapertura.",
+        "Amplias diagonales desde los anclajes A,B,C,D hasta la parte superior de las costillas.",
+        "Su cálculo y confección ha sido meticuloso y el resultado es un extradós con todas las costillas soportando una presión uniforme.",
+        "Cajones todos independientes, sin intercajones (mayor aproximación a la superficie perfecta de la curva de un extradós) y sin costuras exteriores (no hay enganchones en el despegue).",
+        "En la elección del perfil primó su buen comportamiento en turbulencia y estabilidad.",
+        "Magníficas prestaciones gracias al perfecto reparto de pesos, que deja un extradós limpio, con un número muy reducido de anclajes y de metros de suspentaje.",
+        "Acelerador con el recorrido limitado a una velocidad segura."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24.9",
+              "26.8",
+              "28.8",
+              "31.5"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21.87",
+              "23.55",
+              "25.29",
+              "27.67"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "10.79",
+              "11.19",
+              "11.60",
+              "12.13"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "8.926",
+              "9.262",
+              "9.596",
+              "10.038"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4.67",
+              "4.67",
+              "4.67",
+              "4.67"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3.64",
+              "3.64",
+              "3.64",
+              "3.64"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.855",
+              "2.96",
+              "3.07",
+              "3.21"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.65",
+              "0.67",
+              "0.70",
+              "0.73"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6.56",
+              "6.80",
+              "7.05",
+              "7.37"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-85",
+              "75-95",
+              "85-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "20-45",
+              "20-45",
+              "20-45",
+              "20-45"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "standard",
+              "standard",
+              "standard",
+              ""
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "",
+              "",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado Standard en AFNOR y DHV 1-2 con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "25",
+        "27",
+        "29",
+        "32",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cinco Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "gold",
+        "white",
+        "red",
+        "purple"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ambar > introduction",
+      "tagline": "debutant · niveau d'entrée",
+      "description": [
+        "La Ambar est une voile catégorie intermédiaire destinée a tous. Elle a été conçue pour voler avec une sécurité maximale dans tout type de conditions.",
+        "Son décollage facile et son virage efficace en fond la voile idéale pour apprendre et progresser. Son point de décrochage situé a une vitesse très faible et son débattement aux commandes important pardonnent les erreurs de pilotage. L'accélérateur a été étudié pour autoriser une vitesse élevée sans compromettre la sécurité même utilisé à fond.",
+        "Avec l'Ambar vous pourrez profiter du vol et progresser en toute sécurité.",
+        "Tout ceci ajouté permet à l'Ambar d'avoir des prestations très enviables pour sa catégorie."
+      ],
+      "characteristics": [
+        "Le profil de l'Ambar est étudié pour une stabilité maximale et pour éviter toute situation délicate.",
+        "Il est très difficile de subir une fermeture avec ce modèle.",
+        "Le cloisonnage diagonal se reparti sur les lignes des A, B, C et D pour un parfait maintient du profil. Les caissons sont indépendants et sans coutures extérieures afin de prévenir tout phénomène de vieillissement.",
+        "Il y a peu de points d'ancrage et le suspentage est simplifié à l'extrême."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,9",
+              "26,8",
+              "28,8",
+              "31,5"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,87",
+              "23,55",
+              "25,29",
+              "27,67"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "10,79",
+              "11,19",
+              "11,60",
+              "12,13"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "8,926",
+              "9,262",
+              "9,596",
+              "10,038"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,67",
+              "4,67",
+              "4,67",
+              "4,67"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,64",
+              "3,64",
+              "3,64",
+              "3,64"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,855",
+              "2,96",
+              "3,07",
+              "3,21"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,65",
+              "0,67",
+              "0,70",
+              "0,73"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "35",
+              "35",
+              "35",
+              "35"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,56",
+              "6,80",
+              "7,05",
+              "7,37"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-85",
+              "75-95",
+              "85-105",
+              "95-120"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "20-45",
+              "20-45",
+              "20-45",
+              "20-45"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "standard",
+              "standard",
+              "standard",
+              ""
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "",
+              "",
+              "1-2",
+              "1-2"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée AFNOR Standard et DHV 1-2 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "25",
+        "27",
+        "29",
+        "32",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Cinq Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "gold",
+        "white",
+        "red",
+        "purple"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/ambar/01.jpg",
+      "/images/products/ambar/02.jpg",
+      "/images/products/ambar/03.jpg"
+    ],
+    "planform": "/images/products/ambar/planform.gif",
+    "colours": [
+      "/images/products/ambar/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/ambar/gallery/ambar_blue2_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_blue2_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_blue2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_blue3_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_blue3_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_blue3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_turkey_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_turkey_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_turkey_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_red3_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_red3_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_red3_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_mot19_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_mot19_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_mot19_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_mot07_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_mot07_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_mot07_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_red4_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_red4_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_red4_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_purple_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_purple_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_purple_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_red2_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_red2_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_red2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_green2_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_green2_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_green2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_white1_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_white1_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_white1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ambar/gallery/ambar_gold_lr.jpg",
+        "mr": "/images/products/ambar/gallery/ambar_gold_mr.jpg",
+        "hr": "/images/products/ambar/gallery/ambar_gold_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/ambar/manual.jpg",
+      "pdf": "/images/products/ambar/windtech_ambar_lines.pdf",
+      "file": "windtech_ambar_lines.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/ambar/brochure.jpg",
+      "pdf": "/images/products/ambar/windtech_ambar_en.pdf",
+      "file": "windtech_ambar_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

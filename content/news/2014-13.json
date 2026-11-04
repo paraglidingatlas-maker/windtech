@@ -1,0 +1,24 @@
+{
+  "id": "2014-13",
+  "year": 2014,
+  "n": 13,
+  "date": "2014-12-15",
+  "icon": "/images/news/2014/13-icon.jpg",
+  "i18n": {
+    "en": {
+      "title": "Bali wins in the Final of the Spanish League in Tenerife",
+      "excerpt": "Gabriel Cañada, co-founder of Windtech 20 years ago, wins in the Final of the Spanish League in Club and Sport Class…",
+      "body": "![](/images/news/2014/13-1.jpg)\n\n**Sport Class**\n1st Gabriel Cañada (Windtech Bali)\n\n2nd Carlos Cervilla (Gin Carrera)\n\n3rd Silvio Zugarini (Nova Triton 2)"
+    },
+    "es": {
+      "title": "Bali, campeona en la Final de la Liga Española de Tenerife",
+      "excerpt": "Gabriel Cañada, socio fundador de Windtech hace 20 años, gana en la Final de la Liga Española en la clase Club y Sport…",
+      "body": "![](/images/news/2014/13-1.jpg)\n\n**Clasificación Clase Sport**\n1º Gabriel Cañada (Windtech Bali)\n\n2º Carlos Cervilla (Gin Carrera)\n\n3º Silvio Zugarini (Nova Triton 2)"
+    },
+    "fr": {
+      "title": "Victoire de la Bali lors de la finale de la Ligue Espagnole",
+      "excerpt": "Gabriel Cañada, dirigeant/fondateur de Windtech il y a vingt ans, gagne dans la classe Club et Sport…",
+      "body": "![](/images/news/2014/13-1.jpg)\n\n**Classement Club/Sport**\n1er Gabriel Cañada (Windtech Bali)\n\n2ème Carlos Cervilla (Gin Carrera)\n\n3ème Silvio Zugarini (Nouvelle Triton 2)"
+    }
+  }
+}

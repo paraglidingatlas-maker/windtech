@@ -1,0 +1,812 @@
+{
+  "slug": "tonic",
+  "oldSlug": "tonic",
+  "name": "Tonic",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tonic > features",
+      "tagline": "entry level · intermediate",
+      "description": [
+        "The Tonic is our new glider for new pilots, certified DHV 1. In this wing we have applied all of the technical innovations ands that we have developed over the last few years: new system of diagonals and line layout structure, etc…",
+        "The Tonic is incredibly easy to launch, with smooth, nicely balanced, handling in the air, without either brusqueness nor any surprises. Tonic has an extremely wide speed range, and the stall speed has been purposefully set out of the range of the brake travel.",
+        "The Tonic has been especially designed and developed so that you can start your flying off with a great security margin, without forsaking an excellent performance. The Tonic is your best and safest bet to progressing rapidly into the world of free flight."
+      ],
+      "characteristics": [
+        "Tonic's planform and rib structure have been carefully crafted to give it maximum stability, with a phenomenal resistance to tucking.",
+        "If one manages to have a tuck when flying in heavy turbulence, the Tonic has a strong pre-disposition to re-inflate i mmediately, and with minimal height loss.",
+        "Some of the Tonic's features are: Ample diagonals from the attachment points of the A, B, C, D; All cells are independent, and without any external stitching; A new profile with optimum behaviour in turbulence.",
+        "The Tonic has really superb performances thanks to a perfectly formed upper surface and the glider's greatly reduced number of attachment points, and overall line length."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "24.6",
+              "26.5",
+              "28.6",
+              "31.4"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "21.5",
+              "23.3",
+              "24.9",
+              "27.0"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "10.8",
+              "11.2",
+              "11.6",
+              "12.1"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "8.9",
+              "9.2",
+              "9.6",
+              "10.0"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.7",
+              "4.7",
+              "4.7",
+              "4.7"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.7",
+              "3.7",
+              "3.7",
+              "3.7"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "2.85",
+              "2.96",
+              "3.07",
+              "3.21"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.56",
+              "0.58",
+              "0.60",
+              "0.63"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.59",
+              "6.82",
+              "7.05",
+              "7.35"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-75",
+              "70-85",
+              "80-100",
+              "95-125"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "AFNOR certification",
+            "unit": "",
+            "values": [
+              "standard",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Certified Standard in AFNOR and DHV 1 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "25",
+        "27",
+        "29",
+        "32",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Four Standard Colours:",
+      "colourNames": [
+        "red-blue",
+        "blue-red",
+        "purple-black",
+        "purple-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tonic > introducción",
+      "tagline": "nivel básico · vela intermedia",
+      "description": [
+        "Tonic es nuestra nueva vela para nuevos pilotos, homologada DHV 1.",
+        "En ella estan aplicadas todas nuestras evoluciones técnicas de los últimos años (sistemas de diagonales, estructura de suspentage, etc).",
+        "Facil de despegue, con un giro homogeneo, sin brusquedad ni sorpresas. Velocidad de pérdida fuera del margen de los frenos. Pensada y desarrollada para que comiences a volar con un gran margen de seguridad, sin renunciar a las prestaciones. Tu mejor garantía, para progresar rápido en el mundo del vuelo."
+      ],
+      "characteristics": [
+        "Su planta y bóveda están concebidas para darle la máxima estabilidad, dificilmente se pliega, y si lo hace en una gran turbulencia, tiende a la reapertura inmediata.",
+        "Amplias diagonales desde los anclajes A,B,C,D.",
+        "Cajones todos independientes, sin costuras exteriores.",
+        "Nuevo perfil con óptimo comportamiento en turbulencia.",
+        "Magnificas prestaciones gracias una superficie de extradós perfecta y a su reducido número de anclajes y líneas."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "24.6",
+              "26.5",
+              "28.6",
+              "31.4"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "21.5",
+              "23.3",
+              "24.9",
+              "27.0"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "10.8",
+              "11.2",
+              "11.6",
+              "12.1"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "8.9",
+              "9.2",
+              "9.6",
+              "10.0"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4.7",
+              "4.7",
+              "4.7",
+              "4.7"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3.7",
+              "3.7",
+              "3.7",
+              "3.7"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "2.85",
+              "2.96",
+              "3.07",
+              "3.21"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0.56",
+              "0.58",
+              "0.60",
+              "0.63"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6.59",
+              "6.82",
+              "7.05",
+              "7.35"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-75",
+              "70-85",
+              "80-100",
+              "95-125"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologación AFNOR",
+            "unit": "",
+            "values": [
+              "standard",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologado Standard en AFNOR y DHV 1 con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "25",
+        "27",
+        "29",
+        "32",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cuatro Colores de Serie:",
+      "colourNames": [
+        "red-blue",
+        "blue-red",
+        "purple-black",
+        "purple-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "tonic > introduction",
+      "tagline": "niveau d'entrée · intermédiaire",
+      "description": [
+        "La Tonic c'est notre nouvelle aile homologuée DHV 1 destinée aux pilotes débutants. Elle bénéficie de toutes les évolutions techniques acquises au cours de ces dernières années : système de cloisonnage diagonal, cône de suspentage optimisé…",
+        "Son décollage est facile, son virage homogène, doux et sans surprise. La vitesse de décrochage se situe au delà du débattement des commandes de freins.",
+        "La Tonic a été pensé et développé afin que les apprentis pilotes découvrent le vol avec une grande marge de sécurité sans toutefois renoncer aux prestations d'une vraie aile de parapente. C'est la meilleure garantie pour progresser rapidement dans le monde du vol libre."
+      ],
+      "characteristics": [
+        "Le profil et le cloisonnage de la Tonic ont été conçu pour procurer une stabilité maximale. Il est très difficile de provoquer une fermeture. Si jamais celle-ci devait se produire, en cas de vol en conditions turbulentes, la réouverture serait immédiate.",
+        "La Tonic possède un cloisonnage diagonal au niveau des lignes A, B, C et D. Tous les caissons sont indépendants et sans couture externe. Son nouveau profil assure un comportement optimal en turbulence.",
+        "Les qualités de l'aile sont optimales en raison d'un état de surface parfait ainsi que de la réduction du nombre de points d'ancrage et de la longueur des suspentes."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "25",
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "24,6",
+              "26,5",
+              "28,6",
+              "31,4"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "21,5",
+              "23,3",
+              "24,9",
+              "27,0"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "10,8",
+              "11,2",
+              "11,6",
+              "12,1"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "8,9",
+              "9,2",
+              "9,6",
+              "10,0"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,7",
+              "4,7",
+              "4,7",
+              "4,7"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,7",
+              "3,7",
+              "3,7",
+              "3,7"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "2,85",
+              "2,96",
+              "3,07",
+              "3,21"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,56",
+              "0,58",
+              "0,60",
+              "0,63"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,59",
+              "6,82",
+              "7,05",
+              "7,35"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-75",
+              "70-85",
+              "80-100",
+              "95-125"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "21-48",
+              "21-48",
+              "21-48",
+              "21-48"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologation AFNOR",
+            "unit": "",
+            "values": [
+              "standard",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 180 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida 20 mm"
+        }
+      ],
+      "certification": "Homologuée AFNOR Standard et DHV 1 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "25",
+        "27",
+        "29",
+        "32",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Quatre Standard Couleurs :",
+      "colourNames": [
+        "red-blue",
+        "blue-red",
+        "purple-black",
+        "purple-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/tonic/01.jpg",
+      "/images/products/tonic/02.jpg",
+      "/images/products/tonic/03.jpg"
+    ],
+    "planform": "/images/products/tonic/planform.gif",
+    "colours": [
+      "/images/products/tonic/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/tonic/gallery/tonic_2-cielo_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_2-cielo_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_2-cielo_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_2-front_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_2-front_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_2-front_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_2-isla_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_2-isla_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_2-isla_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_planta01_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_planta01_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_planta01_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_red-extra_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_red-extra_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_red-extra_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_red-isla_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_red-isla_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_red-isla_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_red-mar1_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_red-mar1_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_red-mar1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_red-mar2_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_red-mar2_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_red-mar2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_red-rueda_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_red-rueda_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_red-rueda_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_yellow_isla_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_yellow_isla_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_yellow_isla_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_yellow-cotob1_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_yellow-cotob1_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_yellow-cotob1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/tonic/gallery/tonic_yellow-cotob2_lr.jpg",
+        "mr": "/images/products/tonic/gallery/tonic_yellow-cotob2_mr.jpg",
+        "hr": "/images/products/tonic/gallery/tonic_yellow-cotob2_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/tonic/manual.jpg",
+      "pdf": "/images/products/tonic/windtech_tonic_mn-en.pdf",
+      "file": "windtech_tonic_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/tonic/brochure.jpg",
+      "pdf": "/images/products/tonic/windtech_tonic_en.pdf",
+      "file": "windtech_tonic_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}

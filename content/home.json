@@ -1,0 +1,59 @@
+{
+  "i18n": {
+    "en": {
+      "highlightNews": [
+        "/en/news/2025-06/",
+        "/en/news/2025-05/",
+        "/en/news/2025-04/",
+        "/en/news/2025-03/",
+        "/en/news/2025-02/",
+        "/en/news/2025-01/",
+        "/en/news/2024-06/",
+        "/en/news/2024-03/",
+        "/en/news/2024-02/",
+        "/en/news/2023-07/",
+        "/en/news/2023-05/",
+        "/en/news/2023-04/",
+        "/en/news/2023-03/"
+      ],
+      "description": "Windtech is paragliding factory located in north Spain. We design and build our own glides using top certifications, materials and technology."
+    },
+    "es": {
+      "highlightNews": [
+        "/es/news/2025-06/",
+        "/es/news/2025-05/",
+        "/es/news/2025-04/",
+        "/es/news/2025-03/",
+        "/es/news/2025-02/",
+        "/es/news/2025-01/",
+        "/es/news/2024-06/",
+        "/es/news/2024-03/",
+        "/es/news/2024-02/",
+        "/es/news/2023-07/",
+        "/es/news/2023-05/",
+        "/es/news/2023-04/",
+        "/es/news/2023-03/"
+      ],
+      "description": "Windtech is paragliding factory located in north Spain. We design and build our own glides using top certifications, materials and technology."
+    },
+    "fr": {
+      "highlightNews": [
+        "/fr/news/2025-06/",
+        "/fr/news/2025-05/",
+        "/fr/news/2025-04/",
+        "/fr/news/2025-03/",
+        "/fr/news/2025-02/",
+        "/fr/news/2025-01/",
+        "/fr/news/2024-06/",
+        "/fr/news/2024-03/",
+        "/fr/news/2024-02/",
+        "/fr/news/2023-07/",
+        "/fr/news/2023-05/",
+        "/fr/news/2023-04/",
+        "/fr/news/2023-03/"
+      ],
+      "description": "Windtech is paragliding factory located in north Spain. We design and build our own glides using top certifications, materials and technology."
+    }
+  },
+  "slides": []
+}

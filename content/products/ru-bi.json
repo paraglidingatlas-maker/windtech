@@ -1,0 +1,617 @@
+{
+  "slug": "ru-bi",
+  "oldSlug": "ru-bi",
+  "name": "Ru-Bi",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ru-bi > features",
+      "tagline": "tandem · the professional's choice",
+      "description": [
+        "The Ru-Bi is our new tandem wing for recreational users and specially designed for professional tandem pilots. This canopy does inflate very easily even in no wind conditions since is very light when pulling the risers and the landing is easy and extremely safe. It comes with trims in the risers with are a kid's toy, since are very effective and simple to use. It also comes with a big ears lock system to facilitate descent techniques when you need to go down quickly. It is certified B class in two sizes.",
+        "We have improved the great Tuareg characteristic in general, lighter and faster it has the great handling of all Windtech tandem wings. It does not surpass the pilot when inflating and it is quite easy to stop and maintain the canopy above your head before take off, very important for checking protocol procedure. The leading edge rigid foil help in a great manner to prepare the wing in the ground and do their job on the way up. Since the sink rate is very low you are airborne in a couple steps. Once in the air the special brake tension system make the handling quite light, almost like a mono wing. Your arms will appreciate this brake lightness. Also this make easy the final landing flare even when the wing is at the top of load range.",
+        "The Ru-Bi tandem wing is a great design using the latest technology that makes a breakthrough in performances and easiness of use."
+      ],
+      "characteristics": [
+        "New EN certification in two sizes.",
+        "A light construction method saving weight in profiles and diagonal ribs.",
+        "Perfect top sail shape in all the speed range maximizing performances",
+        "SBS rigid foil system in leading edge making a long wear when heavily used.",
+        "Light and accurate brake system that makes pilot's fatigue almost inexistent and helps when centering weak and broken thermals."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "39",
+          "42"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "39.0",
+              "42.9"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "34.9",
+              "38.4"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "14.52",
+              "15.23"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "12.12",
+              "12.70"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "5.40",
+              "5.40"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "4.20",
+              "4.20"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.35",
+              "3.51"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.66",
+              "0.69"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "8.86",
+              "9.30"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "125-220",
+              "140-235"
+            ]
+          },
+          {
+            "label": "all-up weight motor",
+            "unit": "kg",
+            "values": [
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "EN certification",
+            "unit": "",
+            "values": [
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex Evolution / Top surface: 38g/m2 / Bottom surface: 38g/m2"
+        },
+        {
+          "label": "ribs",
+          "value": "Nylon Porcher Marine Skytex 38-32g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7/2.4mm"
+        },
+        {
+          "label": "maillons (quick links)",
+          "value": "Stainless steel 4mm"
+        },
+        {
+          "label": "risers",
+          "value": "Polyamida-kevlar 25mm"
+        }
+      ],
+      "certification": "This glider is certified EN (sizes 39-42) with the standard production trimmers closed.",
+      "techHeadings": [
+        "size",
+        "39",
+        "42",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Three Standard Colours:",
+      "colourNames": [
+        "bordeaux",
+        "blue",
+        "green"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ru-bi > introducción",
+      "tagline": "biplaza · la elección del profesional",
+      "description": [
+        "El Ru-Bi es nuestro nuevo Biplaza, diseñado tanto para el piloto ocasional como para el piloto de tandem profesional. Es un ala que hincha facilmente aun sin viento, con altas prestaciones y aterrizaje sencillo y cómodo. Está equipado con unos trimmers seguros y sencillos de manejar; también lleva un nuevo sistema de fijación de orejas. Homologación EN en categoría B.",
+        "Es un parapente con un inflado sencillo incluso en condiciones de viento cero algo que se nota nada más tirar de los elevadores. El aterrizaje es sumamente sencillo. Viene equipado con un bloqueador de orejas con lo que descender de manera segura y rápida es un juego de niños. Está homologado en dos tallas EN B. El «Rigid Foil» del borde de ataque ayuda a dejar la vela preparada en el suelo antes de despegar y contribuye a que suba suavemente. Con una gran tasa de caída el Ru-Bi despega en un par de pasos. Una vez en el aire los tensores de frenos hacen que el giro sea excelente y suave, casi como un monoplaza. Tus brazos agradecerán esta suavidad al cabo de unas horas. El planeo final es sencillo y restituye muy bien incluso en la carga máxima.",
+        "El tandem Ru-Bi es un gran diseño que usa la última tecnología siendo un gran avance en prestaciones y facilidad de uso."
+      ],
+      "characteristics": [
+        "Nueva homologación EN en las dos tallas.",
+        "Una construcción muy ligera con unas costillas diagonales optimizadas para mantener la forma en todo el régimen de velocidades.",
+        "Extradós perfecto, sin arrugas, para conseguir las mejores prestaciones.",
+        "Varillas SBS para mejorar el inflado y garantizar la durabilidad del parapente durante muchos años.",
+        "Freno suave y preciso que evita la fatiga del piloto incluso centrando térmicas rotas y marginales."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "39",
+          "42"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "39,0",
+              "42,9"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "34,9",
+              "38,4"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "14,52",
+              "15,23"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "12,12",
+              "12,70"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "5,40",
+              "5,40"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "4,20",
+              "4,20"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3,35",
+              "3,51"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,66",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "8,86",
+              "9,30"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "125-220",
+              "140-235"
+            ]
+          },
+          {
+            "label": "peso en vuelo - motor",
+            "unit": "kg",
+            "values": [
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "homologación EN",
+            "unit": "",
+            "values": [
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex Evolution / Superficie Superior: 38 g/m2 / Superficie Inferior: 38 g/m2"
+        },
+        {
+          "label": "costillas",
+          "value": "Nylon Porcher Marine Skytex 38-32 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillones (quick links)",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada EN (tallas 39-42) con los trimmers de serie.",
+      "techHeadings": [
+        "size",
+        "39",
+        "42",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Tres Colores de Serie:",
+      "colourNames": [
+        "bordeaux",
+        "blue",
+        "green"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "ru-bi > introduction",
+      "tagline": "le biplace des professionnels",
+      "description": [
+        "Le Ru-Bi est notre nouveau biplace conçu autant pour le pilote occasionnel que pour les pros du biplace. C'est une voile qui gonfle facilement, même sans vent, avec un niveau de prestations élevées et un atterrissage efficace et facile. Il est équipé de trims efficaces et faciles d'utilisation, ainsi que d'un nouveau système dédié aux oreilles. Homologation EN catégorie B.",
+        "C'est un parapente avec un gonflage facile quelques soient les conditions de vent. L'atterrissage est étonnamment facile avec une très bonne restitution de la vitesse. Il est équipé d'un système de blocage des oreilles qui permet des descentes sures et rapides. Les deux tailles sont homologuées EN B. Le système de joncs Rigid Foill en bord d'attaque facilite la préparation au sol au décollage et contribue à l'homogénéité du gonflage. Son taux de chute est tout à fait remarquable. Une fois en l'air, le système de freins avec anneaux et tenseurs en bord de fuite donne un virage doux et précis, pratiquement comme une voile solo. Tes bras apprécieront cette douceur après une heure de vol. La phase d'atterrissage est particulièrement facile et efficace, avec une excellente restitution de la vitesse pour l', même en charge maxi.",
+        "Le Ru-Bi est l'aboutissement du savoir faire Windtech et des dernières avancées technologiques afin d'offrir les meilleures prestations et la plus grande facilité d'utilisation."
+      ],
+      "characteristics": [
+        "Nouvelle homologation EN en deux tailles.",
+        "Construction légère avec optimisation des cloisons diagonales pour maintenir le profil à tous les régimes de vitesses.",
+        "Joncs plastiques système SBS pour faciliter le gonflage et garantir une tenue du bord d'attaque tout au long de la vie du parapente.",
+        "Système de freins doux et précis qui évite la fatigue au pilote et permet de centrer au mieux les thermiques les plus difficiles."
+      ],
+      "package": "package-bi",
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "39",
+          "42"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "39,0",
+              "42,9"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "34,9",
+              "38,4"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "14,52",
+              "15,23"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "12,12",
+              "12,70"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "5,40",
+              "5,40"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "4,20",
+              "4,20"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,35",
+              "3,51"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,66",
+              "0,69"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "50",
+              "50"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "8,86",
+              "9,30"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "125-220",
+              "140-235"
+            ]
+          },
+          {
+            "label": "PTV - moteur",
+            "unit": "kg",
+            "values": [
+              "125-350",
+              "140-360"
+            ]
+          },
+          {
+            "label": "EN homologation",
+            "unit": "",
+            "values": [
+              "B",
+              "B"
+            ]
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex Evolution / Surface dessus : 38 g/m2 / Surface inférieur : 38 g/m2"
+        },
+        {
+          "label": "caissons",
+          "value": "Nylon Porcher Marine Skytex 38-32 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Nylon wires"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7/2,4 mm"
+        },
+        {
+          "label": "maillons",
+          "value": "Stainless steel 4 mm"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyamida-kevlar 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée EN (tailes 39-42) avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "size",
+        "39",
+        "42",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Trois Standard Couleurs :",
+      "colourNames": [
+        "bordeaux",
+        "blue",
+        "green"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/ru-bi/01.jpg",
+      "/images/products/ru-bi/02.jpg",
+      "/images/products/ru-bi/03.jpg"
+    ],
+    "planform": "/images/products/ru-bi/planform.gif",
+    "colours": [
+      "/images/products/ru-bi/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_8804-2_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_8804-2_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_8804-2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_6763_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_6763_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_6763_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_8769_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_8769_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_8769_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_8847-2_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_8847-2_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_8847-2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_p1040200_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_p1040200_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_p1040200_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_20150511_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_20150511_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_20150511_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_20150510-2_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_20150510-2_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_20150510-2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/ru-bi/gallery/ru-bi_20150601_lr.jpg",
+        "mr": "/images/products/ru-bi/gallery/ru-bi_20150601_mr.jpg",
+        "hr": "/images/products/ru-bi/gallery/ru-bi_20150601_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/ru-bi/manual.jpg",
+      "pdf": null,
+      "file": "windtech_ru-bi_mn.pdf",
+      "available": false
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "tandem",
+  "order": 999
+}

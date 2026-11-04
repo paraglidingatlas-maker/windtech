@@ -1,0 +1,725 @@
+{
+  "slug": "coral",
+  "oldSlug": "coral",
+  "name": "Coral",
+  "i18n": {
+    "en": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "coral > features",
+      "tagline": "beginner · entry level",
+      "description": [
+        "Coral is a beginner-entry level glider that offers maximum security but has the renowned Windtech direct, precise handling that makes it a joy to fly.",
+        "With its easy launch characteristics, long progressive brake travel and With its easy launch characteristics, long progressive brake travel and low stall speed the Coral will help the beginning pilot advance safely to their first cross country thermal flights.",
+        "Certified DHV 1 it is also the best option for training new students."
+      ],
+      "characteristics": [
+        "Coral has a completely new design and the profile section chosen gives it maximum stability in rough air. Stable pitch control which simplifies groundhandling.",
+        "Cells decrease in size towards the tips improving the turn co-ordination.",
+        "The line layout has been optimized to reduce the overall line length and ease of line checking.",
+        "The risers have been simplified for the students with the A riser a separate, easily identifiable colour to the B,C and D."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "size",
+        "sizes": [
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "area",
+            "unit": "m2",
+            "values": [
+              "27.54",
+              "29.56",
+              "32.62"
+            ]
+          },
+          {
+            "label": "projected area",
+            "unit": "m2",
+            "values": [
+              "24.25",
+              "26.04",
+              "28.7"
+            ]
+          },
+          {
+            "label": "span",
+            "unit": "m",
+            "values": [
+              "11.14",
+              "11.54",
+              "12.11"
+            ]
+          },
+          {
+            "label": "projected span",
+            "unit": "m",
+            "values": [
+              "9.22",
+              "9.56",
+              "10"
+            ]
+          },
+          {
+            "label": "aspect ratio",
+            "unit": "",
+            "values": [
+              "4.5",
+              "4.5",
+              "4.5"
+            ]
+          },
+          {
+            "label": "projected aspect ratio",
+            "unit": "",
+            "values": [
+              "3.5",
+              "3.5",
+              "3.5"
+            ]
+          },
+          {
+            "label": "max chord",
+            "unit": "m",
+            "values": [
+              "3.10",
+              "3.22",
+              "3.38"
+            ]
+          },
+          {
+            "label": "min chord",
+            "unit": "m",
+            "values": [
+              "0.67",
+              "0.70",
+              "0.73"
+            ]
+          },
+          {
+            "label": "nº cells",
+            "unit": "",
+            "values": [
+              "29",
+              "29",
+              "29"
+            ]
+          },
+          {
+            "label": "line length",
+            "unit": "m",
+            "values": [
+              "6.66",
+              "6.9",
+              "7.2"
+            ]
+          },
+          {
+            "label": "canopy weight",
+            "unit": "kg",
+            "values": [
+              "5.2",
+              "5.2",
+              "5.8"
+            ]
+          },
+          {
+            "label": "all-up weight",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "80-100",
+              "90-115"
+            ]
+          },
+          {
+            "label": "min-max speed*",
+            "unit": "km/h",
+            "values": [
+              "20-45",
+              "20-45",
+              "20-45"
+            ]
+          },
+          {
+            "label": "max speed trim*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "DHV certification",
+            "unit": "",
+            "values": [
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "speeds taken with pilot in middle of the weight range and standard lines at sea level.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "cloth",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "rib reinforcement",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "trailing edge reinforcement",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "lines",
+          "value": "Sheathed Kevlar 1.1/1.7 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Maillon Rapide"
+        },
+        {
+          "label": "risers",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "This glider is certified DHV 1 with the standard production speed system.",
+      "techHeadings": [
+        "size",
+        "27",
+        "29",
+        "32",
+        "construction",
+        "certification"
+      ],
+      "coloursIntro": "This glider comes in Five Standard Colours:",
+      "colourNames": [
+        "blue",
+        "red",
+        "purple",
+        "purple-gold",
+        "blue-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "es": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "reviews",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "coral > introducción",
+      "tagline": "iniciación · nivel básico",
+      "description": [
+        "Coral es una vela, diseñada para aprender y progresar, que ofrece la máxima seguridad combinada con la maniobrabilidad de cualquier vela Windtech, lo que hace del vuelo un auténtico placer. El despegue es simple",
+        "y el recorrido de freno es larguísimo con lo que la pérdida está fuera del recorrido de los frenos. El Coral permite progresar al alumnos con total confianza en sus primeros vuelos en térmica.",
+        "Homologada nivel DHV 1 es también la mejor opción para formar futuros pilotos."
+      ],
+      "characteristics": [
+        "Un nuevo pérfil que le da la máxima estabilidad en condiciones turbulentas.",
+        "El control en cabeceo es perfecto con lo que hacer campa es realmente sencillo.",
+        "Cajones de ancho variable para mejorar la maniobrabilidad.",
+        "La distribución de líneas se ha optimizado para reducir la resistencias parásitas y facilitar el chequeo prevuelo.",
+        "Los elevadores se han simplificado para y el alumno identifique fácilmente las A del resto."
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "talla",
+        "sizes": [
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "superficie",
+            "unit": "m2",
+            "values": [
+              "27,54",
+              "29,56",
+              "32,62"
+            ]
+          },
+          {
+            "label": "sup. proyectada",
+            "unit": "m2",
+            "values": [
+              "24,25",
+              "26,04",
+              "28,7"
+            ]
+          },
+          {
+            "label": "envergadura",
+            "unit": "m",
+            "values": [
+              "11,14",
+              "11,54",
+              "12,11"
+            ]
+          },
+          {
+            "label": "env. proyectada",
+            "unit": "m",
+            "values": [
+              "9,22",
+              "9,56",
+              "10"
+            ]
+          },
+          {
+            "label": "alargamiento",
+            "unit": "",
+            "values": [
+              "4,5",
+              "4,5",
+              "4,5"
+            ]
+          },
+          {
+            "label": "alargamiento proy.",
+            "unit": "",
+            "values": [
+              "3,5",
+              "3,5",
+              "3,5"
+            ]
+          },
+          {
+            "label": "cuerda máxima",
+            "unit": "m",
+            "values": [
+              "3,10",
+              "3,22",
+              "3,38"
+            ]
+          },
+          {
+            "label": "cuerda mínima",
+            "unit": "m",
+            "values": [
+              "0,67",
+              "0,70",
+              "0,73"
+            ]
+          },
+          {
+            "label": "nº de celdas",
+            "unit": "",
+            "values": [
+              "29",
+              "29",
+              "29"
+            ]
+          },
+          {
+            "label": "altura suspentaje",
+            "unit": "m",
+            "values": [
+              "6,66",
+              "6,9",
+              "7,2"
+            ]
+          },
+          {
+            "label": "peso de la vela",
+            "unit": "kg",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,8"
+            ]
+          },
+          {
+            "label": "peso en vuelo",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "80-100",
+              "90-115"
+            ]
+          },
+          {
+            "label": "vel. min-max*",
+            "unit": "",
+            "values": [
+              "20-45",
+              "20-45",
+              "20-45"
+            ]
+          },
+          {
+            "label": "vel. frenos sueltos*",
+            "unit": "",
+            "values": [
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologación DHV",
+            "unit": "",
+            "values": [
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "velocidades tomadas con peso piloto medio al nivel del mar en Km/h.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tela",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "refuerzo en costillas",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "refuerzo en borde de salida",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "líneas",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Maillon Rapide"
+        },
+        {
+          "label": "bandas",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Esta vela está homologada DHV 1 con el acelerador de serie.",
+      "techHeadings": [
+        "talla",
+        "27",
+        "29",
+        "32",
+        "construcción",
+        "homologación"
+      ],
+      "coloursIntro": "Este modelo viene en Cinco Colores de Serie:",
+      "colourNames": [
+        "blue",
+        "red",
+        "purple",
+        "purple-gold",
+        "blue-gold"
+      ],
+      "reviews": [],
+      "quality": "quality",
+      "warranty": "warranty"
+    },
+    "fr": {
+      "sections": [
+        "intro",
+        "tech",
+        "col",
+        "photos",
+        "brochure",
+        "manual",
+        "quality",
+        "warranty"
+      ],
+      "crumb": "coral > introduction",
+      "tagline": "debutant · niveau d'entrée",
+      "description": [
+        "La Coral été spécialement conçue pour l’apprentissage du parapente. La nouveauté : un niveau de sécurité rarement atteint, à ce jour doublé du légendaire agrément de pilotage des ailes Windtech.",
+        "Le décollage est un modèle du genre et l’amplitude des commandes rend la mise en phase parachutage très difficile; Ainsi, l’élève progresse en toute confiance, et ce, même dans ses premiers vols thermiques.",
+        "Homologuée DHV 1, c’est le meilleur choix pour la formation de nouveaux adeptes."
+      ],
+      "characteristics": [
+        "Le profil de cette aile procure un maximum de stabilité en toute condition.",
+        "Le contrôle de l’abattée est parfait.",
+        "Les cloisons sont plus étroites aux extrémités, ce qui améliore la maniabilité.",
+        "Le suspentage a été optimisé pour réduire toute traînée parasite et faciliter la mise en œuvre.",
+        "Les élévateurs ont été simplifié afin de permettre à l’élève une identification aisée des «A»"
+      ],
+      "package": null,
+      "extraTables": [],
+      "specs": {
+        "sizeLabel": "taile",
+        "sizes": [
+          "27",
+          "29",
+          "32"
+        ],
+        "rows": [
+          {
+            "label": "surface",
+            "unit": "m2",
+            "values": [
+              "27,54",
+              "29,56",
+              "32,62"
+            ]
+          },
+          {
+            "label": "surface projetée",
+            "unit": "m2",
+            "values": [
+              "24,25",
+              "26,04",
+              "28,7"
+            ]
+          },
+          {
+            "label": "envergure",
+            "unit": "m",
+            "values": [
+              "11,14",
+              "11,54",
+              "12,11"
+            ]
+          },
+          {
+            "label": "envergure projetée",
+            "unit": "m",
+            "values": [
+              "9,22",
+              "9,56",
+              "10"
+            ]
+          },
+          {
+            "label": "allongement",
+            "unit": "",
+            "values": [
+              "4,5",
+              "4,5",
+              "4,5"
+            ]
+          },
+          {
+            "label": "allongement projeté",
+            "unit": "",
+            "values": [
+              "3,5",
+              "3,5",
+              "3,5"
+            ]
+          },
+          {
+            "label": "corde max",
+            "unit": "m",
+            "values": [
+              "3,10",
+              "3,22",
+              "3,38"
+            ]
+          },
+          {
+            "label": "corde min",
+            "unit": "m",
+            "values": [
+              "0,67",
+              "0,70",
+              "0,73"
+            ]
+          },
+          {
+            "label": "nombre de cellules",
+            "unit": "",
+            "values": [
+              "29",
+              "29",
+              "29"
+            ]
+          },
+          {
+            "label": "longueur suspentage",
+            "unit": "m",
+            "values": [
+              "6,66",
+              "6,9",
+              "7,2"
+            ]
+          },
+          {
+            "label": "poids",
+            "unit": "kg",
+            "values": [
+              "5,2",
+              "5,2",
+              "5,8"
+            ]
+          },
+          {
+            "label": "PTV",
+            "unit": "kg",
+            "values": [
+              "60-80",
+              "80-100",
+              "90-115"
+            ]
+          },
+          {
+            "label": "vitesse min-max*",
+            "unit": "km/h",
+            "values": [
+              "20-45",
+              "20-45",
+              "20-45"
+            ]
+          },
+          {
+            "label": "v. max accéléré*",
+            "unit": "km/h",
+            "values": [
+              "36",
+              "36",
+              "36"
+            ]
+          },
+          {
+            "label": "homologation DHV",
+            "unit": "",
+            "values": [
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "label": "*",
+            "unit": "vitesses mesurées au niveau de la mer avec un pilote situé au milieu de la fourchette d’utilisation et avec un suspentage normal.",
+            "values": []
+          }
+        ]
+      },
+      "construction": [
+        {
+          "label": "tissu",
+          "value": "Nylon Porcher Marine Skytex 44 g/m2"
+        },
+        {
+          "label": "renforts des caissons",
+          "value": "Dacrón 310 g/m2"
+        },
+        {
+          "label": "renforts du bord de fuite",
+          "value": "Polyester 175 g/m2"
+        },
+        {
+          "label": "suspentes",
+          "value": "Sheathed Kevlar 1,1/1,7 mm"
+        },
+        {
+          "label": "shackles",
+          "value": "Maillon Rapide"
+        },
+        {
+          "label": "élévateurs",
+          "value": "Polyester 25 mm"
+        }
+      ],
+      "certification": "Cette aile est homologuée DHV 1 avec le système d’accélération d’origine.",
+      "techHeadings": [
+        "taile",
+        "27",
+        "29",
+        "32",
+        "matériaux",
+        "homologation"
+      ],
+      "coloursIntro": "Cette aile existe en Cinq Standard Couleurs :",
+      "colourNames": [
+        "blue",
+        "red",
+        "purple",
+        "purple-gold",
+        "blue-gold"
+      ],
+      "quality": "quality",
+      "warranty": "warranty"
+    }
+  },
+  "media": {
+    "slides": [
+      "/images/products/coral/01.jpg",
+      "/images/products/coral/02.jpg",
+      "/images/products/coral/03.jpg"
+    ],
+    "planform": "/images/products/coral/planform.gif",
+    "colours": [
+      "/images/products/coral/colours.gif"
+    ],
+    "gallery": [
+      {
+        "lr": "/images/products/coral/gallery/coral_camp1_lr.jpg",
+        "mr": "/images/products/coral/gallery/coral_camp1_mr.jpg",
+        "hr": "/images/products/coral/gallery/coral_camp1_hr.jpg"
+      },
+      {
+        "lr": "/images/products/coral/gallery/coral_camp2_lr.jpg",
+        "mr": "/images/products/coral/gallery/coral_camp2_mr.jpg",
+        "hr": "/images/products/coral/gallery/coral_camp2_hr.jpg"
+      },
+      {
+        "lr": "/images/products/coral/gallery/coral_es_lr.jpg",
+        "mr": "/images/products/coral/gallery/coral_es_mr.jpg",
+        "hr": "/images/products/coral/gallery/coral_es_hr.jpg"
+      }
+    ],
+    "youtube": [],
+    "vimeo": [],
+    "manual": {
+      "cover": "/images/products/coral/manual.jpg",
+      "pdf": "/images/products/coral/windtech_coral_mn-en.pdf",
+      "file": "windtech_coral_mn-en.pdf",
+      "available": true
+    },
+    "brochure": {
+      "cover": "/images/products/coral/brochure.jpg",
+      "pdf": "/images/products/coral/windtech_coral_en.pdf",
+      "file": "windtech_coral_en.pdf",
+      "available": true
+    }
+  },
+  "status": "past",
+  "category": "paragliders",
+  "discipline": "school",
+  "order": 999
+}
