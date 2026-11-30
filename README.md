@@ -3,8 +3,19 @@
 Prototype of a modern, mobile-first rebuild of https://www.windtech.es, built from the
 content already on the current site.
 
+## View the prototype
+
+The `prototype/` folder is the finished site, ready to open. It has to be served by a small local web server (double-clicking the HTML files won't work, because the pages link to each other by absolute paths). With [Node.js](https://nodejs.org) installed:
+
+```bash
+npx serve prototype
+```
+
+Then open the address it prints and go to `/en/`, `/es/` or `/fr/`. Screenshots are in `preview/`.
+
 ```
 windtech-redesign/
+├─ prototype/          The built site, ready to serve (48 MB)
 ├─ scripts/            Phase 1 tools (Python)
 │  ├─ crawl.py           mirrors every page of the old site (EN/ES/FR)
 │  ├─ extract.py         turns the old HTML into structured JSON
