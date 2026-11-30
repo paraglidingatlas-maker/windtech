@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
+import { imageSize } from "./imagesize";
 import manifest from "../data/image-manifest.json";
 import curation from "../data/curation.json";
 
@@ -145,8 +146,8 @@ export function md(src = "", lang: Lang = "en"): string {
   html = html.replace(/<img src="([^"]+)"/g, (_, src) => {
     const r = responsive(src);
     return r?.srcset
-      ? `<img loading="lazy" decoding="async" src="${r.src}" srcset="${r.srcset}" sizes="(min-width: 800px) 720px, 92vw"`
-      : `<img loading="lazy" decoding="async" src="${src}"`;
+      ? `<img loading="lazy" decoding="async" src="${r.src}" srcset="${r.srcset}" sizes="(min-width: 800px) 720px, 92vw" width="${r.width}" height="${r.height}"`
+      : (() => { const d = dims(src); return `<img loading="lazy" decoding="async" src="${src}"${d.width ? ` width="${d.width}" height="${d.height}"` : ""}`; })();
   });
   return html;
 }
@@ -241,3 +242,9 @@ export const url = {
   contact: (l: Lang) => `/${l}/contact/`,
 };
 export const swapLang = (pathname: string, to: Lang) => pathname.replace(/^\/(en|es|fr)\//, `/${to}/`);
+
+/** width/height for an image under public/, so the browser reserves its space before it loads */
+export function dims(src?: string | null): { width?: number; height?: number } {
+  if (!src) return {};
+  return imageSize(path.join(process.cwd(), "public", src)) ?? {};
+}

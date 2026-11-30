@@ -117,5 +117,51 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .prose li { margin-bottom: 0.35em; }
 .prose a { color: var(--sea-2); text-underline-offset: 3px; }
 .prose strong { color: var(--ink); }
-.prose img { border-radius: var(--radius-sm); margin: 1em 0; }
+.prose img { border-radius: var(--radius-sm); margin: 1em 0; max-width: 100%; height: auto; }
 .prose em { color: var(--ink-3); }
+
+/* ------------------------------------------------------------------ motion
+   Everything below runs on the compositor (transform/opacity, CSS scroll timelines):
+   no scroll listeners. Visitors who ask for reduced motion get none of it. */
+@media (prefers-reduced-motion: no-preference) {
+  /* page-to-page: the wing photo on a card flies into the product page hero */
+  @view-transition { navigation: auto; }
+  ::view-transition-group(*) { animation-duration: 0.42s; animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1); }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.24s; }
+
+  /* homepage hero: a slow drift, like the air moving */
+  .hero__media--drift img { animation: wt-drift 26s ease-in-out infinite alternate; }
+  @keyframes wt-drift { from { transform: scale(1.03); } to { transform: scale(1.09) translate(-1.2%, -0.8%); } }
+
+  @supports (animation-timeline: scroll()) {
+    /* heroes ease away as you scroll: photo sinks slower than the page, headline lifts and fades */
+    .hero__media { animation: wt-hero-out linear both; animation-timeline: scroll(root block); animation-range: 0 100vh; }
+    @keyframes wt-hero-out { to { transform: translateY(16%) scale(1.05); } }
+    .hero__inner, .phero:not(.phero--past) .phero__inner { animation: wt-text-out linear both; animation-timeline: scroll(root block); animation-range: 0 75vh; }
+    @keyframes wt-text-out { to { opacity: 0; transform: translateY(-56px); } }
+  }
+
+  @supports (animation-timeline: view()) {
+    /* content settles into place as it enters (visible by default where unsupported) */
+    .cats > a, .grid > li, .news__grid > li, .related__grid > li, .featured > li, .gallery__grid > li,
+    .options li, .cblock li, .finder, .ascale, .specs-more > *, .story__media, .colours__img, .review, .support > *, .manual {
+      animation: wt-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 65%;
+    }
+    @keyframes wt-rise { from { opacity: 0; transform: translateY(26px); } }
+
+    /* the planform opens from the centre out, like a canopy inflating */
+    .planform img { animation: wt-inflate linear both; animation-timeline: view(); animation-range: entry 25% cover 50%; }
+    @keyframes wt-inflate { from { clip-path: inset(0 50% 0 50%); opacity: 0.2; } to { clip-path: inset(0 0 0 0); opacity: 1; } }
+
+    /* the spec table's header row slides in as the table arrives */
+    .spec thead tr { animation: wt-fade linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+    @keyframes wt-fade { from { opacity: 0; } }
+  }
+
+  /* dialogs and menus fade in instead of popping */
+  .lightbox { transition: opacity 0.25s ease, display 0.25s allow-discrete, overlay 0.25s allow-discrete; opacity: 0; }
+  .lightbox[open] { opacity: 1; }
+  @starting-style { .lightbox[open] { opacity: 0; } }
+  .mobile-menu { transition: opacity 0.22s ease, translate 0.22s ease, display 0.22s allow-discrete; }
+  @starting-style { .mobile-menu:not([hidden]) { opacity: 0; translate: 0 -10px; } }
+}

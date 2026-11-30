@@ -40,7 +40,7 @@ const jsonLd = {
 <Base lang={lang} title={`Windtech Paragliders — ${s.home.title}`} description={s.home.lead} image={curated.homeHero} overlayHeader jsonLd={jsonLd}>
   <!-- HERO -->
   <section class="hero">
-    <Picture src={curated.homeHero} alt={s.home.photo} priority sizes="100vw" class="hero__img" />
+    <div class="hero__media hero__media--drift"><Picture src={curated.homeHero} alt={s.home.photo} priority sizes="100vw" class="hero__img" /></div>
     <div class="hero__shade"></div>
     <div class="wrap hero__inner">
       <p class="eyebrow eyebrow--light">{s.home.eyebrow}</p>
@@ -167,6 +167,7 @@ const jsonLd = {
 <style>
   /* hero */
   .hero { position: relative; min-height: max(620px, 100svh); max-height: 1100px; display: grid; align-items: end; color: var(--on-dark); overflow: hidden; background: var(--ink); }
+  .hero__media { position: absolute; inset: 0; overflow: hidden; }
   .hero :global(.hero__img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 40%; }
   .hero__shade { position: absolute; inset: 0; background:
       linear-gradient(to top, rgba(8, 18, 26, 0.86) 0%, rgba(8, 18, 26, 0.35) 42%, rgba(8, 18, 26, 0) 70%),

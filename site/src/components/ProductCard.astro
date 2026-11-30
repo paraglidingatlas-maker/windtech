@@ -15,7 +15,7 @@ const H = headingLevel;
 <article class="pcard" data-category={p.category}>
   <a class="pcard__link" href={url.product(lang, p.slug)}>
     <div class="pcard__media">
-      <Picture src={cardOf(p)} style={`object-position:${focusOf(cardOf(p))}`} alt={`${p.name} in flight`} sizes="(min-width: 1100px) 30vw, (min-width: 640px) 45vw, 92vw" />
+      <Picture src={cardOf(p)} style={`object-position:${focusOf(cardOf(p))};view-transition-name:wing-${p.slug}`} alt={`${p.name} in flight`} sizes="(min-width: 1100px) 30vw, (min-width: 640px) 45vw, 92vw" />
       {cert && <span class="chip chip--cert pcard__cert">{cert}</span>}
     </div>
     <div class="pcard__body">

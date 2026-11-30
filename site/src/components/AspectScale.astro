@@ -1,0 +1,55 @@
+---
+// Where this wing sits among the current range by aspect ratio (a proxy for how demanding a wing is).
+import { currentProducts, type Lang, type Product } from "../lib/content";
+import { t } from "../i18n/ui";
+interface Props { lang: Lang; product: Product }
+const { lang, product } = Astro.props;
+const A = t(lang).aspect;
+const ar = (p: Product) => {
+  const r = p.i18n.en.specs?.rows.find((x) => /^aspect ratio$/i.test(x.label.trim()));
+  const v = r ? parseFloat(r.values.find((x) => /^\d/.test(x)) ?? "") : NaN;
+  return Number.isFinite(v) ? v : null;
+};
+const mine = ar(product);
+const peers = currentProducts().filter((p) => p.category === "paragliders" || p.category === "paramotor")
+  .map((p) => ({ p, v: ar(p) })).filter((x): x is { p: Product; v: number } => x.v !== null);
+if (mine !== null && !peers.some((x) => x.p.slug === product.slug)) peers.push({ p: product, v: mine });
+const lo = Math.floor(Math.min(...peers.map((x) => x.v)) * 2) / 2 - 0.25;
+const hi = Math.ceil(Math.max(...peers.map((x) => x.v)) * 2) / 2 + 0.25;
+const pos = (v: number) => (((v - lo) / (hi - lo)) * 100).toFixed(2);
+const show = mine !== null && peers.length > 3;
+---
+{show && (
+  <figure class="ascale card">
+    <figcaption>
+      <h3>{A.title}</h3>
+      <p class="muted">{A.lead}</p>
+    </figcaption>
+    <div class="ascale__track">
+      <span class="ascale__end ascale__end--lo">{A.easy}</span>
+      <span class="ascale__end ascale__end--hi">{A.demanding}</span>
+      {peers.filter((x) => x.p.slug !== product.slug).map((x) => (
+        <a class="ascale__dot" href={`/${lang}/products/${x.p.slug}/`} style={`left:${pos(x.v)}%`} title={`${x.p.name} · ${x.v.toFixed(2)}`}>
+          <span class="visually-hidden">{x.p.name} {x.v.toFixed(2)}</span>
+        </a>
+      ))}
+      <span class="ascale__me" style={`left:${pos(mine!)}%`}><strong>{product.name}</strong><span>{mine!.toFixed(2)}</span></span>
+    </div>
+  </figure>
+)}
+<style>
+  .ascale { margin: 0; display: grid; gap: 22px; padding: clamp(20px, 2.4vw, 32px); background: var(--surface); border-radius: var(--radius); border: 1px solid var(--line); }
+  .ascale h3 { font-size: var(--step-1); }
+  .ascale figcaption h3 { margin-bottom: 6px; }
+  .ascale figcaption p { margin: 0; font-size: 0.92rem; }
+  .ascale__track { position: relative; height: 4px; margin: 52px 6px 34px; border-radius: 4px; background: linear-gradient(90deg, #8fc39b, #f3cf1d 55%, var(--signal)); }
+  .ascale__end { position: absolute; top: 14px; font-size: 0.75rem; font-weight: 650; color: var(--ink-3); letter-spacing: 0.06em; text-transform: uppercase; }
+  .ascale__end--lo { left: 0; } .ascale__end--hi { right: 0; }
+  .ascale__dot { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink-3); }
+  .ascale__dot:hover { border-color: var(--ink); background: var(--ink); }
+  .ascale__me { position: absolute; bottom: -9px; transform: translateX(-50%); display: grid; justify-items: center; gap: 2px; }
+  .ascale__me::after { content: ""; order: 3; width: 18px; height: 18px; border-radius: 50%; background: var(--signal); border: 3px solid var(--surface); box-shadow: 0 0 0 1.5px var(--signal); }
+  .ascale__me strong { font-size: 0.85rem; font-stretch: var(--wide); white-space: nowrap; }
+  .ascale__me span { font-size: 0.75rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .ascale__me { bottom: auto; top: -46px; }
+</style>

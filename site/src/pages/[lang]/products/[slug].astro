@@ -6,9 +6,11 @@ import ProductCard from "../../../components/ProductCard.astro";
 import Gallery from "../../../components/Gallery.astro";
 import Video from "../../../components/Video.astro";
 import Icon from "../../../components/Icon.astro";
+import SizeFinder from "../../../components/SizeFinder.astro";
+import AspectScale from "../../../components/AspectScale.astro";
 import {
   LANGS, currentProducts, pastProducts, focusOf, productText, certBadge, classLine, cap, heroOf, md, sharedPart, packageList, optionCards,
-  url, company, type Lang, type Product,
+  url, company, dims, type Lang, type Product,
 } from "../../../lib/content";
 import { t } from "../../../i18n/ui";
 
@@ -78,9 +80,9 @@ const jsonLd = {
 <Base lang={lang} title={`${p.name} — ${classLine(tx.class)} | Windtech`} description={tx.blurb || lead} image={heroOf(p)} overlayHeader jsonLd={jsonLd}>
   <!-- HERO -->
   <section class:list={["phero", { "phero--past": isPast }]}>
-    {!isPast && <Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="100vw" class="phero__img" style={`object-position:${focusOf(heroOf(p))}`} />}
+    {!isPast && <div class="hero__media"><Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="100vw" class="phero__img" style={`object-position:${focusOf(heroOf(p))};view-transition-name:wing-${p.slug}`} /></div>}
     {!isPast && <div class="phero__shade"></div>}
-    {isPast && <div class="phero__card"><Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="(min-width: 900px) 460px, 92vw" /></div>}
+    {isPast && <div class="phero__card"><Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="(min-width: 900px) 460px, 92vw" style={`view-transition-name:wing-${p.slug}`} /></div>}
     <div class="wrap phero__inner">
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href={url.range(lang)}>{L.breadcrumbRange}</a><Icon name="chevron" />
@@ -132,7 +134,7 @@ const jsonLd = {
         )}
         {p.media.planform && (
           <figure class="card planform">
-            <img src={p.media.planform} alt={`${p.name} ${L.planform.toLowerCase()}`} loading="lazy" />
+            <img src={p.media.planform} {...dims(p.media.planform)} alt={`${p.name} ${L.planform.toLowerCase()}`} loading="lazy" />
             <figcaption>{L.planform}</figcaption>
           </figure>
         )}
@@ -157,6 +159,7 @@ const jsonLd = {
           )}
         </div>
 
+        <SizeFinder lang={lang} text={tx} en={en} />
         {specs && (
           <div class="table-scroll">
             <table class="spec" data-spec style={`--cols:${specs.sizes.length}`}>
@@ -185,6 +188,7 @@ const jsonLd = {
           </div>
         ))}
 
+        <div class="ascale-wrap"><AspectScale lang={lang} product={p} /></div>
         <div class="specs-more">
           {tx.construction.length > 0 && (
             <div class="card">
@@ -232,7 +236,7 @@ const jsonLd = {
           )}
         </div>
         {p.media.colours?.[0] && (
-          <figure class="colours__img card"><img src={p.media.colours[0]} alt={`${p.name} — ${L.standardColours}`} loading="lazy" /></figure>
+          <figure class="colours__img card"><img src={p.media.colours[0]} {...dims(p.media.colours[0])} alt={`${p.name} — ${L.standardColours}`} loading="lazy" /></figure>
         )}
       </div>
       {options.cards.length > 0 && p.category !== "reserves" && (
@@ -282,7 +286,7 @@ const jsonLd = {
         <div class="reviews">
           {reviews.map((r) => (
             <article class="card review">
-              <img class="review__img" src={r.image} alt="" loading="lazy" />
+              <img class="review__img" src={r.image} {...dims(r.image)} alt="" loading="lazy" />
               <div>
                 {reviews.length > 1 && <h3>{r.title}</h3>}
                 <blockquote>{r.excerpt.replace(/^«|»$/g, "")}</blockquote>
@@ -306,7 +310,7 @@ const jsonLd = {
       <div class="sec-head"><div><p class="eyebrow">{L.support}</p><h2 class="h-1">{L.support}</h2></div></div>
       <div class="support">
         <div class="card manual">
-          {manualCover && <img src={manualCover} alt="" loading="lazy" class="manual__cover" />}
+          {manualCover && <img src={manualCover} {...dims(manualCover)} alt="" loading="lazy" class="manual__cover" />}
           <div>
             <h3>{L.manual}</h3>
             {manual?.available && manual.pdf ? (
@@ -360,7 +364,9 @@ const jsonLd = {
         if (on) {
           b.setAttribute("aria-pressed", "true");
           table.querySelectorAll(`[data-c="${b.dataset.col}"]`).forEach((c) => c.classList.add("is-col"));
-          table.querySelector<HTMLElement>(`thead [data-c="${b.dataset.col}"]`)?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+          const th = table.querySelector<HTMLElement>(`thead [data-c="${b.dataset.col}"]`);
+          const box = table.parentElement!;
+          if (th && box.scrollWidth > box.clientWidth) box.scrollTo({ left: th.offsetLeft - box.clientWidth / 2 + th.offsetWidth / 2, behavior: "smooth" });
         }
       }));
   }
@@ -374,7 +380,13 @@ const jsonLd = {
         links.forEach((a) => a.removeAttribute("aria-current"));
         const a = links.get(e.target.id);
         a?.setAttribute("aria-current", "true");
-        a?.scrollIntoView({ block: "nearest", inline: "nearest" });
+        // keep the active label visible by scrolling only the bar itself, never the page
+        // (scrollIntoView here would interrupt the visitor's own wheel/trackpad scroll)
+        const ul = a?.parentElement?.parentElement as HTMLElement | null;
+        if (a && ul && ul.scrollWidth > ul.clientWidth) {
+          const l = a.offsetLeft - ul.offsetLeft, r = l + a.offsetWidth;
+          if (l < ul.scrollLeft || r > ul.scrollLeft + ul.clientWidth) ul.scrollLeft = l - 16;
+        }
       }
     }, { rootMargin: "-45% 0px -50% 0px" });
     document.querySelectorAll("[data-section]").forEach((s) => spy.observe(s));
@@ -386,6 +398,7 @@ const jsonLd = {
 <style>
   /* hero */
   .phero { position: relative; min-height: max(600px, 88svh); display: grid; align-items: end; color: var(--on-dark); overflow: hidden; background: var(--ink); }
+  .hero__media { position: absolute; inset: 0; overflow: hidden; }
   .phero :global(.phero__img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .phero__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 18, 26, 0.88) 0%, rgba(8, 18, 26, 0.4) 45%, rgba(8, 18, 26, 0.05) 75%), linear-gradient(to right, rgba(8, 18, 26, 0.45), rgba(8, 18, 26, 0) 55%); }
   .phero--past { min-height: 0; align-items: center; grid-template-columns: minmax(0, 1fr); }
@@ -409,7 +422,7 @@ const jsonLd = {
   .phero__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 
   /* sub nav */
-  .subnav { position: sticky; top: var(--header-h); z-index: 40; background: rgba(244, 242, 237, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .subnav { position: sticky; top: var(--header-h); z-index: 40; background: var(--paper); border-bottom: 1px solid var(--line); }
   .subnav__inner { display: flex; align-items: center; gap: 20px; height: 58px; }
   .subnav__name { font-weight: 850; font-stretch: var(--x-wide); font-size: 1.05rem; white-space: nowrap; }
   .subnav ul { list-style: none; display: flex; gap: 2px; margin: 0; padding: 0 28px 0 0; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0;
@@ -437,7 +450,7 @@ const jsonLd = {
   .features li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: 0.96rem; color: var(--ink-2); }
   .features li :global(svg) { width: 20px; height: 20px; color: var(--signal); margin-top: 2px; }
   .planform { margin: 0; display: grid; place-items: center; gap: 8px; }
-  .planform img { max-height: 240px; width: auto; mix-blend-mode: multiply; }
+  .planform img { height: 240px; width: auto; max-width: 100%; object-fit: contain; mix-blend-mode: multiply; }
   .planform figcaption { font-size: var(--step--1); color: var(--ink-3); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
 
   /* specs */
@@ -465,6 +478,7 @@ const jsonLd = {
   .spec tbody tr:last-child > * { border-bottom: 0; }
   .spec .is-col { background: #fdeeeb !important; color: var(--signal-2); }
   .spec thead .is-col { background: var(--signal) !important; color: #fff; }
+  .ascale-wrap:not(:empty) { margin-top: 28px; }
   .specs-more { display: grid; gap: 18px; margin-top: 28px; align-items: start; }
   .specs-more .card { box-shadow: none; border: 1px solid var(--line); }
   .specs-side { display: grid; gap: 18px; align-content: start; }
@@ -488,7 +502,7 @@ const jsonLd = {
   .swatches li { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 8px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow); font-weight: 650; font-stretch: var(--wide); }
   .dot { width: 26px; height: 26px; border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12); }
   .colours__img { margin: 0; padding: 18px; display: grid; place-items: center; }
-  .colours__img img { width: 100%; max-width: 560px; }
+  .colours__img img { width: 100%; max-width: 560px; height: auto; }
   .options { margin-top: 56px; }
   .options h3 { margin-bottom: 18px; }
   .options ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
@@ -506,7 +520,7 @@ const jsonLd = {
   /* reviews */
   .reviews { display: grid; gap: 18px; }
   .review { display: grid; gap: 22px; align-items: start; }
-  .review__img { width: 176px; border-radius: 8px; }
+  .review__img { width: 176px; height: auto; border-radius: 8px; }
   .review blockquote { margin: 0 0 18px; font-size: var(--step-1); line-height: 1.5; font-weight: 500; color: var(--ink); position: relative; padding-left: 22px; border-left: 3px solid var(--signal); }
   .review summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; font-stretch: var(--wide); }
   .review summary::-webkit-details-marker { display: none; }
@@ -521,7 +535,7 @@ const jsonLd = {
   .support-sec { background: var(--paper-2); }
   .support { display: grid; gap: 18px; align-items: start; }
   .manual { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: start; }
-  .manual__cover { width: 96px; border-radius: 6px; box-shadow: var(--shadow); }
+  .manual__cover { width: 96px; height: auto; border-radius: 6px; box-shadow: var(--shadow); }
   .manual p { color: var(--ink-2); font-size: 0.95rem; }
   .accordion { display: grid; gap: 12px; }
   .accordion details { padding: 0; }

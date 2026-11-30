@@ -60,6 +60,9 @@ const en = {
     dealersTitle: "Find a Windtech dealer", dealersLead: "Our international dealer network is constantly expanding. Email us with your country and we'll put you in touch with your nearest dealer, or tell you how to become one.",
     linksTitle: "Links", linksLead: "Paragliding sites, schools, clubs and resources collected over the years.",
   },
+  finder: { title: "Find your size", lead: "Slide to your weight and see where it falls in each size's certified range.", weight: "Your weight", below: "Below range", low: "Lower part", sweet: "Sweet spot", top: "Top of range", above: "Above range", best: "Best fit",
+    note: "All-up weight is you plus harness, reserve, wing and gear. Most pilots fly in the middle to upper part of the range. Guidance only: check the manual and ask your instructor or dealer." },
+  aspect: { title: "Where it sits in the range", lead: "Aspect ratio compared with the current Windtech wings. Higher aspect ratio generally means more performance and a more demanding wing.", easy: "Easier", demanding: "More demanding" },
   footer: {
     tagline: "Paragliders, paramotor wings and reserves, made in Gijón since 1995.",
     range: "Range", company: "Company", support: "Support",
@@ -134,6 +137,9 @@ const es: Dict = {
     dealersTitle: "Encuentra un distribuidor Windtech", dealersLead: "Nuestra red internacional de distribuidores no deja de crecer. Escríbenos indicando tu país y te pondremos en contacto con el distribuidor más cercano, o te explicaremos cómo convertirte en uno.",
     linksTitle: "Enlaces", linksLead: "Zonas de vuelo, escuelas, clubes y recursos recopilados a lo largo de los años.",
   },
+  finder: { title: "Encuentra tu talla", lead: "Desliza hasta tu peso y mira dónde queda en el rango homologado de cada talla.", weight: "Tu peso", below: "Por debajo", low: "Parte baja", sweet: "Punto óptimo", top: "Parte alta", above: "Por encima", best: "Mejor opción",
+    note: "El peso en vuelo es tu peso más arnés, reserva, vela y equipo. La mayoría de pilotos vuela en la parte media-alta del rango. Solo orientativo: consulta el manual, a tu instructor o a tu distribuidor." },
+  aspect: { title: "Su lugar en la gama", lead: "Alargamiento comparado con las velas Windtech actuales. Un mayor alargamiento suele significar más prestaciones y una vela más exigente.", easy: "Más fácil", demanding: "Más exigente" },
   footer: {
     tagline: "Parapentes, velas de paramotor y reservas, fabricados en Gijón desde 1995.",
     range: "Gama", company: "Empresa", support: "Soporte",
@@ -206,6 +212,9 @@ const fr: Dict = {
     dealersTitle: "Trouver un revendeur Windtech", dealersLead: "Notre réseau international de revendeurs ne cesse de s'agrandir. Écrivez-nous en indiquant votre pays : nous vous mettrons en relation avec le revendeur le plus proche, ou vous expliquerons comment le devenir.",
     linksTitle: "Liens", linksLead: "Sites de vol, écoles, clubs et ressources rassemblés au fil des ans.",
   },
+  finder: { title: "Trouver votre taille", lead: "Faites glisser jusqu'à votre poids pour voir où il se situe dans la fourchette homologuée de chaque taille.", weight: "Votre poids", below: "En dessous", low: "Bas de fourchette", sweet: "Zone idéale", top: "Haut de fourchette", above: "Au-dessus", best: "Meilleur choix",
+    note: "Le PTV est votre poids plus sellette, secours, voile et équipement. La plupart des pilotes volent dans la moitié haute de la fourchette. À titre indicatif : consultez le manuel, votre moniteur ou votre revendeur." },
+  aspect: { title: "Sa place dans la gamme", lead: "Allongement comparé aux voiles Windtech actuelles. Un allongement plus élevé signifie en général plus de performance et une voile plus exigeante.", easy: "Plus facile", demanding: "Plus exigeante" },
   footer: {
     tagline: "Parapentes, voiles de paramoteur et secours, fabriqués à Gijón depuis 1995.",
     range: "Gamme", company: "Société", support: "Assistance",

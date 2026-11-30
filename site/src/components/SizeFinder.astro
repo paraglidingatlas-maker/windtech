@@ -1,0 +1,146 @@
+---
+// Interactive size finder: weight slider against each size's published weight range.
+import type { Lang, ProductText } from "../lib/content";
+import { cap } from "../lib/content";
+import { t } from "../i18n/ui";
+
+interface Props { lang: Lang; text: ProductText; en: ProductText }
+const { lang, text, en } = Astro.props;
+const F = t(lang).finder;
+const RANGE = /^\s*(\d{2,3})\s*[-–]\s*(\d{2,3})\s*$/;
+const specs = text.specs ?? en.specs;
+const enRows = en.specs?.rows ?? [];
+type Mode = { label: string; enLabel: string; ranges: ([number, number] | null)[] };
+const modes: Mode[] = [];
+(specs?.rows ?? []).forEach((r, i) => {
+  const ranges = r.values.map((v) => { const m = v.match(RANGE); return m ? [+m[1], +m[2]] as [number, number] : null; });
+  if (ranges.filter(Boolean).length >= Math.max(1, Math.ceil(r.values.length / 2)) && /weight|load|peso|carga|poids|charge|kg/i.test(r.label + r.unit))
+    modes.push({ label: cap(r.label.replace(/\*+$/, "")), enLabel: enRows[i]?.label ?? r.label, ranges });
+});
+const sizes = (specs?.sizes ?? []).map((s) => s || "—");
+const pref = modes.findIndex((m) => /^(all-up weight( - recommended)?|weight in flight)$/i.test(m.enLabel.trim()));
+const def = pref >= 0 ? pref : modes.findIndex((m) => !/pilot/i.test(m.enLabel)) >= 0 ? modes.findIndex((m) => !/pilot/i.test(m.enLabel)) : 0;
+const show = modes.length > 0 && sizes.length > 0;
+const data = JSON.stringify(modes.map((m) => m.ranges));
+---
+{show && (
+  <div class="finder card" data-finder data-modes={data} data-default={def}
+    data-l={JSON.stringify({ below: F.below, low: F.low, sweet: F.sweet, top: F.top, above: F.above, best: F.best })}>
+    <div class="finder__head">
+      <div>
+        <h3>{F.title}</h3>
+        <p class="muted">{F.lead}</p>
+      </div>
+      {modes.length > 1 && (
+        <div class="finder__modes" role="group" aria-label={F.title}>
+          {modes.map((m, i) => <button type="button" data-mode={i} aria-pressed={String(i === def)}>{m.label}</button>)}
+        </div>
+      )}
+    </div>
+    <div class="finder__input">
+      <label for={`w-${sizes.join("")}`}>{F.weight}</label>
+      <input type="range" id={`w-${sizes.join("")}`} min="30" max="250" step="1" data-slider />
+      <output data-out>— kg</output>
+    </div>
+    <div class="finder__chart" data-chart>
+      <div class="finder__marker" aria-hidden="true"></div>
+      {sizes.map((s, i) => (
+        <div class="finder__row" data-row={i}>
+          <span class="finder__size">{s}</span>
+          <span class="finder__track"><span class="finder__bar" data-bar></span></span>
+          <span class="finder__status" data-status aria-live="polite"></span>
+        </div>
+      ))}
+      <div class="finder__axis" aria-hidden="true"><span data-axis-min></span><span data-axis-max></span></div>
+    </div>
+    <p class="finder__note">{F.note}</p>
+  </div>
+)}
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-finder]").forEach((el) => {
+    const modes: ([number, number] | null)[][] = JSON.parse(el.dataset.modes!);
+    const L = JSON.parse(el.dataset.l!);
+    const slider = el.querySelector<HTMLInputElement>("[data-slider]")!;
+    const out = el.querySelector<HTMLElement>("[data-out]")!;
+    const rows = [...el.querySelectorAll<HTMLElement>("[data-row]")];
+    let mode = +el.dataset.default!;
+    let lo = 0, hi = 1;
+    const pct = (v: number) => ((v - lo) / (hi - lo)) * 100;
+    const setMode = (m: number) => {
+      mode = m;
+      el.querySelectorAll<HTMLButtonElement>("[data-mode]").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.mode! === m)));
+      const r = modes[m].filter(Boolean) as [number, number][];
+      const min = Math.min(...r.map((x) => x[0])), max = Math.max(...r.map((x) => x[1]));
+      const pad = Math.max(5, Math.round((max - min) * 0.12));
+      lo = Math.max(20, Math.floor((min - pad) / 5) * 5); hi = Math.ceil((max + pad) / 5) * 5;
+      slider.min = String(lo); slider.max = String(hi);
+      el.querySelector("[data-axis-min]")!.textContent = `${lo} kg`;
+      el.querySelector("[data-axis-max]")!.textContent = `${hi} kg`;
+      rows.forEach((row, i) => {
+        const g = modes[m][i]; const bar = row.querySelector<HTMLElement>("[data-bar]")!;
+        row.hidden = !g;
+        if (g) { bar.style.left = pct(g[0]) + "%"; bar.style.width = pct(g[1]) - pct(g[0]) + "%"; bar.title = `${g[0]}–${g[1]} kg`; bar.dataset.range = `${g[0]}–${g[1]}`; }
+      });
+      const mid = r[Math.floor(r.length / 2)];
+      update(Math.round(mid[0] + (mid[1] - mid[0]) * 0.6));
+    };
+    const update = (w: number) => {
+      slider.value = String(w); out.textContent = `${w} kg`;
+      el.style.setProperty("--wf", String(Math.min(1, Math.max(0, pct(w) / 100))));
+      let best = -1, bestScore = Infinity;
+      rows.forEach((row, i) => {
+        const g = modes[mode][i]; if (!g) return;
+        const f = (w - g[0]) / (g[1] - g[0]);
+        const st = f < 0 ? "below" : f > 1 ? "above" : f < 0.4 ? "low" : f <= 0.85 ? "sweet" : "top";
+        row.dataset.state = st;
+        row.querySelector("[data-status]")!.textContent = L[st];
+        // only call it a best fit when the weight sits well inside the range (30–95%)
+        const score = f < 0.3 || f > 0.95 ? Infinity : Math.abs(f - 0.65);
+        if (score < bestScore) { bestScore = score; best = i; }
+      });
+      rows.forEach((row, i) => { row.classList.toggle("is-best", i === best); if (i === best) row.querySelector("[data-status]")!.textContent = L.best; });
+    };
+    slider.addEventListener("input", () => update(+slider.value));
+    el.querySelectorAll<HTMLButtonElement>("[data-mode]").forEach((b) => b.addEventListener("click", () => setMode(+b.dataset.mode!)));
+    setMode(mode);
+  });
+</script>
+
+<style>
+  .finder { display: grid; gap: 22px; margin-bottom: 28px; padding: clamp(20px, 2.4vw, 32px); background: var(--surface); border-radius: var(--radius); border: 1px solid var(--line); }
+  .finder__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 24px; align-items: start; }
+  .finder__head h3 { font-size: var(--step-2); margin-bottom: 6px; }
+  .finder__head p { margin: 0; max-width: 60ch; font-size: 0.95rem; }
+  .finder__modes { display: flex; flex-wrap: wrap; gap: 6px; }
+  .finder__modes button { border: 1.5px solid var(--line-2); background: var(--surface); border-radius: 999px; padding: 7px 13px; font-weight: 650; font-size: 0.85rem; cursor: pointer; }
+  .finder__modes button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .finder__input { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center; }
+  .finder__input label { font-weight: 650; font-size: 0.92rem; }
+  .finder__input input { width: 100%; accent-color: var(--signal); height: 28px; }
+  .finder__input output { font-weight: 850; font-stretch: var(--x-wide); font-size: var(--step-2); min-width: 4.5ch; text-align: right; font-variant-numeric: tabular-nums; }
+  .finder__chart { position: relative; display: grid; gap: 10px; --col: 72px; --stat: 150px; }
+  .finder__marker { position: absolute; top: -6px; bottom: 26px; left: calc(var(--col) + 12px + (100% - var(--col) - var(--stat) - 24px) * var(--wf, 0.5)); width: 2px; background: var(--signal); border-radius: 2px; pointer-events: none; transition: left 0.12s linear; }
+  .finder__row { display: grid; grid-template-columns: var(--col) 1fr var(--stat); gap: 12px; align-items: center; }
+  .finder__row[hidden] { display: none; }
+  .finder__size { font-weight: 800; font-stretch: var(--wide); }
+  .finder__track { position: relative; height: 26px; background: var(--paper); border-radius: 6px; }
+  .finder__bar { position: absolute; top: 0; bottom: 0; border-radius: 6px; background: var(--sea-tint); border: 1.5px solid #b9cfe0; transition: background 0.2s, border-color 0.2s; }
+  .finder__bar::after { content: attr(data-range); position: absolute; inset: 0; display: grid; place-items: center; font-size: 0.72rem; font-weight: 650; color: var(--ink-2); white-space: nowrap; }
+  .finder__status { font-size: 0.85rem; font-weight: 600; color: var(--ink-3); }
+  .finder__row[data-state="sweet"] .finder__bar, .finder__row[data-state="low"] .finder__bar, .finder__row[data-state="top"] .finder__bar { background: #d8ebdc; border-color: #8fc39b; }
+  .finder__row[data-state="sweet"] .finder__status, .finder__row[data-state="low"] .finder__status, .finder__row[data-state="top"] .finder__status { color: #1d6b38; }
+  .finder__row.is-best .finder__bar { background: var(--signal); border-color: var(--signal); }
+  .finder__row.is-best .finder__bar::after { color: #fff; }
+  .finder__row.is-best .finder__status { color: var(--signal-2); font-weight: 800; }
+  .finder__row.is-best .finder__size { color: var(--signal-2); }
+  .finder__axis { display: flex; justify-content: space-between; margin-left: calc(var(--col) + 12px); margin-right: calc(var(--stat) + 12px); font-size: 0.75rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .finder__note { margin: 0; font-size: 0.85rem; color: var(--ink-3); max-width: 80ch; }
+  @media (max-width: 640px) {
+    .finder__chart { --col: 44px; --stat: 92px; }
+    .finder__input { grid-template-columns: 1fr auto; }
+    .finder__input label { grid-column: 1 / -1; }
+    .finder__status { font-size: 0.76rem; }
+    .finder__bar::after { font-size: 0.66rem; }
+  }
+</style>

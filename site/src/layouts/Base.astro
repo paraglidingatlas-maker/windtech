@@ -2,6 +2,8 @@
 import "@fontsource-variable/archivo/wdth.css";
 import "@fontsource-variable/archivo/wdth-italic.css";
 import "../styles/global.css";
+import fontLatin from "@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url";
+import fontLatinItalic from "@fontsource-variable/archivo/files/archivo-latin-wdth-italic.woff2?url";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { LANGS, swapLang, responsive, type Lang } from "../lib/content";
@@ -21,6 +23,8 @@ const og = responsive(image);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href={fontLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={fontLatinItalic} as="font" type="font/woff2" crossorigin />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(path, site)} />
@@ -54,6 +58,6 @@ const og = responsive(image);
 <style is:global>
   .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 8px; }
   .skip:focus { top: 12px; }
-  .preview-strip { position: fixed; left: 50%; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); translate: -50% 0; z-index: 60; padding: 7px 14px; border-radius: 999px; background: rgba(12, 26, 36, 0.88); color: #f4f2ed; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap; pointer-events: none; backdrop-filter: blur(6px); }
+  .preview-strip { position: fixed; left: 50%; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); translate: -50% 0; z-index: 60; padding: 7px 14px; border-radius: 999px; background: rgba(12, 26, 36, 0.88); color: #f4f2ed; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap; pointer-events: none; }
   main:not(.has-overlay) { padding-top: var(--header-h); }
 </style>
