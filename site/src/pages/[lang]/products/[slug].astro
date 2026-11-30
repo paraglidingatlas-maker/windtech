@@ -1,4 +1,5 @@
 ---
+import { existsSync } from "node:fs";
 import Base from "../../../layouts/Base.astro";
 import Picture from "../../../components/Picture.astro";
 import ProductCard from "../../../components/ProductCard.astro";
@@ -6,13 +7,13 @@ import Gallery from "../../../components/Gallery.astro";
 import Video from "../../../components/Video.astro";
 import Icon from "../../../components/Icon.astro";
 import {
-  LANGS, currentProducts, focusOf, productText, certBadge, classLine, cap, heroOf, md, sharedPart, packageList, optionCards,
+  LANGS, currentProducts, pastProducts, focusOf, productText, certBadge, classLine, cap, heroOf, md, sharedPart, packageList, optionCards,
   url, company, type Lang, type Product,
 } from "../../../lib/content";
 import { t } from "../../../i18n/ui";
 
 export function getStaticPaths() {
-  return LANGS.flatMap((lang) => currentProducts().map((p) => ({ params: { lang, slug: p.slug }, props: { product: p } })));
+  return LANGS.flatMap((lang) => [...currentProducts(), ...pastProducts()].map((p) => ({ params: { lang, slug: p.slug }, props: { product: p } })));
 }
 const lang = Astro.params.lang as Lang;
 const { product: p } = Astro.props as { product: Product };
@@ -22,6 +23,7 @@ const tx = productText(p, lang);
 const en = p.i18n.en;
 const cert = certBadge(p, lang);
 const catName = s.cat[p.category as "paragliders"].name;
+const isPast = p.status === "past";
 
 // tagline "tandem · the tandem for the most demanding professional" → headline = part after the dot
 const tagParts = (tx.tagline || "").split("·").map((x) => x.trim());
@@ -29,7 +31,10 @@ const headline = cap(tagParts.length > 1 ? tagParts.slice(1).join(" · ") : tagP
 const [lead, ...rest] = tx.description;
 
 const specs = tx.specs;
-const gallery = (p.media.gallery ?? []).map((g, i) => ({ src: g.hr ?? g.mr ?? g.lr, alt: `${p.name} — ${i + 1}` }));
+const gallery = (p.media.gallery ?? [])
+  .map((g) => (isPast ? g.mr ?? g.lr : g.hr ?? g.mr ?? g.lr))
+  .filter((src): src is string => !!src && /\.(jpe?g|png)$/i.test(src))
+  .map((src, i) => ({ src, alt: `${p.name} — ${i + 1}` }));
 const colourNames = tx.colourNames ?? [];
 const enColours = en.colourNames ?? [];
 const SWATCH: Record<string, string> = {
@@ -46,7 +51,11 @@ const pkg = tx.package ? packageList(tx.package, lang) : [];
 const reviews = tx.reviews ?? [];
 const videos = p.media.youtube ?? [];
 const manual = p.media.manual;
-const related = currentProducts().filter((x) => x.category === p.category && x.slug !== p.slug).slice(0, 3);
+const manualCover = manual?.cover && existsSync(`${process.cwd()}/public${manual.cover}`) ? manual.cover : null;
+const related = currentProducts()
+  .filter((x) => x.category === p.category && x.slug !== p.slug)
+  .sort((a, b) => Number(b.discipline === p.discipline) - Number(a.discipline === p.discipline))
+  .slice(0, 3);
 
 const nav = [
   { id: "overview", label: L.overview, show: true },
@@ -68,25 +77,29 @@ const jsonLd = {
 ---
 <Base lang={lang} title={`${p.name} — ${classLine(tx.class)} | Windtech`} description={tx.blurb || lead} image={heroOf(p)} overlayHeader jsonLd={jsonLd}>
   <!-- HERO -->
-  <section class="phero">
-    <Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="100vw" class="phero__img" style={`object-position:${focusOf(heroOf(p))}`} />
-    <div class="phero__shade"></div>
+  <section class:list={["phero", { "phero--past": isPast }]}>
+    {!isPast && <Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="100vw" class="phero__img" style={`object-position:${focusOf(heroOf(p))}`} />}
+    {!isPast && <div class="phero__shade"></div>}
+    {isPast && <div class="phero__card"><Picture src={heroOf(p)} alt={`${p.name} in flight`} priority sizes="(min-width: 900px) 460px, 92vw" /></div>}
     <div class="wrap phero__inner">
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href={url.range(lang)}>{L.breadcrumbRange}</a><Icon name="chevron" />
-        <a href={url.range(lang, p.category)}>{catName}</a><Icon name="chevron" />
+        {isPast ? <a href={`/${lang}/products/archive/`}>{L.archive}</a> : <a href={url.range(lang, p.category)}>{catName}</a>}<Icon name="chevron" />
         <span aria-current="page">{p.name}</span>
       </nav>
       <p class="eyebrow eyebrow--light">{classLine(tx.class)}</p>
       <h1 class:list={["phero__name", { "is-long": p.name.length > 8 }]}>{p.name}</h1>
       <p class="phero__lead">{tx.blurb}</p>
       <ul class="phero__chips">
+        {isPast && <li class="chip chip--past"><strong>{L.pastModel}</strong></li>}
         {cert && <li class="chip chip--glass"><strong>{cert}</strong></li>}
         {specs?.sizes.length ? <li class="chip chip--glass">{s.home.sizes} {specs.sizes.filter(Boolean).join(" · ")}</li> : null}
         {videos.length > 0 && <li class="chip chip--glass">{videos.length} {L.videos.toLowerCase()}</li>}
       </ul>
       <div class="phero__ctas">
-        <a class="btn btn--signal" href={url.dealers(lang)}>{L.dealer}<Icon name="arrow" /></a>
+        {isPast
+          ? <a class="btn btn--signal" href={url.range(lang, p.category)}>{L.currentRange}<Icon name="arrow" /></a>
+          : <a class="btn btn--signal" href={url.dealers(lang)}>{L.dealer}<Icon name="arrow" /></a>}
         <a class="btn btn--ghost-light" href="#specs">{L.specs}</a>
       </div>
     </div>
@@ -293,7 +306,7 @@ const jsonLd = {
       <div class="sec-head"><div><p class="eyebrow">{L.support}</p><h2 class="h-1">{L.support}</h2></div></div>
       <div class="support">
         <div class="card manual">
-          {manual?.cover && <img src={manual.cover} alt="" loading="lazy" class="manual__cover" />}
+          {manualCover && <img src={manualCover} alt="" loading="lazy" class="manual__cover" />}
           <div>
             <h3>{L.manual}</h3>
             {manual?.available && manual.pdf ? (
@@ -326,7 +339,7 @@ const jsonLd = {
   {related.length > 0 && (
     <section class="section related">
       <div class="wrap">
-        <div class="sec-head"><div><p class="eyebrow">{catName}</p><h2 class="h-1">{L.more}</h2></div>
+        <div class="sec-head"><div><p class="eyebrow">{catName}</p><h2 class="h-1">{isPast ? L.alternatives : L.more}</h2></div>
           <a class="link-arrow" href={url.range(lang, p.category)}>{s.nav.range}<Icon name="arrow" /></a></div>
         <ul class="related__grid">{related.map((r) => <li><ProductCard product={r} lang={lang} /></li>)}</ul>
       </div>
@@ -375,6 +388,16 @@ const jsonLd = {
   .phero { position: relative; min-height: max(600px, 88svh); display: grid; align-items: end; color: var(--on-dark); overflow: hidden; background: var(--ink); }
   .phero :global(.phero__img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .phero__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 18, 26, 0.88) 0%, rgba(8, 18, 26, 0.4) 45%, rgba(8, 18, 26, 0.05) 75%), linear-gradient(to right, rgba(8, 18, 26, 0.45), rgba(8, 18, 26, 0) 55%); }
+  .phero--past { min-height: 0; align-items: center; grid-template-columns: minmax(0, 1fr); }
+  .phero--past .phero__inner { padding-bottom: 56px; }
+  .phero__card { display: none; }
+  @media (min-width: 900px) {
+    .phero--past { grid-template-columns: minmax(0, 1fr) auto; }
+    .phero__card { display: block; grid-column: 2; grid-row: 1; margin-right: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); margin-top: calc(var(--header-h) + 32px); margin-bottom: 40px; width: 420px; border-radius: var(--radius); overflow: hidden; box-shadow: 0 20px 50px -20px rgba(0,0,0,.6); }
+    .phero__card :global(img) { width: 100%; height: auto; }
+    .phero--past .phero__inner { grid-column: 1; grid-row: 1; }
+  }
+  .chip--past { background: #f3cf1d; color: var(--ink); }
   .phero__inner { min-width: 0; position: relative; padding-top: calc(var(--header-h) + 48px); padding-bottom: clamp(48px, 8vh, 88px); }
   .crumbs { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 0.85rem; font-weight: 600; margin-bottom: 26px; color: var(--on-dark-2); }
   .crumbs a { text-decoration: none; } .crumbs a:hover { color: var(--on-dark); text-decoration: underline; }

@@ -15,7 +15,7 @@ Then open the address it prints and go to `/en/`, `/es/` or `/fr/`. Screenshots 
 
 ```
 windtech-redesign/
-├─ prototype/          The built site, ready to serve (48 MB)
+├─ prototype/          The full built site (972 pages, 155 MB), ready to deploy or serve
 ├─ scripts/            Phase 1 tools (Python)
 │  ├─ crawl.py           mirrors every page of the old site (EN/ES/FR)
 │  ├─ extract.py         turns the old HTML into structured JSON

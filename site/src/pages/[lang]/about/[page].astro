@@ -1,0 +1,11 @@
+---
+import ContentPage from "../../../components/ContentPage.astro";
+import { LANGS, type Lang } from "../../../lib/content";
+import { t } from "../../../i18n/ui";
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => ["team", "successes", "press"].map((page) => ({ params: { lang, page } })));
+}
+const lang = Astro.params.lang as Lang;
+const key = Astro.params.page as "team" | "successes" | "press";
+---
+<ContentPage lang={lang} pageKey={key} title={t(lang).pages[key]} />

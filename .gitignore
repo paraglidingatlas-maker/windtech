@@ -5,3 +5,4 @@ site/public/images/
 site/public/img/
 *.zip
 __pycache__/
+deploy/

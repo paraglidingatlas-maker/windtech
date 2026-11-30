@@ -1,0 +1,49 @@
+---
+// Shared layout for company pages: title band, section nav, long-form text from the old site.
+import Base from "../layouts/Base.astro";
+import { md, getPage, type Lang } from "../lib/content";
+import { t } from "../i18n/ui";
+
+interface Props { lang: Lang; pageKey: string; title: string; lead?: string }
+const { lang, pageKey, title, lead } = Astro.props;
+const s = t(lang);
+const page = getPage(pageKey);
+const body = md((page.i18n[lang] ?? page.i18n.en).body, lang);
+const nav = [
+  ["about", `/${lang}/about/`, s.pages.about], ["team", `/${lang}/about/team/`, s.pages.team],
+  ["successes", `/${lang}/about/successes/`, s.pages.successes], ["press", `/${lang}/about/press/`, s.pages.press],
+  ["links", `/${lang}/links/`, s.pages.links], ["contact", `/${lang}/contact/`, s.pages.contact],
+];
+---
+<Base lang={lang} title={`${title} | Windtech`} description={lead ?? title}>
+  <section class="section wrap cpage">
+    <header>
+      <p class="eyebrow">Windtech</p>
+      <h1 class="h-1">{title}</h1>
+      {lead && <p class="lead">{lead}</p>}
+    </header>
+    <div class="cpage__grid">
+      <nav class="cpage__nav" aria-label="Company">
+        <ul>{nav.map(([k, href, label]) => <li><a href={href} aria-current={k === pageKey ? "page" : undefined}>{label}</a></li>)}</ul>
+      </nav>
+      <div class="prose cpage__body" set:html={body} />
+    </div>
+  </section>
+</Base>
+<style>
+  .cpage header { display: grid; gap: 14px; margin-bottom: 44px; }
+  .cpage .lead { max-width: 60ch; }
+  .cpage__grid { display: grid; gap: 32px; }
+  .cpage__nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .cpage__nav a { display: block; padding: 8px 14px; border-radius: 999px; text-decoration: none; font-weight: 650; font-stretch: var(--wide); font-size: 0.9rem; color: var(--ink-2); border: 1.5px solid var(--line-2); }
+  .cpage__nav a:hover { border-color: var(--ink); color: var(--ink); }
+  .cpage__nav a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .cpage__body { max-width: 72ch; font-size: 1.02rem; min-width: 0; overflow-wrap: anywhere; }
+  .cpage__body :global(img) { max-width: min(100%, 440px); height: auto; border-radius: 10px; }
+  .cpage__body :global(h3) { font-size: var(--step-2); margin-top: 1.8em; }
+  @media (min-width: 960px) {
+    .cpage__grid { grid-template-columns: 220px minmax(0, 1fr); gap: 64px; }
+    .cpage__nav ul { flex-direction: column; position: sticky; top: calc(var(--header-h) + 24px); }
+    .cpage__nav a { border: 0; border-radius: 8px; }
+  }
+</style>

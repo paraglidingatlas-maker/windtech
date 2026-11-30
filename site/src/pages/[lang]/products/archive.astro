@@ -1,0 +1,45 @@
+---
+import Base from "../../../layouts/Base.astro";
+import ProductCard from "../../../components/ProductCard.astro";
+import { LANGS, pastProducts, categories, type Lang } from "../../../lib/content";
+import { t } from "../../../i18n/ui";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const items = pastProducts();
+const cats = categories.filter((c) => items.some((p) => p.category === c));
+---
+<Base lang={lang} title={`${s.archive.title} | Windtech`} description={s.archive.lead}>
+  <section class="section wrap">
+    <p class="eyebrow">{s.archive.eyebrow}</p>
+    <h1 class="h-1 title">{s.archive.title}</h1>
+    <p class="lead">{s.archive.lead}</p>
+    <div class="filters" role="tablist" data-filters>
+      <button role="tab" aria-selected="true" data-filter="all">{s.archive.all} <span>{items.length}</span></button>
+      {cats.map((c) => <button role="tab" aria-selected="false" data-filter={c}>{s.cat[c].name} <span>{items.filter((p) => p.category === c).length}</span></button>)}
+    </div>
+    <ul class="grid" data-grid>
+      {items.map((p) => <li data-category={p.category}><ProductCard product={p} lang={lang} /></li>)}
+    </ul>
+  </section>
+</Base>
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>("[data-filters] button");
+  const items = document.querySelectorAll<HTMLElement>("[data-grid] > li");
+  tabs.forEach((b) => b.addEventListener("click", () => {
+    tabs.forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+    items.forEach((li) => (li.hidden = b.dataset.filter !== "all" && li.dataset.category !== b.dataset.filter));
+  }));
+</script>
+<style>
+  .title { margin: 14px 0 14px; }
+  .lead { max-width: 60ch; margin-bottom: 28px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+  .filters button { border: 1.5px solid var(--line-2); background: transparent; border-radius: 999px; padding: 9px 16px; cursor: pointer; font-weight: 650; font-stretch: var(--wide); font-size: 0.9rem; }
+  .filters button span { color: var(--ink-3); font-weight: 500; }
+  .filters button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .filters button[aria-selected="true"] span { color: rgba(244, 242, 237, 0.65); }
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .grid li[hidden] { display: none; }
+</style>

@@ -5,11 +5,4 @@
 /fr/products/arial/index.html	200
 /fr/products/zenith/index.html	200
 /images/news/2004/feel_the_wind.wmv	200
-/images/products/evo/windtech_evo_en.pdf	200
-/images/products/evo/windtech_evo_es.pdf	200
-/images/products/kali/windtech_kali_en.pdf	200
-/images/products/kali/windtech_kali_es.pdf	200
-/images/products/kali/windtech_kali_fr.pdf	200
-/images/products/windsos/windtech_windsos_lite-en.pdf	200
-/images/products/windsos/windtech_windsos_lite-es.pdf	200
 /images/products/windy/manual.jpg	200

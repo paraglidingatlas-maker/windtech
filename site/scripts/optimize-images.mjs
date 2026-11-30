@@ -28,7 +28,11 @@ want(curation.storyImage, 1600);
 const products = [];
 for (const f of await fs.readdir(path.join(CONTENT, "products"))) {
   const p = JSON.parse(await fs.readFile(path.join(CONTENT, "products", f), "utf8"));
-  if (p.status !== "current") continue;
+  if (p.status !== "current") {
+    // past models: only medium-size photos exist (~454px)
+    for (const g of p.media.gallery ?? []) want(g.mr ?? g.lr, 480);
+    continue;
+  }
   products.push(p);
   for (const g of p.media.gallery ?? []) want(g.hr ?? g.mr, 1600);
   const cur = curation.products[p.slug] ?? {};
@@ -36,7 +40,7 @@ for (const f of await fs.readdir(path.join(CONTENT, "products"))) {
   want(cur.card, 960);
 }
 // news lead images (first image inside each recent post)
-const newsIds = JSON.parse(await fs.readFile(path.join(CONTENT, "index.json"), "utf8")).news.slice(0, 12);
+const newsIds = JSON.parse(await fs.readFile(path.join(CONTENT, "index.json"), "utf8")).news;
 for (const id of newsIds) {
   const n = JSON.parse(await fs.readFile(path.join(CONTENT, "news", `${id}.json`), "utf8"));
   const m = n.i18n.en.body.match(/!\[[^\]]*\]\((\/images\/[^)\s]+)\)/);

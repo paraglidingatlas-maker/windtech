@@ -1,0 +1,43 @@
+---
+// Contact details as selectable text with copy buttons (works even where mailto:/tel: links don't).
+import Icon from "./Icon.astro";
+import { company, type Lang } from "../lib/content";
+import { t } from "../i18n/ui";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang).pages;
+const rows = [
+  { icon: "mail", label: s.email, value: company.email, href: `mailto:${company.email}` },
+  { icon: "phone", label: s.phone, value: company.phone, href: `tel:${company.phone.replace(/\s/g, "")}` },
+  { icon: "pin", label: s.address, value: `${company.address} · ${company.poBox}`, href: "" },
+];
+---
+<ul class="cblock">
+  {rows.map((r) => (
+    <li>
+      <span class="cblock__icon"><Icon name={r.icon} /></span>
+      <span class="cblock__text"><span class="cblock__label">{r.label}</span>
+        {r.href ? <a href={r.href}>{r.value}</a> : <span>{r.value}</span>}</span>
+      <button type="button" class="cblock__copy" data-copy={r.value} data-done={s.copied}>{s.copy}</button>
+    </li>
+  ))}
+</ul>
+<script>
+  document.querySelectorAll<HTMLButtonElement>("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+    const label = b.textContent;
+    try { await navigator.clipboard.writeText(b.dataset.copy!); b.textContent = b.dataset.done!; }
+    catch { const r = document.createRange(); r.selectNodeContents(b.previousElementSibling!); getSelection()?.removeAllRanges(); getSelection()?.addRange(r); }
+    setTimeout(() => (b.textContent = label), 1600);
+  }));
+</script>
+<style>
+  .cblock { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .cblock li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 18px 20px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .cblock__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 999px; background: var(--paper-2); color: var(--signal); }
+  .cblock__icon :global(svg) { width: 20px; height: 20px; }
+  .cblock__text { display: grid; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+  .cblock__label { font-size: 0.78rem; font-weight: 650; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
+  .cblock__text a, .cblock__text > span:last-child { font-weight: 650; font-stretch: var(--wide); font-size: 1.05rem; text-decoration: none; }
+  .cblock__copy { border: 1.5px solid var(--line-2); background: transparent; border-radius: 999px; padding: 7px 14px; font-weight: 650; font-size: 0.85rem; cursor: pointer; }
+  .cblock__copy:hover { border-color: var(--ink); }
+</style>

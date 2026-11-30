@@ -14,6 +14,12 @@ for f in (CONTENT / "products").glob("*.json"):
     if p["status"] == "current":
         paths.update(g["hr"] for g in p["media"].get("gallery", []) if g.get("hr"))
 paths.update(f"/images/index/{i:02d}.jpg" for i in range(1, 24))
+# manual / brochure PDFs, so downloads keep working once the old server is gone
+for f in (CONTENT / "products").glob("*.json"):
+    p = json.loads(f.read_text())
+    for k in ("manual", "brochure"):
+        if (p["media"].get(k) or {}).get("pdf"):
+            paths.add(p["media"][k]["pdf"])
 
 S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0 (site-migration)"
 q, missing, lock = queue.Queue(), [], threading.Lock()
@@ -36,7 +42,7 @@ def work():
                 time.sleep(2 ** attempt)
         else:
             with lock: missing.append((p, "network")); continue
-        if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
+        if r.status_code != 200 or not r.headers.get("content-type", "").startswith(("image", "application/pdf")):
             with lock: missing.append((p, r.status_code)); continue
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(r.content)

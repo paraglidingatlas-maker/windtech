@@ -53,7 +53,7 @@ export interface Product {
   };
 }
 export interface NewsItem {
-  id: string; year: number; n: number; date: string; icon: string | null;
+  id: string; year: number; n: number; date: string; dateApprox?: boolean; icon: string | null;
   i18n: Record<Lang, { title: string; excerpt: string; body: string }>;
 }
 
@@ -81,6 +81,12 @@ const catRank = (p: Product) => CATS.indexOf(p.category as Category);
 export function latestNews(n = 3): NewsItem[] {
   return index.news.slice(0, n).map((id) => read(`news/${id}.json`));
 }
+export const allNews = (): NewsItem[] => index.news.map((id) => read(`news/${id}.json`));
+export const pastProducts = () =>
+  allProducts().filter((p) => p.status === "past" && p.category !== "kites").sort((a, b) => a.name.localeCompare(b.name));
+
+export interface Page { key: string; i18n: Record<Lang, { title: string; body: string }>; media: { slides?: string[] } }
+export const getPage = (key: string): Page => read(`pages/${key}.json`);
 export const totalModels = () => index.products.length;
 export const yearsFlying = () => new Date().getFullYear() - company.founded;
 
@@ -104,10 +110,11 @@ export function certBadge(p: Product, lang: Lang = "en"): string {
   if (m) return `EN ${m[1]}`;
   const row = p.i18n.en.specs?.rows.find((r) => /certif/i.test(r.label));
   if (!row) return "";
-  const vals = [...new Set(row.values.map((v) => v.replace(/^[A-D]\//, "").trim()).filter((v) => v && !/pend/i.test(v)))];
+  const vals = [...new Set(row.values.map((v) => v.replace(/^[A-D]\//, "").trim()).filter((v) => v && !/pend/i.test(v) && /^(?:EN|LTF|DHV|AFNOR|DGAC|ACPUL|[A-D]$|[12](?:-[23])?$|9\d\d-\d|load)/i.test(v)))];
   return vals
     .map((v) => /^9\d\d-\d$/.test(v) ? `EN ${v}`
       : /^[A-D]$/.test(v) ? `EN ${v}`
+      : /^[12](?:-[23])?$/.test(v) ? `DHV ${v}`
       : /^EN\s*(\d{4,5})$/i.test(v) ? v.replace(/^EN\s*/i, "EN ")
       : /^EN$/i.test(v) ? W[0]
       : /load test/i.test(v) ? W[1] : v)
@@ -123,11 +130,25 @@ export function md(src = "", lang: Lang = "en"): string {
   const years = yearsFlying();
   const ordinal = lang === "en" ? `${years}${ordinalSuffix(years)}` : lang === "fr" ? `${years}e` : `${years}º`;
   let s = src
+    .replace(/\{\{years_since_1995\}\}(?=\s*(?:years|años|ans)\b)/g, String(years))
     .replace(/\{\{years_since_1995\}\}/g, ordinal)
     .replace(/^-\s*\n\n/gm, "- ")          // old "- \n\n text" bullets
-    .replace(/^•\s*/gm, "- ");
-  s = s.replace(/\{\{youtube:([\w-]+)\}\}/g, (_, id) => `<div class="md-video" data-yt="${id}"></div>`);
-  return marked.parse(s, { async: false }) as string;
+    .replace(/^•\s*/gm, "- ")
+    .replace(/^(#{1,4} .*?)\s*(?:>|&gt;)\s*$/gm, "$1");
+  // YouTube: a link out (no third-party embed or request until the visitor chooses to watch)
+  s = s.replace(/\{\{youtube:([\w-]+)\}\}/g, (_, id) =>
+    `<a class="md-video" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"><span>▶</span>YouTube</a>`);
+  s = s.replace(/\{\{vimeo:(\d+)\}\}/g, (_, id) =>
+    `<a class="md-video" href="https://vimeo.com/${id}" target="_blank" rel="noopener"><span>▶</span>Vimeo</a>`);
+  let html = marked.parse(s, { async: false }) as string;
+  // serve optimised images where we have them; lazy-load everything
+  html = html.replace(/<img src="([^"]+)"/g, (_, src) => {
+    const r = responsive(src);
+    return r?.srcset
+      ? `<img loading="lazy" decoding="async" src="${r.src}" srcset="${r.srcset}" sizes="(min-width: 800px) 720px, 92vw"`
+      : `<img loading="lazy" decoding="async" src="${src}"`;
+  });
+  return html;
 }
 const ordinalSuffix = (n: number) => (n % 100 >= 11 && n % 100 <= 13 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" } as Record<number, string>)[n % 10] ?? "th");
 
@@ -192,7 +213,10 @@ export const curated = curation as {
   categories: Record<Category, string>;
   products: Record<string, { hero: string; card: string }>;
 };
-export const heroOf = (p: Product) => curated.products[p.slug]?.hero ?? p.media.gallery?.[0]?.hr ?? p.media.slides[0];
+export const heroOf = (p: Product) =>
+  curated.products[p.slug]?.hero ??
+  (p.status === "current" ? p.media.gallery?.[0]?.hr : p.media.gallery?.find((g) => g.mr?.endsWith(".jpg"))?.mr) ??
+  p.media.slides[0];
 /** Paraglider photos in portrait usually have the wing near the top: keep it in frame when cropped wide. */
 export const focusOf = (src?: string | null) => {
   const m = src ? M[src] : undefined;

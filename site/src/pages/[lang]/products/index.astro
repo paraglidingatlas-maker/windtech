@@ -22,6 +22,10 @@ const products = currentProducts();
         <ul class="grid">{products.filter((p) => p.category === c).map((p) => <li><ProductCard product={p} lang={lang} /></li>)}</ul>
       </section>
     ))}
+    <a class="archive-link" href={`/${lang}/products/archive/`}>
+      <span><span class="eyebrow">{s.archive.eyebrow}</span><strong>{s.archive.title}</strong><span class="muted">{s.archive.lead}</span></span>
+      <span class="archive-link__go" aria-hidden="true">→</span>
+    </a>
   </section>
 </Base>
 <style>
@@ -30,4 +34,9 @@ const products = currentProducts();
   .cat-block header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; padding-bottom: 18px; margin-bottom: 26px; border-bottom: 2px solid var(--ink); }
   .cat-block header p { margin: 0; }
   .grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+  .archive-link { margin-top: clamp(48px, 7vw, 88px); display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 30px; border-radius: var(--radius); background: var(--ink); color: var(--paper); text-decoration: none; }
+  .archive-link > span:first-child { display: grid; gap: 6px; }
+  .archive-link strong { font-size: var(--step-3); font-stretch: var(--x-wide); line-height: 1; }
+  .archive-link .muted { color: var(--on-dark-2); }
+  .archive-link__go { font-size: 1.8rem; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 999px; background: var(--signal); flex: none; }
 </style>

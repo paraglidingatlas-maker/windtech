@@ -1,0 +1,92 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Picture from "../../../components/Picture.astro";
+import { LANGS, allNews, newsImage, url, type Lang } from "../../../lib/content";
+import { t } from "../../../i18n/ui";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const news = allNews();
+const fmt = new Intl.DateTimeFormat({ en: "en-GB", es: "es-ES", fr: "fr-FR" }[lang], { day: "numeric", month: "short", year: "numeric" });
+const years = [...new Set(news.map((n) => n.year))];
+const featured = news.slice(0, 3);
+const txt = (n: (typeof news)[number]) => n.i18n[lang] ?? n.i18n.en;
+---
+<Base lang={lang} title={`${s.news.title} | Windtech`} description={s.news.lead}>
+  <section class="section wrap">
+    <p class="eyebrow">{s.news.eyebrow}</p>
+    <h1 class="h-1 title">{s.news.title}</h1>
+    <p class="lead">{s.news.lead}</p>
+
+    <ul class="featured">
+      {featured.map((n) => (
+        <li><a class="fcard" href={`/${lang}/news/${n.id}/`}>
+          <div class="fcard__media"><Picture src={newsImage(n)} alt="" sizes="(min-width: 900px) 30vw, 92vw" /></div>
+          <time datetime={n.date}>{fmt.format(new Date(n.date))}</time>
+          <h2>{txt(n).title}</h2>
+          <p>{txt(n).excerpt}</p>
+        </a></li>
+      ))}
+    </ul>
+
+    <nav class="years" aria-label={s.news.year}>
+      {years.map((y) => <a href={`#y${y}`}>{y}</a>)}
+    </nav>
+
+    {years.map((y) => {
+      const items = news.filter((n) => n.year === y);
+      return (
+        <section class="year" id={`y${y}`} aria-labelledby={`h${y}`}>
+          <h2 id={`h${y}`} class="year__h">{y}<span>{items.length} {s.news.count}</span></h2>
+          <ul class="rows">
+            {items.map((n) => (
+              <li><a class="row" href={`/${lang}/news/${n.id}/`}>
+                <time datetime={n.date}>{n.dateApprox ? y : fmt.format(new Date(n.date))}</time>
+                <span class="row__text"><strong>{txt(n).title}</strong>{txt(n).excerpt && <span>{txt(n).excerpt}</span>}</span>
+                <span class="row__img"><Picture src={newsImage(n)} alt="" sizes="120px" /></span>
+              </a></li>
+            ))}
+          </ul>
+        </section>
+      );
+    })}
+  </section>
+</Base>
+<script>
+  // old links like /news/?year=2010 land on that year
+  const y = new URLSearchParams(location.search).get("year");
+  if (y) document.getElementById(`y${y}`)?.scrollIntoView();
+</script>
+<style>
+  .title { margin: 14px 0 14px; }
+  .lead { max-width: 60ch; margin-bottom: 36px; }
+  .featured { list-style: none; padding: 0; margin: 0 0 56px; display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+  .fcard { display: block; text-decoration: none; }
+  .fcard__media { aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; background: var(--paper-2); margin-bottom: 16px; }
+  .fcard__media :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+  .fcard:hover .fcard__media :global(img) { transform: scale(1.04); }
+  .fcard time, .row time { font-size: var(--step--1); font-weight: 650; letter-spacing: 0.06em; text-transform: uppercase; color: var(--signal); font-stretch: var(--wide); }
+  .fcard h2 { font-size: var(--step-1); margin: 8px 0; line-height: 1.2; }
+  .fcard p { color: var(--ink-2); font-size: 0.95rem; margin: 0; }
+  .years { position: sticky; top: var(--header-h); z-index: 5; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 12px 0; background: var(--paper); border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+  .years a { padding: 6px 12px; border-radius: 999px; text-decoration: none; font-weight: 650; font-stretch: var(--wide); font-size: 0.88rem; color: var(--ink-2); white-space: nowrap; }
+  .years a:hover { background: var(--paper-2); color: var(--ink); }
+  .year { scroll-margin-top: calc(var(--header-h) + 64px); padding-top: 36px; }
+  .year__h { font-size: var(--step-3); font-stretch: var(--x-wide); display: flex; align-items: baseline; gap: 14px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+  .year__h span { font-family: var(--font); font-size: 0.9rem; font-weight: 500; font-stretch: 100%; color: var(--ink-3); letter-spacing: 0; }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .row { display: grid; grid-template-columns: 1fr 88px; gap: 6px 20px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .row time { grid-column: 1; }
+  .row__text { grid-column: 1; display: grid; gap: 4px; min-width: 0; }
+  .row__text strong { font-weight: 700; font-stretch: var(--wide); font-size: 1.05rem; line-height: 1.3; }
+  .row__text span { color: var(--ink-2); font-size: 0.92rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .row:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+  .row__img { grid-column: 2; grid-row: 1 / span 2; width: 88px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--paper-2); }
+  .row__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  @media (min-width: 760px) {
+    .row { grid-template-columns: 130px 1fr 120px; }
+    .row time, .row__text, .row__img { grid-column: auto; grid-row: auto; }
+    .row__img { width: 120px; }
+  }
+</style>

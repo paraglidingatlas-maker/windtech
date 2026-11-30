@@ -1,0 +1,33 @@
+---
+import Base from "../../layouts/Base.astro";
+import ContactBlock from "../../components/ContactBlock.astro";
+import Picture from "../../components/Picture.astro";
+import { LANGS, curated, type Lang } from "../../lib/content";
+import { t } from "../../i18n/ui";
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+const isDealers = "dealers" === "dealers";
+const title = isDealers ? s.pages.dealersTitle : s.pages.contactTitle;
+const lead = isDealers ? s.pages.dealersLead : s.pages.hours;
+---
+<Base lang={lang} title={`${title} | Windtech`} description={lead}>
+  <section class="section wrap contact">
+    <div class="contact__text">
+      <p class="eyebrow">{isDealers ? s.pages.dealers : s.pages.contact}</p>
+      <h1 class="h-1">{title}</h1>
+      <p class="lead">{lead}</p>
+      <ContactBlock lang={lang} />
+    </div>
+    <div class="contact__media"><Picture src={isDealers ? curated.categories.paragliders : curated.storyImage} alt="" sizes="(min-width: 960px) 40vw, 92vw" /></div>
+  </section>
+</Base>
+<style>
+  .contact { display: grid; gap: 40px; align-items: start; }
+  .contact__text { display: grid; gap: 18px; min-width: 0; }
+  .contact .lead { max-width: 56ch; margin-bottom: 12px; }
+  .contact__media { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 5; }
+  .contact__media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: 85% 50%; }
+  @media (min-width: 960px) { .contact { grid-template-columns: 1.2fr 1fr; gap: 72px; } }
+  @media (max-width: 959px) { .contact__media { aspect-ratio: 16 / 10; } }
+</style>
