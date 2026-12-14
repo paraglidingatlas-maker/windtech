@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Icaro 2000 · Hang gliders and helmets from Laveno (concept)</title>
+<meta name="description" content="Concept homepage for Icaro 2000, Laveno Mombello.">
+<meta name="theme-color" content="#000aff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v3.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap bar">
+    <a class="logo" href="#"><img src="img/logo.jpg" alt="Icaro 2000" width="600" height="93"></a>
+    <nav aria-label="Main"><a href="#deltaplani">Hang gliders</a><a href="#caschi">Helmets</a><a href="#campo">Landing field</a><a href="#bottega">About us</a><a href="#contatti">Contact</a></nav>
+    <div class="lang"><a href="#">IT</a><a href="#" class="on">EN</a><a href="#">FR</a><a href="#">DE</a><a href="#">ES</a></div>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><i></i></button>
+  </div>
+  <div class="tricolore"></div>
+</header>
+
+<main>
+  <section class="opening"><div class="wrap">
+    <div class="top"><span class="label">Laveno Mombello, Lago Maggiore</span><span class="label" style="color:var(--mute)">Since 1983</span></div>
+    <h1>Hang gliders and helmets, made by hand in Laveno.</h1>
+    <div class="sub">
+      <p class="it">Deltaplani e caschi, progettati e costruiti a Laveno Mombello, ai piedi del Sasso del Ferro.</p>
+      <div>
+        <p class="p-lg">We design, sew and test every glider in our own workshop, and we make certified helmets for flying, skiing, skydiving and more. Our gliders have won ten world titles.</p>
+        <div class="acts"><a class="btn btn-blue" href="#deltaplani">See the gliders &rarr;</a><a class="btn" href="#caschi">Find a helmet</a></div>
+      </div>
+    </div>
+    <figure class="plate fade"><img src="img/hero-alto.jpg" alt="A pilot flying the orange Icaro Alto" width="2000" height="1125" fetchpriority="high">
+      <figcaption><span><b>Alto.</b> Our sport class 1 glider, designed with Manfred Ruhmer and Christian Ciech.</span><span>Photo: Icaro 2000</span></figcaption></figure>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="record">
+      <div><b>10</b><span>World championship titles on Icaro gliders</span></div>
+      <div><b>9</b><span>European championship titles</span></div>
+      <div><b>1983</b><span>The year we started, in Laveno</span></div>
+      <div><b>6</b><span>Hang glider models in the range</span></div>
+    </div>
+  </div></section>
+
+  <!-- 01 gliders -->
+  <section class="ch" id="deltaplani"><div class="wrap">
+    <div class="ch-hd"><div class="num">01<span>Deltaplani</span></div><h2>Our hang gliders</h2><p>From the Laminar that won the world championships to the Piuma, built for relaxed flying. Each one is made to order, in your colours.</p></div>
+    <div class="models">
+      <a class="model" href="#"><h3>Laminar</h3><div class="cls"><b>Competition</b>Open class</div><p>Our world-championship glider, made 100% in Italy.</p><img src="img/garda.jpg" alt="Laminar over Lake Garda" width="1400" height="788" loading="lazy"></a>
+      <a class="model" href="#"><h3>Alto</h3><div class="cls"><b>Advanced intermediate</b>Sport class 1 &middot; DHV 2-3</div><p>The evolution of the Orbiter 2: lighter frame, easier launching and landing, lower stall speed.</p><img src="img/c-alto.jpg" alt="The Alto in flight" width="900" height="506" loading="lazy"></a>
+      <a class="model" href="#"><h3>Piuma 2025</h3><div class="cls"><b>Recreational</b>The fun glider</div><p>Light and forgiving, for pilots who fly for the pleasure of it.</p><img src="img/c-piuma.jpg" alt="The Piuma 2025" width="900" height="506" loading="lazy"></a>
+      <a class="model" href="#"><h3>Pi-Bi</h3><div class="cls"><b>Tandem</b>For schools and passengers</div><p>Our tandem glider, for instructors and pilots who want to share a flight.</p><img src="img/c-pibi.jpg" alt="The Pi-Bi tandem glider" width="900" height="506" loading="lazy"></a>
+      <p class="more">Also in the range: MastR and RX bip. <a class="link" href="#">Compare all models</a></p>
+    </div>
+  </div></section>
+
+  <!-- 02 sail designer -->
+  <section class="ch" id="vela"><div class="wrap">
+    <div class="ch-hd"><div class="num">02<span>La vela</span></div><h2>Choose your sail colours</h2><p>Turn the glider with your finger, try colours, and send us the result. We reply with a quote and delivery time.</p></div>
+    <div class="order">
+      <div class="view" id="glider-view">
+        <div class="stamp"><b data-mname>Alto</b><span data-mclass></span></div>
+        <span class="hint">Drag to turn the glider</span>
+      </div>
+      <div class="form">
+        <div class="head"><b>Order request</b><span data-date></span></div>
+        <div class="field-row"><span>Model</span><div class="seg"><button data-model="laminar">Laminar</button><button data-model="alto" class="on">Alto</button><button data-model="piuma">Piuma</button></div></div>
+        <div class="field-row"><span>Leading edge</span><div class="chips" data-zone="le"></div></div>
+        <div class="field-row"><span>Inner panels</span><div class="chips" data-zone="inner"></div></div>
+        <div class="field-row"><span>Outer panels</span><div class="chips" data-zone="outer"></div></div>
+        <div class="presets"><span style="color:var(--mute)">Start from:</span><button data-preset="factory">Factory orange</button><button data-preset="tricolore">Tricolore</button><button data-preset="stealth">Grey and black</button><button data-preset="random">Random</button></div>
+        <dl class="spec" data-spec></dl>
+        <div class="send"><a class="btn btn-blue" data-send href="#">Email this design to Icaro &rarr;</a><span class="code" data-code></span></div>
+      </div>
+    </div>
+    <p class="cap"><span>A simplified 3D model for choosing colours. Final sail layouts are drawn by our loft for each order.</span></p>
+  </div></section>
+
+  <!-- 03 helmets -->
+  <section class="ch" id="caschi"><div class="wrap">
+    <div class="ch-hd"><div class="num">03<span>Caschi</span></div><h2>Find the right helmet</h2><p>Choose your sport. We show the Icaro helmets made for it and the certification each one carries.</p></div>
+    <div class="helm">
+      <div class="sports" role="tablist" aria-label="Sport">
+        <button data-sport="air" class="on">Free flight <span>PG, HG</span></button>
+        <button data-sport="snow">Ski &amp; snow <span>Dual</span></button>
+        <button data-sport="sky">Skydiving <span>Freefall</span></button>
+        <button data-sport="motor">Motor &amp; ultralight <span>PPG, UL</span></button>
+        <button data-sport="water">Water <span>Jet, sea</span></button>
+        <button data-sport="land">Land <span>Luge, DH</span></button>
+      </div>
+      <div class="hres" aria-live="polite">
+        <img data-rimg src="img/h-free.jpg" alt="" width="900" height="506">
+        <div>
+          <h3 data-rtitle>Free flight</h3>
+          <p class="p" data-rtext></p>
+          <table class="htable"><thead><tr><th>Model</th><th>Use</th></tr></thead><tbody data-rmodels></tbody></table>
+          <p class="certs" data-rcerts></p>
+          <div class="acts"><a class="btn btn-blue" href="#">Buy in the e-shop &rarr;</a><a class="btn" href="#">Size guide</a></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- 04 champions -->
+  <section class="ch" id="campioni"><div class="wrap">
+    <div class="ch-hd"><div class="num">04<span>Campioni</span></div><h2>Ten world titles</h2><p>Some of the pilots who won on Icaro gliders, and the people who helped design them.</p></div>
+    <div class="spread">
+      <figure class="s1 fade"><img src="img/champions.jpg" alt="Icaro pilots with championship medals" width="1400" height="788" loading="lazy"><figcaption><span><b>Manfred Ruhmer, Christian Ciech, Alex Ploner.</b> All three are world champions.</span></figcaption></figure>
+      <figure class="s2 fade"><img src="img/ploner.jpg" alt="Alex Ploner smiling before launch" width="1400" height="788" loading="lazy"><figcaption><span><b>Alex Ploner,</b> four-time world champion.</span><span>&copy; Flavio Tebaldi</span></figcaption></figure>
+      <div class="quote"><div class="num serif" style="font-size:18px">&ldquo;</div><div><p>Leadership, certified by results.</p><span>From our hang glider page, since long before this website.</span></div></div>
+      <figure class="s3 fade"><img src="img/mondiali.jpg" alt="A pilot launching at a championship" width="1600" height="900" loading="lazy"><figcaption><span><b>Launch</b> at a world championship.</span><span>&copy; Flavio Tebaldi</span></figcaption></figure>
+      <figure class="s4 fade"><img src="img/europei.jpg" alt="Icaro glider at a European championship" width="1600" height="900" loading="lazy"><figcaption><span><b>European championships.</b> Nine titles so far.</span><a class="link" href="#">Full hall of fame</a></figcaption></figure>
+    </div>
+  </div></section>
+
+  <!-- 05 landing field -->
+  <section class="ch" id="campo"><div class="wrap">
+    <div class="ch-hd"><div class="num">05<span>Il campo</span></div><h2>Our landing field</h2><p>30,000 m&sup2; below Sasso del Ferro, with the Icaro Speed Bar, our shop, a camping area and a play area for children. Every pilot is welcome; paramotors are not allowed.</p></div>
+    <div class="field">
+      <figure class="ph fade"><img src="img/field-gliders.jpg" alt="Hang gliders on the Icaro landing field" width="1600" height="900" loading="lazy"><figcaption><span><b>The field</b> on a busy day.</span><a class="link" href="#">Directions</a></figcaption></figure>
+      <div class="board" data-wx>
+        <div class="bh"><b>Wind at the field</b><span data-wtime>Loading&hellip;</span></div>
+        <div class="status" data-wstatus><i></i><span>Checking the latest reading</span></div>
+        <div class="now">
+          <div class="dial" aria-hidden="true"><svg viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="62" fill="none" stroke="#16150f" stroke-width="1.2"/>
+            <g stroke="#16150f" stroke-width="1"><line x1="70" y1="8" x2="70" y2="16"/><line x1="132" y1="70" x2="124" y2="70"/><line x1="70" y1="132" x2="70" y2="124"/><line x1="8" y1="70" x2="16" y2="70"/></g>
+            <g font-family="Bodoni Moda,serif" font-size="12" fill="#16150f" text-anchor="middle"><text x="70" y="30">N</text><text x="114" y="74">E</text><text x="70" y="118">S</text><text x="26" y="74">W</text></g>
+            <g class="needle" data-needle><path d="M70 22 76 74 70 68 64 74Z" fill="#000aff"/></g><circle cx="70" cy="70" r="3" fill="#16150f"/></svg></div>
+          <dl><div><dt>Wind</dt><dd data-wspd>&ndash;</dd></div><div><dt>Gusts</dt><dd data-wgst>&ndash;</dd></div><div><dt>From</dt><dd data-wdir>&ndash;</dd></div><div><dt>Air</dt><dd data-wtmp>&ndash;</dd></div></dl>
+        </div>
+        <div class="hours"><p class="t">Next 12 hours: wind (bars) and gusts (blue lines), km/h</p><div class="bars" data-bars></div></div>
+        <p class="note">Forecast model data from Open-Meteo for the field. A guide only: always check the conditions on site.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- 06 workshop -->
+  <section class="ch" id="bottega"><div class="wrap">
+    <div class="ch-hd"><div class="num">06<span>La bottega</span></div><h2>The workshop in Laveno</h2><p>Everything with our name on it is made here, in vicolo Molino. Revisions and repairs of Icaro gliders are done here too.</p></div>
+    <div class="shop">
+      <figure class="v fade"><img src="img/vintage.jpg" alt="Early hang glider flight, black and white archive photo" width="1000" height="605" loading="lazy"><figcaption><span><b>From our archive.</b> The early years of hang gliding.</span></figcaption></figure>
+      <figure class="l fade"><img src="img/sail-loft.jpg" alt="A sail laid out in the Icaro loft" width="1000" height="604" loading="lazy"><figcaption><span><b>The sail loft.</b> A MastR sail on the cutting floor.</span></figcaption></figure>
+      <div class="txt"><p class="p-lg">Sails are available in Dacron, RSQ Square, PXB05 or Technora ODL06. Frames, fittings and repairs are handled in the same workshop.</p><p style="margin-top:18px"><a class="link" href="#">Revisions and repairs</a> &nbsp;&middot;&nbsp; <a class="link" href="#">Manuals</a> &nbsp;&middot;&nbsp; <a class="link" href="#">Hang gliding schools</a></p></div>
+      <figure class="o fade"><img src="img/office.jpg" alt="The Icaro office" width="1000" height="604" loading="lazy"><figcaption><span><b>The office,</b> where orders and questions arrive.</span></figcaption></figure>
+    </div>
+    <div class="people" id="contatti">
+      <img class="fade" src="img/team.jpg" alt="Gipsy and Saveria of Icaro 2000" width="900" height="506" loading="lazy">
+      <div>
+        <span class="label" style="color:var(--mute)">Contact</span>
+        <h2 style="margin-top:10px">Write to Gipsy and Saveria.</h2>
+        <p class="p-lg" style="margin-top:14px">For orders, sizes, repairs or a visit to the field.</p>
+        <dl><dt>Phone</dt><dd><a class="link" href="tel:+390332648335">+39 0332 64 83 35</a></dd><dt>Email</dt><dd><a class="link" href="mailto:staff@icaro2000.com">staff@icaro2000.com</a></dd><dt>Address</dt><dd>Vicolo Molino 6, 21014 Laveno Mombello (VA), Italy</dd></dl>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="top">
+    <div><img src="img/logo.jpg" alt="Icaro 2000" width="600" height="93"><p style="margin-top:14px;max-width:32ch;opacity:.85">Hang gliders and sports helmets, made in Laveno Mombello since 1983.</p></div>
+    <div><h5>Hang gliders</h5><ul><li><a href="#">Laminar</a></li><li><a href="#">MastR</a></li><li><a href="#">Alto</a></li><li><a href="#">Piuma 2025</a></li><li><a href="#">RX bip</a></li><li><a href="#">Pi-Bi</a></li></ul></div>
+    <div><h5>Helmets</h5><ul><li><a href="#">Free flight</a></li><li><a href="#">Ski</a></li><li><a href="#">Skydiving</a></li><li><a href="#">Motor &amp; ultralight</a></li><li><a href="#">E-shop &amp; outlet</a></li></ul></div>
+    <div><h5>Icaro 2000</h5><ul><li><a href="#">About us</a></li><li><a href="#">Landing field</a></li><li><a href="#">Dealers</a></li><li><a href="#">News</a></li><li><a href="https://www.facebook.com/pages/Icaro-2000/191099984330995">Facebook</a></li></ul></div>
+  </div>
+  <div class="bot"><span>&copy; 2026 Icaro 2000 srl &middot; VAT IT01265610129</span><span>Icaro and Icaro 2000 are registered trade marks.</span></div>
+</div></footer>
+
+<div class="note-ribbon"><span>Concept by Paragliding Atlas. Links are for show.</span></div>
+<script src="v3.js" defer></script>
+<script type="module" src="glider.js"></script>
+</body>
+</html>
