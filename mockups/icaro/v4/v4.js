@@ -31,6 +31,7 @@
       const p = Math.min(1, Math.max(0, -r.top / total));
       const i = Math.min(steps.length - 1, Math.floor(p * steps.length));
       steps.forEach((s, k) => s.classList.toggle('on', k === i)); dots.forEach((d, k) => d.classList.toggle('on', k === i));
+      story.querySelectorAll('.photos img').forEach((im, k) => im.classList.toggle('on', k === i));
       window.__storyP = p;
     };
     addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();

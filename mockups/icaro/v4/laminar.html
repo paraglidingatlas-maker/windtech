@@ -39,22 +39,26 @@
   </div></section>
 
   <!-- 3D render on white -->
-  <section class="render-band">
-    <div class="view" id="hero-render" aria-label="3D view of the Icaro Laminar"></div>
-    <div class="shadow"></div>
-    <p class="cap center">Drag to turn. Wingspan 10.77 m with wingtips (size 14.1).</p>
+  <section class="photo-band">
+    <img src="img/w-icaro.jpg" alt="An Icaro glider over the lake, seen from above" width="1600" height="900" loading="lazy">
+    <p class="cap center">First flown in 1994, and tested by three world champions ever since.</p>
   </section>
 
   <!-- scroll story -->
   <section class="story" id="story">
     <div class="pin">
       <div class="steps">
-        <div class="step on"><span class="n">Wingtips</span><h3 class="h-3">New tips. Same span.</h3><p class="body-l">Shorter tip wands and larger wingtips keep the span and aspect ratio, and give <b>easier turn initiation with less high-siding in thermals.</b></p></div>
-        <div class="step"><span class="n">Sail</span><h3 class="h-3">Up to 700 grams lighter.</h3><p class="body-l">The optional full Technora sail is <b>up to about 700 g lighter</b> than the standard sail, for even better handling and glide.</p></div>
-        <div class="step"><span class="n">Frame</span><h3 class="h-3">Machined from solid.</h3><p class="body-l">The crossbar junction is cut from <b>a solid block of Ergal 7075,</b> the aerospace alloy used for every Icaro tube. Stronger and more reliable than the usual two plates screwed together.</p></div>
-        <div class="step"><span class="n">Crossbar</span><h3 class="h-3">Lighter. Carries more.</h3><p class="body-l">Compared with the previous light crossbar, the circular carbon crossbar saves <b>1,200 g on the 12.6</b> and raises the maximum take-off weight by 10 kg on the larger size.</p></div>
+        <div class="step on"><img class="m-only" src="img/x-wingtip.jpg" alt="Laminar wingtip" loading="lazy"><span class="n">Wingtips</span><h3 class="h-3">New tips. Same span.</h3><p class="body-l">Shorter tip wands and larger wingtips keep the span and aspect ratio, and give <b>easier turn initiation with less high-siding in thermals.</b></p></div>
+        <div class="step"><img class="m-only" src="img/x-technora.jpg" alt="Technora sail fabric" loading="lazy"><span class="n">Sail</span><h3 class="h-3">Up to 700 grams lighter.</h3><p class="body-l">The optional full Technora sail is <b>up to about 700 g lighter</b> than the standard sail, for even better handling and glide.</p></div>
+        <div class="step"><img class="m-only" src="img/x-hblock.jpg" alt="Machined H-block" loading="lazy"><span class="n">Frame</span><h3 class="h-3">Machined from solid.</h3><p class="body-l">The crossbar junction is cut from <b>a solid block of Ergal 7075,</b> the aerospace alloy used for every Icaro tube. Stronger and more reliable than the usual two plates screwed together.</p></div>
+        <div class="step"><img class="m-only" src="img/x-crossbar.jpg" alt="Carbon crossbar joint" loading="lazy"><span class="n">Crossbar</span><h3 class="h-3">Lighter. Carries more.</h3><p class="body-l">Compared with the previous light crossbar, the circular carbon crossbar saves <b>1,200 g on the 12.6</b> and raises the maximum take-off weight by 10 kg on the larger size.</p></div>
       </div>
-      <div class="view" id="story-render" aria-label="3D Laminar turning as you scroll"></div>
+      <div class="view photos" aria-hidden="true">
+        <img class="on" src="img/x-wingtip.jpg" alt="" width="1600" height="900" loading="lazy">
+        <img src="img/x-technora.jpg" alt="" width="1400" height="787" loading="lazy">
+        <img src="img/x-hblock.jpg" alt="" width="1600" height="899" loading="lazy">
+        <img src="img/x-crossbar.jpg" alt="" width="1400" height="788" loading="lazy">
+      </div>
       <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
     </div>
   </section>
@@ -170,13 +174,10 @@ const SCHEMES = [
 ];
 const PAL = { Black: B, White: '#f5f5f7', Silver: G, Red: '#ff2a12', Orange: '#ff6a13', Yellow: '#f2ec1a', Green: '#22e62a', Blue: '#0a1fd6', Sky: '#5ac8fa' };
 const state = { scheme: 'L22.05', le: G, inner: '#0a1fd6', outer: B };
-let hero, story, cfg;
+let cfg;
 try {
-  hero = new Glider(document.getElementById('hero-render'), { model: 'laminar', sway: 0.55, distance: 15, view: [-0.15, 0.55, 0.82], colors: { le: G, inner: '#ff1a0a', outer: B } });
-  story = new Glider(document.getElementById('story-render'), { model: 'laminar', spin: 0.25, distance: 15, view: [-0.35, 0.5, 0.8], colors: { le: '#f5f5f7', inner: '#b5b7bb', outer: B } });
   cfg = new Glider(document.getElementById('config-render'), { model: 'laminar', sway: 0.7, distance: 21, view: [-0.3, 0.55, 0.78], colors: { le: state.le, inner: state.inner, outer: state.outer } });
-} catch (e) { document.querySelectorAll('#hero-render,#config-render').forEach((el) => el.innerHTML = '<img src="img/laminar-hero.jpg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:18px">'); }
-if (story) (function loop() { if (window.__storyP != null) story.setYaw(window.__storyP * Math.PI * 1.6 - 0.4); requestAnimationFrame(loop); })();
+} catch (e) { document.querySelectorAll('#config-render').forEach((el) => el.innerHTML = '<img src="img/laminar-hero.jpg" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:18px">'); }
 
 const nm = (c) => Object.keys(PAL).find((k) => PAL[k] === c) || 'custom';
 const pre = document.querySelector('[data-presets]');
